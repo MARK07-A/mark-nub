@@ -4,28 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MARK NUB — بوابة التمريض التفاعلية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg: #070b14;
-      --panel: rgba(15, 23, 42, 0.88);
-      --card: rgba(19, 31, 54, 0.92);
+      --panel: rgba(15, 23, 42, 0.9);
+      --card: rgba(19, 31, 54, 0.94);
       --text: #f8fafc;
       --muted: #cbd5e1;
       --cyan: #00d4ff;
       --gold: #facc15;
       --whatsapp: #22c55e;
-      --border: rgba(255, 255, 255, 0.14);
+      --border: rgba(255, 255, 255, 0.16);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      font-family: "Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
       position: relative;
+      font-size: 16px;
     }
 
     .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14; }
@@ -44,18 +48,18 @@
     }
     .mark-splash__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.03); }
     .mark-splash__scrim { position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(7, 11, 20, 0.3), rgba(7, 11, 20, 0.86)); }
-    .mark-splash__content { position: relative; z-index: 1; text-align: center; padding: 24px; max-width: 540px; }
-    .mark-splash__logo { width: 90px; height: 90px; object-fit: contain; margin: 0 auto 12px; display: block; }
-    .mark-splash__title { margin: 0 0 8px; font-size: clamp(28px, 5vw, 44px); }
-    .mark-splash__meta { margin: 0 0 22px; color: #e2e8f0; font-size: 14px; }
+    .mark-splash__content { position: relative; z-index: 1; text-align: center; padding: 24px; max-width: 560px; }
+    .mark-splash__logo { width: 92px; height: 92px; object-fit: contain; margin: 0 auto 12px; display: block; }
+    .mark-splash__title { margin: 0 0 8px; font-size: clamp(30px, 5vw, 46px); font-weight: 900; }
+    .mark-splash__meta { margin: 0 0 22px; color: #e2e8f0; font-size: 15px; font-weight: 700; }
     .mark-splash__actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
     .mark-splash__btn {
-      padding: 12px 34px; border: 0; border-radius: 999px;
-      background: var(--cyan); color: #070b14; font-weight: 800; font-size: 15px; cursor: pointer;
+      padding: 13px 34px; border: 0; border-radius: 999px;
+      background: var(--cyan); color: #070b14; font-weight: 900; font-size: 16px; cursor: pointer;
     }
     .mark-splash__wa {
-      padding: 12px 22px; border-radius: 999px;
-      background: var(--whatsapp); color: #070b14; font-weight: 800; font-size: 14px; text-decoration: none;
+      padding: 13px 22px; border-radius: 999px;
+      background: var(--whatsapp); color: #070b14; font-weight: 900; font-size: 15px; text-decoration: none;
     }
     .mark-splash.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
 
@@ -66,27 +70,27 @@
       padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 12px;
       align-items: center; justify-content: space-between;
     }
-    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; }
-    .brand img { width: 36px; height: 36px; object-fit: contain; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 17px; }
+    .brand img { width: 38px; height: 38px; object-fit: contain; }
     .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     input[type="search"] {
-      background: rgba(7, 11, 20, 0.8); color: var(--text);
-      border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 13px;
+      background: rgba(7, 11, 20, 0.85); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 9px 14px; font-size: 14px; font-family: inherit;
     }
     .wa-btn {
-      text-decoration: none; padding: 8px 14px; border-radius: 10px;
-      background: var(--whatsapp); color: #070b14; font-weight: 800; font-size: 13px; white-space: nowrap;
+      text-decoration: none; padding: 9px 15px; border-radius: 10px;
+      background: var(--whatsapp); color: #070b14; font-weight: 900; font-size: 14px; white-space: nowrap;
     }
 
-    main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 20px; }
+    main { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 20px; }
 
     .main-sections {
       display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr));
       gap: 10px; margin-bottom: 16px;
     }
     .section-btn {
-      padding: 13px 14px; border-radius: 14px; border: 1px solid var(--border);
-      background: var(--panel); color: var(--text); font-size: 14px; font-weight: 800; cursor: pointer;
+      padding: 14px; border-radius: 14px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 15px; font-weight: 900; cursor: pointer; font-family: inherit;
     }
     .section-btn.active { background: var(--cyan); color: #070b14; border-color: transparent; }
 
@@ -96,65 +100,95 @@
     }
     .subjects-list { display: flex; flex-wrap: wrap; gap: 8px; }
     .subj-btn {
-      padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border);
-      background: var(--panel); color: var(--text); font-size: 13px; font-weight: 700; cursor: pointer;
+      padding: 9px 15px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 14px; font-weight: 800; cursor: pointer; font-family: inherit;
     }
     .subj-btn.active { background: var(--gold); color: #070b14; border-color: transparent; }
-    .stats { color: var(--muted); font-size: 13px; }
+    .stats { color: var(--muted); font-size: 14px; font-weight: 700; }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
     .card {
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px; display: flex; flex-direction: column; gap: 10px;
+      padding: 16px; display: flex; flex-direction: column; gap: 10px;
     }
-    .card__subj { font-size: 12px; color: var(--gold); font-weight: 700; }
-    .card__title { margin: 0; font-size: 15px; line-height: 1.5; word-break: break-word; }
+    .card__subj { font-size: 13px; color: var(--gold); font-weight: 800; }
+    .card__title { margin: 0; font-size: 16px; font-weight: 800; line-height: 1.55; word-break: break-word; }
     .card__thumb {
-      width: 100%; height: 165px; object-fit: cover; border-radius: 10px;
+      width: 100%; height: 170px; object-fit: cover; border-radius: 10px;
       background: #070b14; border: 1px solid var(--border);
     }
     .card__actions { margin-top: auto; display: flex; gap: 8px; }
     .btn {
-      flex: 1; text-align: center; text-decoration: none; padding: 9px 10px;
-      border-radius: 8px; font-size: 12px; font-weight: 700;
-      border: 1px solid var(--border); color: var(--text); background: rgba(15, 23, 42, 0.95); cursor: pointer;
+      flex: 1; text-align: center; text-decoration: none; padding: 10px 12px;
+      border-radius: 10px; font-size: 13px; font-weight: 800; font-family: inherit;
+      border: 1px solid var(--border); color: var(--text); background: rgba(15, 23, 42, 0.96); cursor: pointer;
     }
     .btn--primary { background: var(--cyan); color: #070b14; border-color: transparent; }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
     .empty-box {
       background: var(--panel); border: 1px dashed var(--border);
-      border-radius: 16px; padding: 34px 20px; text-align: center; color: var(--muted);
+      border-radius: 16px; padding: 36px 20px; text-align: center; color: var(--muted);
     }
 
     footer {
       border-top: 1px solid var(--border); background: var(--panel);
       padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 10px;
-      align-items: center; justify-content: space-between; font-size: 13px; color: var(--muted);
+      align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted);
     }
 
+    /* نافذة المعاينة والامتحان بوضع شاشة كاملة */
     dialog {
-      width: min(980px, 96vw); max-height: 92vh; background: #0f172a;
-      color: var(--text); border: 1px solid var(--border); border-radius: 16px; padding: 18px;
+      width: 100vw; max-width: 100vw;
+      height: 100vh; max-height: 100vh;
+      margin: 0; padding: 24px clamp(16px, 4vw, 48px);
+      background: #070d1a; color: var(--text);
+      border: 0; border-radius: 0;
+      overflow-y: auto;
     }
-    dialog::backdrop { background: rgba(0, 0, 0, 0.82); }
-    .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+    dialog::backdrop { background: rgba(3, 7, 15, 0.96); }
+    .modal-shell { max-width: 1120px; margin: 0 auto; min-height: 100%; display: flex; flex-direction: column; }
+    .modal-head {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    .modal-title { font-size: clamp(19px, 2.4vw, 26px); font-weight: 900; color: var(--gold); }
     .modal-actions { display: flex; gap: 8px; align-items: center; }
-    .modal-img { width: 100%; max-height: 76vh; object-fit: contain; border-radius: 10px; background: #070b14; }
+    .modal-img { width: 100%; max-height: 82vh; object-fit: contain; border-radius: 12px; background: #070b14; }
     .modal-frame, .modal-video {
-      width: 100%; height: 70vh; border: 1px solid var(--border); border-radius: 10px; background: #070b14;
+      width: 100%; height: 80vh; border: 1px solid var(--border); border-radius: 12px; background: #070b14;
+    }
+
+    .exam-meta {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; margin-bottom: 16px;
+    }
+    .exam-badge { font-size: clamp(16px, 1.8vw, 20px); font-weight: 900; color: var(--gold); }
+    .exam-timer {
+      padding: 8px 18px; border-radius: 999px; background: var(--card);
+      border: 1px solid var(--cyan); color: var(--cyan);
+      font-size: clamp(17px, 2vw, 22px); font-weight: 900;
     }
     .q-card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 14px; margin-bottom: 12px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: clamp(18px, 3vw, 30px); margin-bottom: 18px;
     }
+    .q-text-ar { font-size: clamp(20px, 2.3vw, 27px); font-weight: 900; line-height: 1.65; margin-bottom: 8px; }
+    .q-text-en { color: var(--muted); font-size: clamp(15px, 1.6vw, 18px); margin-bottom: 16px; }
     .q-opt {
-      display: block; width: 100%; text-align: right; margin: 6px 0;
-      padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      display: block; width: 100%; text-align: right; margin: 10px 0;
+      padding: 15px 18px; border-radius: 12px; border: 1px solid var(--border);
       background: #0f172a; color: var(--text); cursor: pointer;
+      font-family: inherit; font-size: clamp(16px, 1.8vw, 20px); font-weight: 700; line-height: 1.5;
     }
-    .q-opt.correct { border-color: #22c55e; background: rgba(34, 197, 94, 0.18); }
-    .q-opt.wrong { border-color: #ef4444; background: rgba(239, 68, 68, 0.18); }
+    .q-opt.correct { border-color: #22c55e; background: rgba(34, 197, 94, 0.24); }
+    .q-opt.wrong { border-color: #ef4444; background: rgba(239, 68, 68, 0.24); }
+    .q-exp {
+      margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
+      font-size: clamp(15px, 1.7vw, 19px); line-height: 1.7; font-weight: 700;
+    }
+    .exam-nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; }
+    .exam-nav .btn { padding: 13px 18px; font-size: 15px; }
 
     @media (max-width: 780px) { .main-sections { grid-template-columns: repeat(2, 1fr); } }
     @media (prefers-reduced-motion: reduce) { .bg-layer__video, .mark-splash__video { display: none; } }
@@ -213,15 +247,17 @@
   </footer>
 
   <dialog id="viewerDialog">
-    <div class="modal-head">
-      <strong id="viewerTitle"></strong>
-      <div class="modal-actions">
-        <a id="viewerDownloadLink" class="btn btn--primary" download>تحميل</a>
-        <a id="viewerTabLink" class="btn" target="_blank" rel="noopener">فتح في تبويب</a>
-        <button class="btn" id="closeViewerBtn" type="button">إغلاق</button>
+    <div class="modal-shell">
+      <div class="modal-head">
+        <strong id="viewerTitle" class="modal-title"></strong>
+        <div class="modal-actions">
+          <a id="viewerDownloadLink" class="btn btn--primary" download>تحميل</a>
+          <a id="viewerTabLink" class="btn" target="_blank" rel="noopener">فتح في تبويب</a>
+          <button class="btn" id="closeViewerBtn" type="button">إغلاق</button>
+        </div>
       </div>
+      <div id="viewerBody" style="flex:1;"></div>
     </div>
-    <div id="viewerBody"></div>
   </dialog>
 
   <script>
@@ -409,16 +445,14 @@
         const expEn = q.explanation_en || "";
 
         body.innerHTML = `
-          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:10px;align-items:center;">
-            <span style="color:var(--gold);font-weight:800;">سؤال ${index + 1} من ${questions.length} • ${typeLabel}</span>
-            <strong id="qTimer" style="padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--border);color:var(--cyan);">
-              ⏱ ${formatTime(st.timeLeft)}
-            </strong>
+          <div class="exam-meta">
+            <span class="exam-badge">سؤال ${index + 1} من ${questions.length} • ${typeLabel}</span>
+            <strong id="qTimer" class="exam-timer">⏱ ${formatTime(st.timeLeft)}</strong>
           </div>
 
           <div class="q-card">
-            <div style="font-size:16px;font-weight:800;margin-bottom:6px;">${qAr}</div>
-            ${qEn ? `<div style="color:var(--muted);font-size:14px;margin-bottom:12px;" dir="ltr">${qEn}</div>` : ""}
+            <div class="q-text-ar">${qAr}</div>
+            ${qEn ? `<div class="q-text-en" dir="ltr">${qEn}</div>` : ""}
 
             <div id="optsWrap">
               ${opts.map((opt, oi) => {
@@ -431,14 +465,14 @@
               }).join("")}
             </div>
 
-            <div id="expBox" style="display:${st.locked ? "block" : "none"};margin-top:12px;padding-top:10px;border-top:1px solid var(--border);">
-              ${st.timedOut && st.picked === null ? `<div style="color:#facc15;font-weight:700;margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
-              ${expAr ? `<div style="color:var(--cyan);font-size:13px;margin-bottom:4px;">${expAr}</div>` : ""}
-              ${expEn ? `<div style="color:#e2e8f0;font-size:13px;" dir="ltr">${expEn}</div>` : ""}
+            <div id="expBox" class="q-exp" style="display:${st.locked ? "block" : "none"};">
+              ${st.timedOut && st.picked === null ? `<div style="color:var(--gold);margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
+              ${expAr ? `<div style="color:var(--cyan);margin-bottom:6px;">${expAr}</div>` : ""}
+              ${expEn ? `<div style="color:#e2e8f0;" dir="ltr">${expEn}</div>` : ""}
             </div>
           </div>
 
-          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;">
+          <div class="exam-nav">
             <button class="btn" id="prevQBtn" type="button" ${index === 0 ? "disabled" : ""}>السؤال السابق</button>
             <button class="btn" id="finishExamBtn" type="button">إنهاء وعرض النتيجة</button>
             <button class="btn btn--primary" id="nextQBtn" type="button">${index === questions.length - 1 ? "النتيجة" : "السؤال التالي"}</button>
@@ -496,11 +530,11 @@
 
         body.innerHTML = `
           <div class="q-card" style="text-align:center;">
-            <h3 style="margin:0 0 8px;color:var(--cyan);">نتيجة الامتحان</h3>
-            <p style="font-size:20px;font-weight:800;margin:6px 0;">${correctCount} / ${questions.length}</p>
-            <p style="color:var(--muted);font-size:13px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
+            <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3>
+            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${questions.length}</p>
+            <p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
           </div>
-          <div style="display:flex;gap:8px;">
+          <div class="exam-nav">
             <button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button>
             <button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button>
           </div>
@@ -536,7 +570,7 @@
         const embed = toEmbedVideoUrl(item.url);
         document.getElementById("viewerBody").innerHTML = embed
           ? `<iframe class="modal-frame" src="${embed}" allowfullscreen title="${item.title}"></iframe>`
-          : `<video class="modal-video" src="${item.url}" controls playsinline></video>`;
+          : `<video class="modal-video" src="${item.url}" controls autoplay playsinline></video>`;
       } else {
         dl.style.display = "inline-block";
         dl.href = item.url;
