@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which two main components are included in the skeletal system?",
+    "options": [
+      "Muscles and tendons",
+      "Bony skeleton and joints",
+      "Blood vessels and nerves",
+      "Skin and fascia"
+    ],
+    "answer": 1,
+    "explanation_en": "The skeletal system includes the bony skeleton and joints."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which minerals are specifically stored in bone?",
+    "options": [
+      "Sodium and potassium",
+      "Calcium and phosphorus",
+      "Iron and iodine",
+      "Magnesium and zinc"
+    ],
+    "answer": 1,
+    "explanation_en": "One of the main functions of bone is the storage of fat and minerals such as calcium and phosphorus."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "All of the following are functions of bone EXCEPT:",
+    "options": [
+      "Protection of soft body organs",
+      "Blood cell formation",
+      "Attachment of muscles",
+      "Production of synovial fluid"
+    ],
+    "answer": 3,
+    "explanation_en": "Bones provide support, storage, protection, muscle attachment, movement, and blood cell formation; synovial fluid is produced by the synovial membrane."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "How many bones form the human bony skeleton?",
+    "options": [
+      "186",
+      "200",
+      "206",
+      "216"
+    ],
+    "answer": 2,
+    "explanation_en": "The human bony skeleton is formed of 206 bones."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which division of the skeleton consists of the bones forming the trunk (longitudinal axis) of the body?",
+    "options": [
+      "Appendicular skeleton",
+      "Axial skeleton",
+      "Pectoral girdle",
+      "Pelvic girdle"
+    ],
+    "answer": 1,
+    "explanation_en": "The axial skeleton consists of the bones forming the trunk (longitudinal axis) of the body."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which of the following is part of the axial skeleton?",
+    "options": [
+      "Scapula",
+      "Sternum",
+      "Clavicle",
+      "Femur"
+    ],
+    "answer": 1,
+    "explanation_en": "The axial skeleton includes the skull, vertebral column, sternum, and ribs."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "The skull is formed of which two main parts?",
+    "options": [
+      "Sternum and ribs",
+      "Brain box and facial bones",
+      "Cervical and thoracic vertebrae",
+      "Clavicle and scapula"
+    ],
+    "answer": 1,
+    "explanation_en": "The skull is formed of the brain box and facial bones."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How many vertebrae make up the vertebral column?",
+    "options": [
+      "24",
+      "26",
+      "33",
+      "35"
+    ],
+    "answer": 2,
+    "explanation_en": "The vertebral column is composed of 33 vertebrae."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How many cervical vertebrae are in the vertebral column?",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "4"
+    ],
+    "answer": 1,
+    "explanation_en": "There are 7 cervical vertebrae in the vertebral column."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How many thoracic vertebrae are present in the vertebral column?",
+    "options": [
+      "5",
+      "7",
+      "12",
+      "4"
+    ],
+    "answer": 2,
+    "explanation_en": "There are 12 thoracic vertebrae in the vertebral column."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "How many lumbar vertebrae are found in the vertebral column?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "12"
+    ],
+    "answer": 1,
+    "explanation_en": "There are 5 lumbar vertebrae in the vertebral column."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "How many fused vertebrae form the sacrum and the coccyx, respectively?",
+    "options": [
+      "4 sacral and 5 coccygeal",
+      "5 sacral and 4 coccygeal",
+      "5 sacral and 5 coccygeal",
+      "7 sacral and 4 coccygeal"
+    ],
+    "answer": 1,
+    "explanation_en": "The vertebral column includes 5 fused sacral vertebrae (sacrum) and 4 fused coccygeal vertebrae (coccyx)."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which girdle connects the upper limb with the axial skeleton?",
+    "options": [
+      "Pelvic girdle",
+      "Pectoral girdle",
+      "Lumbar girdle",
+      "Vertebral girdle"
+    ],
+    "answer": 1,
+    "explanation_en": "The pectoral girdle connects the upper limb with the axial skeleton."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "The pectoral girdle is formed on each side by which two bones?",
+    "options": [
+      "Humerus and scapula",
+      "Clavicle and scapula",
+      "Radius and ulna",
+      "Ilium and ischium"
+    ],
+    "answer": 1,
+    "explanation_en": "The pectoral girdle is formed by two bones on each side: the clavicle and the scapula."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "The pelvic girdle connects the lower limb with the axial skeleton and is formed on each side by:",
+    "options": [
+      "Two bones: femur and patella",
+      "One bone: hip (coxal) bone",
+      "Two bones: clavicle and scapula",
+      "One bone: sacrum"
+    ],
+    "answer": 1,
+    "explanation_en": "The pelvic girdle is formed by one bone on each side: the hip bone (coxal bone)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the single bone of the arm?",
+    "options": [
+      "Radius",
+      "Ulna",
+      "Humerus",
+      "Femur"
+    ],
+    "answer": 2,
+    "explanation_en": "The humerus is the bone of the arm."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In the forearm, which bone is located laterally and which is located medially?",
+    "options": [
+      "Ulna is lateral; radius is medial",
+      "Radius is lateral; ulna is medial",
+      "Tibia is lateral; fibula is medial",
+      "Fibula is lateral; tibia is medial"
+    ],
+    "answer": 1,
+    "explanation_en": "The bones of the forearm are the radius (lateral) and the ulna (medial)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which bones form the skeleton of the hand?",
+    "options": [
+      "Tarsals, metatarsals, and phalanges",
+      "Carpal bones, metacarpals, and phalanges",
+      "Radius, ulna, and patella",
+      "Clavicle, scapula, and humerus"
+    ],
+    "answer": 1,
+    "explanation_en": "The skeleton of the hand consists of carpal bones, metacarpals, and phalanges."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which bone is the single bone of the thigh?",
+    "options": [
+      "Tibia",
+      "Fibula",
+      "Femur",
+      "Patella"
+    ],
+    "answer": 2,
+    "explanation_en": "The femur is the bone of the thigh."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "In the leg, which bone is located laterally and which is located medially?",
+    "options": [
+      "Tibia is lateral; fibula is medial",
+      "Fibula is lateral; tibia is medial",
+      "Radius is lateral; ulna is medial",
+      "Patella is lateral; femur is medial"
+    ],
+    "answer": 1,
+    "explanation_en": "The bones of the leg are the fibula (lateral), tibia (medial), and patella."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "According to shape, the humerus and femur are classified as:",
+    "options": [
+      "Short bones",
+      "Flat bones",
+      "Long bones",
+      "Irregular bones"
+    ],
+    "answer": 2,
+    "explanation_en": "The humerus and femur are examples of long bones."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which of the following are examples of short bones?",
+    "options": [
+      "Hip and skull bones",
+      "Carpal and tarsal bones",
+      "Vertebrae",
+      "Humerus and femur"
+    ],
+    "answer": 1,
+    "explanation_en": "Carpal and tarsal bones are classified as short bones."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which bones are classified as flat bones according to shape?",
+    "options": [
+      "Hip and skull",
+      "Vertebrae",
+      "Femur and humerus",
+      "Carpal and tarsal bones"
+    ],
+    "answer": 0,
+    "explanation_en": "The hip bone and skull bones are examples of flat bones."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Vertebrae are classified according to shape as:",
+    "options": [
+      "Long bones",
+      "Short bones",
+      "Flat bones",
+      "Irregular bones"
+    ],
+    "answer": 3,
+    "explanation_en": "Vertebrae are examples of irregular bones."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "A joint is defined as a junction between:",
+    "options": [
+      "Two or more muscles",
+      "Two or more bones or cartilages",
+      "A nerve and a muscle",
+      "A bone and the skin"
+    ],
+    "answer": 1,
+    "explanation_en": "A joint is a junction between two or more bones or cartilages."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Joints are classified according to the tissues that lie between the two bones into:",
+    "options": [
+      "Long, short, and flat",
+      "Fibrous, cartilaginous, and synovial",
+      "Axial, appendicular, and plane",
+      "Uniaxial, biaxial, and multiaxial"
+    ],
+    "answer": 1,
+    "explanation_en": "Based on the intervening tissue, joints are classified into fibrous, cartilaginous, and synovial."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a fibrous joint?",
+    "options": [
+      "Symphysis pubis",
+      "Intervertebral disc",
+      "Skull sutures",
+      "Elbow joint"
+    ],
+    "answer": 2,
+    "explanation_en": "Fibrous joints include skull sutures, gomphosis (dental alveolar joints), and the interosseous membrane."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is a gomphosis?",
+    "options": [
+      "A hinge joint at the knee",
+      "A dental alveolar fibrous joint",
+      "A midline cartilaginous joint",
+      "A ball-and-socket joint"
+    ],
+    "answer": 1,
+    "explanation_en": "Gomphosis is a type of fibrous joint formed by dental alveolar joints (root of tooth in socket)."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In a primary cartilaginous joint, the two bones are joined by:",
+    "options": [
+      "Fibrocartilage",
+      "Hyaline cartilage",
+      "Fibrous connective tissue",
+      "Synovial fluid"
+    ],
+    "answer": 1,
+    "explanation_en": "In a primary cartilaginous joint, hyaline cartilage lies between the two bones, such as the epiphyseal plate."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a primary cartilaginous joint?",
+    "options": [
+      "Symphysis pubis",
+      "Intervertebral disc",
+      "Epiphyseal plate between epiphysis and diaphysis",
+      "Intercarpal joint"
+    ],
+    "answer": 2,
+    "explanation_en": "The epiphyseal plate between the epiphysis and diaphysis of a growing bone is a primary cartilaginous joint."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "In secondary cartilaginous (midline) joints, the bones are united by a plate of:",
+    "options": [
+      "Elastic cartilage",
+      "Fibrocartilage",
+      "Dense fibrous membrane",
+      "Synovial membrane"
+    ],
+    "answer": 1,
+    "explanation_en": "Secondary cartilaginous joints unite bones with a plate of fibrocartilage, while their articulating surfaces are covered by hyaline cartilage."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which of the following are examples of secondary cartilaginous joints?",
+    "options": [
+      "Skull sutures and gomphosis",
+      "Intervertebral discs and symphysis pubis",
+      "Shoulder and hip joints",
+      "Knee and elbow joints"
+    ],
+    "answer": 1,
+    "explanation_en": "Intervertebral discs (between vertebral bodies) and the symphysis pubis are midline secondary cartilaginous joints."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the main function of synovial fluid inside a synovial joint cavity?",
+    "options": [
+      "To fuse the two bones together",
+      "To minimize friction between the articular surfaces",
+      "To produce blood cells",
+      "To store calcium and phosphorus"
+    ],
+    "answer": 1,
+    "explanation_en": "Synovial fluid is a lubricating fluid produced by the synovial membrane that minimizes friction between articular surfaces."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "In a flat (plane) synovial joint, the bones slide on one another producing a gliding movement. Which are examples?",
+    "options": [
+      "Shoulder and hip joints",
+      "Intercarpal and intertarsal joints",
+      "Elbow and knee joints",
+      "Radio-ulnar joints"
+    ],
+    "answer": 1,
+    "explanation_en": "Intercarpal and intertarsal joints are examples of flat (plane) synovial joints."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Hinge joints are uniaxial synovial joints with a transverse axis that allow which movements?",
+    "options": [
+      "Rotation only",
+      "Flexion and extension",
+      "Abduction and adduction only",
+      "Gliding only"
+    ],
+    "answer": 1,
+    "explanation_en": "Hinge joints (e.g., elbow, knee) move around a transverse axis to produce flexion and extension."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which joints are classic examples of uniaxial hinge joints?",
+    "options": [
+      "Shoulder and hip",
+      "Elbow and knee",
+      "Wrist and intercarpal",
+      "Radio-ulnar joints"
+    ],
+    "answer": 1,
+    "explanation_en": "The elbow and knee joints are examples of hinge joints."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Pivot joints are uniaxial synovial joints that allow rotation around which axis?",
+    "options": [
+      "Transverse axis",
+      "Longitudinal axis",
+      "Sagittal axis",
+      "Coronal axis"
+    ],
+    "answer": 1,
+    "explanation_en": "Pivot joints (such as the radio-ulnar joints) allow rotation around a longitudinal axis."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a pivot synovial joint?",
+    "options": [
+      "Wrist joint",
+      "Radio-ulnar joints",
+      "Hip joint",
+      "Knee joint"
+    ],
+    "answer": 1,
+    "explanation_en": "The radio-ulnar joints are examples of pivot joints allowing rotation (supination and pronation)."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Ellipsoid (condyloid) joints such as the wrist joint allow flexion, extension, abduction, and adduction, but:",
+    "options": [
+      "No gliding",
+      "No rotation",
+      "No adduction",
+      "No extension"
+    ],
+    "answer": 1,
+    "explanation_en": "Biaxial ellipsoid (condyloid) joints like the wrist allow flexion, extension, abduction, and adduction, but no rotation."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which two joints are examples of multi-axial (polyaxial) ball-and-socket synovial joints?",
+    "options": [
+      "Elbow and knee joints",
+      "Shoulder and hip joints",
+      "Intercarpal and intertarsal joints",
+      "Wrist and radio-ulnar joints"
+    ],
+    "answer": 1,
+    "explanation_en": "The shoulder joint and hip joint are ball-and-socket multi-axial synovial joints."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The appendicular skeleton consists of the bones forming the girdles and limbs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The appendicular skeleton is formed by the pectoral and pelvic girdles and the bones of the upper and lower limbs."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The sternum and ribs are part of the appendicular skeleton.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The sternum and ribs are part of the axial skeleton."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The pelvic girdle is formed by two bones on each side: the clavicle and the scapula.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The pectoral girdle is formed by the clavicle and scapula; the pelvic girdle is formed by one hip (coxal) bone on each side."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "In the forearm, the radius is located medially and the ulna is located laterally.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. In the forearm, the radius is lateral and the ulna is medial."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The skeleton of the foot consists of tarsal bones, metatarsals, and phalanges.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The foot skeleton is made up of tarsal bones, metatarsals, and phalanges."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The interosseous membrane is an example of a fibrous joint.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Skull sutures, gomphosis, and the interosseous membrane are all fibrous joints."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Synovial joints are freely movable joints enclosed by a fibrous capsule.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Synovial joints are freely movable, have a joint cavity, and are enclosed by a fibrous capsule lined by a synovial membrane."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The articular surfaces of a synovial joint are covered by a thin layer of fibrocartilage.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The articular surfaces of a synovial joint are covered by a thin layer of hyaline cartilage (articular cartilage)."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Axial synovial joints are divided into uniaxial, biaxial, and multi-axial (polyaxial) joints.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Axial joints are subdivided into uniaxial, biaxial, and multi-axial (polyaxial)."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Ball-and-socket joints allow flexion, extension, abduction, adduction, and rotation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Multi-axial ball-and-socket joints (shoulder and hip) allow flexion, extension, abduction, adduction, and rotation."
+  }
+]

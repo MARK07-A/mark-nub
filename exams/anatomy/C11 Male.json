@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which four main components make up the male reproductive system according to the introduction?",
+    "options": [
+      "Testes, genital ducts, accessory glands, and penis",
+      "Testes, ureters, urinary bladder, and urethra",
+      "Prostate, spleen, kidneys, and scrotum",
+      "Epididymis, thymus, vas deferens, and colon"
+    ],
+    "answer": 0,
+    "explanation_en": "The male reproductive system consists of the testes, genital ducts, accessory glands, and penis."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Where do the testes initially develop during embryology?",
+    "options": [
+      "Inside the scrotum",
+      "Retroperitoneally in the dorsal wall of the abdominal cavity",
+      "In the anterior thoracic wall",
+      "Within the pelvic floor muscles"
+    ],
+    "answer": 1,
+    "explanation_en": "The testes develop retroperitoneally in the dorsal wall of the abdominal cavity and later migrate to the scrotum."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "During fetal descent, which structure derived from the peritoneum do the testes carry with them?",
+    "options": [
+      "Tunica albuginea",
+      "Tunica vaginalis",
+      "Rete testis",
+      "Tubuli recti"
+    ],
+    "answer": 1,
+    "explanation_en": "As the testes descend into the scrotum, they carry the tunica vaginalis, which is derived from the peritoneum."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which structures make up the stroma of the testis?",
+    "options": [
+      "Seminiferous tubules and Leydig cells",
+      "Tunica albuginea (capsule) and loose connective tissue",
+      "Sertoli cells and spermatogenic cells",
+      "Epididymis and ductus deferens"
+    ],
+    "answer": 1,
+    "explanation_en": "The testis stroma consists of the tunica albuginea (capsule) and loose connective tissue."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which structures make up the parenchyma of the testis?",
+    "options": [
+      "Tunica vaginalis and septa",
+      "Seminiferous tubules and Leydig cells",
+      "Blood vessels and lymphatics only",
+      "Smooth muscle and elastic cartilage"
+    ],
+    "answer": 1,
+    "explanation_en": "The testis parenchyma consists of seminiferous tubules and Leydig cells."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What type of connective tissue forms the tunica albuginea surrounding the testis?",
+    "options": [
+      "Collagenous C.T.",
+      "Reticular C.T.",
+      "Adipose tissue",
+      "Hyaline cartilage"
+    ],
+    "answer": 0,
+    "explanation_en": "The tunica albuginea is made of collagenous C.T. and divides the testis into testicular lobules."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How many seminiferous tubules are typically contained in each testicular lobule?",
+    "options": [
+      "1-4",
+      "10-20",
+      "30-70",
+      "150-250"
+    ],
+    "answer": 0,
+    "explanation_en": "Each testicular lobule contains 1-4 seminiferous tubules along with interstitial Leydig cells."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What are the approximate length and diameter of a seminiferous tubule as stated in the lecture?",
+    "options": [
+      "30-70 cm long and 150-250 µm (written mm) in diameter",
+      "1-2 cm long and 10 mm in diameter",
+      "2-5 m long and 1 cm in diameter",
+      "5-10 mm long and 25 nm in diameter"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states the seminiferous tubules are about 30-70 cm long and 150-250 mm (textbook 150-250 µm) in diameter."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What three layers form the wall surrounding the epithelium of a seminiferous tubule?",
+    "options": [
+      "Outer fibrous layer, flattened myoid cells, and inner basal lamina",
+      "Mucosa, submucosa, and adventitia",
+      "Tunica intima, media, and externa",
+      "Parietal layer, visceral layer, and serous cavity"
+    ],
+    "answer": 0,
+    "explanation_en": "Each seminiferous tubule has an outer fibrous layer, flattened myoid cells similar to smooth muscle, and an inner basal lamina."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How many layers of spermatogenic cells are arranged in the seminiferous tubule epithelium?",
+    "options": [
+      "1-2 layers",
+      "4-8 layers",
+      "10-15 layers",
+      "20-30 layers"
+    ],
+    "answer": 1,
+    "explanation_en": "The spermatogenic cells are arranged in 4-8 layers within the stratified epithelium."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What two main cell types make up the epithelium of the seminiferous tubules?",
+    "options": [
+      "Leydig cells and macrophages",
+      "Sertoli cells and spermatogenic cells",
+      "Myoid cells and endothelial cells",
+      "Fibroblasts and mast cells"
+    ],
+    "answer": 1,
+    "explanation_en": "The epithelium consists of Sertoli cells and spermatogenic cells."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "At the termination of each seminiferous tubule, it narrows and continues as what structure to connect to the rete testis?",
+    "options": [
+      "Ductuli efferentes",
+      "Tubuli recti (straight tubules)",
+      "Ductus deferens",
+      "Ejaculatory duct"
+    ],
+    "answer": 1,
+    "explanation_en": "Seminiferous tubules continue as tubuli recti (straight tubules), which connect them to the rete testis."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "How many ductuli efferentes (vasa efferentia) connect the rete testis to the epididymis?",
+    "options": [
+      "1-4",
+      "10-20",
+      "30-50",
+      "100-150"
+    ],
+    "answer": 1,
+    "explanation_en": "The rete testis is connected to the epididymis by 10-20 ductuli efferentes (vasa efferentia)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which three phases divide the process of spermatogenesis?",
+    "options": [
+      "Spermatocytogenesis, meiosis, and spermiogenesis",
+      "Golgi phase, acrosomal phase, and ovulation",
+      "Prophase, metaphase, and maturation",
+      "Mitosis, fertilization, and cleavage"
+    ],
+    "answer": 0,
+    "explanation_en": "Spermatogenesis is divided into 1) Spermatocytogenesis, 2) Meiosis, and 3) Spermiogenesis."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is the role of type A spermatogonia during spermatocytogenesis?",
+    "options": [
+      "They undergo meiosis directly",
+      "They remain as stem cells for spermatogenesis",
+      "They phagocytize residual cytoplasm",
+      "They synthesize testosterone"
+    ],
+    "answer": 1,
+    "explanation_en": "Type A spermatogonia remain as stem cells, while type B spermatogonia divide by mitosis into primary spermatocytes."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which cells are the largest cells in the seminiferous tubules and contain 46 chromosomes (4N DNA)?",
+    "options": [
+      "Spermatids",
+      "Primary spermatocytes",
+      "Secondary spermatocytes",
+      "Spermatozoa"
+    ],
+    "answer": 1,
+    "explanation_en": "Primary spermatocytes are the largest cells in the seminiferous tubules and contain 46 chromosomes (4N DNA)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is the chromosome number and DNA content of secondary spermatocytes?",
+    "options": [
+      "46 chromosomes (4N DNA)",
+      "23 chromosomes (2N DNA)",
+      "23 chromosomes (1N DNA)",
+      "46 chromosomes (2N DNA)"
+    ],
+    "answer": 1,
+    "explanation_en": "Primary spermatocytes divide to form secondary spermatocytes with 23 chromosomes (2N DNA)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is the chromosome number and DNA content of spermatids?",
+    "options": [
+      "46 chromosomes (4N DNA)",
+      "23 chromosomes (2N DNA)",
+      "23 chromosomes (1N DNA)",
+      "92 chromosomes (4N DNA)"
+    ],
+    "answer": 2,
+    "explanation_en": "Secondary spermatocytes quickly enter the second meiotic division to produce spermatids with 23 chromosomes (1N DNA)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is spermiogenesis?",
+    "options": [
+      "Mitotic division of spermatogonia",
+      "Transformation of spermatids into spermatozoa (sperms)",
+      "Production of testosterone by Leydig cells",
+      "Descent of the testis into the scrotum"
+    ],
+    "answer": 1,
+    "explanation_en": "Spermiogenesis is the morphological transformation of spermatids into spermatozoa."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What are the three phases of spermiogenesis in order?",
+    "options": [
+      "Golgi phase, acrosomal phase, maturation phase",
+      "Prophase, anaphase, telophase",
+      "Spermatocytogenesis, meiosis, capacitation",
+      "Acrosomal phase, Golgi phase, mitotic phase"
+    ],
+    "answer": 0,
+    "explanation_en": "Spermiogenesis consists of the Golgi phase, acrosomal phase, and maturation phase."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "During the Golgi phase of spermiogenesis, what does the Golgi complex form?",
+    "options": [
+      "The flagellar axoneme",
+      "The acrosomal granule",
+      "The middle piece",
+      "The residual body"
+    ],
+    "answer": 1,
+    "explanation_en": "During the Golgi phase, the Golgi complex forms the acrosomal granule, while centrioles migrate near the cell surface."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "During the acrosomal phase of spermiogenesis, where do mitochondria aggregate?",
+    "options": [
+      "Around the acrosome",
+      "In the middle piece",
+      "At the tip of the flagellum",
+      "Inside the nucleus"
+    ],
+    "answer": 1,
+    "explanation_en": "During the acrosomal phase, mitochondria aggregate to form the middle piece while one centriole grows into the flagellum."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "During the maturation phase of spermiogenesis, which cells phagocytize the shed residual cytoplasm?",
+    "options": [
+      "Leydig cells",
+      "Sertoli cells",
+      "Myoid cells",
+      "Spermatogonia"
+    ],
+    "answer": 1,
+    "explanation_en": "The residual cytoplasm is shed and phagocytized by Sertoli cells before spermatozoa are released into the lumen."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is the shape and position of Sertoli cells within the seminiferous tubule?",
+    "options": [
+      "Rounded interstitial cells outside the tubule",
+      "Elongated pyramidal cells adhering to the basal lamina and extending toward the lumen",
+      "Flattened squamous cells lining blood vessels",
+      "Ciliated cuboidal cells in the rete testis"
+    ],
+    "answer": 1,
+    "explanation_en": "Sertoli cells are elongated pyramidal cells whose bases adhere to the basal lamina and apical ends often extend into the lumen."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Under electron microscopy (EM), which organelle is especially abundant in Sertoli cells?",
+    "options": [
+      "Smooth ER (sER)",
+      "Secretory granules of insulin",
+      "Keratohyalin granules",
+      "Melanosomes"
+    ],
+    "answer": 0,
+    "explanation_en": "Sertoli cells show abundant sER, some rER, a well-developed Golgi complex, mitochondria, and lysosomes."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which junctions bind Sertoli cells together to form the blood-testis barrier?",
+    "options": [
+      "Occluding (tight) junctions",
+      "Desmosomes only",
+      "Hemidesmosomes only",
+      "Intercalated discs"
+    ],
+    "answer": 0,
+    "explanation_en": "Sertoli cells are bound by occluding and gap junctions; the occluding junctions form the blood-testis barrier."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which binding protein do Sertoli cells secrete under the influence of FSH?",
+    "options": [
+      "Transferrin",
+      "Androgen-binding protein (ABP)",
+      "Albumin",
+      "Hemoglobin"
+    ],
+    "answer": 1,
+    "explanation_en": "FSH acts on Sertoli cells to secrete androgen-binding protein."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What hormone do Sertoli cells convert testosterone into?",
+    "options": [
+      "Progesterone",
+      "Estradiol",
+      "Aldosterone",
+      "Cortisol"
+    ],
+    "answer": 1,
+    "explanation_en": "One of the functions of Sertoli cells is converting testosterone to estradiol."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which peptide secreted by Sertoli cells suppresses FSH?",
+    "options": [
+      "Inhibin",
+      "Renin",
+      "Angiotensin",
+      "Insulin"
+    ],
+    "answer": 0,
+    "explanation_en": "Sertoli cells secrete the peptide inhibin, which suppresses FSH."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Why does the immune system recognize sperm as foreign cells?",
+    "options": [
+      "Because sperms are formed only after puberty",
+      "Because sperms are produced in the spleen",
+      "Because sperms lack a nucleus",
+      "Because sperms are surrounded by cartilage"
+    ],
+    "answer": 0,
+    "explanation_en": "Since sperms are formed only after puberty, they are recognized as foreign cells by the immune system."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What type of capillaries are found in the testicular interstitial tissue?",
+    "options": [
+      "Fenestrated capillaries",
+      "Continuous capillaries only",
+      "Sinusoidal lymphatics",
+      "Muscular arterioles"
+    ],
+    "answer": 0,
+    "explanation_en": "Testicular capillaries are fenestrated to help in nutrition and the passage of large molecules."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "When do Leydig cells become evident in the interstitial tissue of the testis?",
+    "options": [
+      "During early fetal life only",
+      "During puberty",
+      "After age 60",
+      "At birth exclusively"
+    ],
+    "answer": 1,
+    "explanation_en": "Leydig cells become evident in the interstitial tissue during puberty."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the typical shape and cytoplasmic staining of Leydig cells?",
+    "options": [
+      "Spindle-shaped with basophilic cytoplasm",
+      "Rounded or polygonal with central nucleus and eosinophilic cytoplasm rich in lipid droplets",
+      "Tall columnar with apical cilia",
+      "Flattened with clear non-granular cytoplasm"
+    ],
+    "answer": 1,
+    "explanation_en": "Leydig cells are rounded or polygonal with a central nucleus and eosinophilic cytoplasm rich in small lipid droplets."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Using which organelles do Leydig cells synthesize testosterone?",
+    "options": [
+      "Mitochondrial enzymes and smooth ER (like adrenal cortical cells)",
+      "Rough ER and lysosomes only",
+      "Golgi apparatus and peroxisomes only",
+      "Ribosomes and centrioles only"
+    ],
+    "answer": 0,
+    "explanation_en": "Leydig cells synthesize testosterone via mitochondrial enzymes and the smooth ER, similar to adrenal cortical cells."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which hormone stimulates the production of testosterone by Leydig cells?",
+    "options": [
+      "FSH",
+      "LH",
+      "ADH",
+      "ACTH"
+    ],
+    "answer": 1,
+    "explanation_en": "LH stimulates the production of testosterone, while FSH acts on Sertoli cells to secrete androgen-binding protein."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the optimal testicular temperature listed for spermatogenesis?",
+    "options": [
+      "About 30°C",
+      "About 35°C",
+      "About 37°C",
+      "About 40°C"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture lists testicular temperature of about 35°C as a key factor affecting spermatogenesis."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a factor affecting spermatogenesis in the lecture?",
+    "options": [
+      "Testicular temperature (about 35°C)",
+      "Nutritional condition, alcoholism, and drugs",
+      "Irradiation",
+      "High atmospheric oxygen alone"
+    ],
+    "answer": 3,
+    "explanation_en": "The four listed factors are testicular temperature (~35°C), nutrition/alcoholism/drugs, irradiation, and hormones (FSH & LH)."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which cell type is NOT labeled in the seminiferous tubule histology micrograph (slide 381)?",
+    "options": [
+      "Leydig cells",
+      "Primary spermatocyte",
+      "Sertoli cells",
+      "Podocytes"
+    ],
+    "answer": 3,
+    "explanation_en": "The micrograph labels Leydig cells, primary spermatocyte, spermatids, Sertoli cells, and spermatogonium."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "During which phase of spermiogenesis does the acrosomal granule spread to cover the anterior half of the nucleus?",
+    "options": [
+      "Golgi phase",
+      "Acrosomal phase",
+      "Maturation phase",
+      "Meiotic phase"
+    ],
+    "answer": 1,
+    "explanation_en": "In the acrosomal phase, the acrosomal granule spreads to cover the anterior half of the nucleus, which elongates and condenses."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following structures prevents the passage of immunoglobulins into the seminiferous tubules?",
+    "options": [
+      "Blood-testis barrier",
+      "Tunica vaginalis",
+      "Rete testis",
+      "Tubuli recti"
+    ],
+    "answer": 0,
+    "explanation_en": "The blood-testis barrier prevents the passage of immunoglobulins into the seminiferous tubules and protects against injurious agents."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "No S phase (DNA synthesis) occurs between the first and second meiotic divisions during spermatogenesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture explicitly states that no S phase (DNA synthesis) occurs between the first and second meiotic divisions."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Type B spermatogonia remain as stem cells for spermatogenesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Type A spermatogonia remain as stem cells; type B spermatogonia divide by mitosis to form primary spermatocytes."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Under light microscopy (LM), it is difficult to observe the exact outlines of Sertoli cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture notes that under LM it is difficult to observe the outlines of Sertoli cells."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The nucleus of a Sertoli cell is elongated, has numerous infoldings, and contains a prominent nucleolus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. These are the exact nuclear features of Sertoli cells described in the lecture."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Sertoli cells secrete fluid that is used for sperm transport.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Fluid secretion for sperm transport is one of the listed functions of Sertoli cells."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The activity and number of Leydig cells are independent of hormonal stimuli.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Their activity and number depend on hormonal stimuli."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Testicular lobules contain loose C.T. rich in blood vessels, lymphatic vessels, and nerves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Each lobule has 1-4 seminiferous tubules plus interstitial Leydig cells embedded in loose C.T. rich in blood/lymphatic vessels and nerves."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "During the Golgi phase of spermiogenesis, centrioles migrate near the cell surface to form the flagellar axoneme.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This occurs during the Golgi phase of spermiogenesis."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Myoid cells surrounding the seminiferous tubules are similar to skeletal muscle cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Flattened myoid cells are similar to smooth muscle cells."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Spermatozoa are released into the lumen of the seminiferous tubule during the maturation phase of spermiogenesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. In the maturation phase, residual cytoplasm is shed/phagocytized and spermatozoa are released into the lumen."
+  }
+]

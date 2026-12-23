@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which of the following are the three main types of muscle fibers in the lecture?",
+    "options": [
+      "Skeletal, cardiac, and smooth muscle fibers",
+      "Voluntary, striated, and elastic muscle fibers",
+      "Epimysial, perimysial, and endomysial fibers",
+      "Myofibrillar, sarcomeric, and nodal fibers"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture identifies skeletal, cardiac, and smooth muscle fibers as the three types of muscles."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "How is the contraction activity of skeletal muscle characterized in the lecture diagram?",
+    "options": [
+      "Strong, quick, continuous, involuntary contraction",
+      "Strong, quick, discontinuous, voluntary contraction",
+      "Weak, slow, involuntary contraction",
+      "Weak, continuous, voluntary contraction"
+    ],
+    "answer": 1,
+    "explanation_en": "Skeletal muscle exhibits strong, quick, discontinuous, voluntary contraction."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "How is the contraction activity of cardiac muscle characterized in the lecture diagram?",
+    "options": [
+      "Strong, quick, continuous, involuntary contraction",
+      "Weak, slow, voluntary contraction",
+      "Strong, quick, discontinuous, voluntary contraction",
+      "Weak, slow, discontinuous contraction"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac muscle exhibits strong, quick, continuous, involuntary contraction."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "How is the contraction activity of smooth muscle characterized in the lecture diagram?",
+    "options": [
+      "Strong, quick, voluntary contraction",
+      "Strong, quick, continuous, involuntary contraction",
+      "Weak, slow, involuntary contraction",
+      "Discontinuous, voluntary contraction"
+    ],
+    "answer": 2,
+    "explanation_en": "Smooth muscle exhibits weak, slow, involuntary contraction."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which connective tissue layer forms the outer coat of a skeletal muscle?",
+    "options": [
+      "Endomysium",
+      "Perimysium",
+      "Epimysium",
+      "Sarcolemma"
+    ],
+    "answer": 2,
+    "explanation_en": "The epimysium is the outer connective tissue coat of the muscle."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which connective tissue layer surrounds skeletal muscle bundles and fascicles?",
+    "options": [
+      "Epimysium",
+      "Perimysium",
+      "Endomysium",
+      "Basement lamina"
+    ],
+    "answer": 1,
+    "explanation_en": "The perimysium surrounds the muscle bundles and fascicles."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which connective tissue layer lies between each individual skeletal muscle fiber?",
+    "options": [
+      "Epimysium",
+      "Perimysium",
+      "Endomysium",
+      "Fascia adherens"
+    ],
+    "answer": 2,
+    "explanation_en": "The endomysium is located between each muscle fiber."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What do the connective tissue components of skeletal muscle carry to the muscle?",
+    "options": [
+      "Only actin filaments",
+      "Blood vessels, lymphatics, and nerve fibers",
+      "Only intercalated discs",
+      "Only melanin granules"
+    ],
+    "answer": 1,
+    "explanation_en": "The loose connective tissue carries blood vessels, lymphatics, and nerve fibers to the muscle."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the shape and nuclear arrangement of a skeletal muscle fiber?",
+    "options": [
+      "Short, branched, single central nucleus",
+      "Long, cylindrical, multiple long peripheral nuclei",
+      "Spindle-shaped, single central nucleus",
+      "Cuboidal, multinucleated central nuclei"
+    ],
+    "answer": 1,
+    "explanation_en": "Skeletal muscle fibers are long and cylindrical with multiple, long, peripheral nuclei."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is the dark band in skeletal muscle striations also called?",
+    "options": [
+      "Isotropic or I-band",
+      "Anisotropic or A-band",
+      "H-zone",
+      "Z-line"
+    ],
+    "answer": 1,
+    "explanation_en": "The dark band is called the anisotropic or A-band."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is the light band in skeletal muscle striations also called?",
+    "options": [
+      "Anisotropic or A-band",
+      "Isotropic or I-band",
+      "M-line",
+      "Sarcomere"
+    ],
+    "answer": 1,
+    "explanation_en": "The light band is called the isotropic or I-band."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Where is the pale H-zone located within a sarcomere?",
+    "options": [
+      "In the middle of the light I-band",
+      "In the middle of the dark A-band",
+      "At the outer edge of the epimysium",
+      "Inside the T-tubule lumen"
+    ],
+    "answer": 1,
+    "explanation_en": "In the middle of the dark A-band there is a pale region called the H-zone."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Where is the dark Z-line located?",
+    "options": [
+      "In the middle of the light I-band",
+      "In the middle of the dark A-band",
+      "Inside the M-line",
+      "Within the perimysium"
+    ],
+    "answer": 0,
+    "explanation_en": "In the middle of the light I-band there is a dark line called the Z-line."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is defined as the distance between two successive Z-lines and the functional unit of contraction?",
+    "options": [
+      "Myofibril",
+      "Fascicle",
+      "Sarcomere",
+      "Triad"
+    ],
+    "answer": 2,
+    "explanation_en": "The distance between two successive Z-lines is called a sarcomere, which is the functional unit for muscle contraction."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Where are the thick myosin filaments located within a myofibril?",
+    "options": [
+      "In the I-bands only",
+      "In the A-bands",
+      "In the Z-lines only",
+      "Outside the sarcolemma"
+    ],
+    "answer": 1,
+    "explanation_en": "Myofibrils contain thick myosin filaments in the A-bands and thin actin filaments in both the I- and A-bands."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Where are the thin actin filaments located within a myofibril?",
+    "options": [
+      "In both the I- and A-bands",
+      "Only in the M-line",
+      "Only in the H-zone",
+      "Only in the endomysium"
+    ],
+    "answer": 0,
+    "explanation_en": "Thin actin filaments are located in both the I- and A-bands."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In the skeletal muscle triad diagram, what structures flank a T-tubule?",
+    "options": [
+      "Two terminal cisternae of the sarcoplasmic reticulum",
+      "Two mitochondria",
+      "Two Z-lines",
+      "Two myofibrils"
+    ],
+    "answer": 0,
+    "explanation_en": "The skeletal muscle triad consists of a T-tubule flanked by terminal cisternae of the sarcoplasmic reticulum."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is a motor unit as defined in the lecture?",
+    "options": [
+      "A single myofibril inside one sarcomere",
+      "A group of muscle fibers innervated by a collection of individual nerve branches within a muscle",
+      "The connective tissue sheath around a fascicle",
+      "A junction between two cardiac cells"
+    ],
+    "answer": 1,
+    "explanation_en": "A motor unit is a group of muscle fibers innervated by nerve branches, and all fibers in a motor unit are of the same metabolic type."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "In the neuromuscular junction diagram, which neurotransmitter is released to act on receptors?",
+    "options": [
+      "Dopamine",
+      "Acetylcholine (ACh)",
+      "Epinephrine",
+      "Serotonin"
+    ],
+    "answer": 1,
+    "explanation_en": "The neuromuscular junction diagram illustrates acetylcholine (ACh) and ACh receptors."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How does the nucleus of a cardiac muscle fiber differ from that of a skeletal muscle fiber?",
+    "options": [
+      "Cardiac muscle has a single, oval, prominent, central nucleus",
+      "Cardiac muscle has multiple peripheral nuclei",
+      "Cardiac muscle has no nucleus",
+      "Cardiac muscle has flattened nuclei inside the Z-line"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac muscle sarcoplasm contains a single, oval, prominent, and central nucleus."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How are short cardiac muscle fibers joined together?",
+    "options": [
+      "By tendons",
+      "By intercalated discs",
+      "By epimysium",
+      "By Z-lines only"
+    ],
+    "answer": 1,
+    "explanation_en": "Short branched cardiac muscle fibers are joined together by intercalated discs, which appear as dark lines."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "In the cardiac muscle diagram, what is the combination of sarcoplasmic reticulum and a T-tubule called?",
+    "options": [
+      "A triad",
+      "A diad",
+      "A tetrad",
+      "A sarcomere"
+    ],
+    "answer": 1,
+    "explanation_en": "The cardiac muscle diagram labels the sarcoplasmic reticulum and T-tubule association as a diad."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which junctions are labeled on the cardiac intercalated disc in the lecture diagrams?",
+    "options": [
+      "Gap junctions, macula adherens, and fascia adherens",
+      "Hemidesmosomes and tight junctions only",
+      "Synaptic vesicles and nodal pores",
+      "Desmosomes and Birbeck granules"
+    ],
+    "answer": 0,
+    "explanation_en": "Intercalated discs contain gap junctions, macula adherens, and fascia adherens."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Why is smooth muscle described as 'smooth' in the lecture?",
+    "options": [
+      "Because it lacks actin and myosin",
+      "Because there are no striations",
+      "Because it has no nuclei",
+      "Because it is covered by a thick cuticle"
+    ],
+    "answer": 1,
+    "explanation_en": "Smooth muscle is smooth because there are no striations."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What are the staining and nuclear characteristics of smooth muscle cytoplasm?",
+    "options": [
+      "Basophilic with multiple peripheral nuclei",
+      "Acidophilic with a central, single nucleus",
+      "Clear with no nucleus",
+      "Eosinophilic with intercalated discs"
+    ],
+    "answer": 1,
+    "explanation_en": "Smooth muscle cytoplasm is acidophilic with a central, single nucleus."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which myofilaments are present in the cytoplasm of smooth muscle fibers?",
+    "options": [
+      "Actin and myosin filaments",
+      "Keratin and filaggrin only",
+      "Collagen type I only",
+      "Tubulin only"
+    ],
+    "answer": 0,
+    "explanation_en": "The cytoplasm of smooth muscle is full of actin and myosin filaments."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "In the smooth muscle contraction diagram, what structures anchor actin-myosin filaments?",
+    "options": [
+      "Alpha-actinin-containing cytoplasmic densities",
+      "Intercalated discs",
+      "H-zones",
+      "C-shaped cartilage rings"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows actin-myosin filaments associated with alpha-actinin-containing cytoplasmic densities in relaxed and contracted states."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which muscle type is described as voluntary and attached to the skeleton to move it?",
+    "options": [
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Skeletal muscle",
+      "Visceral muscle"
+    ],
+    "answer": 2,
+    "explanation_en": "Skeletal muscles are striated, voluntary muscles attached to the skeleton."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which muscle type is described as visceral involuntary muscle fibers?",
+    "options": [
+      "Skeletal muscle",
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Striated muscle"
+    ],
+    "answer": 2,
+    "explanation_en": "The lecture defines smooth muscles as visceral involuntary muscle fibers."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "In the sarcomere contraction diagram, what happens to the distance between Z-lines from stretched to contracted state?",
+    "options": [
+      "It increases",
+      "It shortens",
+      "It disappears completely",
+      "It turns into a diad"
+    ],
+    "answer": 1,
+    "explanation_en": "Comparing stretched, resting, and contracted sarcomeres shows the sarcomere shortens as Z-lines move closer together."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which proteins are labeled along the sarcomere in the molecular diagram?",
+    "options": [
+      "Tropomyosin, nebulin, titin, myomesin, and C protein",
+      "Tyrosinase, DOPA, and melanin",
+      "Loricrin, involucrin, and elafin",
+      "Surfactant, albumin, and fibrinogen"
+    ],
+    "answer": 0,
+    "explanation_en": "The sarcomere diagram labels tropomyosin, nebulin, titin, myomesin, tropomodulin, alpha-actinin, and C protein."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which structural component forms a muscle fascicle?",
+    "options": [
+      "A bundle of muscle fibers",
+      "A single myosin molecule",
+      "A T-tubule",
+      "A gap junction"
+    ],
+    "answer": 0,
+    "explanation_en": "A muscle fascicle (fasciculus) is composed of muscle fibers, and each muscle fiber is composed of myofibrils."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the relationship between myofibrils and myofilaments?",
+    "options": [
+      "Myofibrils are composed of myofilaments",
+      "Myofilaments are composed of epimysium",
+      "Myofibrils are outside the muscle fiber",
+      "They are identical to blood vessels"
+    ],
+    "answer": 0,
+    "explanation_en": "Myofibrils are parallel structures in the sarcoplasm formed of actin and myosin myofilaments."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "According to the lecture notes on the neuromuscular junction, what does any one motor nerve supply?",
+    "options": [
+      "Fibers of one metabolic type only",
+      "Both cardiac and smooth muscle fibers",
+      "Only connective tissue fibroblasts",
+      "Only sensory receptors"
+    ],
+    "answer": 0,
+    "explanation_en": "Any one motor nerve supplies fibers of one type only, so all fibers in a motor unit share the same metabolic type."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which characteristic distinguishes cardiac muscle fibers from skeletal muscle fibers in length and branching?",
+    "options": [
+      "Cardiac fibers are shorter and branched",
+      "Cardiac fibers are longer and unbranched",
+      "Cardiac fibers are non-striated",
+      "Cardiac fibers lack mitochondria"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac muscle fibers are shorter than skeletal muscle fibers and are branched."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which component of the intercalated disc is specifically a site of gap junctions?",
+    "options": [
+      "The lateral component of the intercalated disc",
+      "The Z-line",
+      "The epimysium",
+      "The H-zone"
+    ],
+    "answer": 0,
+    "explanation_en": "The cardiac diagrams distinguish the transverse component (adhesive junctions) and lateral component (gap junctions) of the intercalated disc."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following is shown in the myosin molecule breakdown diagram?",
+    "options": [
+      "Myosin heavy chains and myosin light chains",
+      "Keratohyalin and lamellar disks",
+      "Birbeck granules and cilia",
+      "Parietal and visceral pleura"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows myosin filaments composed of myosin heavy chains and myosin light chains."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which of the following is shown in the actin filament diagram?",
+    "options": [
+      "G-actin molecules forming an F-actin filament",
+      "C-shaped hyaline cartilage rings",
+      "Multi-lamellar bodies",
+      "Schwann cells"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows G-actin molecules polymerizing into an F-actin filament."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "In the depolarization diagram of skeletal muscle, which ion enters via the ACh receptor/channel complex?",
+    "options": [
+      "Na+",
+      "Fe2+",
+      "Cl-",
+      "PO4 3-"
+    ],
+    "answer": 0,
+    "explanation_en": "The neuromuscular junction diagram depicts Na+ influx and Ca2+ release/pumping associated with depolarization."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which organelle is prominent alongside the sarcoplasmic reticulum in the cardiac muscle diagram?",
+    "options": [
+      "Mitochondrion",
+      "Golgi apparatus",
+      "Melanosome",
+      "Lysosome"
+    ],
+    "answer": 0,
+    "explanation_en": "The cardiac muscle diagram highlights large mitochondria situated between myofibrils alongside the sarcoplasmic reticulum."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Skeletal muscle fibers are striated and voluntary.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Skeletal muscles are striated, voluntary muscles that show transverse dark and light bands."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The endomysium is the outer coat of the entire skeletal muscle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The epimysium is the outer coat; the endomysium lies between each muscle fiber."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The sarcomere is the distance between two successive Z-lines.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The distance between two successive Z-lines is the sarcomere."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Thick myosin filaments are found in both the I-bands and A-bands.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Thick myosin filaments are in the A-bands, whereas thin actin filaments are in both the I- and A-bands."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "All muscle fibers within a particular motor unit belong to the same metabolic type.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture notes state that any one motor nerve supplies fibers of one type only."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Cardiac muscle is a striated involuntary muscle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Cardiac muscle is striated and involuntary."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Intercalated discs in cardiac muscle appear as dark lines joining short fibers together.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Short cardiac muscle fibers are joined by intercalated discs that appear as dark lines."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Cardiac muscle typically contains multiple peripheral nuclei like skeletal muscle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Cardiac muscle sarcoplasm contains a single, oval, prominent, central nucleus."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Smooth muscle fibers show distinct transverse dark and light striations.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Smooth muscle is smooth because there are no striations."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Smooth muscle fibers have a single central nucleus and acidophilic cytoplasm.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture states that smooth muscle cytoplasm is acidophilic with a central and single nucleus."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which property of muscle tissue refers to the ability to respond to stimuli?",
+    "options": [
+      "Contractibility",
+      "Excitability",
+      "Extensibility",
+      "Elasticity"
+    ],
+    "answer": 1,
+    "explanation_en": "Excitability is defined as the ability of muscle tissue to respond to stimuli."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "The ability of muscle tissue to be stretched without tearing is called:",
+    "options": [
+      "Elasticity",
+      "Excitability",
+      "Extensibility",
+      "Contractibility"
+    ],
+    "answer": 2,
+    "explanation_en": "Extensibility is the ability of muscle tissue to be stretched without tearing."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which property allows muscle tissue to return to its normal shape after being stretched or contracted?",
+    "options": [
+      "Elasticity",
+      "Extensibility",
+      "Contractibility",
+      "Excitability"
+    ],
+    "answer": 0,
+    "explanation_en": "Elasticity is the ability of muscle tissue to return to its normal shape."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "All of the following are important functions of the muscular system EXCEPT:",
+    "options": [
+      "Production of force and movement",
+      "Production of body heat",
+      "Stability of joints",
+      "Storage of calcium and phosphorus"
+    ],
+    "answer": 3,
+    "explanation_en": "The muscular system produces force/movement, supports stature/joints, generates heat, and enables circulation and visceral function; mineral storage is a function of bone."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which of the following are the three types of muscle tissue in the body?",
+    "options": [
+      "Cardiac, skeletal, and visceral (smooth)",
+      "Striated, fibrous, and cartilaginous",
+      "Voluntary, cranial, and spinal",
+      "Parallel, pennate, and circular"
+    ],
+    "answer": 0,
+    "explanation_en": "The three types of muscles are cardiac muscle, skeletal muscle, and visceral (smooth) muscles."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Cardiac muscle forms the wall of the heart and is supplied by the:",
+    "options": [
+      "Somatic nervous system",
+      "Autonomic nervous system",
+      "Voluntary motor nerves",
+      "Sensory nerves only"
+    ],
+    "answer": 1,
+    "explanation_en": "Cardiac muscle is involuntary in action and is supplied by the autonomic nervous system."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Under the microscope, cardiac muscle fibers:",
+    "options": [
+      "Show no striations at all",
+      "Show striations that differ from skeletal striations",
+      "Are identical to smooth muscle fibers",
+      "Are voluntary and unstriated"
+    ],
+    "answer": 1,
+    "explanation_en": "Cardiac muscle shows striations under the microscope which differ from the skeletal ones."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Where is smooth (visceral) muscle primarily found?",
+    "options": [
+      "Attached to bones",
+      "Wall of the heart only",
+      "Walls of blood vessels and internal hollow organs",
+      "In the skin of the face"
+    ],
+    "answer": 2,
+    "explanation_en": "Smooth muscle is present in the walls of blood vessels and internal hollow visceral organs (other than the heart)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which type of muscle is responsible for the peristaltic movements of the gut?",
+    "options": [
+      "Skeletal muscle",
+      "Cardiac muscle",
+      "Smooth muscle",
+      "Circular facial muscle"
+    ],
+    "answer": 2,
+    "explanation_en": "Smooth muscle is involuntary and responsible for peristaltic movements of the gut."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Skeletal muscle is characterized by being:",
+    "options": [
+      "Involuntary and nonstriated",
+      "Voluntary, striated, and supplied by somatic nerves",
+      "Involuntary, striated, and supplied by autonomic nerves",
+      "Voluntary and nonstriated"
+    ],
+    "answer": 1,
+    "explanation_en": "Skeletal muscle is voluntary in action (under conscious control), supplied by somatic nerves, and shows transverse striations."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "In addition to bones, some facial skeletal muscles are attached to the:",
+    "options": [
+      "Heart wall",
+      "Skin",
+      "Blood vessels",
+      "Gut wall"
+    ],
+    "answer": 1,
+    "explanation_en": "Skeletal muscles are attached to bones or, for some facial muscles, to skin."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "The main function of skeletal muscles is contraction to do all of the following EXCEPT:",
+    "options": [
+      "Produce movements",
+      "Stabilize joints",
+      "Maintain posture and generate heat",
+      "Pump blood through vessels"
+    ],
+    "answer": 3,
+    "explanation_en": "Skeletal muscles produce movements, stabilize joints, maintain posture, and generate heat; pumping blood is done by cardiac muscle."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "In skeletal muscle attachment, the 'origin' is typically:",
+    "options": [
+      "Attached to the most movable bone",
+      "Attached to the less mobile or immovable bone",
+      "Mostly fibrous and at the distal end",
+      "Always a long tendon"
+    ],
+    "answer": 1,
+    "explanation_en": "The origin is attached to the less mobile or immovable bone, is mostly fleshy, and is at the proximal end."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "The 'insertion' of a skeletal muscle is characterized as being:",
+    "options": [
+      "Least movable, mostly fleshy, proximal end",
+      "Most movable, mostly fibrous, distal end",
+      "Immovable, mostly fleshy, distal end",
+      "Least movable, mostly fibrous, proximal end"
+    ],
+    "answer": 1,
+    "explanation_en": "The insertion is attached to the movable bone, is mostly fibrous, and is at the distal end."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "A tough cord of fibrous connective tissue that usually connects muscle to bone and withstands tension is a:",
+    "options": [
+      "Aponeurosis",
+      "Tendon",
+      "Raphe",
+      "Fascia"
+    ],
+    "answer": 1,
+    "explanation_en": "A tendon is a tough cord of fibrous connective tissue connecting muscle to bone, e.g., the biceps tendon."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which form of muscle attachment is a thin, broad, and strong sheet of fibrous tissue, such as in the external oblique?",
+    "options": [
+      "Tendon",
+      "Raphe",
+      "Aponeurosis",
+      "Ligament"
+    ],
+    "answer": 2,
+    "explanation_en": "An aponeurosis is a thin, broad, and strong sheet of fibrous tissue, e.g., the external oblique aponeurosis."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is a 'raphe', such as the mylohyoid raphe?",
+    "options": [
+      "A tough cord connecting muscle to bone",
+      "An interdigitation of the tendinous ends of flat muscles",
+      "A round thick muscle belly",
+      "A circular muscle around an orifice"
+    ],
+    "answer": 1,
+    "explanation_en": "A raphe is an interdigitation of the tendinous ends of flat muscles, e.g., the mylohyoid raphe."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which muscle fiber arrangement is spindle-shaped with a round, thick belly and tapered ends?",
+    "options": [
+      "Circular",
+      "Parallel",
+      "Fusiform",
+      "Pennate"
+    ],
+    "answer": 2,
+    "explanation_en": "Fusiform muscles (e.g., biceps brachii) are spindle-shaped with a round, thick belly and tapered ends."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Circular muscles, such as orbicularis oris, function to:",
+    "options": [
+      "Shorten very little with maximum power",
+      "Surround a body opening or orifice and constrict it when contracted",
+      "Produce a large range of movement with less power",
+      "Connect two flat bones"
+    ],
+    "answer": 1,
+    "explanation_en": "Circular muscles surround a body opening or orifice and constrict it when contracted."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Compared to pennate muscles, parallel muscles (such as the sartorius) have:",
+    "options": [
+      "More power and less range of movement",
+      "More range of movement and less power",
+      "No range of movement",
+      "The exact same power and range"
+    ],
+    "answer": 1,
+    "explanation_en": "Parallel muscles provide a greater range of movement but are less powerful than pennate muscles."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a multipennate muscle?",
+    "options": [
+      "Sartorius",
+      "Biceps brachii",
+      "Deltoid",
+      "Orbicularis oris"
+    ],
+    "answer": 2,
+    "explanation_en": "The deltoid is a multipennate muscle; pennate muscles shorten very little but are very powerful."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which pair of muscles is named according to their relative size?",
+    "options": [
+      "Biceps and triceps",
+      "Pectoralis major and pectoralis minor",
+      "Rectus abdominis and external oblique",
+      "Adductor longus and adductor brevis"
+    ],
+    "answer": 1,
+    "explanation_en": "Pectoralis major and pectoralis minor are named based on the relative size of the muscles."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Rectus abdominis and external oblique are named according to:",
+    "options": [
+      "Number of origins",
+      "Relative length of tendon",
+      "Direction of muscle fibers",
+      "Location of origin and insertion"
+    ],
+    "answer": 2,
+    "explanation_en": "Rectus abdominis (straight) and external oblique (angled) are named based on the direction of muscle fibers."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "The sternomastoid muscle is named according to:",
+    "options": [
+      "Relative size",
+      "Location of origin and insertion",
+      "Number of origins",
+      "Direction of fibers"
+    ],
+    "answer": 1,
+    "explanation_en": "Sternomastoid is named after the location of its origin (sternum) and insertion (mastoid)."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Biceps and triceps are named based on their:",
+    "options": [
+      "Relative size",
+      "Number of origins",
+      "Shape",
+      "Action"
+    ],
+    "answer": 1,
+    "explanation_en": "Biceps (two heads) and triceps (three heads) are named according to the number of origins."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Adductor longus and adductor brevis are named according to:",
+    "options": [
+      "Location of the muscle",
+      "Relative length of tendon",
+      "Number of origins",
+      "Direction of fibers"
+    ],
+    "answer": 1,
+    "explanation_en": "Adductor longus and adductor brevis are listed as examples of naming by relative length of tendon."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "The temporalis muscle is named according to the:",
+    "options": [
+      "Number of origins",
+      "Location of the muscle",
+      "Relative size",
+      "Fiber direction"
+    ],
+    "answer": 1,
+    "explanation_en": "Temporalis is named according to the location of the muscle (over the temporal bone)."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which of the following are classified as facial muscles?",
+    "options": [
+      "Temporalis and masseter",
+      "Frontalis, buccinator, orbicularis oculi, and orbicularis oris",
+      "Sternomastoid and trapezius",
+      "Pectoralis major and latissimus dorsi"
+    ],
+    "answer": 1,
+    "explanation_en": "Facial muscles include frontalis, buccinator, orbicularis oculi, and orbicularis oris."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which two muscles are classified as chewing muscles in the head?",
+    "options": [
+      "Frontalis and buccinator",
+      "Temporalis and masseter",
+      "Orbicularis oculi and orbicularis oris",
+      "Sternomastoid and platysma"
+    ],
+    "answer": 1,
+    "explanation_en": "Temporalis and masseter are the chewing muscles listed in the lecture."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which muscle is specifically listed as a muscle of the neck?",
+    "options": [
+      "Masseter",
+      "Sternomastoid",
+      "Pectoralis major",
+      "Deltoid"
+    ],
+    "answer": 1,
+    "explanation_en": "Sternomastoid (sternocleidomastoid) is listed as a muscle of the neck."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "All of the following are muscles of the abdomen EXCEPT:",
+    "options": [
+      "External oblique",
+      "Internal oblique",
+      "Transversus abdominis",
+      "Latissimus dorsi"
+    ],
+    "answer": 3,
+    "explanation_en": "The abdominal muscles are external oblique, internal oblique, transversus abdominis, and rectus abdominis; latissimus dorsi is a muscle of the back."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which two muscles are listed as muscles of the back?",
+    "options": [
+      "Pectoralis major and rectus abdominis",
+      "Trapezius and latissimus dorsi",
+      "Deltoid and biceps brachii",
+      "Gluteus maximus and gastrocnemius"
+    ],
+    "answer": 1,
+    "explanation_en": "Trapezius and latissimus dorsi are listed as muscles of the back."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which muscles are listed as muscles of the upper limb?",
+    "options": [
+      "Deltoid, biceps brachii, and triceps",
+      "Trapezius, latissimus dorsi, and pectoralis major",
+      "Quadriceps, hamstrings, and adductors",
+      "Tibialis anterior, peroneus, and gastrocnemius"
+    ],
+    "answer": 0,
+    "explanation_en": "The upper limb muscles listed are the deltoid, biceps brachii, and triceps."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which muscles move the hip joint?",
+    "options": [
+      "Quadriceps group and hamstring group",
+      "Adductors and gluteus maximus",
+      "Tibialis anterior and gastrocnemius",
+      "Biceps brachii and triceps"
+    ],
+    "answer": 1,
+    "explanation_en": "The adductors and gluteus maximus are the muscles listed as moving the hip joint."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which muscle groups move the knee joint?",
+    "options": [
+      "Adductors and gluteus maximus",
+      "Quadriceps group and hamstring group",
+      "Peroneus muscles and tibialis anterior",
+      "External and internal obliques"
+    ],
+    "answer": 1,
+    "explanation_en": "The quadriceps group and hamstring group are the muscles moving the knee joint."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "All of the following muscles move the ankle joint EXCEPT:",
+    "options": [
+      "Tibialis anterior",
+      "Peroneus muscles",
+      "Gastrocnemius",
+      "Gluteus maximus"
+    ],
+    "answer": 3,
+    "explanation_en": "Tibialis anterior, peroneus muscles, and gastrocnemius move the ankle joint; gluteus maximus moves the hip joint."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which upper limb muscles are used as intramuscular injection sites?",
+    "options": [
+      "Biceps brachii and brachioradialis",
+      "Deltoid and triceps",
+      "Pectoralis major and trapezius",
+      "Latissimus dorsi and deltoid"
+    ],
+    "answer": 1,
+    "explanation_en": "In the upper limb, the deltoid and triceps are used as intramuscular injection sites."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which lower limb muscles are used as intramuscular injection sites?",
+    "options": [
+      "Gastrocnemius and tibialis anterior",
+      "Gluteus maximus and quadriceps femoris",
+      "Hamstrings and adductors",
+      "Peroneus and sartorius"
+    ],
+    "answer": 1,
+    "explanation_en": "In the lower limb, the gluteus maximus and quadriceps femoris are used as intramuscular injection sites."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which of the following muscles is an example of a bipennate fiber arrangement?",
+    "options": [
+      "Rectus femoris",
+      "Sartorius",
+      "Orbicularis oris",
+      "Deltoid"
+    ],
+    "answer": 0,
+    "explanation_en": "In the fiber arrangement diagram, rectus femoris is shown as an example of a bipennate muscle."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which muscle is shown as an example of a unipennate fiber arrangement?",
+    "options": [
+      "Extensor digitorum longus",
+      "Pectoralis major",
+      "Biceps brachii",
+      "Deltoid"
+    ],
+    "answer": 0,
+    "explanation_en": "Extensor digitorum longus is shown as an example of a unipennate muscle."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Contractibility is the ability of muscle tissue to respond to stimuli.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Excitability is the ability to respond to stimuli; contractibility is the ability to contract."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Cardiac muscle is involuntary and supplied by the autonomic nervous system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Cardiac muscle forms the heart wall, is involuntary, and is supplied by the autonomic nervous system."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Smooth muscle shows transverse striations under the light microscope.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Smooth muscle is nonstriated and shows no striations under the microscope."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Skeletal muscle is voluntary in action and supplied by somatic nerves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Skeletal muscle is under conscious control (voluntary) and supplied by somatic nerves."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The origin of a skeletal muscle is usually attached to the most movable bone at the distal end.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The origin is attached to the less mobile or immovable bone, mostly fleshy, and at the proximal end."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Pennate muscles shorten very little but are very powerful.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Pennate muscles have less range of movement (shorten very little) but generate high power."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The pectoralis major is listed as a muscle of the trunk.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Pectoralis major is listed as a muscle of the trunk."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The biceps brachii is a common site for intramuscular injection in the upper limb.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The upper limb intramuscular injection sites listed are the deltoid and triceps."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The buccinator is classified as a chewing muscle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Buccinator is classified as a facial muscle; temporalis and masseter are the chewing muscles."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The common tendon for the insertion of the gastrocnemius and soleus muscles is an example of a tendon attachment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. It is illustrated as a tendon attachment on slide 10."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which of the following structures is part of the conducting part of the respiratory system?",
+    "options": [
+      "Respiratory bronchioles",
+      "Alveolar ducts",
+      "Terminal bronchioles",
+      "Alveoli"
+    ],
+    "answer": 2,
+    "explanation_en": "The conducting part consists of the nasal cavity, nasopharynx, larynx, trachea, bronchi, bronchioles, and terminal bronchioles."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which of the following structures belongs to the respiratory part of the respiratory system?",
+    "options": [
+      "Larynx",
+      "Trachea",
+      "Respiratory bronchioles",
+      "Nasopharynx"
+    ],
+    "answer": 2,
+    "explanation_en": "The respiratory part includes the respiratory bronchioles, alveolar ducts, and alveoli."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "In air conditioning by the conducting part, what is the function of nasal hairs (vibrissae)?",
+    "options": [
+      "Adjust air temperature",
+      "Adjust moisture",
+      "Clean and trap large particles",
+      "Secrete surfactant"
+    ],
+    "answer": 2,
+    "explanation_en": "Nasal hairs (vibrissae) clean inspired air and trap large particles."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which structure in the conducting part is responsible for adjusting the temperature of inspired air?",
+    "options": [
+      "Capillaries",
+      "Vibrissae",
+      "Respiratory mucosa",
+      "Cartilage rings"
+    ],
+    "answer": 0,
+    "explanation_en": "Capillaries adjust the temperature of inspired air, while the respiratory mucosa adjusts moisture."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which area of the nasal cavity consists of skin, sebaceous glands, and hairs?",
+    "options": [
+      "Respiratory area",
+      "Olfactory mucosa",
+      "The vestibule",
+      "Maxillary sinus"
+    ],
+    "answer": 2,
+    "explanation_en": "The vestibule of the nasal cavity contains skin, sebaceous glands, and hairs."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What type of connective tissue and epithelium characterize the respiratory area of the nasal cavity?",
+    "options": [
+      "Avscular connective tissue with simple squamous epithelium",
+      "Highly vascular erectile C.T. covered by pseudostratified columnar ciliated epithelium with goblet cells",
+      "Dense regular C.T. with stratified squamous epithelium",
+      "Adipose tissue with simple cuboidal epithelium"
+    ],
+    "answer": 1,
+    "explanation_en": "The respiratory area has highly vascular erectile C.T. covered by respiratory epithelium (pseudostratified columnar ciliated with goblet cells)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which sinuses are labeled in the nasal sinuses diagram?",
+    "options": [
+      "Frontal, ethmoid, and maxillary sinuses",
+      "Parietal, occipital, and temporal sinuses",
+      "Carotid, jugular, and subclavian sinuses",
+      "Sphenoid, mastoid, and nasal sinuses"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the frontal, ethmoid, and maxillary nasal sinuses."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What are the two functions of the nasal sinuses listed in the lecture?",
+    "options": [
+      "Gas exchange and surfactant secretion",
+      "Help in phonation of voice and lighten the skull weight",
+      "Trap large particles and secrete mucus glands",
+      "Conduct olfaction and adjust blood pressure"
+    ],
+    "answer": 1,
+    "explanation_en": "Nasal sinuses are skull cavities that help in the phonation of voice and lighten the skull weight."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How is the respiratory epithelium of the nasal sinuses attached to the underlying bone?",
+    "options": [
+      "Loosely attached to the submucosa",
+      "Firmly adherent to the periosteum with fewer goblet cells",
+      "Separated by thick cartilage plates",
+      "Attached via skeletal muscle"
+    ],
+    "answer": 1,
+    "explanation_en": "Nasal sinuses are covered by respiratory epithelium (fewer goblet cells) firmly adherent to the periosteum."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which structures are present in the corium of the nasopharynx?",
+    "options": [
+      "Lymphocytes, mucus glands, and adenoids",
+      "Hyaline cartilage rings and smooth muscle",
+      "Vibrissae and sebaceous glands",
+      "Clara cells and alveoli"
+    ],
+    "answer": 0,
+    "explanation_en": "The nasopharynx is covered with respiratory epithelium and its corium contains lymphocytes, mucus glands, and the adenoids."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of the respiratory epithelium is made up of ciliated columnar cells?",
+    "options": [
+      "5%",
+      "15%",
+      "30%",
+      "70%"
+    ],
+    "answer": 2,
+    "explanation_en": "Ciliated columnar cells constitute approximately 30% of the respiratory epithelium."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of the respiratory epithelium is made up of goblet cells?",
+    "options": [
+      "3%",
+      "10%",
+      "30%",
+      "97%"
+    ],
+    "answer": 2,
+    "explanation_en": "Goblet cells constitute approximately 30% of the respiratory epithelium."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which of the following is one of the five cell types listed for the respiratory epithelium?",
+    "options": [
+      "Type I pneumocytes",
+      "Brush cells",
+      "Septal cells",
+      "Dust cells"
+    ],
+    "answer": 1,
+    "explanation_en": "The 5 cell types are ciliated columnar cells, goblet cells, brush cells, basal (short) cells, and the small granule cell."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What type of epithelium covers the lingual surface of the epiglottis?",
+    "options": [
+      "Simple squamous epithelium",
+      "Stratified squamous epithelium",
+      "Simple cuboidal epithelium",
+      "Pseudostratified columnar ciliated epithelium"
+    ],
+    "answer": 1,
+    "explanation_en": "The lingual surface of the epiglottis is covered with stratified squamous epithelium, gradually changing to pseudostratified columnar ciliated on the laryngeal surface."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which epithelium covers the true vocal cords (the lower pair of laryngeal folds)?",
+    "options": [
+      "Respiratory epithelium",
+      "Stratified squamous epithelium",
+      "Simple cuboidal epithelium",
+      "Simple columnar epithelium"
+    ],
+    "answer": 1,
+    "explanation_en": "The lower pair of folds constitutes the true vocal cords, covered with stratified squamous epithelium."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What type of muscle is the vocalis muscle that regulates the tension of the true vocal folds?",
+    "options": [
+      "Smooth muscle",
+      "Cardiac muscle",
+      "Skeletal muscle",
+      "Myoepithelial cells"
+    ],
+    "answer": 2,
+    "explanation_en": "The vocalis muscles are skeletal muscles that regulate the tension of the fold."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which of the following are the three layers of the tracheal wall?",
+    "options": [
+      "Mucosa, submucosa, fibrocartilaginous coat",
+      "Tunica intima, media, adventitia",
+      "Epimysium, perimysium, endomysium",
+      "Parietal layer, visceral layer, serous fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "The tracheal wall consists of mucosa, submucosa, and fibrocartilaginous coat."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Where are the tracheal (seromucous) glands located?",
+    "options": [
+      "In the mucosa",
+      "In the submucosa",
+      "Inside the hyaline cartilage",
+      "Outside the adventitia"
+    ],
+    "answer": 1,
+    "explanation_en": "The submucosa consists of loose C.T. containing the tracheal (seromucous) glands."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How many C-shaped rings of hyaline cartilage are found in the fibrocartilaginous coat of the trachea?",
+    "options": [
+      "6 to 10",
+      "12 to 15",
+      "16 to 20",
+      "25 to 30"
+    ],
+    "answer": 2,
+    "explanation_en": "The fibrocartilaginous coat of dense C.T. contains 16-20 C-shaped rings of hyaline cartilage."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "In the comparison between the trachea and intrapulmonary bronchus, how is the cartilage shaped in the intrapulmonary bronchus?",
+    "options": [
+      "Single C-shaped ring",
+      "Irregular plates",
+      "Circular smooth muscle only",
+      "Completely absent"
+    ],
+    "answer": 1,
+    "explanation_en": "The trachea has single C-shaped cartilage, while the intrapulmonary bronchus has irregular plates."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Where are mucous glands located in the intrapulmonary bronchus?",
+    "options": [
+      "In the submucosa",
+      "In-between the cartilage plates",
+      "Inside the respiratory epithelium",
+      "Absent completely"
+    ],
+    "answer": 1,
+    "explanation_en": "In the trachea mucous glands are in the submucosa; in the intrapulmonary bronchus they are in-between the cartilage plates."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Compared to the trachea, how are lymph nodules distributed in the intrapulmonary bronchus?",
+    "options": [
+      "Absent in both",
+      "Present in the trachea only",
+      "Present in the intrapulmonary bronchus",
+      "More frequent in the trachea"
+    ],
+    "answer": 2,
+    "explanation_en": "Lymph nodules are absent in the trachea and present in the intrapulmonary bronchus."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which epithelium lines a bronchiole compared to an intrapulmonary bronchus?",
+    "options": [
+      "Stratified squamous epithelium",
+      "Columnar, low columnar, or cubical epithelium",
+      "Simple squamous epithelium only",
+      "Typical respiratory epithelium with many goblet cells"
+    ],
+    "answer": 1,
+    "explanation_en": "Bronchioles are lined by columnar, low columnar, or cubical epithelium with few or absent goblet cells."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How is the smooth muscle described in bronchioles?",
+    "options": [
+      "Absent",
+      "Less developed",
+      "Well developed (criss-crossing spiral bundles)",
+      "Skeletal muscle bands"
+    ],
+    "answer": 2,
+    "explanation_en": "Bronchioles have well-developed smooth muscles arranged in criss-crossing spiral bundles."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is the approximate diameter of respiratory bronchioles?",
+    "options": [
+      "Less than 0.5 mm",
+      "1 to 2 mm",
+      "5 to 10 mm",
+      "200 µm"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiratory bronchioles are less than 0.5 mm in diameter and act as the transition between conducting and respiratory portions."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which cells line the respiratory bronchioles?",
+    "options": [
+      "Simple cubical ciliated epithelium plus Clara cells",
+      "Stratified squamous epithelium",
+      "Type I pneumocytes only",
+      "Goblet cells and basal cells only"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiratory bronchioles are lined by simple cubical ciliated epithelium and Clara cells."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is the shape and key function of Clara cells?",
+    "options": [
+      "Flattened cells for gas exchange",
+      "Secretory cells with dome-shaped apex that secrete surfactant components and have defensive roles",
+      "Phagocytic cells containing hemosiderin",
+      "Keratinized cells protecting the vestibule"
+    ],
+    "answer": 1,
+    "explanation_en": "Clara cells are mitotically active secretory cells with a dome-shaped apex that secrete surfactant components and have various defensive roles."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "From which structure do the alveolar ducts branch?",
+    "options": [
+      "Trachea",
+      "Respiratory bronchioles",
+      "Primary bronchi",
+      "Larynx"
+    ],
+    "answer": 1,
+    "explanation_en": "The alveolar ducts branch from the respiratory bronchioles."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What fibers are abundant in the matrix of alveolar ducts supporting them and their alveoli?",
+    "options": [
+      "Collagen type I only",
+      "Elastic and reticular fibers",
+      "Skeletal muscle fibers",
+      "Cartilage plates"
+    ],
+    "answer": 1,
+    "explanation_en": "The matrix of alveolar ducts is rich in elastic and reticular fibers supporting them and their alveoli."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the approximate diameter of an alveolus?",
+    "options": [
+      "25 nm",
+      "1.5 µm",
+      "200 µm",
+      "0.5 mm"
+    ],
+    "answer": 2,
+    "explanation_en": "Alveoli are saclike structures about 200 µm in diameter responsible for gaseous exchange."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Alveolar macrophages that engulf dust particles are called:",
+    "options": [
+      "Dust cells",
+      "Heart-failure cells",
+      "Clara cells",
+      "Septal cells"
+    ],
+    "answer": 0,
+    "explanation_en": "Dust cells engulf dust particles; heart-failure cells contain hemosiderin."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What is the total thickness range of the blood-air barrier?",
+    "options": [
+      "25 to 50 nm",
+      "0.1 to 1.5 µm",
+      "10 to 20 µm",
+      "0.5 to 1 mm"
+    ],
+    "answer": 1,
+    "explanation_en": "The total thickness of the blood-air barrier ranges from 0.1 to 1.5 µm."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which percentage of the alveolar lining is composed of Type II pneumocytes?",
+    "options": [
+      "3%",
+      "30%",
+      "70%",
+      "97%"
+    ],
+    "answer": 0,
+    "explanation_en": "Alveoli are lined by Type I pneumocytes (97%) and Type II pneumocytes (3%)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "How thick are Type I pneumocytes?",
+    "options": [
+      "~25 nm",
+      "~1.5 µm",
+      "~200 µm",
+      "~0.5 mm"
+    ],
+    "answer": 0,
+    "explanation_en": "Type I pneumocytes are too thin and flattened (~25 nm) and hardly seen by light microscopy."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is another name for Type II pneumocytes?",
+    "options": [
+      "Dust cells",
+      "Septal cells",
+      "Brush cells",
+      "Basal cells"
+    ],
+    "answer": 1,
+    "explanation_en": "Type II pneumocytes are also called septal cells."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "By electron microscopy, Type II pneumocytes contain rounded bodies rich in phospholipids called:",
+    "options": [
+      "Multi-lamellar bodies",
+      "Birbeck granules",
+      "Keratohyalin granules",
+      "Melanosomes"
+    ],
+    "answer": 0,
+    "explanation_en": "Type II pneumocytes contain rounded bodies called multi-lamellar bodies, which are rich in phospholipids."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Deficiency of lung surfactant leads to which condition?",
+    "options": [
+      "Respiratory distress syndrome",
+      "Heart failure",
+      "Tonsillitis",
+      "Sinusitis"
+    ],
+    "answer": 0,
+    "explanation_en": "Lung surfactant decreases surface tension to keep alveoli open; its deficiency leads to respiratory distress syndrome."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which epithelium lines both the parietal and visceral layers of the pleura?",
+    "options": [
+      "Simple squamous epithelium of mesothelial origin",
+      "Pseudostratified columnar ciliated epithelium",
+      "Stratified squamous epithelium",
+      "Simple cuboidal epithelium"
+    ],
+    "answer": 0,
+    "explanation_en": "Both layers of the pleura are lined by simple squamous epithelium of mesothelial origin."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which artery supplies the bronchial walls, interlobular septa, and visceral pleura?",
+    "options": [
+      "Pulmonary artery",
+      "Bronchial artery",
+      "Coronary artery",
+      "Subclavian artery"
+    ],
+    "answer": 1,
+    "explanation_en": "Branches of the bronchial artery supply the walls, interlobular septa, and the visceral pleura."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is the effect of activating sympathetic fibers in the lungs?",
+    "options": [
+      "Bronchial constriction",
+      "Bronchial dilatation",
+      "Decreased blood flow",
+      "Loss of cilia"
+    ],
+    "answer": 1,
+    "explanation_en": "Sympathetic fibers cause bronchial dilatation, while parasympathetic (vagal) fibers cause bronchial constriction."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The olfactory mucosa of the nasal cavity is covered with olfactory epithelium to conduct the sense of olfaction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The olfactory mucosa conducts the sense of olfaction."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "In the trachea, mucosal folds are present only posteriorly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. According to the comparison table, the trachea has mucosal folds only posteriorly and is flattened posteriorly."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Cartilage, mucous glands, and lymph nodules are all absent in bronchioles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Bronchioles lack cartilage, mucous glands, and lymph nodules."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Clara cells are mitotically active and are also present in the terminal bronchioles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Clara cells are mitotically active secretory cells found in both respiratory and terminal bronchioles."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Smooth muscle fibers in alveolar ducts act as sphincters.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Alveolar ducts have low squamous alveolar cells overlying delicate C.T. and smooth muscle fibers acting as sphincters."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Fibroblasts and mast cells are listed as interstitial cells in the alveoli.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture identifies fibroblasts and mast cells as interstitial cells in the alveoli."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Heart-failure cells are alveolar macrophages that contain hemosiderin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Alveolar macrophages containing hemosiderin are called heart-failure cells."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The blood-air barrier includes the alveolar cells, the basal laminae of alveolar and endothelial cells, and the cytoplasm of endothelial cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. These are the exact three components of the blood-air barrier listed in the lecture."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Both superficial (pleural) and deep (pulmonary) lymphatics of the lungs drain into the hilar lymph nodes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both groups of lung lymphatics drain into the hilar lymph nodes."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Activation of post-ganglionic parasympathetic (vagal) fibers leads to bronchial dilatation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Parasympathetic (vagal) fibers cause bronchial constriction; sympathetic fibers cause bronchial dilatation."
+  }
+]

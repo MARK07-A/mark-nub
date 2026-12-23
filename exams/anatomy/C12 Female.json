@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which five main components make up the female reproductive system according to the introduction?",
+    "options": [
+      "Two ovaries, two oviducts (uterine tubes), uterus, vagina, and external genitalia",
+      "Two ovaries, two ureters, uterus, bladder, and urethra",
+      "One ovary, one oviduct, cervix, prostate, and vagina",
+      "Two ovaries, placenta, mammary glands, vagina, and rectum"
+    ],
+    "answer": 0,
+    "explanation_en": "The female reproductive system consists of two ovaries, two oviducts (uterine tubes), the uterus, the vagina, and the external genitalia."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What are the approximate dimensions of the almond-shaped human ovary?",
+    "options": [
+      "3 cm long, 1.5 cm wide, and 1 cm thick",
+      "10 cm long, 5 cm wide, and 3 cm thick",
+      "1 cm long, 0.5 cm wide, and 0.2 cm thick",
+      "6 cm long, 4 cm wide, and 2 cm thick"
+    ],
+    "answer": 0,
+    "explanation_en": "Ovaries are almond-shaped bodies approximately 3 cm long, 1.5 cm wide, and 1 cm thick."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What type of epithelium covers the dense connective tissue capsule (tunica albuginea) of the ovary?",
+    "options": [
+      "Simple squamous or cuboidal epithelium called germinal epithelium",
+      "Stratified squamous keratinized epithelium",
+      "Pseudostratified columnar ciliated epithelium",
+      "Transitional epithelium"
+    ],
+    "answer": 0,
+    "explanation_en": "The tunica albuginea of the ovary is covered by a simple squamous or cuboidal epithelium called the germinal epithelium."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What are the characteristic stromal cells of the ovary?",
+    "options": [
+      "Spindle-shaped fibroblasts",
+      "Skeletal muscle fibers",
+      "Pyramidal Sertoli cells",
+      "Ciliated goblet cells"
+    ],
+    "answer": 0,
+    "explanation_en": "The ovarian stroma includes the tunica albuginea, reticular and loose C.T., and characteristic spindle-shaped fibroblasts."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "In which part of the ovarian parenchyma are the ovarian follicles and oocytes mainly found?",
+    "options": [
+      "The medulla",
+      "The cortex",
+      "The mesovarium",
+      "The infundibulum"
+    ],
+    "answer": 1,
+    "explanation_en": "Ovarian follicles consist of an oocyte surrounded by granulosa cells and are found mainly in the ovarian cortex."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Approximately how many follicles are present in the two ovaries at puberty?",
+    "options": [
+      "About 450",
+      "About 40,000",
+      "About 400,000",
+      "About 4,000,000"
+    ],
+    "answer": 2,
+    "explanation_en": "At puberty, the two ovaries contain about 400,000 follicles, though only about 450 ova are liberated."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Approximately how many ova are liberated during a woman's reproductive life?",
+    "options": [
+      "About 450",
+      "About 4,500",
+      "About 40,000",
+      "About 400,000"
+    ],
+    "answer": 0,
+    "explanation_en": "Only about 450 ova are liberated; all other follicles fail to mature, become atretic, and degenerate."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which hormone from the hypophysis stimulates follicular growth after puberty?",
+    "options": [
+      "FSH",
+      "ADH",
+      "ACTH",
+      "HCG"
+    ],
+    "answer": 0,
+    "explanation_en": "After puberty, follicular growth of primordial follicles is stimulated by FSH from the hypophysis."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How is a primordial follicle structurally defined?",
+    "options": [
+      "A primary oocyte surrounded by a single layer of flattened follicular cells",
+      "A secondary oocyte surrounded by a fluid-filled antrum",
+      "A primary oocyte surrounded by multiple layers of cuboidal granulosa cells",
+      "A degenerating corpus luteum replaced by fibrous tissue"
+    ],
+    "answer": 0,
+    "explanation_en": "A primordial follicle consists of a primary oocyte surrounded by a single layer of flattened follicular cells joined by desmosomes."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is the approximate diameter of the primary oocyte inside a primordial follicle?",
+    "options": [
+      "About 25 µm",
+      "About 120 µm",
+      "About 1 mm",
+      "About 3 cm"
+    ],
+    "answer": 0,
+    "explanation_en": "The oocyte in a primordial follicle is spherical and about 25 µm in diameter, with a large lightly stained eccentric nucleus."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What maximum diameter does the growing oocyte reach during follicular growth?",
+    "options": [
+      "About 25 µm",
+      "About 50 µm",
+      "About 120 µm",
+      "About 500 µm"
+    ],
+    "answer": 2,
+    "explanation_en": "During follicular growth, the oocyte grows to a maximum diameter of about 120 µm as its nucleus enlarges and mitochondria and rER increase."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is a follicle called when its follicular cells divide to form a single layer of cuboidal cells?",
+    "options": [
+      "Primordial follicle",
+      "Unilaminar primary follicle",
+      "Multilaminar primary (preantral) follicle",
+      "Mature (Graafian) follicle"
+    ],
+    "answer": 1,
+    "explanation_en": "When flattened follicular cells divide by mitosis and form a single layer of cuboidal cells, it is called a unilaminar primary follicle."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is the glycoprotein layer surrounding the oocyte in a multilaminar primary follicle called?",
+    "options": [
+      "Tunica albuginea",
+      "Zona pellucida",
+      "Corona radiata",
+      "Theca interna"
+    ],
+    "answer": 1,
+    "explanation_en": "The zona pellucida is a glycoprotein layer secreted by the oocyte and follicular cells that surrounds the oocyte."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "How do the filopodia of follicular cells and microvilli of the oocyte communicate across the zona pellucida?",
+    "options": [
+      "Through tight junctions",
+      "Through gap junctions",
+      "Through desmosomes only",
+      "They do not make contact"
+    ],
+    "answer": 1,
+    "explanation_en": "Filopodia of follicular cells and microvilli of the oocyte penetrate the zona pellucida and contact each other via gap junctions."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which structure is labeled as the fluid-filled cavity inside a mature (vesicular/Graafian) ovarian follicle?",
+    "options": [
+      "Antrum",
+      "Isthmus",
+      "Endocervical canal",
+      "Basalis layer"
+    ],
+    "answer": 0,
+    "explanation_en": "The mature (vesicular/Graafian) follicle contains a large fluid-filled cavity called the antrum."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which two follicular layers differentiate after ovulation to form the corpus luteum?",
+    "options": [
+      "Granulosa cells and theca interna",
+      "Germinal epithelium and medulla",
+      "Zona pellucida and first polar body",
+      "Myometrium and serosa"
+    ],
+    "answer": 0,
+    "explanation_en": "After ovulation, the granulosa cells and theca interna differentiate to form the corpus luteum in the ovarian cortex."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What percentage of the parenchyma of the corpus luteum is comprised of granulosa lutein cells?",
+    "options": [
+      "About 20%",
+      "About 50%",
+      "About 80%",
+      "About 95%"
+    ],
+    "answer": 2,
+    "explanation_en": "Granulosa cells increase to 20-35 µm in diameter and comprise about 80% of the parenchyma of the corpus luteum."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which biochemical conversion is carried out by granulosa lutein cells?",
+    "options": [
+      "Aromatase conversion of androstenedione into estradiol",
+      "Conversion of angiotensinogen into angiotensin I",
+      "Conversion of testosterone into dihydrotestosterone",
+      "Breakdown of hemoglobin into bilirubin"
+    ],
+    "answer": 0,
+    "explanation_en": "Granulosa lutein cells expand their role in the aromatase conversion of androstenedione into estradiol."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How do theca lutein cells compare to granulosa lutein cells in size and staining?",
+    "options": [
+      "Much larger and more lightly stained",
+      "Much smaller and often stain more darkly",
+      "Identical in size and staining",
+      "Absent in the corpus luteum"
+    ],
+    "answer": 1,
+    "explanation_en": "Theca lutein cells are much smaller than granulosa lutein cells and often stain more darkly."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Under the effect of LH, which two hormones do theca lutein cells produce in large amounts?",
+    "options": [
+      "Progesterone and androstenedione",
+      "FSH and LH",
+      "HCG and inhibin",
+      "Oxytocin and prolactin"
+    ],
+    "answer": 0,
+    "explanation_en": "Under the effect of LH, theca lutein cells produce large amounts of progesterone as well as androstenedione."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "In the absence of pregnancy, for how many days does the corpus luteum secrete progesterone under high LH levels?",
+    "options": [
+      "2-3 days",
+      "10-12 days",
+      "4-5 months",
+      "9 months"
+    ],
+    "answer": 1,
+    "explanation_en": "High levels of LH stimulate the corpus luteum to secrete progesterone for 10-12 days; without pregnancy, it undergoes apoptosis."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What happens to the uterine mucosa when progesterone levels decrease after corpus luteum degeneration?",
+    "options": [
+      "It undergoes hyperplasia and thickens indefinitely",
+      "Menstruation and partial shedding of the uterine mucosa occur",
+      "It transforms into cartilage",
+      "It remains completely unchanged"
+    ],
+    "answer": 1,
+    "explanation_en": "Decreased levels of progesterone lead to menstruation and partial shedding of the uterine mucosa."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Why does FSH secretion increase again when the corpus luteum degenerates?",
+    "options": [
+      "Due to the decrease in the concentration of blood steroids",
+      "Due to an increase in HCG",
+      "Due to ovulation of the next follicle first",
+      "Due to thickening of the tunica albuginea"
+    ],
+    "answer": 0,
+    "explanation_en": "When the corpus luteum degenerates, decreased blood steroid concentrations cause FSH secretion to increase again, starting the next cycle."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "If pregnancy occurs, which cells produce human chorionic gonadotropin (HCG) to maintain the corpus luteum?",
+    "options": [
+      "Trophoblast cells of the implanted embryo",
+      "Theca externa cells of the ovary",
+      "Smooth muscle cells of the myometrium",
+      "Ciliated cells of the oviduct"
+    ],
+    "answer": 0,
+    "explanation_en": "Trophoblast cells of the implanted embryo produce HCG, which maintains the corpus luteum and promotes its further growth."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "For how long is the corpus luteum of pregnancy maintained by HCG before degenerating into a large corpus albicans?",
+    "options": [
+      "10-12 days",
+      "4-5 weeks",
+      "4-5 months",
+      "12 months"
+    ],
+    "answer": 2,
+    "explanation_en": "The corpus luteum of pregnancy is maintained by HCG for 4-5 months, then degenerates forming a large corpus albicans."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What are the four anatomical parts of the oviduct (Fallopian tube)?",
+    "options": [
+      "Infundibulum, ampulla, isthmus, and intramural (interstitial) part",
+      "Fundus, body, isthmus, and cervix",
+      "Cortex, medulla, hilum, and mesovarium",
+      "Internal os, external os, endocervical canal, and vagina"
+    ],
+    "answer": 0,
+    "explanation_en": "The oviduct consists of the infundibulum (funnel-shaped), ampulla, isthmus, and intramural (interstitial) part."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "In which part of the oviduct does fertilization typically occur?",
+    "options": [
+      "In the ampulla near its junction with the isthmus",
+      "In the intramural part inside the uterus",
+      "On the surface of the cervix",
+      "Inside the vaginal canal"
+    ],
+    "answer": 0,
+    "explanation_en": "Fertilization occurs in the ampulla near its junction with the isthmus."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What two types of cells make up the simple columnar epithelium of the oviduct mucosa?",
+    "options": [
+      "Ciliated epithelium and secretory epithelium",
+      "Stratified squamous cells and goblet cells",
+      "Granulosa cells and theca cells",
+      "Type I and Type II pneumocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "The highly folded oviduct mucosa is lined by simple columnar epithelium containing ciliated and secretory cells."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "How is the smooth muscle in the musculosa layer of the oviduct arranged?",
+    "options": [
+      "Inner circular and outer longitudinal layers",
+      "Inner longitudinal and outer circular layers",
+      "Four ill-defined layers",
+      "Single oblique skeletal muscle layer"
+    ],
+    "answer": 0,
+    "explanation_en": "The oviduct musculosa consists of smooth muscle arranged in inner circular and outer longitudinal layers, essential for oocyte transport."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What forms the outermost layer (serosa) of the oviduct?",
+    "options": [
+      "Visceral peritoneum",
+      "Tunica albuginea",
+      "Stratified squamous epithelium",
+      "Dense regular tendon"
+    ],
+    "answer": 0,
+    "explanation_en": "The serosa of the oviduct is composed of visceral peritoneum."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which part of the pear-shaped uterus is the dome-shaped part of the body?",
+    "options": [
+      "Fundus",
+      "Cervix",
+      "Isthmus",
+      "Internal os"
+    ],
+    "answer": 0,
+    "explanation_en": "The uterus consists of the body (corpus), fundus (dome-shaped part of the body), and cervix."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Between which two openings does the cervix of the uterus lie?",
+    "options": [
+      "Below the internal os and ending with the external os above the vagina",
+      "Above the fundus and ending at the ampulla",
+      "Between the infundibulum and the ovary",
+      "Inside the corpus luteum"
+    ],
+    "answer": 0,
+    "explanation_en": "The cervix is the lower cylindrical structure lying below the internal os and ending with the external os above the vagina."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What are the three layers of the uterine wall?",
+    "options": [
+      "Endometrium, myometrium, and serosa (or adventitia)",
+      "Mucosa, submucosa, and fibrocartilaginous coat",
+      "Cortex, medulla, and capsule",
+      "Tunica intima, media, and adventitia"
+    ],
+    "answer": 0,
+    "explanation_en": "The uterine wall consists of three layers: endometrium (mucosa), myometrium, and serosa or adventitia."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which type of glands are present in the endometrium of the uterus?",
+    "options": [
+      "Simple tubular glands",
+      "Seromucous alveolar glands",
+      "Sebaceous holocrine glands",
+      "No glands are present"
+    ],
+    "answer": 0,
+    "explanation_en": "The endometrium is covered by partly ciliated columnar epithelium and contains simple tubular glands."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which subdivision of the endometrium undergoes cyclic changes during the menstrual cycle?",
+    "options": [
+      "The basalis layer",
+      "The functionalis layer",
+      "The serosa",
+      "The lamina muscularis"
+    ],
+    "answer": 1,
+    "explanation_en": "The functionalis layer undergoes cyclic changes during the menstrual cycle, while the deeper basalis layer remains mostly unchanged."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which layer is the thickest layer of the uterus?",
+    "options": [
+      "Endometrium",
+      "Myometrium",
+      "Serosa",
+      "Germinal epithelium"
+    ],
+    "answer": 1,
+    "explanation_en": "The myometrium is the thickest layer of the uterus and consists of 4 ill-defined layers of smooth muscle separated by C.T."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "In the four ill-defined smooth muscle layers of the myometrium, which layers are longitudinal (parallel to the long axis of the uterus)?",
+    "options": [
+      "The 1st and 4th layers",
+      "The 2nd and 3rd layers",
+      "Only the 2nd layer",
+      "All four layers are strictly circular"
+    ],
+    "answer": 0,
+    "explanation_en": "The 1st and 4th layers are longitudinal; the 2nd and 3rd layers contain circular and oblique fibers as well as larger blood vessels."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which layers of the myometrium contain larger blood vessels along with circular and oblique fibers?",
+    "options": [
+      "The 1st and 4th layers",
+      "The 2nd and 3rd layers",
+      "Only the 1st layer",
+      "Only the serosa"
+    ],
+    "answer": 1,
+    "explanation_en": "The 2nd and 3rd layers of the myometrium contain circular and oblique fibers as well as larger blood vessels."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is the degenerating corpus luteum called in the ovarian diagram?",
+    "options": [
+      "Corpus albicans",
+      "Antrum",
+      "Corona radiata",
+      "Theca interna"
+    ],
+    "answer": 0,
+    "explanation_en": "The degenerating corpus luteum is labeled as the corpus albicans."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does the endocervical canal contain according to the introductory diagram of the female reproductive system?",
+    "options": [
+      "Plica palmatae",
+      "Fimbriae",
+      "Vasa recta",
+      "Crypts"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the endocervical canal with plica palmatae."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The flattened follicular cells of a primordial follicle have a basal lamina and are joined by desmosomes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Primordial follicles consist of a primary oocyte surrounded by a single layer of flattened follicular cells with a basal lamina joined by desmosomes."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The multilaminar primary follicle is also called the preantral follicle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. When follicular cells proliferate into a stratified granulosa layer, it forms the multilaminar primary or preantral follicle."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The corpus luteum of pregnancy becomes very small and disappears within 10 to 12 days.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The corpus luteum of pregnancy becomes very large and is maintained by HCG for 4-5 months before degenerating."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The lamina propria of the endometrium is rich in fibroblasts.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture explicitly states that the lamina propria of the endometrium is rich in fibroblasts."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The basalis layer of the endometrium is deeper, adjacent to the myometrium, and remains mostly unchanged during the menstrual cycle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The basalis layer is deeper and adjacent to the myometrium, remaining mostly unchanged while the functionalis layer cycles."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The oviduct mucosa is flat and lacks folds.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Both the micrograph and text show that the oviduct mucosa is highly folded."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The serosa or adventitia of the uterus consists of connective tissue and peritoneal mesothelium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The outermost layer of the uterus is composed of C.T. and peritoneal mesothelium."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Granulosa lutein cells are smaller than theca lutein cells and stain more darkly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Theca lutein cells are much smaller and often stain more darkly than granulosa lutein cells."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The infundibulum of the oviduct is funnel-shaped.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture describes the infundibulum as funnel-shaped."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Progesterone secreted by the corpus luteum of pregnancy helps maintain the uterine mucosa and stimulates secretion in the uterine mucosal glands.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Progesterone maintains the uterine mucosa and stimulates secretion in its glands."
+  }
+]

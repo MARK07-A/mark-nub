@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "According to the lecture, how is an artery defined?",
+    "options": [
+      "A vessel carrying blood towards the heart",
+      "A vessel carrying blood away from the heart regardless of blood nature",
+      "A vessel that always carries oxygenated blood",
+      "A vessel with valves in its lumen"
+    ],
+    "answer": 1,
+    "explanation_en": "An artery carries blood away from the heart regardless of the nature of the blood it carries."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "According to the lecture, how is a vein defined?",
+    "options": [
+      "A vessel carrying blood towards the heart",
+      "A vessel carrying blood away from the heart",
+      "A vessel with the thickest tunica media",
+      "A vessel that lacks a tunica adventitia"
+    ],
+    "answer": 0,
+    "explanation_en": "A vein is the vessel that carries blood towards the heart."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the diameter of blood vessels classified as macrovessels?",
+    "options": [
+      "Less than 0.1 mm",
+      "Greater than 0.1 mm",
+      "Less than 0.01 mm",
+      "Between 1 and 9 µm"
+    ],
+    "answer": 1,
+    "explanation_en": "Blood vessels are divided into macrovessels (> 0.1 mm in diameter) and microvasculature (< 0.1 mm in diameter)."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which three layers (tunics) generally compose the wall of blood vessels?",
+    "options": [
+      "Mucosa, submucosa, muscularis",
+      "Epidermis, dermis, hypodermis",
+      "Tunica intima, tunica media, tunica adventitia",
+      "Endocardium, myocardium, epicardium"
+    ],
+    "answer": 2,
+    "explanation_en": "Blood vessels are usually composed of three tunics: tunica intima, tunica media, and tunica adventitia."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What are vasa vasorum?",
+    "options": [
+      "Valves inside medium-sized veins",
+      "Small blood vessels supplying the adventitia and media in large vessels",
+      "Smooth muscle sphincters at the start of capillaries",
+      "Sensory nerve endings in arteries"
+    ],
+    "answer": 1,
+    "explanation_en": "Vasa vasorum ('vessels of the vessel') are small blood vessels from neighboring arteries that supply the thick adventitia and media of large vessels."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which components make up the tunica intima?",
+    "options": [
+      "Endothelium, sub-endothelial C.T., and internal elastic lamina",
+      "Smooth muscle fibers and external elastic lamina",
+      "Loose areolar C.T. and collagenous fibers only",
+      "Pericytes and basal lamina only"
+    ],
+    "answer": 0,
+    "explanation_en": "The tunica intima consists of endothelium, sub-endothelial connective tissue, and the internal elastic lamina."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which components make up the tunica adventitia in the general structure of blood vessels?",
+    "options": [
+      "Endothelium and internal elastic lamina",
+      "Loose areolar C.T., elastic fibers, and collagenous fibers",
+      "Up to 40 layers of smooth muscle cells",
+      "Fenestrated endothelium with diaphragms"
+    ],
+    "answer": 1,
+    "explanation_en": "The tunica adventitia consists of loose areolar connective tissue along with elastic and collagenous fibers."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which three types are arteries classified into according to their size?",
+    "options": [
+      "Continuous, fenestrated, and sinusoidal arteries",
+      "Large (elastic), medium-sized (muscular), and arterioles",
+      "Superficial, deep, and perforating arteries",
+      "Visceral, parietal, and systemic arteries"
+    ],
+    "answer": 1,
+    "explanation_en": "Arteries are classified into large (elastic) arteries, medium-sized (muscular) arteries, and arterioles."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the main physiological role of large elastic arteries like the aorta?",
+    "options": [
+      "To store 70% of the total blood volume",
+      "To regulate large fluctuations in pressure created by cardiac contractions",
+      "To perform gas and nutrient exchange directly",
+      "To prevent backflow using semilunar valves"
+    ],
+    "answer": 1,
+    "explanation_en": "Large elastic arteries (e.g., aorta) regulate the large fluctuations in pressure created by cardiac contractions."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How are the connective tissue fibers arranged in the subendothelial layer of large elastic arteries?",
+    "options": [
+      "Circularly arranged",
+      "Longitudinally arranged",
+      "Radially arranged",
+      "Irregularly scattered"
+    ],
+    "answer": 1,
+    "explanation_en": "The intima of large elastic arteries has a thicker subendothelial layer with longitudinally arranged connective tissue fibers."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "In large elastic arteries, what is the main component of the ground substance between the perforated elastic laminae of the media?",
+    "options": [
+      "Hyaluronic acid",
+      "Chondroitin sulfate",
+      "Keratin sulfate",
+      "Fibrinogen"
+    ],
+    "answer": 1,
+    "explanation_en": "Between the elastic laminae of the aorta's media are smooth muscle cells, reticular fibers, and ground substance consisting mainly of chondroitin sulfate."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is a characteristic feature of the tunica adventitia in large elastic arteries?",
+    "options": [
+      "It is the thickest layer of the vessel",
+      "It is underdeveloped and lacks an external limiting lamina",
+      "It contains 40 layers of smooth muscle",
+      "It contains semilunar valves"
+    ],
+    "answer": 1,
+    "explanation_en": "In large elastic arteries, the tunica adventitia is underdeveloped, lacks an external limiting lamina, and contains elastic and collagen fibers."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Up to how many layers of smooth muscle cells may be present in the tunica media of muscular (medium-sized) arteries?",
+    "options": [
+      "1 to 2 layers",
+      "5 to 10 layers",
+      "Up to 40 layers",
+      "Up to 100 layers"
+    ],
+    "answer": 2,
+    "explanation_en": "The tunica media of muscular arteries may contain up to 40 layers of smooth muscle cells."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which feature is prominent in muscular (medium-sized) arteries?",
+    "options": [
+      "Semilunar valves",
+      "Prominent internal elastic lamina",
+      "Fenestrated endothelium",
+      "Absent tunica media"
+    ],
+    "answer": 1,
+    "explanation_en": "Muscular (medium-sized) arteries have a prominent internal elastic lamina."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is the luminal diameter of arterioles?",
+    "options": [
+      "Less than 0.5 mm",
+      "Between 1 and 9 mm",
+      "Greater than 10 mm",
+      "Between 1 and 2 cm"
+    ],
+    "answer": 0,
+    "explanation_en": "Arterioles have a narrow lumen less than 0.5 mm in diameter."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "How many layers of smooth muscle cells are present in the tunica media of arterioles?",
+    "options": [
+      "None",
+      "One or two circularly arranged layers",
+      "Ten longitudinal layers",
+      "Up to 40 layers"
+    ],
+    "answer": 1,
+    "explanation_en": "The media of arterioles has one or two circularly arranged layers of smooth muscle cells."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which type of capillaries is found in muscle, nerve, and connective tissue?",
+    "options": [
+      "Continuous capillaries",
+      "Fenestrated capillaries with diaphragms",
+      "Fenestrated capillaries without diaphragms",
+      "Sinusoidal capillaries"
+    ],
+    "answer": 0,
+    "explanation_en": "Continuous capillaries are found in muscle, nerve, and connective tissue."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Where are fenestrated capillaries with diaphragms found according to the lecture?",
+    "options": [
+      "Liver and spleen",
+      "Kidney",
+      "Muscle and nerve",
+      "Bone marrow"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture lists the kidney as the example for fenestrated capillaries with diaphragms."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which organs contain fenestrated capillaries without diaphragms?",
+    "options": [
+      "Muscle, nerve, and connective tissue",
+      "Pancreas, intestine, and endocrine glands",
+      "Liver, bone marrow, and spleen",
+      "Aorta and venae cavae"
+    ],
+    "answer": 1,
+    "explanation_en": "Fenestrated capillaries without diaphragms are found in the pancreas, intestine, and endocrine glands."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which organs contain sinusoidal (discontinuous) capillaries?",
+    "options": [
+      "Kidney and pancreas",
+      "Liver, bone marrow, and spleen",
+      "Muscle and nerve",
+      "Intestine and endocrine glands"
+    ],
+    "answer": 1,
+    "explanation_en": "Sinusoidal (discontinuous) capillaries are found in the liver, bone marrow, and spleen."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "In the capillary network, blood flows from arterioles through which vessels before entering the capillary network?",
+    "options": [
+      "Venules",
+      "Metarterioles",
+      "Large veins",
+      "Lymphatic vessels"
+    ],
+    "answer": 1,
+    "explanation_en": "Blood flows from arterioles through metarterioles, then through the capillary network, and is drained by venules."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which structures regulate blood flow into the capillary network?",
+    "options": [
+      "Smooth muscles in arterioles, metarterioles, and precapillary sphincters",
+      "External elastic laminae of veins",
+      "Vasa vasorum of the aorta",
+      "Semilunar valves of capillaries"
+    ],
+    "answer": 0,
+    "explanation_en": "Smooth muscles in arterioles, metarterioles, and precapillary sphincters regulate blood flow."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which metabolic function of capillaries elevates blood pressure?",
+    "options": [
+      "Lipolysis of triglycerides",
+      "Conversion of angiotensin I to angiotensin II",
+      "Antithrombogenic activity",
+      "Storage of 70% of blood volume"
+    ],
+    "answer": 1,
+    "explanation_en": "Conversion of angiotensin I to angiotensin II by capillary endothelium elevates blood pressure."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a metabolic function of capillaries?",
+    "options": [
+      "Conversion of angiotensin I to angiotensin II",
+      "Lipolysis (breakdown of lipoproteins, triglycerides, and cholesterol)",
+      "Production of vasoactive factors and antithrombogenic function",
+      "Direct synthesis of red blood cells"
+    ],
+    "answer": 3,
+    "explanation_en": "Capillary metabolic functions include angiotensin I to II conversion, lipolysis, production of vasoactive factors, and antithrombogenic function."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What are arteriovenous anastomoses?",
+    "options": [
+      "Valves inside large veins",
+      "Interconnections between arterial and venous circulation",
+      "Small vessels supplying the wall of the aorta",
+      "Lymphatic capillaries in the skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Interconnections between arterial and venous circulation are called arteriovenous anastomoses."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What do changes in the diameter of arteriovenous anastomoses regulate?",
+    "options": [
+      "Blood pressure, flow, temperature, and conservation of heat",
+      "Chondroitin sulfate production",
+      "Only red blood cell breakdown",
+      "Only lymphatic drainage"
+    ],
+    "answer": 0,
+    "explanation_en": "Arteriovenous anastomoses regulate blood pressure, flow, temperature, and conservation of heat in particular areas."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Why are veins considered a reservoir of blood?",
+    "options": [
+      "They carry blood away from the heart",
+      "They store more than 70% of the total blood volume of the body",
+      "They contain the thickest tunica media",
+      "They perform lipolysis"
+    ],
+    "answer": 1,
+    "explanation_en": "Veins store more than 70% of the total blood volume of the body."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which layer is the thickest in veins?",
+    "options": [
+      "Tunica intima",
+      "Tunica media",
+      "Tunica adventitia",
+      "Internal elastic lamina"
+    ],
+    "answer": 2,
+    "explanation_en": "The adventitia is the thickest layer in veins."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In which large veins is cardiac muscle present in the adventitia for a short distance near the heart?",
+    "options": [
+      "Mesenteric veins",
+      "Venae cavae and pulmonary veins",
+      "Renal veins",
+      "Capillary venules"
+    ],
+    "answer": 1,
+    "explanation_en": "Cardiac muscle is present in the adventitia of the venae cavae and pulmonary veins for a short distance near the heart."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Why do large unsupported abdominal veins (like the mesenteric vein) have circular and longitudinal smooth muscle in the adventitia?",
+    "options": [
+      "To decrease blood pressure",
+      "To antagonize gravity by providing peristaltic pumping of blood up to the heart",
+      "To synthesize elastin",
+      "To replace the endothelium"
+    ],
+    "answer": 1,
+    "explanation_en": "Smooth muscle in the adventitia of large abdominal veins antagonizes gravity through peristaltic pumping of blood up to the heart."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What is the diameter of medium-sized veins?",
+    "options": [
+      "Less than 0.1 mm",
+      "0.1 to 0.5 mm",
+      "1 to 9 mm",
+      "More than 20 mm"
+    ],
+    "answer": 2,
+    "explanation_en": "Medium-sized veins have a diameter of 1-9 mm."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What are venous valves composed of?",
+    "options": [
+      "Two semilunar folds of the tunica intima projecting into the lumen",
+      "Thickened rings of the tunica media",
+      "Folded layers of the tunica adventitia",
+      "Bundles of cardiac muscle"
+    ],
+    "answer": 0,
+    "explanation_en": "Valves consist of two semilunar folds of the tunica intima composed of elastic connective tissue and lined on both sides by endothelium."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What aids venous valves in directing venous blood toward the heart?",
+    "options": [
+      "Contraction of skeletal muscles surrounding these veins",
+      "Perforated elastic laminae",
+      "Angiotensin II",
+      "Precapillary sphincters"
+    ],
+    "answer": 0,
+    "explanation_en": "Venous valves direct blood toward the heart aided by contraction of the surrounding skeletal muscles."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which cells are found in the tunica media of venules?",
+    "options": [
+      "Smooth muscle cells and some contractile pericytes",
+      "Cardiac muscle cells",
+      "Melanocytes",
+      "Keratinocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "The media of venules contains smooth muscle cells and some contractile pericytes."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "In local control of blood flow by tissues, blood flow in most tissues is proportional to:",
+    "options": [
+      "Metabolic needs of the tissues",
+      "Thickness of the adventitia",
+      "Number of venous valves",
+      "Diameter of the aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "Under local control, blood flow in most tissues is proportional to the metabolic needs of the tissues."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "In hormonal control of blood flow, sympathetic action potentials stimulate the release of:",
+    "options": [
+      "Acetylcholine and dopamine",
+      "Epinephrine and norepinephrine",
+      "Insulin and glucagon",
+      "Tyrosine and DOPA"
+    ],
+    "answer": 1,
+    "explanation_en": "Sympathetic action potentials stimulate the release of epinephrine and norepinephrine."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following are the two types of efferent nerves supplying blood vessels?",
+    "options": [
+      "Sympathetic vasomotor nerves and cholinergic vasodilator nerve supply",
+      "Optic and auditory nerves",
+      "Afferent sensory nerves and motor end plates",
+      "Only parasympathetic nerves"
+    ],
+    "answer": 0,
+    "explanation_en": "Efferent nerve supply to vessels consists of sympathetic 'vasomotor nerves' and cholinergic vasodilator nerve supply."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "In the comparison table between arteries and veins, how does the lumen of an artery compare to that of a vein?",
+    "options": [
+      "Wider",
+      "Narrower",
+      "Identical",
+      "Absent"
+    ],
+    "answer": 1,
+    "explanation_en": "Arteries have a narrower lumen and thicker wall, while veins have a wider lumen and thinner wall."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "According to the comparison table, where is the internal elastic lamina present?",
+    "options": [
+      "In arteries only",
+      "In veins only",
+      "In both arteries and veins",
+      "In neither"
+    ],
+    "answer": 0,
+    "explanation_en": "In the lecture comparison table, the internal elastic lamina is listed as present in arteries and absent in veins."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "According to the comparison table, where are valves present?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries",
+      "Arterioles"
+    ],
+    "answer": 1,
+    "explanation_en": "Valves are present in veins and absent in arteries."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Microvasculature consists of blood vessels less than 0.1 mm in diameter.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Macrovessels are > 0.1 mm and microvasculature is < 0.1 mm in diameter."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "In large elastic arteries, the internal elastic lamina is absent.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The internal elastic lamina is present in large elastic arteries, but masked by the similar elastic fibers in the media."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "An external elastic lamina is present in larger muscular arteries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Larger muscular arteries possess an external elastic lamina."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Arterioles possess both an internal and an external elastic lamina.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Arterioles have no internal or external elastic lamina."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Continuous capillaries are found in the liver, bone marrow, and spleen.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Sinusoidal (discontinuous) capillaries are found in the liver, bone marrow, and spleen."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "All arteriovenous anastomoses are richly innervated by both the sympathetic and parasympathetic nervous systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture states all arteriovenous anastomoses are richly innervated by sympathetic and parasympathetic nervous systems."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "In medium-sized veins, the subendothelial layer of the intima is always thick and prominent.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The intima of medium-sized veins usually has a thin subendothelial layer, which may be absent at times."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Venules have very thin walls with a relatively thicker adventitia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Venules have very thin walls and a relatively thicker adventitia."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Afferent (sensory) nerve endings are found in arteries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture lists afferent (sensory) nerve endings in arteries under nerve supply of vessels."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "In the comparison table, arteries have a thicker tunica media and thinner tunica adventitia compared to veins.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Arteries have a thicker media and thinner adventitia, whereas veins have a thinner media and thicker adventitia."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Where is the thymus located in the body?",
+    "options": [
+      "Superior mediastinum",
+      "Left hypochondrium",
+      "Posterior abdominal wall",
+      "Floor of the mouth"
+    ],
+    "answer": 0,
+    "explanation_en": "The thymus is located in the superior mediastinum and is the site of maturation of T cells."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "In the thymus lobule, which zone is the peripheral dark zone and which is the central light zone?",
+    "options": [
+      "Medulla is dark; cortex is light",
+      "Cortex is peripheral dark; medulla is central light",
+      "Both are uniformly light",
+      "Both are uniformly dark"
+    ],
+    "answer": 1,
+    "explanation_en": "Each thymic lobule has a peripheral dark cortex and a central light medulla (medius = middle)."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What cytoplasmic structures in thymic epithelial reticular cells indicate their epithelial origin?",
+    "options": [
+      "Bundles of intermediate keratin filaments (tonofibrils)",
+      "Multi-lamellar phospholipid bodies",
+      "Hemosiderin granules",
+      "C-shaped cartilage rings"
+    ],
+    "answer": 0,
+    "explanation_en": "Bundles of intermediate keratin filaments (tonofibrils) in thymic reticular cells are evidence of their epithelial origin."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What are Hassall's (thymic) corpuscles characteristic of?",
+    "options": [
+      "The cortex of a lymph node",
+      "The medulla of the thymus",
+      "The red pulp of the spleen",
+      "Palatine tonsil crypts"
+    ],
+    "answer": 1,
+    "explanation_en": "Hassall's corpuscles are concentrically arranged, flattened epithelial reticular cells found in the medulla of the thymus."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which statement describes the lymphatic vessels of the thymus?",
+    "options": [
+      "It has many afferent lymphatic vessels and no efferent ones",
+      "It has no afferent lymphatic vessels; they are all efferent",
+      "It lacks both afferent and efferent lymphatics",
+      "It drains exclusively into the cisterna chyli"
+    ],
+    "answer": 1,
+    "explanation_en": "The thymus has no afferent lymphatic vessels; its lymphatics are all efferent."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which accessory molecule designates Helper T cells vs. Cytotoxic T cells?",
+    "options": [
+      "Helper T: CD8+; Cytotoxic T: CD4+",
+      "Helper T: CD4+; Cytotoxic T: CD8+",
+      "Both are CD4-negative",
+      "Both express IgM only"
+    ],
+    "answer": 1,
+    "explanation_en": "Helper T cells are CD4 positive, and cytotoxic T cells are CD8 positive."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of thymocytes die during development (mainly by apoptosis in the cortex)?",
+    "options": [
+      "Less than 5%",
+      "About 25%",
+      "More than 95%",
+      "Exactly 50%"
+    ],
+    "answer": 2,
+    "explanation_en": "More than 95% of thymocytes die during their development, mainly by apoptosis in the cortex."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which of the following is a component of the blood-thymus barrier?",
+    "options": [
+      "Fenestrated sinusoidal endothelium",
+      "Capillary endothelium and its basal lamina",
+      "Smooth muscle sphincters",
+      "Germinal center macrophages only"
+    ],
+    "answer": 1,
+    "explanation_en": "The blood-thymus barrier includes capillary endothelium, endothelial basal lamina, thin perivascular CT sheath, basal lamina of epithelioreticular cells, and epithelioreticular cells."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What effect do adrenocorticosteroids and ACTH have on the thymus?",
+    "options": [
+      "Increase mitotic rate and hypertrophy of the cortex",
+      "Reduce mitotic rate and cause atrophy of the cortical layer",
+      "Convert the thymus into a lymph node",
+      "Eliminate Hassall's corpuscles"
+    ],
+    "answer": 1,
+    "explanation_en": "Adrenocorticosteroids and ACTH cause a reduction in mitotic rate and atrophy of the cortical layer of the thymus."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "At the hilum (hilus) of a lymph node, which structures enter and which leave?",
+    "options": [
+      "Veins and lymphatics enter; arteries and nerves leave",
+      "Arteries and nerves enter; veins and lymphatic vessels leave",
+      "Only afferent lymphatics enter; nothing leaves",
+      "Only blood vessels enter and leave"
+    ],
+    "answer": 1,
+    "explanation_en": "At the hilum of a lymph node, arteries and nerves enter while veins and lymphatic vessels leave."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which lymphocyte population is enriched in the outer cortex and lymphoid nodules of a lymph node?",
+    "options": [
+      "B cells",
+      "NK cells only",
+      "Erythrocytes",
+      "Megakaryocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "The outer cortex is enriched with B cells and contains lymphoid nodules; the inner cortex contains many T lymphocytes."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which structure lies at the surface of the outer cortex of a lymph node and contains macrophages and reticular cells?",
+    "options": [
+      "Subcapsular sinus",
+      "Central artery",
+      "Billroth's cord",
+      "Crypt"
+    ],
+    "answer": 0,
+    "explanation_en": "The subcapsular sinus lies at the surface of the outer cortex and communicates with medullary sinuses through intermediate sinuses."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What happens in lymph nodes when stimulated by infection?",
+    "options": [
+      "They shrink and lose all germinal centers",
+      "They enlarge, form multiple germinal centers, and plasma cells increase greatly",
+      "They stop filtering lymph",
+      "They become lined by keratinized skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Infection stimulates lymph nodes to enlarge, form multiple germinal centers, and markedly increase plasma cells."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Through which specific blood vessels do lymphocytes return from the blood to the lymph nodes?",
+    "options": [
+      "Elastic arteries",
+      "Post-capillary (high endothelial) venules",
+      "Trabecular veins",
+      "Pulmonary capillaries"
+    ],
+    "answer": 1,
+    "explanation_en": "Lymphocytes return to lymph nodes through post-capillary (high endothelial) venules lined with tall cuboidal cells."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is the homing behavior of recirculating lymphocytes due to?",
+    "options": [
+      "Gravity alone",
+      "Complementary molecules on lymphocytes and tall endothelial cells of post-capillary venules",
+      "Semilunar valves in arteries",
+      "Calcification of the capsule"
+    ],
+    "answer": 1,
+    "explanation_en": "Homing is due to complementary molecules on lymphocyte surfaces and on the tall endothelial cells of post-capillary venules."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which of the following is a major function of the spleen listed in the lecture?",
+    "options": [
+      "Site of maturation of T cells via a blood-thymus barrier",
+      "Destruction of erythrocytes and immunologic blood filtration",
+      "Secretion of surfactant",
+      "Production of bile salts"
+    ],
+    "answer": 1,
+    "explanation_en": "The spleen destroys aged erythrocytes, produces activated lymphocytes, defends against blood-borne microorganisms, and filters blood."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In the spleen, what are the white spots (white pulp) and dark blood-rich regions (red pulp)?",
+    "options": [
+      "White pulp = lymphoid nodules; red pulp = splenic cords (Billroth's cords) between sinusoids",
+      "White pulp = adipose tissue; red pulp = hyaline cartilage",
+      "White pulp = trabeculae; red pulp = Hassall's corpuscles",
+      "White pulp = venous sinuses; red pulp = crypts"
+    ],
+    "answer": 0,
+    "explanation_en": "White pulp consists of lymphoid nodules and PALS; red pulp consists of splenic (Billroth's) cords between sinusoids."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is the periarterial lymphatic sheath (PALS) surrounding central arteries of the spleen mainly composed of?",
+    "options": [
+      "B lymphocytes",
+      "T lymphocytes",
+      "Erythrocytes",
+      "Platelets"
+    ],
+    "answer": 1,
+    "explanation_en": "Cells surrounding the central arteries (PALS) are mainly T lymphocytes, while lymphoid nodules consist mainly of B lymphocytes."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which type of splenic circulation is supported by current evidence according to the lecture?",
+    "options": [
+      "Closed circulation only",
+      "Open circulation",
+      "Lymphatic circulation",
+      "Portal circulation"
+    ],
+    "answer": 1,
+    "explanation_en": "Current evidence supports the open circulation, where blood passes through spaces in Billroth's cords before entering sinusoids."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What are the walls of trabecular veins in the spleen composed of?",
+    "options": [
+      "Trabecular tissue without muscles",
+      "40 layers of smooth muscle",
+      "Keratinized stratified squamous epithelium",
+      "C-shaped elastic cartilage"
+    ],
+    "answer": 0,
+    "explanation_en": "Trabecular veins have walls composed of trabecular tissue without muscles."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Where is the marginal zone of the spleen located?",
+    "options": [
+      "Between the white pulp and the red pulp",
+      "Inside the hilum only",
+      "Outside the capsule",
+      "Inside the trabecular arteries"
+    ],
+    "answer": 0,
+    "explanation_en": "The marginal zone lies between the white pulp and the red pulp and contains sinuses, lymphoid tissue, macrophages, and dendritic cells."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which collagen type forms the fiber network of the splenic cords in the red pulp?",
+    "options": [
+      "Collagen type I",
+      "Collagen type III",
+      "Collagen type IV",
+      "Collagen type X"
+    ],
+    "answer": 1,
+    "explanation_en": "Splenic cords are composed of a network of reticular cells and collagen type III fibers."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is the lifespan of erythrocytes after which they are destroyed mainly in the spleen?",
+    "options": [
+      "30 days",
+      "60 days",
+      "120 days",
+      "200 days"
+    ],
+    "answer": 2,
+    "explanation_en": "Erythrocytes have a lifespan of about 120 days, after which they are destroyed mainly in the spleen."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "During erythrocyte destruction in the spleen, what happens to the iron-free heme?",
+    "options": [
+      "It is stored as chondroitin sulfate",
+      "It is metabolized to bilirubin and excreted in bile by liver cells",
+      "It is converted directly into globin",
+      "It is excreted unchanged in sweat"
+    ],
+    "answer": 1,
+    "explanation_en": "Iron-free heme is metabolized to bilirubin and excreted in the bile by liver cells; iron is transported via transferrin to bone marrow."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What often occurs after splenectomy according to the lecture?",
+    "options": [
+      "Decrease in blood platelets",
+      "Increase in blood platelets and presence of abnormal erythrocytes",
+      "Complete loss of T cells",
+      "Calcification of the thoracic duct"
+    ],
+    "answer": 1,
+    "explanation_en": "After splenectomy, there is an increase in the number of blood platelets and also abnormal erythrocytes."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is MALT in the digestive system termed?",
+    "options": [
+      "BALT",
+      "GALT",
+      "PALS",
+      "SALT"
+    ],
+    "answer": 1,
+    "explanation_en": "Mucosa-Associated Lymphoid Tissue (MALT) is termed GALT in the digestive system and BALT in the lungs."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is MALT in the lungs termed?",
+    "options": [
+      "GALT",
+      "BALT",
+      "CALT",
+      "HALT"
+    ],
+    "answer": 1,
+    "explanation_en": "In the lungs, unencapsulated lymphoid tissue is termed BALT (Bronchus-Associated Lymphoid Tissue)."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "How do secondary lymphoid nodules differ from primary lymphoid nodules?",
+    "options": [
+      "Secondary nodules have a central germinal center of activated lymphoblasts",
+      "Primary nodules have germinal centers; secondary nodules do not",
+      "Secondary nodules are made of cartilage",
+      "Primary nodules contain only T cells"
+    ],
+    "answer": 0,
+    "explanation_en": "Primary nodules lack a distinctive central region, whereas secondary nodules have a central germinal center after antigen exposure."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which three types of tonsils are listed in the lecture?",
+    "options": [
+      "Palatine, pharyngeal, and lingual tonsils",
+      "Submandibular, cervical, and inguinal tonsils",
+      "Thoracic, iliac, and axillary tonsils",
+      "Aortic, pulmonary, and splenic tonsils"
+    ],
+    "answer": 0,
+    "explanation_en": "The three types of tonsils are palatine, pharyngeal, and lingual tonsils."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which epithelium covers the palatine tonsils?",
+    "options": [
+      "Respiratory epithelium",
+      "Stratified squamous epithelium",
+      "Simple cuboidal epithelium",
+      "Simple squamous mesothelium"
+    ],
+    "answer": 1,
+    "explanation_en": "Palatine tonsils are covered with stratified squamous epithelium with deep invaginations forming crypts."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "In tonsillitis, how may the crypts of the palatine tonsils appear?",
+    "options": [
+      "As purulent spots",
+      "As calcified rings",
+      "As clear cysts",
+      "As elastic laminae"
+    ],
+    "answer": 0,
+    "explanation_en": "In tonsillitis, the crypts of the palatine tonsils may appear as purulent spots."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which epithelium covers the pharyngeal tonsil?",
+    "options": [
+      "Stratified squamous epithelium",
+      "Respiratory epithelium (pseudostratified columnar ciliated with goblet cells)",
+      "Simple cuboidal epithelium",
+      "Keratinized epidermis"
+    ],
+    "answer": 1,
+    "explanation_en": "The single pharyngeal tonsil is covered by respiratory epithelium and has no crypts."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is a hypertrophied pharyngeal tonsil called?",
+    "options": [
+      "A lingual tonsil",
+      "Adenoids",
+      "A germinal center",
+      "Billroth's cord"
+    ],
+    "answer": 1,
+    "explanation_en": "A hypertrophied pharyngeal tonsil is called adenoids."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "How many crypts does each lingual tonsil have?",
+    "options": [
+      "None",
+      "A single crypt",
+      "Dozens of branching crypts",
+      "Four crypts"
+    ],
+    "answer": 1,
+    "explanation_en": "Each lingual tonsil at the base of the tongue has a single crypt and is covered by stratified squamous epithelium."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which lymphoid organ is described as incompletely encapsulated lymphoid tissue under the oral/pharyngeal epithelium?",
+    "options": [
+      "Thymus",
+      "Spleen",
+      "Tonsils",
+      "Lymph nodes"
+    ],
+    "answer": 2,
+    "explanation_en": "Tonsils are incompletely encapsulated lymphoid tissues lying under the epithelium of the oral cavity and pharynx."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which cells are large branched APCs found throughout the lymph node?",
+    "options": [
+      "Follicular dendritic cells",
+      "Type I pneumocytes",
+      "Clara cells",
+      "Osteocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "Large branched follicular dendritic cells are found throughout the lymph node and function as APCs."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following is listed as a cause of thymocyte death / negative selection in the lecture?",
+    "options": [
+      "TCRs with high affinity for self-MHC molecules",
+      "Excessive surfactant secretion",
+      "Presence of venous valves",
+      "High levels of bilirubin"
+    ],
+    "answer": 0,
+    "explanation_en": "Causes include negligence (TCRs not directed to MHC), high affinity for self-MHC (negative selection), and wrong TCR gene rearrangement."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What effect do male and female sex hormones have on the thymus?",
+    "options": [
+      "Accelerate thymic involution",
+      "Prevent apoptosis completely",
+      "Convert red pulp into white pulp",
+      "Increase afferent lymphatics"
+    ],
+    "answer": 0,
+    "explanation_en": "Male and female sex hormones accelerate thymic involution, whereas castration has the opposite effect."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which of the following is a component of the lymphatic system shown on the overview diagram?",
+    "options": [
+      "Thoracic duct and cisterna chyli",
+      "Coronary sinus and chordae tendineae",
+      "Glomerulus and Bowman's capsule",
+      "Cochlea and semicircular canals"
+    ],
+    "answer": 0,
+    "explanation_en": "The overview diagram labels the thoracic duct, cisterna chyli, right lymphatic duct, lymph nodes, spleen, and thymus."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is the role of the continuous recirculation of lymphocytes?",
+    "options": [
+      "Constant monitoring of all body parts",
+      "Transporting oxygen to skeletal muscle",
+      "Filtering urea in the kidney",
+      "Forming the blood-air barrier"
+    ],
+    "answer": 0,
+    "explanation_en": "Continuous lymphocyte recirculation allows constant monitoring of all body parts."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The thymus medulla contains a larger number of epithelial reticular cells than the cortex.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The medulla has the same cell population as the cortex, with a larger number of epithelial reticular cells."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The function of Hassall's corpuscles is well established as antibody production.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The lecture explicitly states that the function of Hassall's corpuscles is unknown."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "All tissue fluid-derived lymph must be filtered by at least one lymph node before returning to the circulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Lymph must cross at least one node before entering the bloodstream."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "In humans, the capsule and trabeculae of the spleen contain a few smooth muscle cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture notes that in humans, the splenic capsule and trabeculae contain few smooth muscle cells."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Central arteries of the spleen are always located in the exact geometric center of the white pulp.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The lecture notes that central arteries are not exactly central in position."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Blood storage by the spleen is less effective in humans than in some other mammals.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Storage of blood is listed as one of the splenic functions, noted as less effective in humans."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Unencapsulated lymphoid nodules are composed mainly of B lymphocytes that can differentiate into plasma cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. They are composed mainly of B lymphocytes that differentiate into plasma cells after antigenic stimulation."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The pharyngeal tonsil has deep crypts similar to those of the palatine tonsils.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The pharyngeal tonsil has no crypts and its capsule is thinner than that of the palatine tonsils."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Lingual tonsils are smaller and more numerous than the other tonsils.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Lingual tonsils are smaller and more numerous than the other tonsils."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Globin protein from destroyed erythrocytes is hydrolyzed into amino acids and reused in protein synthesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Globin is hydrolyzed to amino acids and reused in protein synthesis."
+  }
+]

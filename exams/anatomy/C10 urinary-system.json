@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which structures make up the urinary system?",
+    "options": [
+      "2 kidneys and urinary passages (ureters, urinary bladder, and urethra)",
+      "1 kidney, gallbladder, and urethra",
+      "2 kidneys, spleen, and ureters",
+      "Urinary bladder, prostate, and adrenal glands only"
+    ],
+    "answer": 0,
+    "explanation_en": "The urinary system consists of 2 kidneys and the urinary passages: ureters, urinary bladder, and urethra."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which border of the kidney is concave and contains the hilum?",
+    "options": [
+      "Lateral border",
+      "Medial border",
+      "Superior pole",
+      "Inferior pole"
+    ],
+    "answer": 1,
+    "explanation_en": "Each kidney has a concave medial border containing the hilum and a convex lateral border."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Into how many major calyces is the renal pelvis divided before branching into minor calyces?",
+    "options": [
+      "2 major calyces",
+      "5 major calyces",
+      "10 major calyces",
+      "1 major calyx"
+    ],
+    "answer": 0,
+    "explanation_en": "The renal pelvis divides into 2 major calyces, which branch into smaller minor calyces."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which of the following is a component of the kidney stroma?",
+    "options": [
+      "Uriniferous tubules",
+      "Collecting tubules",
+      "Loosely attached capsule, reticular C.T., and collagenous & elastic fibers",
+      "Proximal convoluted tubules"
+    ],
+    "answer": 2,
+    "explanation_en": "The kidney stroma consists of a loosely attached capsule, reticular C.T., and collagenous and elastic fibers."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "How many nephrons does each collecting tubule drain?",
+    "options": [
+      "1-2 nephrons",
+      "5-10 nephrons",
+      "20-30 nephrons",
+      "50-100 nephrons"
+    ],
+    "answer": 1,
+    "explanation_en": "Each collecting tubule drains 5 to 10 nephrons and has clear non-granular cytoplasm."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What are the two main functions of the collecting tubules?",
+    "options": [
+      "Filtration of blood and renin secretion",
+      "Conduction of urine and reabsorption of water",
+      "Excretion of penicillin and glucose",
+      "Production of prostaglandins and cytokines"
+    ],
+    "answer": 1,
+    "explanation_en": "Collecting tubules conduct urine and reabsorb water."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is the functional and structural unit of the kidney?",
+    "options": [
+      "The renal pelvis",
+      "The nephron",
+      "The calyx",
+      "The ureter"
+    ],
+    "answer": 1,
+    "explanation_en": "The nephron is the functional and structural unit of the kidney."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which of the following is the correct sequence of parts of the nephron?",
+    "options": [
+      "Renal corpuscle -> Proximal convoluted tubule -> Loop of Henle -> Distal convoluted tubule",
+      "Distal convoluted tubule -> Loop of Henle -> Proximal convoluted tubule -> Renal corpuscle",
+      "Collecting duct -> Loop of Henle -> Renal corpuscle -> Ureter",
+      "Glomerulus -> Distal convoluted tubule -> Bowman's capsule -> Proximal convoluted tubule"
+    ],
+    "answer": 0,
+    "explanation_en": "The nephron consists of: 1) Renal corpuscle, 2) Proximal convoluted tubule, 3) Loop of Henle, 4) Distal convoluted tubule."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What are the two poles of the renal (Malpighian) corpuscle?",
+    "options": [
+      "Superior and inferior poles",
+      "Vascular and urinary poles",
+      "Anterior and posterior poles",
+      "Cortical and medullary poles"
+    ],
+    "answer": 1,
+    "explanation_en": "The renal corpuscle has a vascular pole (afferent/efferent arterioles) and a urinary pole (exiting to the PCT)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What type of epithelium forms the outer parietal layer of Bowman's capsule?",
+    "options": [
+      "Simple squamous epithelium",
+      "Transitional epithelium",
+      "Stratified squamous epithelium",
+      "Simple columnar ciliated epithelium"
+    ],
+    "answer": 0,
+    "explanation_en": "The outer parietal layer of Bowman's capsule is simple squamous epithelium; the inner visceral layer consists of podocytes."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which cells form the inner visceral layer of Bowman's capsule?",
+    "options": [
+      "Mesangial cells",
+      "Podocytes",
+      "Macula densa cells",
+      "Lacis cells"
+    ],
+    "answer": 1,
+    "explanation_en": "The inner visceral layer of Bowman's capsule is formed by podocytes."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What are the secondary processes of podocytes that interdigitate to form filtration slits called?",
+    "options": [
+      "Stereocilia",
+      "Pedicles",
+      "Microvilli",
+      "Tonofibrils"
+    ],
+    "answer": 1,
+    "explanation_en": "Each primary process of a podocyte sends numerous secondary processes (pedicles) that interdigitate to form filtration slits closed by diaphragms."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT one of the three components of the renal (blood-urine) barrier?",
+    "options": [
+      "Glomerular endothelium (fenestrated)",
+      "Basement membrane",
+      "Filtration slit diaphragms",
+      "Transitional epithelium"
+    ],
+    "answer": 3,
+    "explanation_en": "The blood-urine barrier consists of: 1) fenestrated glomerular endothelium, 2) basement membrane, and 3) filtration slit diaphragms."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which type of capillary endothelium is found in the glomerulus?",
+    "options": [
+      "Continuous non-fenestrated",
+      "Fenestrated",
+      "Stratified",
+      "Myelinated"
+    ],
+    "answer": 1,
+    "explanation_en": "The glomerular capillary endothelium is very thin and fenestrated."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Where are mesangial cells located and what hormone receptors do they possess?",
+    "options": [
+      "Inside the ureter; receptors for ADH",
+      "Adhering in-between glomerular capillaries; receptors for angiotensin II",
+      "In the urinary bladder; receptors for aldosterone",
+      "In the renal pelvis; receptors for renin"
+    ],
+    "answer": 1,
+    "explanation_en": "Mesangial cells are contractile cells between glomerular capillaries with receptors for angiotensin II."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the effect of natriuretic factor on mesangial cells?",
+    "options": [
+      "Contracts them and stops filtration",
+      "Relaxes them and increases renal blood flow (RBF)",
+      "Converts them into podocytes",
+      "Destroys them by apoptosis"
+    ],
+    "answer": 1,
+    "explanation_en": "Natriuretic factor relaxes mesangial cells and increases renal blood flow (RBF)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In the comparison between the proximal and distal convoluted tubules, which one has a wider diameter and narrower lumen?",
+    "options": [
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule",
+      "Both have identical diameter and lumen",
+      "Neither has a lumen"
+    ],
+    "answer": 0,
+    "explanation_en": "The proximal convoluted tubule has a wider diameter, narrower lumen, 3-5 cells, and indistinct cell boundaries."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "How many cells typically line a cross section of a distal convoluted tubule?",
+    "options": [
+      "1-2 cells",
+      "3-5 cells",
+      "5-8 cells",
+      "15-20 cells"
+    ],
+    "answer": 2,
+    "explanation_en": "A distal convoluted tubule has 5-8 cells in cross section, compared to 3-5 in the proximal convoluted tubule."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How is the staining of the proximal convoluted tubule described compared to the distal convoluted tubule?",
+    "options": [
+      "Non-granular and basophilic",
+      "Granular and acidophilic",
+      "Clear and unstained",
+      "Darkly pigmented with hemosiderin"
+    ],
+    "answer": 1,
+    "explanation_en": "PCT cells are granular and acidophilic with a brush border; DCT cells are non-granular and less acidophilic."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which hormones regulate water reabsorption in the distal convoluted tubule?",
+    "options": [
+      "Insulin and glucagon",
+      "ADH and aldosterone",
+      "ACTH and cortisol",
+      "Thyroxine and calcitonin"
+    ],
+    "answer": 1,
+    "explanation_en": "The distal convoluted tubule reabsorbs water under the effect of ADH and aldosterone."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which metabolites are specifically listed as excreted by the proximal convoluted tubule?",
+    "options": [
+      "Dyes and penicillin",
+      "Bilirubin and bile salts",
+      "Surfactant and mucus",
+      "Keratin and elastin"
+    ],
+    "answer": 0,
+    "explanation_en": "The PCT reabsorbs water (sodium pump), sugar, and amino acids, and excretes some metabolites such as dyes and penicillin."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is the length of the Loop of Henle?",
+    "options": [
+      "1-2 mm",
+      "10-20 mm",
+      "10-20 cm",
+      "200 µm"
+    ],
+    "answer": 1,
+    "explanation_en": "The Loop of Henle is variable in length, typically 10-20 mm."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What epithelium lines the thin descending limb vs. thick ascending limb of the Loop of Henle?",
+    "options": [
+      "Thin descending: simple cubical; thick ascending: simple squamous",
+      "Thin descending: simple squamous; thick ascending: simple cubical",
+      "Both are lined by transitional epithelium",
+      "Both are lined by stratified squamous epithelium"
+    ],
+    "answer": 1,
+    "explanation_en": "The thin descending limb is lined by simple squamous epithelium; the thick ascending limb is lined by simple cubical epithelium."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is the main function of the Loop of Henle?",
+    "options": [
+      "Excretion of NaCl into medullary tissues to make them hypertonic so collecting tubules absorb water",
+      "Secretion of renin directly into the ureter",
+      "Filtration of plasma proteins",
+      "Storage of urine before micturition"
+    ],
+    "answer": 0,
+    "explanation_en": "The Loop of Henle excretes NaCl so the medullary tissues become hypertonic, enabling collecting tubules to absorb water from urine."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What do the interstitial cells of the kidney secrete?",
+    "options": [
+      "Prostaglandin and ground substance",
+      "Surfactant and mucus",
+      "Bile and amylase",
+      "Erythrocytes and platelets"
+    ],
+    "answer": 0,
+    "explanation_en": "Renal interstitial cells are found between tubules, blood vessels, and lymphatics and secrete prostaglandin and ground substance."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which three components make up the juxtaglomerular apparatus (JGA)?",
+    "options": [
+      "Juxtaglomerular cells, macula densa, and lacis (polkissen/extramesangial) cells",
+      "Podocytes, PCT cells, and DCT cells",
+      "Glomerulus, Bowman's capsule, and ureter",
+      "Vasa recta, arcuate artery, and renal vein"
+    ],
+    "answer": 0,
+    "explanation_en": "The JGA consists of juxtaglomerular cells (afferent arteriole wall), macula densa (DCT lining), and lacis cells (polkissen/extramesangial cells)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Where are juxtaglomerular cells located?",
+    "options": [
+      "In the wall of the afferent arteriole",
+      "In the lining of the urinary bladder",
+      "In the thin limb of the Loop of Henle",
+      "In the renal capsule"
+    ],
+    "answer": 0,
+    "explanation_en": "Juxtaglomerular cells are located in the wall of the afferent arteriole."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the macula densa formed by?",
+    "options": [
+      "Lining epithelial cells of the distal convoluted tubule",
+      "Endothelial cells of the renal vein",
+      "Smooth muscle of the ureter",
+      "Podocytes of Bowman's capsule"
+    ],
+    "answer": 0,
+    "explanation_en": "The macula densa is formed by specialized lining epithelial cells of the distal convoluted tubule."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In the renin-angiotensin system diagram, what enzyme converts Angiotensin I to Angiotensin II?",
+    "options": [
+      "Renin",
+      "Angiotensin Converting Enzyme (ACE)",
+      "Amylase",
+      "Pepsin"
+    ],
+    "answer": 1,
+    "explanation_en": "Renin converts angiotensinogen to Angiotensin I; Angiotensin Converting Enzyme (ACE) converts Angiotensin I to Angiotensin II."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What are the two effects of Angiotensin II shown in the JGA diagram that lead to hypertension?",
+    "options": [
+      "Arteriolar constriction and increased aldosterone",
+      "Vasodilation and decreased aldosterone",
+      "Increased insulin and decreased ADH",
+      "Bronchial constriction and mucus secretion"
+    ],
+    "answer": 0,
+    "explanation_en": "Angiotensin II causes arteriolar constriction and increased aldosterone, leading to hypertension."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What is the correct order of renal arterial branching shown in the kidney blood supply diagram?",
+    "options": [
+      "Renal a. -> Interlobar a. -> Arcuate a. -> Interlobular a. -> Afferent a.",
+      "Renal a. -> Arcuate a. -> Interlobular a. -> Interlobar a. -> Efferent a.",
+      "Afferent a. -> Arcuate a. -> Interlobar a. -> Renal a.",
+      "Interlobular a. -> Interlobar a. -> Arcuate a. -> Renal a."
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows: Renal a. -> Interlobar a. -> Arcuate a. -> Interlobular a. -> Afferent a."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What are the looping vessels formed by efferent arterioles of juxtamedullary nephrons at the corticomedullary boundary?",
+    "options": [
+      "Vasa recta",
+      "Vasa vasorum",
+      "Sinusoids",
+      "Venous sinuses"
+    ],
+    "answer": 0,
+    "explanation_en": "Efferent arterioles of juxtamedullary nephrons loop back to the corticomedullary boundary to form the vasa recta."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which epithelium lines the mucosa of the ureter?",
+    "options": [
+      "Transitional epithelium",
+      "Simple squamous epithelium",
+      "Stratified squamous keratinized epithelium",
+      "Pseudostratified columnar ciliated epithelium"
+    ],
+    "answer": 0,
+    "explanation_en": "The ureter mucosa consists of transitional epithelium with underlying lamina propria (CT)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "How is the musculosa arranged in the upper 2/3 of the ureter?",
+    "options": [
+      "Inner longitudinal + outer circular smooth muscle",
+      "Inner circular + outer longitudinal skeletal muscle",
+      "Three layers: inner longitudinal, middle circular, outer longitudinal",
+      "No definite arrangement"
+    ],
+    "answer": 0,
+    "explanation_en": "The upper 2/3 of the ureter has inner longitudinal and outer circular smooth muscle; the lower third has three layers (inner longitudinal, middle circular, outer longitudinal)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What type of connective tissue forms the adventitia of both the ureter and the urinary bladder?",
+    "options": [
+      "Loose areolar CT",
+      "Hyaline cartilage",
+      "Dense regular tendon",
+      "Adipose tissue only"
+    ],
+    "answer": 0,
+    "explanation_en": "The adventitia of both the ureter and the urinary bladder is composed of loose areolar connective tissue."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which layer of the urinary bladder musculosa forms the internal sphincter at the neck of the bladder?",
+    "options": [
+      "Inner longitudinal layer",
+      "Outer circular layer",
+      "Middle oblique skeletal layer",
+      "Adventitial layer"
+    ],
+    "answer": 0,
+    "explanation_en": "The urinary bladder musculosa has no definite arrangement except at the neck, where the inner longitudinal layer forms the internal sphincter."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which epithelium lines the prostatic urethra in males?",
+    "options": [
+      "Transitional epithelium",
+      "Stratified squamous epithelium",
+      "Simple cuboidal epithelium",
+      "Simple columnar epithelium"
+    ],
+    "answer": 0,
+    "explanation_en": "The prostatic urethra is lined by transitional epithelium."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which segment of the male urethra is surrounded by the external sphincter (voluntary striated muscle)?",
+    "options": [
+      "Prostatic urethra",
+      "Membranous urethra",
+      "Bulbous urethra",
+      "Pendulous urethra"
+    ],
+    "answer": 1,
+    "explanation_en": "The membranous urethra is lined by stratified or pseudostratified columnar epithelium and surrounded by the voluntary striated external sphincter."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Within which structure do the bulbous and pendulous parts of the male urethra run?",
+    "options": [
+      "Corpus spongiosum",
+      "Prostate gland",
+      "Renal pelvis",
+      "Ureter"
+    ],
+    "answer": 0,
+    "explanation_en": "The bulbous and pendulous urethra lie inside the corpus spongiosum."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which part of the female urethra is surrounded by the external striated muscle sphincter?",
+    "options": [
+      "Initial part",
+      "Middle part",
+      "Terminal orifice only",
+      "It has no external sphincter"
+    ],
+    "answer": 1,
+    "explanation_en": "The middle part of the female urethra is surrounded by the external striated muscle sphincter."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The kidney capsule is loosely attached to the kidney parenchyma.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The stroma includes a loosely attached capsule, reticular C.T., and collagenous & elastic fibers."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The glomerulus is supplied by the efferent arteriole and drained by the afferent arteriole.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The glomerulus is supplied by the afferent arteriole and drained by the efferent arteriole."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "When mesangial cells are activated by angiotensin II, glomerular blood flow is reduced.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Mesangial cells are contractile with angiotensin II receptors; activation reduces glomerular flow."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The proximal convoluted tubule has a prominent brush border (+), while the distal convoluted tubule has distinct cell boundaries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. According to the comparison table, PCT has a brush border and indistinct boundaries; DCT has distinct boundaries."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Lacis cells are also known as polkissen or extramesangial cells.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture explicitly writes: Lacis cells = polkissen = extramesangial cells."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Renal veins follow the sequence: interlobular v. -> arcuate v. -> interlobar v. -> renal v.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Veins follow the reverse course of arteries back to the renal vein."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The urinary bladder mucosa is lined by simple squamous epithelium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The urinary bladder mucosa is lined by transitional epithelium."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The female urethra is lined initially with transitional epithelium and then by stratified squamous epithelium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. It is lined initially with transitional epithelium, then stratified squamous epithelium, with some areas of pseudostratified columnar epithelium."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Renal ischemia triggers renin release from the kidney, converting angiotensinogen into Angiotensin I.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. As shown in the JGA diagram, renal ischemia triggers renin release, converting angiotensinogen to Angiotensin I."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Mesangial cells produce cytokines and prostaglandins.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture states that mesangial cells produce cytokines and prostaglandins."
+  }
+]

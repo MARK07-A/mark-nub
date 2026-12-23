@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is the normal pH range of human blood?",
+    "options": [
+      "7.00-7.15",
+      "7.35-7.45",
+      "7.55-7.65",
+      "6.80-7.00"
+    ],
+    "answer": 1,
+    "explanation_en": "The pH of blood is normally 7.35-7.45."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the approximate temperature of blood inside the body?",
+    "options": [
+      "35°C",
+      "37°C",
+      "38°C",
+      "40°C"
+    ],
+    "answer": 2,
+    "explanation_en": "Blood temperature is 38°C, slightly higher than normal body temperature."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of total body weight does blood account for?",
+    "options": [
+      "4%",
+      "8%",
+      "15%",
+      "20%"
+    ],
+    "answer": 1,
+    "explanation_en": "Blood accounts for approximately 8% of body weight."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is the average blood volume for adult males and females, respectively?",
+    "options": [
+      "5-6 L for males and 4-5 L for females",
+      "3-4 L for males and 2-3 L for females",
+      "7-8 L for males and 6-7 L for females",
+      "4-5 L for males and 5-6 L for females"
+    ],
+    "answer": 0,
+    "explanation_en": "Average blood volume is 5-6 L for males and 4-5 L for females."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "When whole blood is centrifuged, what percentage of its volume is made up by plasma?",
+    "options": [
+      "1%",
+      "45%",
+      "55%",
+      "91%"
+    ],
+    "answer": 2,
+    "explanation_en": "After centrifugation, plasma makes up 55% of whole blood volume, formed elements make up 45%, and the buffy coat is <1%."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What does the buffy coat layer contain after centrifugation of whole blood?",
+    "options": [
+      "Erythrocytes only",
+      "Plasma proteins only",
+      "Leukocytes and platelets",
+      "Hemoglobin and fibrinogen"
+    ],
+    "answer": 2,
+    "explanation_en": "The buffy coat (<1% of whole blood) contains leukocytes and platelets."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What percentage of blood plasma is water?",
+    "options": [
+      "55%",
+      "70%",
+      "91%",
+      "99%"
+    ],
+    "answer": 2,
+    "explanation_en": "Plasma is a pale yellow liquid made up of 91% water and 9% other solutes (7% proteins and 2% other solutes)."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which plasma protein accounts for 58% of plasma proteins and helps maintain osmotic pressure in capillaries?",
+    "options": [
+      "Fibrinogen",
+      "Albumin",
+      "Globulins",
+      "Prothrombin"
+    ],
+    "answer": 1,
+    "explanation_en": "Albumin accounts for 58% of plasma proteins, is made in the liver, and regulates water movement/osmotic pressure."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What percentage of plasma proteins is made up by fibrinogen, which is responsible for blood clot formation?",
+    "options": [
+      "4%",
+      "38%",
+      "58%",
+      "91%"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma proteins consist of albumins (58%), globulins (38%), and fibrinogen (4%)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is the normal hematocrit (Packed Cell Volume) range for males and women according to the lecture?",
+    "options": [
+      "Males 40-50% and women 35-45%",
+      "Males 55-65% and women 50-60%",
+      "Males 25-35% and women 20-30%",
+      "Males 30-40% and women 40-50%"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal hematocrit values are 40-50% for males and 35-45% for women."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is the normal red blood cell (RBC) count per cubic millimeter?",
+    "options": [
+      "5-9 thousand",
+      "250-400 thousand",
+      "4.2-6.2 million",
+      "10-12 million"
+    ],
+    "answer": 2,
+    "explanation_en": "Formed elements per cubic mm: RBCs 4.2-6.2 million, platelets 250-400 thousand, and WBCs 5-9 thousand."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which plasma membrane protein gives erythrocytes their flexibility and allows them to change shape?",
+    "options": [
+      "Fibrin",
+      "Spectrin",
+      "Transferrin",
+      "Hemonectin"
+    ],
+    "answer": 1,
+    "explanation_en": "Spectrin is the plasma membrane protein that gives RBCs their flexibility."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Why do erythrocytes not consume the oxygen they transport?",
+    "options": [
+      "They generate ATP anaerobically",
+      "They contain too many mitochondria",
+      "They lack hemoglobin",
+      "They store oxygen in their nucleus"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythrocytes generate ATP anaerobically, so they do not consume the oxygen they carry."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What are reticulocytes?",
+    "options": [
+      "Immature RBCs (1-2%) that are larger and contain residual rRNA",
+      "Mature platelets derived from megakaryocytes",
+      "Agranulocytes that differentiate into macrophages",
+      "Old RBCs being destroyed in the spleen"
+    ],
+    "answer": 0,
+    "explanation_en": "Reticulocytes are immature RBCs (1-2%), larger than mature RBCs, with residual rRNA and lower cytoplasmic density."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Approximately how long do newly released erythrocytes function in the bloodstream?",
+    "options": [
+      "10 days",
+      "30 days",
+      "120 days",
+      "365 days"
+    ],
+    "answer": 2,
+    "explanation_en": "New erythrocytes enter the bloodstream and function for about 120 days."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Low oxygen levels in the blood stimulate which organ to produce erythropoietin?",
+    "options": [
+      "Liver",
+      "Spleen",
+      "Kidneys",
+      "Thymus"
+    ],
+    "answer": 2,
+    "explanation_en": "Low O2 levels in the blood stimulate the kidneys to produce erythropoietin, promoting erythropoiesis in red bone marrow."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "How many oxygen molecules can a single hemoglobin molecule transport?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "explanation_en": "Each hemoglobin has two alpha and two beta chains, each bound to an iron-containing heme group, so it transports 4 O2 molecules."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which type of anemia results from destruction or inhibition of the red bone marrow?",
+    "options": [
+      "Hemorrhagic anemia",
+      "Hemolytic anemia",
+      "Aplastic anemia",
+      "Sickle cell anemia"
+    ],
+    "answer": 2,
+    "explanation_en": "Aplastic anemia is caused by destruction or inhibition of red bone marrow."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What causes sickle cell anemia?",
+    "options": [
+      "A point mutation (mutation of one nucleotide) in the hemoglobin gene",
+      "Acute blood loss from trauma",
+      "Vitamin B12 deficiency",
+      "Bacterial destruction of neutrophils"
+    ],
+    "answer": 0,
+    "explanation_en": "Sickle cell anemia is an inherited disorder caused by a mutation of one nucleotide (point mutation) in the gene of hemoglobin."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which blood group is considered the universal recipient because it lacks anti-A and anti-B plasma antibodies?",
+    "options": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "answer": 2,
+    "explanation_en": "Type AB has both A and B antigens and no plasma antibodies (none), making it the universal recipient."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which blood group is the universal donor because its RBCs have no A or B antigens?",
+    "options": [
+      "Type A",
+      "Type B",
+      "Type AB",
+      "Type O"
+    ],
+    "answer": 3,
+    "explanation_en": "Type O has neither A nor B antigens on its RBCs, making it the universal donor."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which three Rh agglutinogens are the most common among the eight different Rh agglutinogens?",
+    "options": [
+      "A, B, and O",
+      "C, D, and E",
+      "X, Y, and Z",
+      "Alpha, beta, and gamma"
+    ],
+    "answer": 1,
+    "explanation_en": "There are eight different Rh agglutinogens, three of which (C, D, and E) are common."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What term describes the leukocyte movement where they become thin and slip between or through blood vessel walls?",
+    "options": [
+      "Chemotaxis",
+      "Diapedesis",
+      "Agglutination",
+      "Hemolysis"
+    ],
+    "answer": 1,
+    "explanation_en": "Diapedesis is the process by which leukocytes become thin and slip between or through blood vessel walls."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which granular leukocyte is the most abundant (60-70% in composition chart) and has a 2-5 lobed nucleus?",
+    "options": [
+      "Eosinophil",
+      "Basophil",
+      "Neutrophil",
+      "Monocyte"
+    ],
+    "answer": 2,
+    "explanation_en": "Neutrophils are the most abundant WBCs (60-70%) and have a multi-lobed (2-5 lobed) nucleus."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is the drumstick structure that may be seen in the neutrophils of human females?",
+    "options": [
+      "An inactivated second X chromosome",
+      "A residual body of rRNA",
+      "A cluster of lysosomes",
+      "A platelet fragment"
+    ],
+    "answer": 0,
+    "explanation_en": "Human females may have an inactivated second X chromosome appearing as a drumstick in neutrophil nuclei."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "In neutrophils, what is the function of lactoferrin?",
+    "options": [
+      "Breaks down bacterial cell walls",
+      "Binds iron (Fe) needed by some bacteria",
+      "Causes vasodilation of capillaries",
+      "Converts fibrinogen to fibrin"
+    ],
+    "answer": 1,
+    "explanation_en": "Lactoferrin binds Fe needed by some bacteria, while lysozyme breaks down bacterial cell walls."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which white blood cell has a bi-lobed nucleus, pink granules, kills parasitic worms, and is decreased by corticosteroids?",
+    "options": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Lymphocyte"
+    ],
+    "answer": 1,
+    "explanation_en": "Eosinophils (2-4%) have a bi-lobed nucleus and pink granules, kill parasites (especially worms), phagocytose allergy complexes, and decrease with corticosteroids."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which scarce granular leukocyte has dark blue granules containing heparin and histamine and causes vasodilation?",
+    "options": [
+      "Neutrophil",
+      "Eosinophil",
+      "Basophil",
+      "Monocyte"
+    ],
+    "answer": 2,
+    "explanation_en": "Basophils (0.5-1%) have dark blue granules containing heparin (heparan sulfate) and histamine that cause vasodilation."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which type of lymphocyte makes up about 80% of lymphocytes and functions in cell-mediated immunity?",
+    "options": [
+      "B cells",
+      "T cells",
+      "Plasma cells",
+      "Monocytes"
+    ],
+    "answer": 1,
+    "explanation_en": "T cells make up 80% of lymphocytes and function in cell-mediated immunity; B cells differentiate into plasma cells for humoral immunity."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which leukocyte is the largest (12-20 µm), has an oval or kidney-shaped eccentric nucleus, and differentiates into macrophages in tissues?",
+    "options": [
+      "Lymphocyte",
+      "Monocyte",
+      "Eosinophil",
+      "Neutrophil"
+    ],
+    "answer": 1,
+    "explanation_en": "Monocytes (3-8%) are the largest leukocytes (12-20 µm) and differentiate into macrophages in peripheral tissues."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What is the diameter and lifespan in blood of platelets (thrombocytes)?",
+    "options": [
+      "2-5 µm diameter; lifespan 10 days",
+      "7.5 µm diameter; lifespan 120 days",
+      "12-15 µm diameter; lifespan 6-7 hours",
+      "12-20 µm diameter; lifespan 100 hours"
+    ],
+    "answer": 0,
+    "explanation_en": "Platelets are non-nucleated cytoplasmic fragments of megakaryocytes, 2-5 µm in diameter, with a lifespan of 10 days in blood."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which platelet granules contain calcium, pyrophosphate, and serotonin?",
+    "options": [
+      "Alpha granules",
+      "Dense bodies (delta granules)",
+      "Lambda granules",
+      "Azurophilic granules"
+    ],
+    "answer": 1,
+    "explanation_en": "Dense bodies (delta granules) contain calcium, pyrophosphate, and serotonin."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which platelet granules contain fibrinogen and platelet-derived growth factor (PDGF)?",
+    "options": [
+      "Alpha granules",
+      "Delta granules",
+      "Lambda granules",
+      "Primary lysosomes"
+    ],
+    "answer": 0,
+    "explanation_en": "Alpha granules contain fibrinogen, platelet-derived growth factor, and other proteins."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What are the three events of hemostasis that prevent excessive blood loss?",
+    "options": [
+      "Vascular spasm, platelet plug formation, and coagulation",
+      "Chemotaxis, diapedesis, and phagocytosis",
+      "Erythropoiesis, fibrinolysis, and agglutination",
+      "Vasodilation, hemolysis, and apoptosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemostasis consists of vascular spasm, platelet plug formation, and coagulation (blood clotting)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which clotting pathway starts with tissue factor (TF) released outside of the plasma in damaged tissue?",
+    "options": [
+      "Extrinsic clotting pathway",
+      "Intrinsic clotting pathway",
+      "Fibrinolytic pathway",
+      "Complement pathway"
+    ],
+    "answer": 0,
+    "explanation_en": "The extrinsic pathway starts with tissue factor (TF); the intrinsic pathway starts when inactive factor XII contacts a damaged blood vessel."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which enzyme is responsible for dissolving a blood clot during fibrinolysis?",
+    "options": [
+      "Thrombin",
+      "Plasmin",
+      "Fibrinogen",
+      "Prothrombinase"
+    ],
+    "answer": 1,
+    "explanation_en": "During fibrinolysis, plasminogen is converted to plasmin, which dissolves the fibrin clot."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "In hematopoiesis, which blast cells develop into basophils, neutrophils, and eosinophils?",
+    "options": [
+      "Proerythroblasts",
+      "Myeloblasts",
+      "Lymphoblasts",
+      "Megakaryoblasts"
+    ],
+    "answer": 1,
+    "explanation_en": "Myeloblasts develop into the three granulocytes: basophils, neutrophils, and eosinophils."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the main difference between red bone marrow and yellow bone marrow?",
+    "options": [
+      "Red marrow has blood-forming cells; yellow marrow has a great number of adipose cells",
+      "Red marrow is only in newborns; yellow marrow produces all platelets",
+      "Red marrow is made of cartilage; yellow marrow is made of muscle",
+      "Red marrow stores fat; yellow marrow destroys leukocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "Red bone marrow contains blood and blood-forming cells, while yellow bone marrow appears yellow due to abundant adipose cells."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which binding substance in the red bone marrow matrix interacts with cell receptors to bind cells to the matrix?",
+    "options": [
+      "Hemonectin",
+      "Spectrin",
+      "Transferrin",
+      "Inhibin"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemonectin is a binding substance in the red bone marrow matrix that binds cells to the matrix."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a releasing factor controlling the release of mature cells from red bone marrow?",
+    "options": [
+      "C3 component of complement",
+      "Hormones (glucocorticoids and androgens)",
+      "Some bacterial toxins",
+      "Erythropoietin alone"
+    ],
+    "answer": 3,
+    "explanation_en": "The three listed releasing factors are C3 component of complement, hormones (glucocorticoids and androgens), and some bacterial toxins."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Normal white blood cell (WBC) count is 5-9 thousand per cubic millimeter.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. WBC count is normally 5-9 thousand per cubic mm."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Mature erythrocytes are biconcave discs with a diameter of 7.5 µm and a prominent central nucleus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Mature erythrocytes are anucleate and have essentially no organelles."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Discounting water content, erythrocytes are approximately 97% hemoglobin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Discounting water content, erythrocytes are 97% hemoglobin."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Polycythemia is an excessive number of RBCs that increases blood viscosity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Polycythemia increases hematocrit and blood viscosity, which in severe cases can impair capillary circulation."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Anti-Rh antibodies are spontaneously preformed in Rh-negative individuals before any exposure to Rh-positive blood.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Anti-Rh antibodies are NOT spontaneously formed in Rh- individuals; they form after exposure to Rh+ blood."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The half-life of neutrophils in the circulation is 6-7 hours, and their lifespan in tissue is 1-4 days.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. These are the exact neutrophil half-life and tissue lifespan stated in the lecture."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "B lymphocytes differentiate in the thymus and function in cell-mediated immunity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. B cells differentiate in the bone marrow and function in humoral immunity; T cells differentiate in the thymus."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Platelet clot retraction is due to actin and myosin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Clot retraction is due to actin/myosin in platelets."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "In newborns, all bone marrow is yellow bone marrow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. In newborns, all bone marrow is red bone marrow."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Red bone marrow functions in the production of blood cells, destruction of red blood cells, and storage of iron in macrophages.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. These are the three listed functions of red bone marrow."
+  }
+]

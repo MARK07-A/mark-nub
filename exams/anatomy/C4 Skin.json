@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which organ is described as the heaviest single organ of the body?",
+    "options": [
+      "Liver",
+      "Brain",
+      "Skin",
+      "Heart"
+    ],
+    "answer": 2,
+    "explanation_en": "The lecture states that the skin is the heaviest single organ of the body."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the embryological origin of the epidermis?",
+    "options": [
+      "Mesodermal origin",
+      "Ectodermal origin",
+      "Endodermal origin",
+      "Neural tube origin"
+    ],
+    "answer": 1,
+    "explanation_en": "The epidermis is an epithelium of ectodermal origin."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the embryological origin of the dermis?",
+    "options": [
+      "Ectodermal origin",
+      "Endodermal origin",
+      "Mesodermal origin",
+      "Neural crest origin"
+    ],
+    "answer": 2,
+    "explanation_en": "The dermis is a layer of connective tissue of mesodermal origin."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which tissue lies beneath the dermis and is explicitly stated NOT to be a component of the skin?",
+    "options": [
+      "Stratum basale",
+      "Papillary layer",
+      "Hypodermis (subcutaneous tissue)",
+      "Reticular layer"
+    ],
+    "answer": 2,
+    "explanation_en": "The hypodermis, or subcutaneous tissue, is not a component of the skin."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "The epidermis is composed of which type of epithelium?",
+    "options": [
+      "Simple squamous epithelium",
+      "Stratified squamous non-keratinized epithelium",
+      "Stratified squamous keratinized epithelium",
+      "Simple cuboidal epithelium"
+    ],
+    "answer": 2,
+    "explanation_en": "The epidermis is composed of stratified squamous keratinized epithelium containing keratinocytes and non-keratinocytes."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which type of connective tissue forms the dermis?",
+    "options": [
+      "Loose areolar connective tissue",
+      "Dense regular connective tissue",
+      "Dense irregular connective tissue",
+      "Adipose connective tissue"
+    ],
+    "answer": 2,
+    "explanation_en": "The dermis is dense irregular connective tissue rich in blood vessels, collagen, and elastic fibers."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How does the skin act as a hydrophobic layer?",
+    "options": [
+      "It absorbs external fluids",
+      "It prevents the loss of body fluids",
+      "It produces red blood cells",
+      "It increases heat loss only"
+    ],
+    "answer": 1,
+    "explanation_en": "As a hydrophobic layer, the skin prevents the loss of body fluids."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How does the skin regulate body temperature?",
+    "options": [
+      "By contracting skeletal muscles",
+      "By regulating blood flow through capillary beds and by sweating",
+      "By storing minerals in the dermis",
+      "By thickening the stratum corneum"
+    ],
+    "answer": 1,
+    "explanation_en": "The skin regulates body temperature by regulating blood flow through the capillary beds and by sweating."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the approximate thickness of the epidermal layer in thin skin?",
+    "options": [
+      "25-50 µm",
+      "75-150 µm",
+      "200-300 µm",
+      "400-600 µm"
+    ],
+    "answer": 1,
+    "explanation_en": "The epidermal layer of thin skin is about 75-150 µm thick."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is the approximate thickness of the epidermal layer in thick skin?",
+    "options": [
+      "75-150 µm",
+      "150-250 µm",
+      "400-600 µm",
+      "800-1000 µm"
+    ],
+    "answer": 2,
+    "explanation_en": "The epidermal layer of thick skin is about 400-600 µm thick."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Where is thick skin found in the body?",
+    "options": [
+      "Face and neck",
+      "Palms and soles",
+      "Arms and legs",
+      "Back and abdomen"
+    ],
+    "answer": 1,
+    "explanation_en": "Thick skin is smooth, non-hairy, and is found in the palms and soles."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Approximately how long does it take for keratinocytes to become mature?",
+    "options": [
+      "1 week",
+      "2 weeks",
+      "4 weeks",
+      "8 weeks"
+    ],
+    "answer": 2,
+    "explanation_en": "Keratinocytes are organized into layers and become mature in about 4 weeks."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which of the following is the correct sequence of stages in keratinocyte maturation?",
+    "options": [
+      "Cell death, Mitosis, Keratinization, Exfoliation",
+      "Cell renewal (Mitosis), Cell differentiation (Keratinization), Cell death, Exfoliation",
+      "Exfoliation, Cell differentiation, Mitosis, Cell death",
+      "Keratinization, Exfoliation, Mitosis, Cell death"
+    ],
+    "answer": 1,
+    "explanation_en": "The stages of cell maturation are cell renewal (mitosis), cell differentiation (keratinization), cell death, and exfoliation."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT a non-keratinocyte cell of the epidermis?",
+    "options": [
+      "Melanocytes",
+      "Langerhans cells",
+      "Merkel's cells",
+      "Fibroblasts"
+    ],
+    "answer": 3,
+    "explanation_en": "Non-keratinocytes of the epidermis are melanocytes, Langerhans cells, and Merkel's cells."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which epidermal layer consists of a single layer of basophilic columnar or cuboidal cells resting on the basement membrane?",
+    "options": [
+      "Stratum corneum",
+      "Stratum granulosum",
+      "Stratum basale",
+      "Stratum lucidum"
+    ],
+    "answer": 2,
+    "explanation_en": "The stratum basale is a single layer of basophilic columnar or cuboidal cells resting on a basement membrane at the dermal-epidermal junction."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "In the stratum basale, which junctions bind cells to the basal lamina?",
+    "options": [
+      "Desmosomes",
+      "Hemidesmosomes",
+      "Gap junctions",
+      "Tight junctions"
+    ],
+    "answer": 1,
+    "explanation_en": "Hemidesmosomes bind cells of the stratum basale to the basal lamina, whereas desmosomes bind cells laterally and on their upper surfaces."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "The bundles of keratin filaments that fill the cytoplasm of stratum spinosum cells are called:",
+    "options": [
+      "Lamellar bodies",
+      "Tonofilaments",
+      "Birbeck granules",
+      "Melanosomes"
+    ],
+    "answer": 1,
+    "explanation_en": "The cytoplasm of stratum spinosum cells is filled with bundles of keratin filaments called tonofilaments."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which two epidermal layers together form the Malpighian layer?",
+    "options": [
+      "Stratum lucidum and stratum corneum",
+      "Stratum granulosum and stratum lucidum",
+      "Stratum basale and stratum spinosum",
+      "Stratum spinosum and stratum granulosum"
+    ],
+    "answer": 2,
+    "explanation_en": "The first two layers (stratum basale and stratum spinosum) are called the Malpighian layer, which shows mitotic activity and contains stem cells."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How many layers of flattened polygonal cells typically make up the stratum granulosum?",
+    "options": [
+      "1 layer",
+      "3-5 layers",
+      "10-12 layers",
+      "15-20 layers"
+    ],
+    "answer": 1,
+    "explanation_en": "The stratum granulosum consists of 3-5 layers of flattened polygonal cells."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What are the non-membranous basophilic granules found in the cytoplasm of stratum granulosum cells?",
+    "options": [
+      "Birbeck granules",
+      "Keratohyalin granules",
+      "Lamellar granules",
+      "Melanin granules"
+    ],
+    "answer": 1,
+    "explanation_en": "Stratum granulosum cells contain non-membranous basophilic keratohyalin granules and membranous lamellar granules."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is the function of the lipid content released by lamellar granules in the stratum granulosum?",
+    "options": [
+      "To synthesize melanin pigment",
+      "To form a sheet of lipid deposit that acts as a barrier sealing the skin",
+      "To bind cells to the basal lamina",
+      "To phagocytose invading bacteria"
+    ],
+    "answer": 1,
+    "explanation_en": "Lamellar granules release lipid into intercellular spaces to form a sheet of lipid deposit that acts as a barrier sealing the skin."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which translucent thin layer of flattened eosinophilic cells is more common in thick skin?",
+    "options": [
+      "Stratum basale",
+      "Stratum spinosum",
+      "Stratum lucidum",
+      "Stratum granulosum"
+    ],
+    "answer": 2,
+    "explanation_en": "The stratum lucidum is more common in thick skin and appears as a translucent thin layer of flattened eosinophilic cells."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "How many layers of flattened non-nucleated keratinized cells make up the stratum corneum?",
+    "options": [
+      "1-2 layers",
+      "3-5 layers",
+      "8-10 layers",
+      "15-20 layers"
+    ],
+    "answer": 3,
+    "explanation_en": "The stratum corneum consists of 15-20 layers of flattened non-nucleated keratinized cells."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which enzymes play a role in the disappearance of cytoplasmic organelles during keratinization in the stratum corneum?",
+    "options": [
+      "Tyrosinase enzymes",
+      "Lysosomal hydrolytic enzymes",
+      "Pancreatic enzymes",
+      "Lipid synthases"
+    ],
+    "answer": 1,
+    "explanation_en": "During keratinization, lysosomal hydrolytic enzymes play a role in the disappearance of cytoplasmic organelles."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which two types of melanin are produced in the skin?",
+    "options": [
+      "Carotene and hemoglobin",
+      "Eumelanin and pheomelanin",
+      "Keratin and filaggrin",
+      "Loricrin and involucrin"
+    ],
+    "answer": 1,
+    "explanation_en": "The two types of melanin are eumelanin (dark brown pigment) and pheomelanin (reddish pigment present in red hair)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is the embryological origin of melanocytes?",
+    "options": [
+      "Mesodermal, from bone marrow",
+      "Endodermal, from gut tube",
+      "Ectodermal, derived from the neural crest",
+      "Mesodermal, from fibroblasts"
+    ],
+    "answer": 2,
+    "explanation_en": "Melanocytes are ectodermal in origin, derived from the neural crest, and migrate to the skin."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which special staining reaction is used to visualize melanocytes in fresh skin sections?",
+    "options": [
+      "H&E stain",
+      "DOPA reaction",
+      "Gold chloride impregnation",
+      "Silver stain"
+    ],
+    "answer": 1,
+    "explanation_en": "Melanocytes cannot be seen in H&E sections, but can be demonstrated by the DOPA reaction via tyrosinase activity."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which enzyme within melanocytes converts tyrosine and DOPA into melanin pigment?",
+    "options": [
+      "Lysosomal hydrolase",
+      "Tyrosinase",
+      "Collagenase",
+      "Amylase"
+    ],
+    "answer": 1,
+    "explanation_en": "Tyrosinase converts tyrosine to DOPA, then to DOPA quinone, and finally to melanin."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In which organelle does melanin synthesis start before being concentrated and stored in Golgi bodies?",
+    "options": [
+      "Mitochondria",
+      "Rough endoplasmic reticulum (rER)",
+      "Lysosomes",
+      "Nucleus"
+    ],
+    "answer": 1,
+    "explanation_en": "Melanin synthesis starts in the rER, then it is concentrated, accumulated, and stored in Golgi bodies inside melanosomes."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "How do melanin pigment granules leave melanocytes?",
+    "options": [
+      "Pinocytosis",
+      "Exocytosis",
+      "Osmosis",
+      "Simple diffusion"
+    ],
+    "answer": 1,
+    "explanation_en": "Melanosomes leave melanocytes by exocytosis and are subsequently phagocytosed by keratinocytes."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Langerhans cells are phagocytic skin cells found mainly within which epidermal layer?",
+    "options": [
+      "Stratum basale",
+      "Stratum spinosum",
+      "Stratum lucidum",
+      "Stratum corneum"
+    ],
+    "answer": 1,
+    "explanation_en": "Langerhans cells are present mainly within the cells of the stratum spinosum and represent 2-8% of epidermal cells."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What percentage of epidermal cells do Langerhans cells represent?",
+    "options": [
+      "0.1-1%",
+      "2-8%",
+      "15-20%",
+      "30-40%"
+    ],
+    "answer": 1,
+    "explanation_en": "Langerhans cells represent 2-8% of the epidermal cells."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the embryological origin of Langerhans cells?",
+    "options": [
+      "Ectodermal origin",
+      "Mesodermal origin",
+      "Endodermal origin",
+      "Neural crest origin"
+    ],
+    "answer": 1,
+    "explanation_en": "Langerhans cells are mesodermal in origin."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which special cytoplasmic granules are characteristic of Langerhans cells?",
+    "options": [
+      "Keratohyalin granules",
+      "Birbeck's granules",
+      "Lamellar granules",
+      "Melanosomes"
+    ],
+    "answer": 1,
+    "explanation_en": "The cytoplasm of Langerhans cells contains special granules called Birbeck's granules."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which technique is used to demonstrate Langerhans cells in tissue sections?",
+    "options": [
+      "DOPA reaction",
+      "Gold chloride impregnation",
+      "H&E staining",
+      "Gram stain"
+    ],
+    "answer": 1,
+    "explanation_en": "Langerhans cells are demonstrated by gold chloride impregnation."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Merkel's cells act as mechanoreceptors and are located mainly in:",
+    "options": [
+      "Thin skin",
+      "Thick skin",
+      "Hypodermis",
+      "Hair follicles"
+    ],
+    "answer": 1,
+    "explanation_en": "Merkel's cells are sensory skin cells acting as mechanoreceptors, located mainly in thick skin."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "The dermis is formed of which two layers?",
+    "options": [
+      "Stratum basale and stratum spinosum",
+      "Papillary layer and reticular layer",
+      "Epidermis and hypodermis",
+      "Cortex and medulla"
+    ],
+    "answer": 1,
+    "explanation_en": "The dermis is formed of two layers: the papillary layer and the reticular layer."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Meissner's corpuscles function as:",
+    "options": [
+      "Deep pressure receptors",
+      "Superficial touch receptors",
+      "Pain receptors",
+      "Temperature receptors"
+    ],
+    "answer": 1,
+    "explanation_en": "Meissner's corpuscles are superficial touch receptors located in the papillary layer of the dermis."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Pacinian corpuscles function as:",
+    "options": [
+      "Superficial touch receptors",
+      "Deep pressure receptors",
+      "Pigment-producing cells",
+      "Sweat glands"
+    ],
+    "answer": 1,
+    "explanation_en": "Pacinian corpuscles (lamellated corpuscles) are deep pressure receptors."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a skin-associated structure?",
+    "options": [
+      "Hair follicles",
+      "Nails",
+      "Sweat and sebaceous glands",
+      "Cartilage plates"
+    ],
+    "answer": 3,
+    "explanation_en": "Skin associations include subcutaneous tissues, sensory receptors, hair follicles, nails, sweat glands, and sebaceous glands."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The hypodermis (subcutaneous tissue) is considered one of the two main components of the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The lecture explicitly states that the hypodermis is not a component of the skin."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Thick skin is smooth, non-hairy, and found on the palms and soles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Thick skin lacks hair and is located in the palms and soles."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Keratin filaments represent about half of the total proteins in the stratum corneum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. As cells progress upward, keratin filaments increase until they represent half the total proteins in the stratum corneum."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Desmosomes bind cells of the stratum basale to the basal lamina.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hemidesmosomes bind cells to the basal lamina; desmosomes bind cells to each other on their lateral and upper surfaces."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Lamellar granules are 0.1–0.3 µm ovoid or rod-like structures containing lipid bilayers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Lamellar granules are 0.1–0.3 µm ovoid or rod-like structures containing lamellar disks of lipid bilayers."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "In the stratum lucidum, desmosomes are completely absent.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. In the stratum lucidum, the cytoplasm and cell organelles are no longer present, but desmosomes are still present."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Eumelanin is a reddish pigment present in red hair.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Eumelanin is a dark brown pigment; pheomelanin is the reddish pigment present in red hair."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Langerhans cells are star-shaped cells with an indented nucleus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Langerhans cells are described as star-shaped cells with an indented nucleus."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The reticular layer of the dermis is thinner than the papillary layer.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The reticular layer is thicker than the papillary layer."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Dermal papillae are irregular projections of the dermis that interdigitate with epidermal ridges.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Dermal papillae interdigitate with evaginations of the epidermis called epidermal ridges."
+  }
+]
