@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARK NUB | منصة التمريض (PDF - تلخيصات - امتحانات)</title>
+  <meta name="description" content="MARK NUB - ملفات PDF، تلخيصات منظمة، وامتحانات تفاعلية لطلاب الفرقة الأولى تمريض." />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #131d33;
+      --card: #192642;
+      --line: #2c3e66;
+      --accent: #38bdf8;
+      --accent-2: #facc15;
+      --ok: #22c55e;
+      --bad: #ef4444;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 1080px; margin: auto; padding: 24px 16px 60px; }
+    header {
+      background: linear-gradient(135deg, #10203d, #17345e);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    header h1 { margin: 0 0 6px; color: var(--accent-2); font-size: 30px; }
+    header p { margin: 0; color: var(--text); }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .tab-btn {
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--line);
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #061322;
+      border-color: var(--accent);
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .chip {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--line);
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .chip.active { background: #1e3a5f; color: #fff; border-color: var(--accent); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      background: var(--accent);
+      color: #061322;
+      text-decoration: none;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .quiz-box {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .q-item { border-bottom: 1px solid var(--line); padding: 14px 0; }
+    .q-item:last-of-type { border-bottom: none; }
+    .opt { display: block; margin: 6px 0; cursor: pointer; }
+    .result { margin-top: 14px; font-weight: 700; font-size: 17px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>MARK NUB</h1>
+      <p>منصة الفرقة الأولى للتمريض — ملفات PDF، تلخيصات مركزة، وامتحانات تفاعلية</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="pdf">📄 خانة الـ PDF</button>
+      <button class="tab-btn" data-tab="summary">📝 خانة التلخيصات</button>
+      <button class="tab-btn" data-tab="exam">🧠 خانة الامتحانات</button>
+    </div>
+
+    <div class="filters" id="subjectFilters"></div>
+
+    <section id="sec-pdf" class="grid"></section>
+    <section id="sec-summary" class="grid hidden"></section>
+    <section id="sec-exam" class="hidden">
+      <div class="quiz-box" id="quizContainer"></div>
+    </section>
+  </div>
+
+  <script>
+    const SUBJECTS = [
+      "الكل",
+      "أساسيات التمريض",
+      "الفسلجة",
+      "الجراحة",
+      "التشريعات",
+      "حقوق الإنسان"
+    ];
+
+    const PDF_ITEMS = [
+      { subject: "أساسيات التمريض", title: "المحاضرة 1: مقدمة في التمريض", desc: "ملف PDF شامل للتعريفات والنظريات.", file: "pdfs/fundamentals-lec1.pdf" },
+      { subject: "الفسلجة", title: "العلامات الحيوية والاتزان الداخلي", desc: "ملف PDF للمراجعة السريعة.", file: "pdfs/physiology-vitals.pdf" },
+      { subject: "الجراحة", title: "التعقيم ومكافحة العدوى الجراحية", desc: "خطوات التحضير والـ PPE.", file: "pdfs/surgery-asepsis.pdf" },
+      { subject: "التشريعات", title: "أخلاقيات ومسؤوليات المهنة", desc: "ملخص القواعد واللوائح.", file: "pdfs/legislation-ethics.pdf" },
+      { subject: "حقوق الإنسان", title: "حقوق المريض والمواثيق", desc: "أهم البنود والمفاهيم.", file: "pdfs/human-rights-ch1.pdf" }
+    ];
+
+    const SUMMARY_ITEMS = [
+      { subject: "أساسيات التمريض", title: "ملخص Metaparadigm", desc: "Person, Health, Environment, Nursing في 4 نقاط مركزة." },
+      { subject: "الفسلجة", title: "ملخص ضغط الدم والنبض", desc: "المعدلات الطبيعية والفرق بين Tachycardia وBradycardia." },
+      { subject: "الجراحة", title: "ملخص العناية قبل وبعد العملية", desc: "نقاط فحص سريعة قبل التخدير والإفاقة." },
+      { subject: "التشريعات", title: "ملخص التوثيق القانوني", desc: "قواعد كتابة السجل التمريضي بدقة." },
+      { subject: "حقوق الإنسان", title: "ملخص الموافقة المستنيرة", desc: "شروط Informed Consent وحالات الاستثناء." }
+    ];
+
+    const EXAMS = {
+      "أساسيات التمريض": [
+        { q: "أي من التالي يُعد من عناصر Nursing Metaparadigm؟", opts: ["Environment", "X-Ray", "Antibiotic"], ans: 0 },
+        { q: "الهدف الأساسي للرعاية التمريضية هو:", opts: ["استقلالية المريض وتعزيز صحته", "كتابة الوصفات الدوائية", "إجراء الجراحة"], ans: 0 }
+      ],
+      "الفسلجة": [
+        { q: "المعدل الطبيعي لضغط الدم للبالغين يقارب:", opts: ["120/80 mmHg", "160/100 mmHg", "80/40 mmHg"], ans: 0 }
+      ],
+      "الجراحة": [
+        { q: "أول خطوة قبل أي إجراء جراحي هي:", opts: ["التحقق من الهوية والموافقة والتعقيم", "إعطاء المسكن فقط", "نقل المريض للإفاقة"], ans: 0 }
+      ],
+      "التشريعات": [
+        { q: "التوثيق التمريضي السليم يجب أن يكون:", opts: ["دقيقًا وموقعًا وفي وقته", "مختصرًا برموز مبهمة", "مؤجلًا لنهاية الأسبوع"], ans: 0 }
+      ],
+      "حقوق الإنسان": [
+        { q: "الخصوصية والسرية تعني:", opts: ["عدم إفشاء بيانات المريض لغير المختصين", "نشر الحالة للتعليم", "إلغاء ملف المريض"], ans: 0 }
+      ]
+    };
+
+    let currentTab = "pdf";
+    let currentSubject = "الكل";
+
+    const filtersEl = document.getElementById("subjectFilters");
+    const secPdf = document.getElementById("sec-pdf");
+    const secSummary = document.getElementById("sec-summary");
+    const secExam = document.getElementById("sec-exam");
+    const quizContainer = document.getElementById("quizContainer");
+
+    function renderFilters() {
+      filtersEl.innerHTML = "";
+      SUBJECTS.forEach(sub => {
+        const btn = document.createElement("button");
+        btn.className = "chip" + (sub === currentSubject ? " active" : "");
+        btn.textContent = sub;
+        btn.onclick = () => {
+          currentSubject = sub;
+          renderFilters();
+          renderContent();
+        };
+        filtersEl.appendChild(btn);
+      });
+    }
+
+    function renderContent() {
+      secPdf.classList.toggle("hidden", currentTab !== "pdf");
+      secSummary.classList.toggle("hidden", currentTab !== "summary");
+      secExam.classList.toggle("hidden", currentTab !== "exam");
+
+      if (currentTab === "pdf") {
+        const list = currentSubject === "الكل" ? PDF_ITEMS : PDF_ITEMS.filter(x => x.subject === currentSubject);
+        secPdf.innerHTML = list.map(item => `
+          <div class="card">
+            <div>
+              <span class="badge">${item.subject}</span>
+              <h3>${item.title}</h3>
+              <p>${item.desc}</p>
+            </div>
+            <a class="btn" href="${item.file}" target="_blank">فتح ملف PDF</a>
+          </div>
+        `).join("");
+      }
+
+      if (currentTab === "summary") {
+        const list = currentSubject === "الكل" ? SUMMARY_ITEMS : SUMMARY_ITEMS.filter(x => x.subject === currentSubject);
+        secSummary.innerHTML = list.map(item => `
+          <div class="card">
+            <div>
+              <span class="badge">${item.subject}</span>
+              <h3>${item.title}</h3>
+              <p>${item.desc}</p>
+            </div>
+          </div>
+        `).join("");
+      }
+
+      if (currentTab === "exam") {
+        const subjectKey = currentSubject === "الكل" ? "أساسيات التمريض" : currentSubject;
+        const questions = EXAMS[subjectKey] || [];
+        quizContainer.innerHTML = `
+          <span class="badge">${subjectKey}</span>
+          <h3>امتحان تفاعلي — ${subjectKey}</h3>
+          <form id="quizForm">
+            ${questions.map((item, idx) => `
+              <div class="q-item">
+                <div><strong>${idx + 1}. ${item.q}</strong></div>
+                ${item.opts.map((opt, oIdx) => `
+                  <label class="opt">
+                    <input type="radio" name="q${idx}" value="${oIdx}" required /> ${opt}
+                  </label>
+                `).join("")}
+              </div>
+            `).join("")}
+            <button class="btn" type="submit">تسليم ومعرفة النتيجة</button>
+          </form>
+          <div class="result" id="quizResult"></div>
+        `;
+
+        const form = document.getElementById("quizForm");
+        form.onsubmit = (e) => {
+          e.preventDefault();
+          let score = 0;
+          questions.forEach((item, idx) => {
+            const chosen = Number(new FormData(form).get("q" + idx));
+            if (chosen === item.ans) score++;
+          });
+          document.getElementById("quizResult").textContent =
+            `نتيجتك: ${score} من ${questions.length}`;
+        };
+      }
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.onclick = () => {
+        currentTab = btn.dataset.tab;
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderContent();
+      };
+    });
+
+    renderFilters();
+    renderContent();
+  </script>
+</body>
+</html>
