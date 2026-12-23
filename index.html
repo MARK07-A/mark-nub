@@ -7,8 +7,8 @@
   <style>
     :root {
       --bg: #070b14;
-      --panel: rgba(15, 23, 42, 0.86);
-      --card: rgba(19, 31, 54, 0.9);
+      --panel: rgba(15, 23, 42, 0.88);
+      --card: rgba(19, 31, 54, 0.92);
       --text: #f8fafc;
       --muted: #cbd5e1;
       --cyan: #00d4ff;
@@ -28,288 +28,153 @@
       position: relative;
     }
 
-    /* خلفية الفيديو الثابتة ورا المنصة بعد الدخول */
     .bg-layer {
-      position: fixed;
-      inset: 0;
-      z-index: -2;
-      overflow: hidden;
-      background: #070b14;
+      position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14;
     }
     .bg-layer__video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: scale(1.03);
-      filter: brightness(0.45) contrast(1.06);
+      width: 100%; height: 100%; object-fit: cover;
+      transform: scale(1.03); filter: brightness(0.42) contrast(1.08);
     }
     .bg-layer__scrim {
-      position: fixed;
-      inset: 0;
-      z-index: -1;
-      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.45), rgba(7, 11, 20, 0.88));
+      position: fixed; inset: 0; z-index: -1;
+      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.45), rgba(7, 11, 20, 0.9));
     }
 
-    /* شاشة الافتتاحية */
     .mark-splash {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      display: grid;
-      place-items: center;
-      background: #070b14;
-      overflow: hidden;
-      transition: opacity 0.45s ease, visibility 0.45s ease;
+      position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
+      background: #070b14; overflow: hidden; transition: opacity 0.45s ease, visibility 0.45s ease;
     }
-    .mark-splash__video {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: scale(1.03);
-    }
-    .mark-splash__scrim {
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.3), rgba(7, 11, 20, 0.85));
-    }
-    .mark-splash__content {
-      position: relative;
-      z-index: 1;
-      text-align: center;
-      padding: 24px;
-      max-width: 540px;
-    }
-    .mark-splash__logo {
-      width: 90px;
-      height: 90px;
-      object-fit: contain;
-      margin: 0 auto 12px;
-      display: block;
-    }
+    .mark-splash__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.03); }
+    .mark-splash__scrim { position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(7, 11, 20, 0.3), rgba(7, 11, 20, 0.86)); }
+    .mark-splash__content { position: relative; z-index: 1; text-align: center; padding: 24px; max-width: 540px; }
+    .mark-splash__logo { width: 90px; height: 90px; object-fit: contain; margin: 0 auto 12px; display: block; }
     .mark-splash__title { margin: 0 0 8px; font-size: clamp(28px, 5vw, 44px); }
     .mark-splash__meta { margin: 0 0 22px; color: #e2e8f0; font-size: 14px; }
     .mark-splash__actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
     .mark-splash__btn {
-      padding: 12px 34px;
-      border: 0;
-      border-radius: 999px;
-      background: var(--cyan);
-      color: #070b14;
-      font-weight: 800;
-      font-size: 15px;
-      cursor: pointer;
+      padding: 12px 34px; border: 0; border-radius: 999px;
+      background: var(--cyan); color: #070b14; font-weight: 800; font-size: 15px; cursor: pointer;
     }
     .mark-splash__wa {
-      padding: 12px 22px;
-      border-radius: 999px;
-      background: var(--whatsapp);
-      color: #070b14;
-      font-weight: 800;
-      font-size: 14px;
-      text-decoration: none;
+      padding: 12px 22px; border-radius: 999px;
+      background: var(--whatsapp); color: #070b14; font-weight: 800; font-size: 14px; text-decoration: none;
     }
     .mark-splash.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
 
-    /* الهيدر */
     header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--panel);
-      backdrop-filter: blur(10px);
+      position: sticky; top: 0; z-index: 20;
+      background: var(--panel); backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
+      padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 12px;
+      align-items: center; justify-content: space-between;
     }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; }
     .brand img { width: 36px; height: 36px; object-fit: contain; }
     .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     input[type="search"] {
-      background: rgba(7, 11, 20, 0.8);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 8px 12px;
-      font-size: 13px;
+      background: rgba(7, 11, 20, 0.8); color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 8px 12px; font-size: 13px;
     }
     .wa-btn {
-      text-decoration: none;
-      padding: 8px 14px;
-      border-radius: 10px;
-      background: var(--whatsapp);
-      color: #070b14;
-      font-weight: 800;
-      font-size: 13px;
-      white-space: nowrap;
+      text-decoration: none; padding: 8px 14px; border-radius: 10px;
+      background: var(--whatsapp); color: #070b14; font-weight: 800; font-size: 13px; white-space: nowrap;
     }
 
-    main {
-      flex: 1;
-      width: 100%;
-      max-width: 1220px;
-      margin: 0 auto;
-      padding: 20px;
-    }
+    main { flex: 1; width: 100%; max-width: 1240px; margin: 0 auto; padding: 20px; }
 
-    /* 3 أزرار رئيسية */
     .main-sections {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(160px, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
+      display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr));
+      gap: 10px; margin-bottom: 16px;
     }
     .section-btn {
-      padding: 14px 16px;
-      border-radius: 14px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-size: 15px;
-      font-weight: 800;
-      cursor: pointer;
-      backdrop-filter: blur(8px);
+      padding: 13px 14px; border-radius: 14px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 14px; font-weight: 800; cursor: pointer;
     }
-    .section-btn.active {
-      background: var(--cyan);
-      color: #070b14;
-      border-color: transparent;
-    }
+    .section-btn.active { background: var(--cyan); color: #070b14; border-color: transparent; }
 
-    /* 5 أزرار المواد جوه كل خانة */
     .subjects-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
+      display: flex; flex-wrap: wrap; gap: 8px;
+      align-items: center; justify-content: space-between; margin-bottom: 18px;
     }
     .subjects-list { display: flex; flex-wrap: wrap; gap: 8px; }
     .subj-btn {
-      padding: 8px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: var(--panel);
-      color: var(--text);
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
+      padding: 8px 14px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 13px; font-weight: 700; cursor: pointer;
     }
-    .subj-btn.active {
-      background: var(--gold);
-      color: #070b14;
-      border-color: transparent;
-    }
+    .subj-btn.active { background: var(--gold); color: #070b14; border-color: transparent; }
     .stats { color: var(--muted); font-size: 13px; }
 
-    /* الشبكة والبطاقات */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
-      gap: 14px;
-    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 14px; }
     .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      backdrop-filter: blur(6px);
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; display: flex; flex-direction: column; gap: 10px;
     }
     .card__subj { font-size: 12px; color: var(--gold); font-weight: 700; }
     .card__title { margin: 0; font-size: 15px; line-height: 1.5; word-break: break-word; }
     .card__thumb {
-      width: 100%;
-      height: 165px;
-      object-fit: cover;
-      border-radius: 10px;
-      background: #070b14;
-      border: 1px solid var(--border);
+      width: 100%; height: 165px; object-fit: cover; border-radius: 10px;
+      background: #070b14; border: 1px solid var(--border);
     }
     .card__actions { margin-top: auto; display: flex; gap: 8px; }
     .btn {
-      flex: 1;
-      text-align: center;
-      text-decoration: none;
-      padding: 9px 10px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      border: 1px solid var(--border);
-      color: var(--text);
-      background: rgba(15, 23, 42, 0.95);
-      cursor: pointer;
+      flex: 1; text-align: center; text-decoration: none; padding: 9px 10px;
+      border-radius: 8px; font-size: 12px; font-weight: 700;
+      border: 1px solid var(--border); color: var(--text); background: rgba(15, 23, 42, 0.95); cursor: pointer;
     }
     .btn--primary { background: var(--cyan); color: #070b14; border-color: transparent; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
     .empty-box {
-      background: var(--panel);
-      border: 1px dashed var(--border);
-      border-radius: 16px;
-      padding: 36px 20px;
-      text-align: center;
-      color: var(--muted);
+      background: var(--panel); border: 1px dashed var(--border);
+      border-radius: 16px; padding: 34px 20px; text-align: center; color: var(--muted);
     }
 
     footer {
-      border-top: 1px solid var(--border);
-      background: var(--panel);
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 13px;
-      color: var(--muted);
+      border-top: 1px solid var(--border); background: var(--panel);
+      padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 10px;
+      align-items: center; justify-content: space-between; font-size: 13px; color: var(--muted);
     }
 
     dialog {
-      width: min(980px, 96vw);
-      max-height: 92vh;
-      background: #0f172a;
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px;
+      width: min(980px, 96vw); max-height: 92vh; background: #0f172a;
+      color: var(--text); border: 1px solid var(--border); border-radius: 16px; padding: 18px;
     }
     dialog::backdrop { background: rgba(0, 0, 0, 0.82); }
     .modal-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
     .modal-actions { display: flex; gap: 8px; align-items: center; }
     .modal-img { width: 100%; max-height: 76vh; object-fit: contain; border-radius: 10px; background: #070b14; }
-    .modal-frame { width: 100%; height: 74vh; border: 1px solid var(--border); border-radius: 10px; background: #070b14; }
+    .modal-frame, .modal-video {
+      width: 100%; height: 70vh; border: 1px solid var(--border); border-radius: 10px; background: #070b14;
+    }
+    .q-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; margin-bottom: 12px;
+    }
+    .q-opt {
+      display: block; width: 100%; text-align: right; margin: 6px 0;
+      padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--text); cursor: pointer;
+    }
+    .q-opt.correct { border-color: #22c55e; background: rgba(34, 197, 94, 0.18); }
+    .q-opt.wrong { border-color: #ef4444; background: rgba(239, 68, 68, 0.18); }
 
-    @media (max-width: 680px) {
-      .main-sections { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .bg-layer__video, .mark-splash__video { display: none; }
-    }
+    @media (max-width: 780px) { .main-sections { grid-template-columns: repeat(2, 1fr); } }
+    @media (prefers-reduced-motion: reduce) { .bg-layer__video, .mark-splash__video { display: none; } }
   </style>
 </head>
 <body>
-  <!-- خلفية الفيديو المستمرة بعد الدخول -->
   <div class="bg-layer" aria-hidden="true">
     <video id="bgVideo" class="bg-layer__video" src="assets/splash-bg.mp4" poster="logo.png" muted loop playsinline preload="metadata"></video>
   </div>
   <div class="bg-layer__scrim" aria-hidden="true"></div>
 
-  <!-- شاشة الافتتاحية -->
   <div id="splash" class="mark-splash" role="dialog" aria-label="MARK NUB">
     <video id="splashVideo" class="mark-splash__video" src="assets/splash-bg.mp4" poster="logo.png" autoplay muted loop playsinline preload="metadata"></video>
     <div class="mark-splash__scrim"></div>
     <div class="mark-splash__content">
       <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
       <h1 class="mark-splash__title">MARK NUB</h1>
-      <p class="mark-splash__meta">66 محاضرة • 66 ملخص إنفوجرافيك • اختبارات تفاعلية</p>
+      <p class="mark-splash__meta">66 محاضرة • 66 ملخص • فيديوهات شرح • اختبارات تفاعلية</p>
       <div class="mark-splash__actions">
         <button id="enterPlatformBtn" type="button" class="mark-splash__btn">دخول المنصة</button>
         <a id="splashWaLink" class="mark-splash__wa" target="_blank" rel="noopener">واتساب الدعم</a>
@@ -332,10 +197,11 @@
     <nav class="main-sections" id="sectionTabs" aria-label="الأقسام الرئيسية">
       <button class="section-btn active" data-section="pdf" type="button">PDF</button>
       <button class="section-btn" data-section="summaries" type="button">ملخصات</button>
+      <button class="section-btn" data-section="videos" type="button">فيديوهات الشرح</button>
       <button class="section-btn" data-section="exams" type="button">امتحانات</button>
     </nav>
 
-    <div class="subjects-bar" id="subjectsBar">
+    <div class="subjects-bar">
       <div class="subjects-list" id="subjectsList"></div>
       <div class="stats" id="stats">جاري تحميل الملفات...</div>
     </div>
@@ -367,8 +233,7 @@
     const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/`;
 
     const WHATSAPP_PHONE = "639078069898";
-    const WHATSAPP_TEXT = encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.");
-    const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${WHATSAPP_TEXT}`;
+    const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.")}`;
 
     ["splashWaLink", "headerWaLink", "footerWaLink"].forEach((id) => {
       const el = document.getElementById(id);
@@ -376,19 +241,52 @@
     });
 
     const SUBJECTS = [
-      { id: "anatomy", label: "التشريح", pdfDir: "anatomy/", sumDir: "summarize/anatomy-sm/" },
-      { id: "fundamentals", label: "أساسيات التمريض", pdfDir: "fundamentals/", sumDir: "summarize/fundamentals-sm/" },
-      { id: "medical-terminology", label: "المصطلحات الطبية", pdfDir: "medical-terminology/", sumDir: "summarize/medical-terminology-sm/" },
-      { id: "physiology", label: "الفسيولوجي", pdfDir: "physiology/", sumDir: "summarize/physiology-sm/" },
-      { id: "human-rights", label: "حقوق الإنسان", pdfDir: "human-rights/", sumDir: "summarize/human-rights-sm/" }
+      { id: "anatomy", label: "التشريح", pdfDir: "anatomy/", sumDir: "summarize/anatomy-sm/", vidDir: "videos/anatomy/", examDir: "exams/anatomy/" },
+      { id: "fundamentals", label: "أساسيات التمريض", pdfDir: "fundamentals/", sumDir: "summarize/fundamentals-sm/", vidDir: "videos/fundamentals/", examDir: "exams/fundamentals/" },
+      { id: "medical-terminology", label: "المصطلحات الطبية", pdfDir: "medical-terminology/", sumDir: "summarize/medical-terminology-sm/", vidDir: "videos/medical-terminology/", examDir: "exams/medical-terminology/" },
+      { id: "physiology", label: "الفسيولوجي", pdfDir: "physiology/", sumDir: "summarize/physiology-sm/", vidDir: "videos/physiology/", examDir: "exams/physiology/" },
+      { id: "human-rights", label: "حقوق الإنسان", pdfDir: "human-rights/", sumDir: "summarize/human-rights-sm/", vidDir: "videos/human-rights/", examDir: "exams/human-rights/" }
     ];
 
-    let activeSection = "pdf"; // pdf | summaries | exams
+    // روابط خارجية اختيارية (YouTube / Drive) لو حبيت تضيف فيديو من غير رفع MP4 على GitHub
+    const DOCTOR_VIDEOS = {
+      anatomy: [], fundamentals: [], "medical-terminology": [], physiology: [], "human-rights": []
+    };
+
+    let activeSection = "pdf";
     let activeSubject = SUBJECTS[0].id;
     let searchQuery = "";
-    let repoFiles = { pdf: [], summaries: [], exams: [] };
+    let repoFiles = { pdf: [], summaries: [], videos: [], exams: [] };
+    let activeExamCleanup = null;
 
-    // إغلاق الافتتاحية وتشغيل خلفية الفيديو المستمرة
+    const ARABIC_ORD = {
+      "الأولى": 1, "الأول": 1, "الثانية": 2, "الثاني": 2, "الثالثة": 3, "الثالث": 3,
+      "الرابعة": 4, "الرابع": 4, "الخامسة": 5, "الخامس": 5, "السادسة": 6, "السادس": 6,
+      "السابعة": 7, "السابع": 7, "الثامنة": 8, "الثامن": 8, "التاسعة": 9, "التاسع": 9,
+      "العاشرة": 10, "العاشر": 10
+    };
+
+    function extractLectureOrder(title) {
+      const cMatch = title.match(/(?:^|[\s_-])c\s*(\d+)(?:$|[\s_-])/i) || title.match(/\bc\s*(\d+)\b/i);
+      if (cMatch) return [0, Number(cMatch[1]), title];
+      for (const [word, num] of Object.entries(ARABIC_ORD)) {
+        if (title.includes(word)) return [1, num, title];
+      }
+      const numMatch = title.match(/(\d+)/);
+      if (numMatch) return [2, Number(numMatch[1]), title];
+      return [3, 9999, title];
+    }
+
+    function sortLectures(list) {
+      return [...list].sort((a, b) => {
+        const [ga, na, ta] = extractLectureOrder(a.title);
+        const [gb, nb, tb] = extractLectureOrder(b.title);
+        if (ga !== gb) return ga - gb;
+        if (na !== nb) return na - nb;
+        return ta.localeCompare(tb, "ar", { numeric: true });
+      });
+    }
+
     (() => {
       const splash = document.getElementById("splash");
       const splashVid = document.getElementById("splashVideo");
@@ -398,11 +296,7 @@
         bgVid?.play().catch(() => {});
         splash?.classList.add("is-done");
         setTimeout(() => {
-          if (splashVid) {
-            splashVid.pause();
-            splashVid.removeAttribute("src");
-            splashVid.load();
-          }
+          if (splashVid) { splashVid.pause(); splashVid.removeAttribute("src"); splashVid.load(); }
           splash?.remove();
         }, 450);
       });
@@ -415,46 +309,30 @@
       const data = await res.json();
       const blobs = (data.tree || []).filter((item) => item.type === "blob");
 
-      const pdfItems = [];
-      const sumItems = [];
-      const examItems = [];
+      const pdfItems = [], sumItems = [], videoItems = [], examItems = [];
 
       for (const subj of SUBJECTS) {
-        blobs
-          .filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path))
-          .forEach((b) => {
-            const fileName = b.path.slice(subj.pdfDir.length);
-            pdfItems.push({
-              subject: subj.id,
-              title: fileName.replace(/\.pdf$/i, ""),
-              url: encodeURI(RAW_BASE + b.path)
-            });
-          });
+        blobs.filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path))
+          .forEach((b) => pdfItems.push({ subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
 
-        blobs
-          .filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path))
-          .forEach((b) => {
-            const fileName = b.path.slice(subj.sumDir.length);
-            sumItems.push({
-              subject: subj.id,
-              title: fileName.replace(/\.(jpeg|jpg|png|webp)$/i, ""),
-              url: encodeURI(RAW_BASE + b.path)
-            });
-          });
+        blobs.filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path))
+          .forEach((b) => sumItems.push({ subject: subj.id, title: b.path.slice(subj.sumDir.length).replace(/\.(jpeg|jpg|png|webp)$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
 
-        blobs
-          .filter((b) => b.path.startsWith(`exams/${subj.id}/`))
-          .forEach((b) => {
-            const fileName = b.path.slice(`exams/${subj.id}/`.length);
-            examItems.push({
-              subject: subj.id,
-              title: fileName.replace(/\.[^.]+$/i, ""),
-              url: encodeURI(RAW_BASE + b.path)
-            });
-          });
+        blobs.filter((b) => b.path.startsWith(subj.vidDir) && /\.(mp4|webm|mov)$/i.test(b.path))
+          .forEach((b) => videoItems.push({ subject: subj.id, title: b.path.slice(subj.vidDir.length).replace(/\.[^.]+$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
+
+        (DOCTOR_VIDEOS[subj.id] || []).forEach((v) => videoItems.push({ subject: subj.id, ...v }));
+
+        blobs.filter((b) => b.path.startsWith(subj.examDir) && /\.json$/i.test(b.path))
+          .forEach((b) => examItems.push({ subject: subj.id, title: b.path.slice(subj.examDir.length).replace(/\.json$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
       }
 
-      repoFiles = { pdf: pdfItems, summaries: sumItems, exams: examItems };
+      repoFiles = {
+        pdf: sortLectures(pdfItems),
+        summaries: sortLectures(sumItems),
+        videos: sortLectures(videoItems),
+        exams: sortLectures(examItems)
+      };
       renderAll();
     }
 
@@ -463,27 +341,209 @@
       box.innerHTML = SUBJECTS.map(
         (s) => `<button class="subj-btn ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}" type="button">${s.label}</button>`
       ).join("");
-
       box.querySelectorAll(".subj-btn").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          activeSubject = btn.dataset.subj;
-          renderAll();
-        });
+        btn.addEventListener("click", () => { activeSubject = btn.dataset.subj; renderAll(); });
       });
     }
 
+    function toEmbedVideoUrl(url) {
+      const yt = url.match(/(?:youtu\.be\/|v=)([\w-]{11})/);
+      if (yt) return `https://www.youtube.com/embed/${yt[1]}`;
+      const gd = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
+      if (gd) return `https://drive.google.com/file/d/${gd[1]}/preview`;
+      return null;
+    }
+
+    async function openExam(exam) {
+      if (typeof activeExamCleanup === "function") activeExamCleanup();
+
+      const dlg = document.getElementById("viewerDialog");
+      document.getElementById("viewerDownloadLink").style.display = "none";
+      document.getElementById("viewerTabLink").href = exam.url;
+      document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title}`;
+      const body = document.getElementById("viewerBody");
+      body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
+      dlg.showModal();
+
+      let questions = [];
+      try {
+        const res = await fetch(exam.url);
+        const data = await res.json();
+        questions = Array.isArray(data) ? data : (data.questions || []);
+      } catch {
+        body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>";
+        return;
+      }
+
+      if (!questions.length) {
+        body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>";
+        return;
+      }
+
+      const QUESTION_SECONDS = 120;
+      const state = questions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+      let index = 0;
+      let timerId = null;
+      let autoNextId = null;
+      let closed = false;
+
+      function stopTimers() {
+        if (timerId) { clearInterval(timerId); timerId = null; }
+        if (autoNextId) { clearTimeout(autoNextId); autoNextId = null; }
+      }
+
+      activeExamCleanup = () => { closed = true; stopTimers(); };
+
+      function formatTime(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, "0");
+        const s = String(sec % 60).padStart(2, "0");
+        return `${m}:${s}`;
+      }
+
+      function renderQuestion() {
+        if (closed) return;
+        stopTimers();
+        const q = questions[index];
+        const st = state[index];
+        const typeLabel = q.type === "tf" ? "صح / خطأ" : "اختيار من متعدد";
+        const opts = q.options || q.opts || [];
+        const correctIdx = Number(q.answer ?? q.ans ?? 0);
+        const qAr = q.question_ar || q.question || q.q || "";
+        const qEn = q.question_en || "";
+        const expAr = q.explanation_ar || q.explanation || "";
+        const expEn = q.explanation_en || "";
+
+        body.innerHTML = `
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:10px;align-items:center;">
+            <span style="color:var(--gold);font-weight:800;">سؤال ${index + 1} من ${questions.length} • ${typeLabel}</span>
+            <strong id="qTimer" style="padding:6px 12px;border-radius:999px;background:var(--card);border:1px solid var(--border);color:var(--cyan);">
+              ⏱ ${formatTime(st.timeLeft)}
+            </strong>
+          </div>
+
+          <div class="q-card">
+            <div style="font-size:16px;font-weight:800;margin-bottom:6px;">${qAr}</div>
+            ${qEn ? `<div style="color:var(--muted);font-size:14px;margin-bottom:12px;" dir="ltr">${qEn}</div>` : ""}
+
+            <div id="optsWrap">
+              ${opts.map((opt, oi) => {
+                let cls = "q-opt";
+                if (st.locked) {
+                  if (oi === correctIdx) cls += " correct";
+                  else if (oi === st.picked) cls += " wrong";
+                }
+                return `<button class="${cls}" data-oi="${oi}" type="button" ${st.locked ? "disabled" : ""}>${opt}</button>`;
+              }).join("")}
+            </div>
+
+            <div id="expBox" style="display:${st.locked ? "block" : "none"};margin-top:12px;padding-top:10px;border-top:1px solid var(--border);">
+              ${st.timedOut && st.picked === null ? `<div style="color:#facc15;font-weight:700;margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
+              ${expAr ? `<div style="color:var(--cyan);font-size:13px;margin-bottom:4px;">${expAr}</div>` : ""}
+              ${expEn ? `<div style="color:#e2e8f0;font-size:13px;" dir="ltr">${expEn}</div>` : ""}
+            </div>
+          </div>
+
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;">
+            <button class="btn" id="prevQBtn" type="button" ${index === 0 ? "disabled" : ""}>السؤال السابق</button>
+            <button class="btn" id="finishExamBtn" type="button">إنهاء وعرض النتيجة</button>
+            <button class="btn btn--primary" id="nextQBtn" type="button">${index === questions.length - 1 ? "النتيجة" : "السؤال التالي"}</button>
+          </div>
+        `;
+
+        if (!st.locked) {
+          timerId = setInterval(() => {
+            if (closed) return stopTimers();
+            st.timeLeft -= 1;
+            const tEl = document.getElementById("qTimer");
+            if (tEl) tEl.textContent = `⏱ ${formatTime(Math.max(st.timeLeft, 0))}`;
+            if (st.timeLeft <= 0) {
+              stopTimers();
+              st.locked = true;
+              st.timedOut = true;
+              renderQuestion();
+              autoNextId = setTimeout(() => {
+                if (!closed && dlg.open && index < questions.length - 1) {
+                  index += 1;
+                  renderQuestion();
+                }
+              }, 1800);
+            }
+          }, 1000);
+        }
+
+        body.querySelectorAll("#optsWrap .q-opt").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            if (st.locked) return;
+            stopTimers();
+            st.picked = Number(btn.dataset.oi);
+            st.locked = true;
+            renderQuestion();
+          });
+        });
+
+        document.getElementById("prevQBtn")?.addEventListener("click", () => {
+          if (index > 0) { index -= 1; renderQuestion(); }
+        });
+        document.getElementById("nextQBtn")?.addEventListener("click", () => {
+          if (index < questions.length - 1) { index += 1; renderQuestion(); }
+          else renderSummary();
+        });
+        document.getElementById("finishExamBtn")?.addEventListener("click", renderSummary);
+      }
+
+      function renderSummary() {
+        stopTimers();
+        const correctCount = questions.reduce((acc, q, i) => {
+          const correctIdx = Number(q.answer ?? q.ans ?? 0);
+          return acc + (state[i].locked && state[i].picked === correctIdx ? 1 : 0);
+        }, 0);
+        const unanswered = state.filter((s) => s.picked === null).length;
+
+        body.innerHTML = `
+          <div class="q-card" style="text-align:center;">
+            <h3 style="margin:0 0 8px;color:var(--cyan);">نتيجة الامتحان</h3>
+            <p style="font-size:20px;font-weight:800;margin:6px 0;">${correctCount} / ${questions.length}</p>
+            <p style="color:var(--muted);font-size:13px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
+          </div>
+          <div style="display:flex;gap:8px;">
+            <button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button>
+            <button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button>
+          </div>
+        `;
+
+        document.getElementById("reviewExamBtn")?.addEventListener("click", () => { index = 0; renderQuestion(); });
+        document.getElementById("retryExamBtn")?.addEventListener("click", () => {
+          state.forEach((s) => { s.picked = null; s.locked = false; s.timeLeft = QUESTION_SECONDS; s.timedOut = false; });
+          index = 0;
+          renderQuestion();
+        });
+      }
+
+      renderQuestion();
+    }
+
     function openViewer(item, type) {
+      if (typeof activeExamCleanup === "function") activeExamCleanup();
       const dlg = document.getElementById("viewerDialog");
       const dl = document.getElementById("viewerDownloadLink");
       const tab = document.getElementById("viewerTabLink");
       document.getElementById("viewerTitle").textContent = item.title;
-      dl.href = item.url;
       tab.href = item.url;
 
       if (type === "pdf") {
+        dl.style.display = "inline-block";
+        dl.href = item.url;
         const gview = `https://docs.google.com/gview?embedded=1&url=${encodeURIComponent(item.url)}`;
         document.getElementById("viewerBody").innerHTML = `<iframe class="modal-frame" src="${gview}" title="${item.title}"></iframe>`;
+      } else if (type === "videos") {
+        dl.style.display = "none";
+        const embed = toEmbedVideoUrl(item.url);
+        document.getElementById("viewerBody").innerHTML = embed
+          ? `<iframe class="modal-frame" src="${embed}" allowfullscreen title="${item.title}"></iframe>`
+          : `<video class="modal-video" src="${item.url}" controls playsinline></video>`;
       } else {
+        dl.style.display = "inline-block";
+        dl.href = item.url;
         document.getElementById("viewerBody").innerHTML = `<img class="modal-img" src="${item.url}" alt="${item.title}" />`;
       }
       dlg.showModal();
@@ -495,39 +555,36 @@
       const grid = document.getElementById("contentGrid");
       const stats = document.getElementById("stats");
 
+      const list = repoFiles[activeSection].filter(
+        (x) => x.subject === activeSubject && (!searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()))
+      );
+
+      const labels = { pdf: "PDF", summaries: "الملخصات", videos: "فيديوهات الشرح", exams: "الامتحانات" };
+      stats.textContent = `${labels[activeSection]} • ${subjObj.label}: ${list.length}`;
+
+      if (!list.length) {
+        const hint = activeSection === "exams"
+          ? `ارفع ملفات الامتحانات بصيغة JSON داخل <code>exams/${activeSubject}/</code> بنفس اسم المحاضرة.`
+          : activeSection === "videos"
+            ? `ارفع فيديوهات الشرح داخل <code>videos/${activeSubject}/</code> بنفس اسم المحاضرة.`
+            : `لا توجد ملفات مطابقة في ${subjObj.label}.`;
+        grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${labels[activeSection]} — ${subjObj.label}</h3><p>${hint}</p></div>`;
+        return;
+      }
+
       if (activeSection === "exams") {
-        const list = repoFiles.exams.filter(
-          (x) => x.subject === activeSubject && (!searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()))
-        );
-        stats.textContent = `امتحانات ${subjObj.label}: ${list.length}`;
-        if (!list.length) {
-          grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;">
-            <h3>خانة الامتحانات — ${subjObj.label}</h3>
-            <p>القسم فاضي حاليًا لحد ما تضيف ملفات الامتحانات في <code>exams/${activeSubject}/</code>.</p>
-          </div>`;
-          return;
-        }
-        grid.innerHTML = list.map((item) => `
+        grid.innerHTML = list.map((item, idx) => `
           <article class="card">
             <span class="card__subj">${subjObj.label}</span>
             <h3 class="card__title">${item.title}</h3>
             <div class="card__actions">
-              <a class="btn btn--primary" href="${item.url}" target="_blank" rel="noopener">فتح</a>
-              <a class="btn" href="${item.url}" download>تحميل</a>
+              <button class="btn btn--primary" data-exam="${idx}" type="button">بدء الامتحان</button>
             </div>
           </article>
         `).join("");
-        return;
-      }
-
-      const list = repoFiles[activeSection].filter(
-        (x) => x.subject === activeSubject && (!searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()))
-      );
-      const sectionLabel = activeSection === "pdf" ? "PDF" : "الملخصات";
-      stats.textContent = `${sectionLabel} • ${subjObj.label}: ${list.length} ملف`;
-
-      if (!list.length) {
-        grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;">لا توجد ملفات مطابقة في ${subjObj.label}.</div>`;
+        grid.querySelectorAll("[data-exam]").forEach((btn) => {
+          btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)]));
+        });
         return;
       }
 
@@ -538,7 +595,7 @@
           ${activeSection === "summaries" ? `<img class="card__thumb" src="${item.url}" alt="${item.title}" loading="lazy" />` : ""}
           <div class="card__actions">
             <button class="btn btn--primary" data-open="${idx}" type="button">فتح</button>
-            <a class="btn" href="${item.url}" download>تحميل</a>
+            ${activeSection === "pdf" || activeSection === "summaries" ? `<a class="btn" href="${item.url}" download>تحميل</a>` : ""}
           </div>
         </article>
       `).join("");
@@ -558,6 +615,8 @@
     });
 
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
+      if (typeof activeExamCleanup === "function") activeExamCleanup();
+      document.getElementById("viewerBody").innerHTML = "";
       document.getElementById("viewerDialog")?.close();
     });
 
