@@ -28,9 +28,7 @@
       position: relative;
     }
 
-    .bg-layer {
-      position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14;
-    }
+    .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14; }
     .bg-layer__video {
       width: 100%; height: 100%; object-fit: cover;
       transform: scale(1.03); filter: brightness(0.42) contrast(1.08);
@@ -248,7 +246,6 @@
       { id: "human-rights", label: "حقوق الإنسان", pdfDir: "human-rights/", sumDir: "summarize/human-rights-sm/", vidDir: "videos/human-rights/", examDir: "exams/human-rights/" }
     ];
 
-    // روابط خارجية اختيارية (YouTube / Drive) لو حبيت تضيف فيديو من غير رفع MP4 على GitHub
     const DOCTOR_VIDEOS = {
       anatomy: [], fundamentals: [], "medical-terminology": [], physiology: [], "human-rights": []
     };
@@ -266,24 +263,22 @@
       "العاشرة": 10, "العاشر": 10
     };
 
-    function extractLectureOrder(title) {
-      const cMatch = title.match(/(?:^|[\s_-])c\s*(\d+)(?:$|[\s_-])/i) || title.match(/\bc\s*(\d+)\b/i);
-      if (cMatch) return [0, Number(cMatch[1]), title];
+    function extractLectureNumber(title) {
+      const cMatch = title.match(/c\s*(\d+)/i);
+      if (cMatch) return Number(cMatch[1]);
       for (const [word, num] of Object.entries(ARABIC_ORD)) {
-        if (title.includes(word)) return [1, num, title];
+        if (title.includes(word)) return num;
       }
       const numMatch = title.match(/(\d+)/);
-      if (numMatch) return [2, Number(numMatch[1]), title];
-      return [3, 9999, title];
+      return numMatch ? Number(numMatch[1]) : 9999;
     }
 
     function sortLectures(list) {
       return [...list].sort((a, b) => {
-        const [ga, na, ta] = extractLectureOrder(a.title);
-        const [gb, nb, tb] = extractLectureOrder(b.title);
-        if (ga !== gb) return ga - gb;
+        const na = extractLectureNumber(a.title);
+        const nb = extractLectureNumber(b.title);
         if (na !== nb) return na - nb;
-        return ta.localeCompare(tb, "ar", { numeric: true });
+        return a.title.localeCompare(b.title, "ar", { numeric: true });
       });
     }
 
@@ -303,8 +298,8 @@
     })();
 
     async function loadRepoFiles() {
-      const apiUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${BRANCH}?recursive=1`;
-      const res = await fetch(apiUrl);
+      const apiUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${BRANCH}?recursive=1&_=${Date.now()}`;
+      const res = await fetch(apiUrl, { cache: "no-store" });
       if (!res.ok) throw new Error("API error");
       const data = await res.json();
       const blobs = (data.tree || []).filter((item) => item.type === "blob");
@@ -359,7 +354,7 @@
 
       const dlg = document.getElementById("viewerDialog");
       document.getElementById("viewerDownloadLink").style.display = "none";
-      document.getElementById("viewerTabLink").href = exam.url;
+      document.getElementById("viewerTabLink").style.display = "none";
       document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title}`;
       const body = document.getElementById("viewerBody");
       body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
@@ -367,7 +362,7 @@
 
       let questions = [];
       try {
-        const res = await fetch(exam.url);
+        const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
         const data = await res.json();
         questions = Array.isArray(data) ? data : (data.questions || []);
       } catch {
@@ -528,6 +523,7 @@
       const dl = document.getElementById("viewerDownloadLink");
       const tab = document.getElementById("viewerTabLink");
       document.getElementById("viewerTitle").textContent = item.title;
+      tab.style.display = "inline-block";
       tab.href = item.url;
 
       if (type === "pdf") {
