@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "From which language does the word 'anatome' originate?",
+    "options": [
+      "Latin",
+      "Greek",
+      "French",
+      "German"
+    ],
+    "answer": 1,
+    "explanation_en": "The word anatome is of Greek origin, meaning 'cutting up' (ana = up; tome = cutting)."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the literal meaning of the Greek word 'anatome'?",
+    "options": [
+      "Living body",
+      "Cutting up",
+      "Microscopic view",
+      "Body cavity"
+    ],
+    "answer": 1,
+    "explanation_en": "Anatome comes from Greek 'ana' (up) and 'tome' (cutting), meaning cutting up."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Anatomy is best defined as the science that deals with the:",
+    "options": [
+      "Function of organs",
+      "Structure of the body",
+      "Treatment of diseases",
+      "Chemical reactions in cells"
+    ],
+    "answer": 1,
+    "explanation_en": "Anatomy is defined in the lecture as the science which deals with the structure of the body."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which subdivision of anatomy is studied on dead preserved bodies usually with the naked eye?",
+    "options": [
+      "Histology",
+      "Embryology",
+      "Cadaveric anatomy",
+      "Genetics"
+    ],
+    "answer": 2,
+    "explanation_en": "Cadaveric anatomy (gross anatomy) is studied on dead preserved bodies usually with the naked eye (macroscopic)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Another name for cadaveric anatomy is:",
+    "options": [
+      "Microscopic anatomy",
+      "Developmental anatomy",
+      "Gross anatomy",
+      "Surface anatomy"
+    ],
+    "answer": 2,
+    "explanation_en": "Cadaveric anatomy is also called gross (macroscopic) anatomy."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which subdivision of anatomy involves the study of structures with the aid of a microscope?",
+    "options": [
+      "Radiographic anatomy",
+      "Histology",
+      "Living anatomy",
+      "Gross anatomy"
+    ],
+    "answer": 1,
+    "explanation_en": "Histology (microscopic anatomy) is the study of structures with the aid of a microscope."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Embryology is also known as:",
+    "options": [
+      "Macroscopic anatomy",
+      "Developmental anatomy",
+      "Surface anatomy",
+      "Living anatomy"
+    ],
+    "answer": 1,
+    "explanation_en": "Embryology (developmental anatomy) is the study of prenatal developmental changes in an individual."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What does embryology specifically study?",
+    "options": [
+      "Information in chromosomes",
+      "Prenatal developmental changes in an individual",
+      "Bones using plain radiography",
+      "Deeper organs in relation to skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Embryology studies the prenatal developmental changes in an individual."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which subdivision deals with the study of information present in the chromosomes?",
+    "options": [
+      "Histology",
+      "Genetics",
+      "Embryology",
+      "Radiographic anatomy"
+    ],
+    "answer": 1,
+    "explanation_en": "Genetics deals with the study of information present in the chromosomes."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Living anatomy is studied using which of the following methods?",
+    "options": [
+      "Microscopy on dead tissue",
+      "Inspection and endoscopy",
+      "Dissection of preserved bodies",
+      "Chromosome analysis"
+    ],
+    "answer": 1,
+    "explanation_en": "Living anatomy is studied by inspection and endoscopy (such as bronchoscopy and gastroscopy)."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Bronchoscopy and gastroscopy are examples of tools used in:",
+    "options": [
+      "Surface anatomy",
+      "Living anatomy",
+      "Embryology",
+      "Histology"
+    ],
+    "answer": 1,
+    "explanation_en": "Endoscopy, including bronchoscopy and gastroscopy, is used in the study of living anatomy."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which subdivision studies deeper parts of the body in relation to the skin surface?",
+    "options": [
+      "Surface anatomy",
+      "Radiographic anatomy",
+      "Genetics",
+      "Cadaveric anatomy"
+    ],
+    "answer": 0,
+    "explanation_en": "Surface anatomy is the study of deeper parts of the body in relation to the skin surface."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Surface anatomy is particularly helpful in:",
+    "options": [
+      "Microscopic slide preparation",
+      "Clinical practice and surgical operations",
+      "Studying chromosomes",
+      "Prenatal development"
+    ],
+    "answer": 1,
+    "explanation_en": "Surface anatomy is helpful in clinical practice and surgical operations."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Radiographic anatomy studies bones and deeper organs using all of the following EXCEPT:",
+    "options": [
+      "Plain radiography",
+      "Ultrasound",
+      "Computerised tomography",
+      "Endoscopy"
+    ],
+    "answer": 3,
+    "explanation_en": "Radiographic anatomy uses plain radiography, ultrasound, or computerised tomography; endoscopy is used in living anatomy."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "In the standard anatomical position, the body is:",
+    "options": [
+      "Lying flat on the back",
+      "Standing upright and facing forward",
+      "Sitting with legs crossed",
+      "Standing with palms facing backward"
+    ],
+    "answer": 1,
+    "explanation_en": "In the anatomical position, the person is standing upright, facing forward."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "In the anatomical position, how are the arms and palms positioned?",
+    "options": [
+      "Arms raised overhead, palms facing inward",
+      "Arms hanging at the sides, palms facing forward",
+      "Arms crossed over chest, palms facing backward",
+      "Arms at the sides, palms facing the thighs"
+    ],
+    "answer": 1,
+    "explanation_en": "Each arm hangs on either side of the body, with the palms facing forward."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In the anatomical position, how are the legs and feet positioned?",
+    "options": [
+      "Legs crossed, toes pointed outward",
+      "Legs parallel, feet flat on the floor and facing forward",
+      "Legs wide apart, heels raised",
+      "Legs bent slightly, feet facing sideways"
+    ],
+    "answer": 1,
+    "explanation_en": "The legs are parallel, with the feet flat on the floor and facing forward."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which plane divides the body into two equal right and left halves?",
+    "options": [
+      "Parasagittal plane",
+      "Frontal (coronal) plane",
+      "Sagittal (median) plane",
+      "Transverse plane"
+    ],
+    "answer": 2,
+    "explanation_en": "The sagittal (median) plane divides the body into 2 equal halves (right and left)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which plane divides the body into two unequal right and left parts?",
+    "options": [
+      "Median plane",
+      "Parasagittal (paramedian) plane",
+      "Coronal plane",
+      "Cross plane"
+    ],
+    "answer": 1,
+    "explanation_en": "The parasagittal (paramedian) plane divides the body into 2 unequal parts (right and left)."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "The frontal (coronal) plane divides the body into:",
+    "options": [
+      "Right and left halves",
+      "Superior and inferior parts",
+      "Anterior and posterior parts",
+      "Superficial and deep layers"
+    ],
+    "answer": 2,
+    "explanation_en": "The frontal (coronal) plane divides the body into anterior and posterior parts."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which plane is also called the cross plane and divides the body into superior and inferior parts?",
+    "options": [
+      "Sagittal plane",
+      "Frontal plane",
+      "Transverse plane",
+      "Paramedian plane"
+    ],
+    "answer": 2,
+    "explanation_en": "The transverse (cross) plane divides the body into superior and inferior parts."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What does the anatomical term 'superior' (cranial) mean?",
+    "options": [
+      "Away from the head",
+      "Near to the head",
+      "Near to the back",
+      "Away from the midline"
+    ],
+    "answer": 1,
+    "explanation_en": "Superior (cranial) means near to the head."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which term is synonymous with 'inferior'?",
+    "options": [
+      "Cranial",
+      "Ventral",
+      "Caudal",
+      "Dorsal"
+    ],
+    "answer": 2,
+    "explanation_en": "Inferior (caudal) means away from the head."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "The term 'anterior' (ventral) refers to a structure that is:",
+    "options": [
+      "Near to the back",
+      "Near to the front",
+      "Near to the trunk",
+      "Away from the skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Anterior (ventral) means near to the front."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which term means 'near to the back'?",
+    "options": [
+      "Ventral",
+      "Anterior",
+      "Posterior (dorsal)",
+      "Medial"
+    ],
+    "answer": 2,
+    "explanation_en": "Posterior (dorsal) means near to the back."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "A structure that is located near to the median plane is described as:",
+    "options": [
+      "Lateral",
+      "Medial",
+      "Distal",
+      "Superficial"
+    ],
+    "answer": 1,
+    "explanation_en": "Medial means near to the median plane."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What does the term 'lateral' indicate?",
+    "options": [
+      "Near to the median plane",
+      "Away from the median plane",
+      "Near to the trunk",
+      "Near to the skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Lateral means away from the median plane."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which term describes a structure located near to the trunk?",
+    "options": [
+      "Distal",
+      "Proximal",
+      "Superficial",
+      "Caudal"
+    ],
+    "answer": 1,
+    "explanation_en": "Proximal means near to the trunk."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "A structure located away from the trunk is described as:",
+    "options": [
+      "Proximal",
+      "Medial",
+      "Distal",
+      "Deep"
+    ],
+    "answer": 2,
+    "explanation_en": "Distal means away from the trunk."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the meaning of the term 'superficial'?",
+    "options": [
+      "Away from the skin",
+      "Near to the skin (surface)",
+      "Near to the head",
+      "Toward the median plane"
+    ],
+    "answer": 1,
+    "explanation_en": "Superficial means near to the skin (closer to the surface of the body)."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "The term 'deep' refers to a structure that is:",
+    "options": [
+      "Closer to the surface of the body",
+      "Away from the skin (surface)",
+      "Near to the midline",
+      "Near to the front"
+    ],
+    "answer": 1,
+    "explanation_en": "Deep means away from the skin (surface of the body)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which movement is defined as the approximation of two parts (decreasing the angle between them)?",
+    "options": [
+      "Extension",
+      "Flexion",
+      "Abduction",
+      "Adduction"
+    ],
+    "answer": 1,
+    "explanation_en": "Flexion is the approximation of two parts, decreasing the angle between them."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Straightening or increasing the angle between two parts is known as:",
+    "options": [
+      "Flexion",
+      "Extension",
+      "Medial rotation",
+      "Circumduction"
+    ],
+    "answer": 1,
+    "explanation_en": "Extension is straightening, which increases the angle between two parts."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Moving a limb away from the median plane is called:",
+    "options": [
+      "Adduction",
+      "Abduction",
+      "Flexion",
+      "Medial rotation"
+    ],
+    "answer": 1,
+    "explanation_en": "Abduction is movement away from the median plane."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Moving a limb toward the median plane is called:",
+    "options": [
+      "Abduction",
+      "Adduction",
+      "Lateral rotation",
+      "Extension"
+    ],
+    "answer": 1,
+    "explanation_en": "Adduction is movement toward the median plane."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the combined movement of flexion, extension, abduction, and adduction?",
+    "options": [
+      "Lateral rotation",
+      "Medial rotation",
+      "Circumduction",
+      "Approximation"
+    ],
+    "answer": 2,
+    "explanation_en": "Circumduction is the combined movement of flexion, extension, abduction, and adduction."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "The ventral body cavity is divided by which structure into the thoracic cavity and the abdominal cavity?",
+    "options": [
+      "Vertebral column",
+      "Diaphragm",
+      "Sternum",
+      "Pelvic floor"
+    ],
+    "answer": 1,
+    "explanation_en": "The ventral body cavity is divided by the diaphragm into the thoracic cavity and the abdominal cavity."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which organs are contained in the thoracic cavity, superior to the diaphragm?",
+    "options": [
+      "Stomach and liver",
+      "Heart and lungs",
+      "Urinary bladder and rectum",
+      "Brain and spinal cord"
+    ],
+    "answer": 1,
+    "explanation_en": "The thoracic cavity is superior to the diaphragm and contains the heart and lungs."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which cavity contains the stomach, intestine, and liver?",
+    "options": [
+      "Thoracic cavity",
+      "Abdominal cavity",
+      "Pelvic cavity",
+      "Cranial cavity"
+    ],
+    "answer": 1,
+    "explanation_en": "The abdominal cavity is inferior to the diaphragm and contains the stomach, intestine, and liver."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "The dorsal body cavity is divided into two continuous parts: the cranial cavity and the:",
+    "options": [
+      "Thoracic cavity",
+      "Abdominal cavity",
+      "Spinal (vertebral) cavity",
+      "Pelvic cavity"
+    ],
+    "answer": 2,
+    "explanation_en": "The dorsal body cavity is divided into the cranial cavity (brain) and the spinal/vertebral cavity (spinal cord)."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Histology is also called macroscopic anatomy because it is studied with the naked eye.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Histology is microscopic anatomy studied with the aid of a microscope; cadaveric (gross) anatomy is macroscopic."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "In the anatomical position, the palms of the hands face forward.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. In the standard anatomical position, each arm hangs on either side of the body with the palms facing forward."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The parasagittal (paramedian) plane divides the body into two equal right and left halves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The sagittal (median) plane divides the body into equal halves; the parasagittal plane divides it into unequal parts."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The transverse plane divides the body into superior and inferior parts.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The transverse (cross) plane divides the body into superior and inferior parts."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The anatomical term 'anterior' is synonymous with 'dorsal'.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Anterior is synonymous with ventral (near to front), whereas posterior is synonymous with dorsal (near to back)."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The term 'distal' means away from the trunk.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Proximal means near to the trunk, and distal means away from the trunk."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Lateral rotation is rotation toward the median plane.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Lateral rotation is rotation away from the median plane; medial rotation is rotation toward the median plane."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The pelvic cavity is continuous superiorly with the abdominal cavity and contains the urinary bladder and parts of the male and female genital organs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The abdominal cavity is continuous inferiorly with the pelvic cavity, which contains the urinary bladder and reproductive organs."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The cranial cavity is part of the ventral body cavity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The cranial cavity and spinal (vertebral) cavity make up the dorsal body cavity."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The spinal cavity is the space inside the vertebral column and contains the spinal cord.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The spinal (vertebral) cavity is inside the vertebral column and contains the spinal cord."
+  }
+]
