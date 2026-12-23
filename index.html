@@ -13,6 +13,7 @@
       --muted: #94a3b8;
       --cyan: #00d4ff;
       --gold: #facc15;
+      --whatsapp: #22c55e;
       --border: rgba(255, 255, 255, 0.12);
     }
     * { box-sizing: border-box; }
@@ -22,6 +23,8 @@
       background: var(--bg);
       color: var(--text);
       min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
 
     /* شاشة البداية بالفيديو */
@@ -72,6 +75,12 @@
       color: #cbd5e1;
       font-size: 14px;
     }
+    .mark-splash__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
     .mark-splash__btn {
       padding: 12px 34px;
       border: 0;
@@ -81,6 +90,16 @@
       font-weight: 800;
       font-size: 15px;
       cursor: pointer;
+      text-decoration: none;
+    }
+    .mark-splash__wa {
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: var(--whatsapp);
+      color: #070b14;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
     }
     .mark-splash.is-done {
       opacity: 0;
@@ -119,7 +138,7 @@
       gap: 8px;
       align-items: center;
     }
-    .tab, input[type="search"] {
+    .tab, .mode-tab, input[type="search"] {
       background: var(--panel);
       color: var(--text);
       border: 1px solid var(--border);
@@ -128,24 +147,43 @@
       font-size: 13px;
       cursor: pointer;
     }
-    .tab.active {
+    .tab.active, .mode-tab.active {
       background: var(--cyan);
       color: #070b14;
       border-color: transparent;
       font-weight: 700;
     }
+    .wa-btn {
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--whatsapp);
+      color: #070b14;
+      font-weight: 800;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    /* شريط الخانات (الكل / PDF / الملخصات) */
+    .mode-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .mode-tabs { display: flex; flex-wrap: wrap; gap: 8px; }
 
     /* الشبكة والبطاقات */
     main {
+      flex: 1;
+      width: 100%;
       max-width: 1220px;
       margin: 0 auto;
       padding: 20px;
     }
     .stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 18px;
       color: var(--muted);
       font-size: 13px;
     }
@@ -174,6 +212,14 @@
       line-height: 1.5;
       word-break: break-word;
     }
+    .card__thumb {
+      width: 100%;
+      height: 165px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: #070b14;
+      border: 1px solid var(--border);
+    }
     .card__actions {
       margin-top: auto;
       display: flex;
@@ -199,17 +245,31 @@
       border-color: transparent;
     }
 
+    /* الفوتر */
+    footer {
+      border-top: 1px solid var(--border);
+      background: var(--panel);
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
     /* نافذة المعاينة والاختبار */
     dialog {
-      width: min(940px, 95vw);
-      max-height: 90vh;
+      width: min(980px, 96vw);
+      max-height: 92vh;
       background: var(--panel);
       color: var(--text);
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 18px;
     }
-    dialog::backdrop { background: rgba(0, 0, 0, 0.78); }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.8); }
     .modal-head {
       display: flex;
       justify-content: space-between;
@@ -217,10 +277,18 @@
       gap: 12px;
       margin-bottom: 12px;
     }
+    .modal-actions { display: flex; gap: 8px; align-items: center; }
     .modal-img {
       width: 100%;
       max-height: 76vh;
       object-fit: contain;
+      border-radius: 10px;
+      background: #070b14;
+    }
+    .modal-frame {
+      width: 100%;
+      height: 74vh;
+      border: 1px solid var(--border);
       border-radius: 10px;
       background: #070b14;
     }
@@ -258,7 +326,10 @@
       <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
       <h1 class="mark-splash__title">MARK NUB</h1>
       <p class="mark-splash__meta">66 محاضرة • 66 ملخص إنفوجرافيك • اختبارات تفاعلية</p>
-      <button id="enterPlatformBtn" type="button" class="mark-splash__btn">دخول المنصة</button>
+      <div class="mark-splash__actions">
+        <button id="enterPlatformBtn" type="button" class="mark-splash__btn">دخول المنصة</button>
+        <a id="splashWaLink" class="mark-splash__wa" target="_blank" rel="noopener">تواصل واتساب</a>
+      </div>
     </div>
   </div>
 
@@ -268,18 +339,36 @@
       <span>MARK NUB — الفرقة الأولى تمريض</span>
     </div>
     <div class="controls" id="tabs"></div>
-    <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." />
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." />
+      <a id="headerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب</a>
+    </div>
   </header>
 
   <main>
-    <div class="stats" id="stats">جاري تحميل المحاضرات والملخصات...</div>
+    <div class="mode-bar">
+      <div class="mode-tabs" id="modeTabs">
+        <button class="mode-tab active" data-mode="all" type="button">الكل</button>
+        <button class="mode-tab" data-mode="pdf" type="button">خانة PDF</button>
+        <button class="mode-tab" data-mode="summaries" type="button">خانة الملخصات</button>
+      </div>
+      <div class="stats" id="stats">جاري تحميل المحاضرات والملخصات...</div>
+    </div>
     <div class="grid" id="lecturesGrid"></div>
   </main>
+
+  <footer>
+    <span>MARK NUB • Developer: MARK</span>
+    <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب الدعم والاستفسارات</a>
+  </footer>
 
   <dialog id="viewerDialog">
     <div class="modal-head">
       <strong id="viewerTitle"></strong>
-      <button class="btn" id="closeViewerBtn" type="button">إغلاق</button>
+      <div class="modal-actions">
+        <a id="viewerExternalLink" class="btn" target="_blank" rel="noopener" style="display:none;">فتح في تبويب</a>
+        <button class="btn" id="closeViewerBtn" type="button">إغلاق</button>
+      </div>
     </div>
     <div id="viewerBody"></div>
   </dialog>
@@ -289,6 +378,16 @@
     const REPO_NAME = "mark-nub";
     const BRANCH = "main";
     const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/`;
+
+    // حط رقمك هنا بصيغة دولية بدون + أو أصفار بادئة (مثال: 2010XXXXXXXX)
+    const WHATSAPP_PHONE = "201XXXXXXXXX";
+    const WHATSAPP_TEXT = encodeURIComponent("أهلاً بك، لدي استفسار بخصوص منصة MARK NUB للتمريض.");
+    const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${WHATSAPP_TEXT}`;
+
+    ["splashWaLink", "headerWaLink", "footerWaLink"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.href = WHATSAPP_URL;
+    });
 
     const SUBJECTS = [
       { id: "all", label: "الكل" },
@@ -318,6 +417,7 @@
 
     let allLectures = [...FALLBACK_LECTURES];
     let activeSubject = "all";
+    let activeMode = "all"; // all | pdf | summaries
     let searchQuery = "";
 
     // إغلاق شاشة البداية وتفريغ الفيديو لتخفيف الذاكرة
@@ -400,7 +500,7 @@
     function renderTabs() {
       const tabsEl = document.getElementById("tabs");
       tabsEl.innerHTML = SUBJECTS.map(
-        (s) => `<button class="tab ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}">${s.label}</button>`
+        (s) => `<button class="tab ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}" type="button">${s.label}</button>`
       ).join("");
 
       tabsEl.querySelectorAll(".tab").forEach((btn) => {
@@ -412,9 +512,26 @@
       });
     }
 
+    function openPdfViewer(lecture) {
+      const dlg = document.getElementById("viewerDialog");
+      const extLink = document.getElementById("viewerExternalLink");
+      document.getElementById("viewerTitle").textContent = `فتح PDF: ${lecture.title}`;
+      extLink.href = lecture.pdfUrl;
+      extLink.style.display = "inline-block";
+
+      const viewerUrl = `https://docs.google.com/gview?embedded=1&url=${encodeURIComponent(lecture.pdfUrl)}`;
+      document.getElementById("viewerBody").innerHTML = `
+        <iframe class="modal-frame" src="${viewerUrl}" title="${lecture.title}"></iframe>
+      `;
+      dlg.showModal();
+    }
+
     function openSummary(lecture) {
       const dlg = document.getElementById("viewerDialog");
+      const extLink = document.getElementById("viewerExternalLink");
       document.getElementById("viewerTitle").textContent = `ملخص: ${lecture.title}`;
+      extLink.href = lecture.summaryUrl;
+      extLink.style.display = "inline-block";
       document.getElementById("viewerBody").innerHTML = `
         <img class="modal-img" src="${lecture.summaryUrl}" alt="${lecture.title}"
              onerror="this.replaceWith(Object.assign(document.createElement('p'),{textContent:'تعذر تحميل صورة الملخص، تأكد من تطابق الاسم في summarize/'}))" />
@@ -424,6 +541,8 @@
 
     function openQuickQuiz(lecture) {
       const dlg = document.getElementById("viewerDialog");
+      const extLink = document.getElementById("viewerExternalLink");
+      extLink.style.display = "none";
       document.getElementById("viewerTitle").textContent = `اختبار سريع: ${lecture.title}`;
       const questions = [
         {
@@ -437,7 +556,7 @@
       const body = document.getElementById("viewerBody");
       body.innerHTML = questions.map((item, qi) => `
         <p><strong>${qi + 1}. ${item.q}</strong></p>
-        ${item.opts.map((o, oi) => `<button class="quiz-opt" data-qi="${qi}" data-oi="${oi}">${o}</button>`).join("")}
+        ${item.opts.map((o, oi) => `<button class="quiz-opt" data-qi="${qi}" data-oi="${oi}" type="button">${o}</button>`).join("")}
         <p id="quizFeedback" style="color:var(--cyan);font-size:13px;"></p>
       `).join("");
 
@@ -465,22 +584,33 @@
       });
 
       const subjLabel = (id) => SUBJECTS.find((s) => s.id === id)?.label || id;
+      const modeName = activeMode === "pdf" ? "خانة PDF" : activeMode === "summaries" ? "خانة الملخصات" : "الكل";
       document.getElementById("stats").textContent =
-        `المعروض: ${filtered.length} من أصل ${allLectures.length} محاضرة`;
+        `${modeName} • المعروض: ${filtered.length} من أصل ${allLectures.length} محاضرة`;
 
       const grid = document.getElementById("lecturesGrid");
-      grid.innerHTML = filtered.map((lec, idx) => `
-        <article class="card">
-          <span class="card__subj">${subjLabel(lec.subject)}</span>
-          <h3 class="card__title">${lec.title}</h3>
-          <div class="card__actions">
-            <a class="btn btn--primary" href="${lec.pdfUrl}" target="_blank" rel="noopener">فتح PDF</a>
-            <button class="btn" data-sum="${idx}" type="button">الملخص</button>
-            <button class="btn" data-quiz="${idx}" type="button">اختبار</button>
-          </div>
-        </article>
-      `).join("");
+      grid.innerHTML = filtered.map((lec, idx) => {
+        const showThumb = activeMode !== "pdf";
+        const showSumBtn = activeMode !== "pdf";
+        const showPdfBtn = activeMode !== "summaries";
 
+        return `
+          <article class="card">
+            <span class="card__subj">${subjLabel(lec.subject)}</span>
+            <h3 class="card__title">${lec.title}</h3>
+            ${showThumb ? `<img class="card__thumb" src="${lec.summaryUrl}" alt="${lec.title}" loading="lazy" onerror="this.style.display='none'" />` : ""}
+            <div class="card__actions">
+              ${showPdfBtn ? `<button class="btn btn--primary" data-pdf="${idx}" type="button">فتح PDF</button>` : ""}
+              ${showSumBtn ? `<button class="btn ${activeMode === "summaries" ? "btn--primary" : ""}" data-sum="${idx}" type="button">الملخص</button>` : ""}
+              <button class="btn" data-quiz="${idx}" type="button">اختبار</button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-pdf]").forEach((btn) => {
+        btn.addEventListener("click", () => openPdfViewer(filtered[Number(btn.dataset.pdf)]));
+      });
       grid.querySelectorAll("[data-sum]").forEach((btn) => {
         btn.addEventListener("click", () => openSummary(filtered[Number(btn.dataset.sum)]));
       });
@@ -488,6 +618,15 @@
         btn.addEventListener("click", () => openQuickQuiz(filtered[Number(btn.dataset.quiz)]));
       });
     }
+
+    document.querySelectorAll("#modeTabs .mode-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeMode = btn.dataset.mode;
+        document.querySelectorAll("#modeTabs .mode-tab").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderGrid();
+      });
+    });
 
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
       document.getElementById("viewerDialog")?.close();
