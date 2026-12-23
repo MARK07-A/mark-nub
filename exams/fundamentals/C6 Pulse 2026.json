@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which heart chamber's contraction forces waves of blood through the arteries to create the pulse?",
+    "options": [
+      "Right atrium",
+      "Left atrium",
+      "Right ventricle",
+      "Left ventricle"
+    ],
+    "answer": 3,
+    "explanation_en": "Pulse is defined as waves of blood forced through arteries by contraction of the left ventricle."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What creates the alternating expansion and recoil of arteries during each cardiac cycle?",
+    "options": [
+      "Contraction of the diaphragm",
+      "Waves of blood forced through the arteries",
+      "Relaxation of the vena cava",
+      "Closing of the tricuspid valve only"
+    ],
+    "answer": 1,
+    "explanation_en": "The pulse consists of waves of blood created by alternating expansion and recoil of arteries during each cardiac cycle."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Where are the cardiac centers that control the heart located?",
+    "options": [
+      "Cerebral cortex",
+      "Medulla of the brain stem",
+      "Cerebellum",
+      "Spinal cord"
+    ],
+    "answer": 1,
+    "explanation_en": "The cardiac centers located in the medulla of the brain stem control the heart through sympathetic or parasympathetic innervations."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Through which two nervous system pathways do the cardiac centers regulate the heart?",
+    "options": [
+      "Somatic and sensory",
+      "Sympathetic and parasympathetic innervations",
+      "Motor and olfactory",
+      "Voluntary and reflex"
+    ],
+    "answer": 1,
+    "explanation_en": "The cardiac centers in the medulla control the heart through sympathetic or parasympathetic innervations."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which of the following are the three main characteristics of the pulse?",
+    "options": [
+      "Rate, rhythm, and volume (amplitude/strength)",
+      "Temperature, depth, and effort",
+      "Pressure, viscosity, and color",
+      "Speed, sound, and location"
+    ],
+    "answer": 0,
+    "explanation_en": "The three characteristics of pulse are rate (frequency), rhythm (regularity), and volume (amplitude or strength)."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "How does age generally affect the normal pulse rate?",
+    "options": [
+      "Pulse rate increases with increasing age",
+      "Pulse rate decreases with increasing age",
+      "Pulse rate remains constant from birth to adulthood",
+      "Age has no effect on pulse rate"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture states that pulse rate decreases with an increase in age."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is the normal heart rate range for infants (1 month to 1 year) according to the lecture?",
+    "options": [
+      "60\u2013100 beats/min",
+      "75\u2013100 beats/min",
+      "90\u2013140 beats/min",
+      "120\u2013160 beats/min"
+    ],
+    "answer": 3,
+    "explanation_en": "Infants (1 month to 1 year) have a normal heart rate of 120\u2013160 beats/min."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is the normal heart rate range for toddlers (1 year to 3 years)?",
+    "options": [
+      "60\u2013100 beats/min",
+      "80\u2013110 beats/min",
+      "90\u2013140 beats/min",
+      "120\u2013160 beats/min"
+    ],
+    "answer": 2,
+    "explanation_en": "Toddlers (1 year to 3 years) have a normal heart rate of 90\u2013140 beats/min."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the normal heart rate range for preschool children (3 years to 6 years)?",
+    "options": [
+      "60\u2013100 beats/min",
+      "75\u2013100 beats/min",
+      "80\u2013110 beats/min",
+      "120\u2013160 beats/min"
+    ],
+    "answer": 2,
+    "explanation_en": "Preschool children (3 years to 6 years) have a normal heart rate of 80\u2013110 beats/min."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is the normal heart rate range for school-age children (6 years to 12 years)?",
+    "options": [
+      "60\u2013100 beats/min",
+      "75\u2013100 beats/min",
+      "90\u2013140 beats/min",
+      "120\u2013160 beats/min"
+    ],
+    "answer": 1,
+    "explanation_en": "School-age children (6 years to 12 years) have a normal heart rate of 75\u2013100 beats/min."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is the normal heart rate range for adolescents and adults?",
+    "options": [
+      "40\u201360 beats/min",
+      "60\u2013100 beats/min",
+      "80\u2013120 beats/min",
+      "100\u2013140 beats/min"
+    ],
+    "answer": 1,
+    "explanation_en": "The normal pulse rate for adolescents and adults is 60\u2013100 beats/min."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "How does sex affect pulse rate according to the lecture?",
+    "options": [
+      "Pulse rate in males is always double that of females",
+      "Pulse rate in females is slightly more than in males till menopause",
+      "Sex has no effect on pulse rate",
+      "Pulse rate in females is lower than in males during childhood"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture states that pulse rate in females is slightly more than in males until menopause."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "How do rest and sleep affect the pulse rate?",
+    "options": [
+      "They increase pulse rate",
+      "They decrease pulse rate",
+      "They cause atrial fibrillation",
+      "They have no effect"
+    ],
+    "answer": 1,
+    "explanation_en": "Exercise and muscular activity increase pulse rate, while rest and sleep decrease pulse rate."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "By approximately how many beats per minute does the pulse rate rise for every degree of temperature elevation?",
+    "options": [
+      "2 beats/min",
+      "5 beats/min",
+      "10 beats/min",
+      "25 beats/min"
+    ],
+    "answer": 2,
+    "explanation_en": "The pulse rate rises about 10 beats/min for every degree of temperature elevation."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "How do stress and emotions affect the heart?",
+    "options": [
+      "They decrease overall heart activity",
+      "They increase the overall activity of the heart",
+      "They cause permanent heart block",
+      "They stop sympathetic stimulation"
+    ],
+    "answer": 1,
+    "explanation_en": "Stress and emotions increase the overall activity of the heart."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a positive chronotropic drug that increases pulse rate?",
+    "options": [
+      "Digitalis (Lanoxin)",
+      "Atropine",
+      "Insulin",
+      "Aspirin"
+    ],
+    "answer": 1,
+    "explanation_en": "Positive chronotropic drugs such as atropine increase the pulse rate."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a negative chronotropic drug that decreases pulse rate?",
+    "options": [
+      "Atropine",
+      "Epinephrine",
+      "Digitalis (Lanoxin)",
+      "Caffeine"
+    ],
+    "answer": 2,
+    "explanation_en": "Negative chronotropic drugs such as digitalis (Lanoxin) decrease the pulse rate."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Why does hemorrhage increase the pulse rate?",
+    "options": [
+      "Loss of blood increases parasympathetic stimulation",
+      "Loss of blood increases sympathetic stimulation",
+      "Loss of blood decreases body temperature",
+      "Loss of blood blocks the aorta"
+    ],
+    "answer": 1,
+    "explanation_en": "Loss of blood during hemorrhage increases sympathetic stimulation, which increases the pulse rate."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How does body position affect the pulse rate?",
+    "options": [
+      "Standing or sitting pulse rate is higher than lying down",
+      "Lying down pulse rate is higher than standing",
+      "Position changes never affect pulse rate",
+      "Sitting lowers the pulse rate below sleeping rate"
+    ],
+    "answer": 0,
+    "explanation_en": "The pulse rate in a standing or sitting position is higher than in a lying down position."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How do pulmonary conditions causing poor oxygenation affect the pulse rate?",
+    "options": [
+      "They decrease the pulse rate",
+      "They increase the pulse rate",
+      "They eliminate the apical pulse",
+      "They have no effect"
+    ],
+    "answer": 1,
+    "explanation_en": "Any pulmonary diseases causing poor oxygenation increase the pulse rate."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following disease conditions DECREASES the pulse rate?",
+    "options": [
+      "Infection",
+      "Thyrotoxicosis",
+      "Anemia",
+      "Heart block"
+    ],
+    "answer": 3,
+    "explanation_en": "Infection, thyrotoxicosis, pulmonary embolism, and anemia increase pulse rate, while heart block decreases pulse rate."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a disease that increases pulse rate?",
+    "options": [
+      "Infection",
+      "Pulmonary embolism",
+      "Anemia",
+      "Heart block"
+    ],
+    "answer": 3,
+    "explanation_en": "Heart block decreases the pulse rate, whereas infection, thyrotoxicosis, pulmonary embolism, and anemia increase it."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What does 'pulse rhythm' refer to?",
+    "options": [
+      "The volume of blood ejected per beat",
+      "The time intervals between each pulse beat",
+      "The number of breaths per minute",
+      "The pressure inside the left atrium"
+    ],
+    "answer": 1,
+    "explanation_en": "Pulse rhythm refers to the time intervals between each pulse beat."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is an abnormal pulse rhythm called?",
+    "options": [
+      "Tachypnea or bradypnea",
+      "Arrhythmia or dysrhythmia",
+      "Pulse deficit",
+      "Hypotension"
+    ],
+    "answer": 1,
+    "explanation_en": "An abnormal pulse rhythm is called an arrhythmia or dysrhythmia."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which test may a physician order to document an arrhythmia?",
+    "options": [
+      "Complete blood count (CBC)",
+      "Electrocardiogram (ECG)",
+      "Chest X-ray",
+      "Urinalysis"
+    ],
+    "answer": 1,
+    "explanation_en": "To document an arrhythmia, a physician may order an electrocardiogram (ECG)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is a 'pulse deficit'?",
+    "options": [
+      "A pulse rate below 60 beats/min",
+      "The difference between the apical and radial pulse rates",
+      "A pulse rate above 100 beats/min",
+      "The absence of a carotid pulse"
+    ],
+    "answer": 1,
+    "explanation_en": "Pulse deficit is the difference between the apical and radial pulse rates caused by inefficient contractions that fail to transmit a pulse wave to the peripheral site."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "To assess a pulse deficit, which two pulse rates does the nurse compare?",
+    "options": [
+      "Temporal and carotid",
+      "Apical and radial",
+      "Femoral and popliteal",
+      "Brachial and ulnar"
+    ],
+    "answer": 1,
+    "explanation_en": "To assess a pulse deficit, the nurse assesses the radial and apical rates and then compares them."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What does pulse 'volume' refer to?",
+    "options": [
+      "The volume of blood ejected against the arterial wall with each heart contraction",
+      "The speed of blood flow in the veins",
+      "The total amount of blood in the body",
+      "The time between heartbeats"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse volume is the volume of blood ejected against the arterial wall with each heart contraction."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which of the following terms are used to describe pulse strength (volume)?",
+    "options": [
+      "Normal, thready, weak, or bounding",
+      "Tachycardia, bradycardia, or apnea",
+      "Regular or irregular only",
+      "High, medium, or silent"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse strength may be graded or described as normal, thready, weak, or bounding."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which fingers should be used to palpate a pulse?",
+    "options": [
+      "Thumb only",
+      "Tip of the middle three fingers of one hand",
+      "Little finger only",
+      "Palm of the entire hand"
+    ],
+    "answer": 1,
+    "explanation_en": "The pulse is palpated with the tip of the middle three fingers of one hand using light pressure."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which method provides the MOST accurate assessment of the pulse rate?",
+    "options": [
+      "Palpation of the radial pulse",
+      "Palpation of the dorsalis pedis pulse",
+      "Auscultation of the apical pulse with a stethoscope",
+      "Inspection of the neck veins"
+    ],
+    "answer": 2,
+    "explanation_en": "Auscultation of the apical pulse by a stethoscope provides the most accurate assessment of the pulse rate."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "When is auscultation of the apical pulse especially useful?",
+    "options": [
+      "Only during sleep",
+      "When peripheral pulses are difficult to assess or the rhythm is irregular",
+      "When measuring body temperature",
+      "When the patient is exercising"
+    ],
+    "answer": 1,
+    "explanation_en": "Auscultation of the apical pulse is useful when peripheral pulses are difficult to assess or when the rhythm of the pulse is irregular."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which part of the stethoscope is used to auscultate bowel, lung, and heart sounds?",
+    "options": [
+      "The tubing",
+      "The earpieces",
+      "The diaphragm",
+      "The bell only"
+    ],
+    "answer": 2,
+    "explanation_en": "Bowel, lung, and heart sounds are auscultated using the diaphragm of the stethoscope."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which part of the stethoscope is used to auscultate vascular and certain heart sounds?",
+    "options": [
+      "The bell",
+      "The diaphragm only",
+      "The tubing",
+      "The earpiece"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that heart and vascular sounds are auscultated using the bell of the stethoscope."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is the most common site for routine pulse assessment?",
+    "options": [
+      "Femoral",
+      "Radial",
+      "Carotid",
+      "Temporal"
+    ],
+    "answer": 1,
+    "explanation_en": "The radial artery is the most common site for routine pulse assessment."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a pulse site in the lecture?",
+    "options": [
+      "Dorsalis pedis",
+      "Posterior tibial",
+      "Popliteal",
+      "Jugular vein"
+    ],
+    "answer": 3,
+    "explanation_en": "The listed pulse sites are temporal, carotid, ulnar, brachial, radial, femoral, popliteal, posterior tibial, and dorsalis pedis."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "A pulse rate of 110 beats per minute in an adult is called:",
+    "options": [
+      "Bradycardia",
+      "Tachycardia",
+      "Dysrhythmia",
+      "Apnea"
+    ],
+    "answer": 1,
+    "explanation_en": "Tachycardia is an abnormally elevated pulse rate above 100 beats per minute in adults."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is bradycardia in adults?",
+    "options": [
+      "A pulse rate above 100 beats/min",
+      "A pulse rate below 60 beats/min",
+      "A difference between apical and radial pulses",
+      "A bounding pulse"
+    ],
+    "answer": 1,
+    "explanation_en": "Bradycardia is an abnormally slow pulse rate below 60 beats per minute in adults."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is pulsus bigeminus (bigeminy)?",
+    "options": [
+      "A premature (weak) beat alternating with two normal sinus beats",
+      "A premature (weak) beat alternating with a normal sinus (strong) beat",
+      "A pulse rate above 100 bpm",
+      "A completely absent pulse"
+    ],
+    "answer": 1,
+    "explanation_en": "Pulsus bigeminus (bigeminy) is when a premature (weak) beat alternates with a normal sinus (strong) beat."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is pulsus trigeminus (trigeminy)?",
+    "options": [
+      "A premature beat alternating with one normal sinus beat",
+      "A premature beat alternating with two normal sinus beats",
+      "Three premature beats with no normal beats",
+      "A slow regular pulse below 60 bpm"
+    ],
+    "answer": 1,
+    "explanation_en": "Pulsus trigeminus (trigeminy) is when a premature beat alternates with two normal sinus beats."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The pulse is created by the contraction of the right ventricle forcing blood into the aorta.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The pulse is created by waves of blood forced through arteries by the contraction of the left ventricle."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The pulse rate decreases as age increases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Infants have a heart rate of 120\u2013160 bpm, while adolescents and adults have 60\u2013100 bpm."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Atropine is a positive chronotropic drug that increases the pulse rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Positive chronotropic drugs such as atropine increase pulse rate."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Digitalis (Lanoxin) is a positive chronotropic drug that increases the pulse rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Digitalis (Lanoxin) is a negative chronotropic drug that decreases the pulse rate."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Pulse rate in a lying down position is higher than in a standing or sitting position.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The pulse rate in a standing or sitting position is higher than in a lying down position."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "A pulse deficit is the difference between the apical and radial pulse rates.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. It occurs when an inefficient heart contraction fails to transmit a pulse wave to the peripheral pulse site."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Light pressure with the middle three fingers is used when palpating a pulse.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Light pressure with the tips of the middle three fingers of one hand is used to locate the strongest pulsation."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Tachycardia is defined as an abnormally slow pulse rate below 60 beats per minute in adults.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. That defines bradycardia. Tachycardia is an abnormally elevated pulse rate above 100 beats per minute in adults."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Heart block is a disease condition that decreases the pulse rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture states that some diseases decrease pulse rate, such as heart block."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Hemorrhage causes a loss of blood that increases sympathetic stimulation and raises the pulse rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Loss of blood increases sympathetic stimulation, thereby increasing the pulse rate."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which of the following best defines patient positioning?",
+    "options": [
+      "Placing the patient in a specific posture to achieve therapeutic benefits, comfort, prevent complications, facilitate procedures, and promote body alignment",
+      "Restricting the patient to a flat supine posture throughout hospitalization",
+      "Applying physical restraints to limit all voluntary limb movement",
+      "Administering oral and intravenous medications according to schedule"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient positioning is defined as placing the patient in a specific posture to achieve therapeutic benefits, comfort, prevent complications, facilitate procedures, and promote body alignment."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a purpose of patient positioning?",
+    "options": [
+      "Promote comfort and rest",
+      "Prevent complications such as pressure ulcers and DVT",
+      "Increase pain and muscle strain",
+      "Facilitate procedures and examination"
+    ],
+    "answer": 2,
+    "explanation_en": "Positioning aims to relieve pain and reduce muscle strain, not increase them."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the first general principle a nurse should perform before repositioning a patient?",
+    "options": [
+      "Raise the bed to maximum height",
+      "Explain the procedure to the patient to gain cooperation and reduce anxiety",
+      "Remove all pillows and support devices from the bed",
+      "Turn off the call bell"
+    ],
+    "answer": 1,
+    "explanation_en": "Explaining the procedure to the patient helps gain cooperation and reduce anxiety."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which action demonstrates proper body mechanics for nurse safety during positioning?",
+    "options": [
+      "Adjusting bed height to waist level, bending the knees instead of the back, and using a wide base of support",
+      "Keeping the bed at its lowest level and bending strictly at the waist",
+      "Standing with feet tightly together while lifting a heavy patient alone",
+      "Pulling the patient across the mattress without a lift sheet"
+    ],
+    "answer": 0,
+    "explanation_en": "Proper body mechanics include adjusting the bed to waist level, bending the knees (not the back), maintaining a wide base of support, getting help for heavy patients, and using lift or slide sheets."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "To maintain proper body alignment during positioning, the nurse should:",
+    "options": [
+      "Hyperextend all major joints to prevent stiffness",
+      "Maintain anatomical position, support joints in functional position, and avoid hyperextension",
+      "Avoid using pillows, rolls, or sandbags",
+      "Place direct pressure on the patient's chest"
+    ],
+    "answer": 1,
+    "explanation_en": "Proper alignment requires maintaining anatomical position, supporting joints in a functional position, avoiding hyperextension, and using pillows, rolls, and sandbags."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "How frequently should a nurse reposition a bedridden patient and a chair-bound patient for pressure relief (if not contraindicated)?",
+    "options": [
+      "Every 4 hours for bedridden and every 2 hours for chair-bound",
+      "Every 2 hours (q2h) for bedridden and every 1 hour (q1h) for chair-bound",
+      "Every 6 hours for both bedridden and chair-bound",
+      "Once per shift for bedridden and every 3 hours for chair-bound"
+    ],
+    "answer": 1,
+    "explanation_en": "For pressure relief, bedridden patients should be repositioned at least every 2 hours (q2h), and chair-bound patients every 1 hour (q1h)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which support devices are used to protect bony prominences and maintain neutral body alignment?",
+    "options": [
+      "Pillows, trochanter rolls, sandbags, and heel or elbow padding",
+      "Tight elastic bandages wrapped around the thorax",
+      "Plastic sheets placed directly under the heels",
+      "Wooden splints applied over all major joints"
+    ],
+    "answer": 0,
+    "explanation_en": "Support devices include pillows, trochanter rolls, sandbags, and heel or elbow padding."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What safety check must the nurse perform before moving a patient?",
+    "options": [
+      "Remove all IV lines and urinary catheters temporarily",
+      "Check tubes, IV lines, and catheters before moving and keep the call bell within reach",
+      "Apply extra pressure on the chest to stabilize breathing",
+      "Leave the bed wheels unlocked for easier shifting"
+    ],
+    "answer": 1,
+    "explanation_en": "Comfort and safety guidelines require checking tubes, IV lines, and catheters before moving, avoiding pressure on the chest, and keeping the call bell within reach."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which items should be documented after repositioning a patient?",
+    "options": [
+      "Only the nurse's name and shift start time",
+      "Position, time, skin assessment, patient tolerance, and devices used",
+      "The patient's dietary preferences and family phone numbers",
+      "Only the room temperature and bed height"
+    ],
+    "answer": 1,
+    "explanation_en": "Documentation should include the position, time, skin assessment, tolerance, and devices used."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a medical order or contraindication affecting positioning?",
+    "options": [
+      "Patient's age and fragile skin",
+      "No head elevation after spinal anesthesia",
+      "Using a lift sheet for a heavy patient",
+      "Closing the privacy curtain"
+    ],
+    "answer": 1,
+    "explanation_en": "Medical orders and contraindications include restrictions such as no head elevation after spinal anesthesia."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is the head-of-bed angle for a Low Fowler's position, and who is it typically used for?",
+    "options": [
+      "15–30 degrees, used for cardiac patients",
+      "30–45 degrees, used for severe dyspnea",
+      "60–90 degrees, used for post-op spinal surgery",
+      "0 degrees flat, used for shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Low Fowler's position is 15–30 degrees and is commonly used for cardiac patients."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which variation of Fowler's position is the most common and is set at 30–45 degrees?",
+    "options": [
+      "Low Fowler's",
+      "Semi-Fowler's",
+      "High Fowler's",
+      "Orthopneic"
+    ],
+    "answer": 1,
+    "explanation_en": "Semi-Fowler's (30–45 degrees) is the most common position, used for feeding, dyspnea, post-op care, and NG tube care."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "High Fowler's position (60–90 degrees) is primarily indicated for:",
+    "options": [
+      "Rectal examination and enema administration",
+      "Severe dyspnea, eating, and improving lung expansion",
+      "Post-operative spine surgery and back burns",
+      "Hypotension and shock"
+    ],
+    "answer": 1,
+    "explanation_en": "High Fowler's position (60–90 degrees) is used for severe dyspnea, eating, and maximizing lung expansion."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "In which position does the patient lie flat on their back, face up, with legs extended?",
+    "options": [
+      "Prone",
+      "Supine",
+      "Lateral",
+      "Sims'"
+    ],
+    "answer": 1,
+    "explanation_en": "Supine is lying flat on the back, face upward, with legs extended."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which of the following is an indication for the supine position?",
+    "options": [
+      "Physical exam of the abdomen or chest, post-op check, and paracentesis",
+      "Drainage of mouth secretions in unconscious patients",
+      "Rectal examination and sigmoidoscopy",
+      "Proctology surgery such as hemorrhoidectomy"
+    ],
+    "answer": 0,
+    "explanation_en": "The supine position is indicated for physical exams of the abdomen and chest, post-op checks, and paracentesis."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which position involves lying on the abdomen with the face turned to the side?",
+    "options": [
+      "Supine",
+      "Prone",
+      "Lateral",
+      "Trendelenburg"
+    ],
+    "answer": 1,
+    "explanation_en": "In the prone position, the patient lies on their abdomen with the face turned to the side and arms at the sides or flexed at the head."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "The prone position is indicated for which of the following?",
+    "options": [
+      "Pregnancy and abdominal surgery",
+      "Post-op spine, back burns, drainage of mouth secretions, and improving oxygenation in ARDS",
+      "Severe cardiac and respiratory distress",
+      "Vaginal examination and childbirth"
+    ],
+    "answer": 1,
+    "explanation_en": "Prone position is used for post-op spine, back burns, drainage of mouth secretions, and improving oxygenation in ARDS (proning)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "In which patients is the prone position contraindicated?",
+    "options": [
+      "Patients with back burns",
+      "Patients with cardiac/respiratory distress, abdominal surgery, or pregnancy",
+      "Patients needing mouth secretion drainage",
+      "Patients with ARDS requiring proning"
+    ],
+    "answer": 1,
+    "explanation_en": "Prone position is contraindicated in cardiac/respiratory distress, abdominal surgery, and pregnancy."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Why is the left lateral position preferred for pregnant women?",
+    "options": [
+      "It promotes gastric emptying and prevents aspiration",
+      "It improves placental perfusion and prevents vena cava compression",
+      "It increases intracranial pressure",
+      "It distends the jugular vein for central line insertion"
+    ],
+    "answer": 1,
+    "explanation_en": "Left lateral is preferred in pregnancy because it improves placental perfusion and prevents vena cava compression."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How is the patient positioned in Sims' (semi-prone) position?",
+    "options": [
+      "Flat on the back with feet placed in stirrups",
+      "Left side-lying but more prone, with the left arm behind, right arm forward, left leg slightly flexed, and right leg sharply flexed up toward the abdomen",
+      "Kneeling on the bed with the chest down and buttocks elevated",
+      "Sitting upright leaning forward over a bedside table"
+    ],
+    "answer": 1,
+    "explanation_en": "Sims' position is a semi-prone left side-lying posture with the left arm behind, right arm forward, left leg slightly flexed, and right leg sharply flexed toward the abdomen."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which position is described as supine with legs flexed and abducted, feet in stirrups, and buttocks at the edge of the table?",
+    "options": [
+      "Dorsal lithotomy",
+      "Jackknife (Kraske)",
+      "Trendelenburg",
+      "Knee-chest"
+    ],
+    "answer": 0,
+    "explanation_en": "Dorsal lithotomy involves lying supine with legs flexed and abducted, feet in stirrups, and buttocks at the table edge."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What are the primary indications for the dorsal lithotomy position?",
+    "options": [
+      "Vaginal exam, childbirth, gynecological surgery, and catheterization",
+      "Rectal exam and sigmoidoscopy",
+      "Abdominal exam and paracentesis",
+      "Hemorrhoid surgery"
+    ],
+    "answer": 0,
+    "explanation_en": "Dorsal lithotomy is used for vaginal exams, childbirth, gynecological surgery, and catheterization."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "In the Trendelenburg position, how is the bed tilted?",
+    "options": [
+      "Whole bed tilted head down 15–30 degrees (head lower than feet)",
+      "Whole bed tilted head up with feet down",
+      "Only the head of the bed raised 30–45 degrees",
+      "Bed bent at the middle with hips flexed"
+    ],
+    "answer": 0,
+    "explanation_en": "In Trendelenburg, the whole bed is tilted head down 15–30 degrees so the head is lower than the feet."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following is an indication for the Trendelenburg position?",
+    "options": [
+      "Increased intracranial pressure (ICP)",
+      "Hypotension, shock, and central line insertion (distends jugular vein)",
+      "Severe respiratory distress",
+      "Post-esophageal surgery"
+    ],
+    "answer": 1,
+    "explanation_en": "Trendelenburg is indicated for hypotension/shock (to increase venous return) and central line insertion (to distend the jugular vein)."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which complication can occur from improper or prolonged use of the Trendelenburg position?",
+    "options": [
+      "Increased ICP, dyspnea, aspiration, and retinal detachment",
+      "Foot drop and muscle atrophy",
+      "Constipation and anorexia",
+      "Urinary stasis and renal calculi"
+    ],
+    "answer": 0,
+    "explanation_en": "Complications of Trendelenburg include increased ICP, dyspnea, aspiration, and retinal detachment."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Reverse Trendelenburg position (whole bed tilted head up, feet down) is indicated to:",
+    "options": [
+      "Prevent aspiration, promote gastric emptying, support post-esophageal surgery, and improve breathing",
+      "Treat acute shock by lowering the head below the feet",
+      "Provide first aid for umbilical cord prolapse",
+      "Perform proctology surgery"
+    ],
+    "answer": 0,
+    "explanation_en": "Reverse Trendelenburg prevents aspiration, promotes gastric emptying, aids post-esophageal surgery, and improves breathing."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which position is used as first aid for umbilical cord prolapse or uterine prolapse, as well as sigmoidoscopy?",
+    "options": [
+      "Orthopneic",
+      "Knee-chest",
+      "Supine with legs elevated",
+      "Reverse Trendelenburg"
+    ],
+    "answer": 1,
+    "explanation_en": "The knee-chest position is indicated for rectal/vaginal exams, sigmoidoscopy, and first aid for cord or uterine prolapse."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which position involves sitting upright and leaning forward over a bedside table with pillows to allow maximum chest expansion?",
+    "options": [
+      "Orthopneic position",
+      "Sims' position",
+      "Jackknife position",
+      "Low Fowler's position"
+    ],
+    "answer": 0,
+    "explanation_en": "The orthopneic position allows maximum chest expansion using accessory muscles for patients with severe dyspnea, COPD, asthma, heart failure, or orthopnea."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Jackknife (Kraske) position is primarily indicated for:",
+    "options": [
+      "Proctology surgery such as hemorrhoids",
+      "Vaginal delivery",
+      "Severe dyspnea in COPD",
+      "Central line insertion"
+    ],
+    "answer": 0,
+    "explanation_en": "Jackknife (Kraske) position is prone with hips flexed and table bent at the middle, used for proctology surgery (hemorrhoids)."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "How high are the legs raised in the 'Supine with Legs Elevated' position?",
+    "options": [
+      "15–20 cm above heart level",
+      "45–60 cm above heart level",
+      "5–10 cm below heart level",
+      "90 degrees vertically"
+    ],
+    "answer": 0,
+    "explanation_en": "In Supine with Legs Elevated, the legs are raised on pillows 15–20 cm above heart level to improve venous return."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following is a musculoskeletal complication of improper positioning and immobility?",
+    "options": [
+      "Atelectasis",
+      "Muscle atrophy, weakness, joint contractures, and foot drop",
+      "Orthostatic hypotension",
+      "Constipation"
+    ],
+    "answer": 1,
+    "explanation_en": "Musculoskeletal complications include muscle atrophy, weakness, joint contractures, and foot drop."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What is listed as the most important integumentary complication of improper positioning?",
+    "options": [
+      "Pressure ulcers (Stage I–IV)",
+      "Hypostatic pneumonia",
+      "Renal calculi",
+      "Nerve compression"
+    ],
+    "answer": 0,
+    "explanation_en": "Pressure ulcers (Stage I–IV) are the most important integumentary complication of immobility and improper positioning."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Atelectasis is classified as which type of complication of immobility?",
+    "options": [
+      "Respiratory",
+      "Cardiovascular",
+      "Gastrointestinal",
+      "Urinary"
+    ],
+    "answer": 0,
+    "explanation_en": "Atelectasis is a respiratory complication of immobility and improper positioning."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which set correctly lists cardiovascular complications of immobility?",
+    "options": [
+      "Orthostatic hypotension, DVT (venous stasis), thromboembolism, and increased cardiac workload",
+      "Constipation and anorexia",
+      "Urinary stasis, UTI, and renal calculi",
+      "Joint contractures and foot drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiovascular complications include orthostatic hypotension, DVT (venous stasis), thromboembolism, and increased cardiac workload."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Decreased peristalsis leading to constipation and anorexia is which type of complication?",
+    "options": [
+      "Neurological",
+      "Gastrointestinal",
+      "Urinary",
+      "Respiratory"
+    ],
+    "answer": 1,
+    "explanation_en": "Gastrointestinal complications of immobility include constipation (due to decreased peristalsis) and anorexia."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Urinary stasis resulting from immobility can lead to:",
+    "options": [
+      "UTI and renal calculi",
+      "Nerve compression",
+      "Atelectasis",
+      "Deep vein thrombosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Urinary stasis increases the risk of urinary tract infection (UTI) and renal calculi."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following is an appropriate NANDA nursing diagnosis related to positioning?",
+    "options": [
+      "Risk for Impaired Skin Integrity related to prolonged pressure and moisture",
+      "Improved Physical Mobility related to prolonged bed rest",
+      "Enhanced Gas Exchange related to supine positioning",
+      "Decreased Risk for Injury related to improper alignment"
+    ],
+    "answer": 0,
+    "explanation_en": "Listed NANDA diagnoses include Impaired Physical Mobility, Risk for Impaired Skin Integrity, Risk for Disuse Syndrome, Ineffective Breathing Pattern, and Risk for Injury."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is a target respiratory goal in the planning phase for positioning care?",
+    "options": [
+      "Patient will maintain effective breathing with SpO2 > 95%",
+      "Patient will maintain a respiratory rate below 8 breaths/min",
+      "Patient will avoid deep breathing exercises",
+      "Patient will remain strictly flat in bed"
+    ],
+    "answer": 0,
+    "explanation_en": "A planning goal is for the patient to maintain effective breathing with SpO2 > 95%."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "During implementation, how often should the nurse perform passive range-of-motion (ROM) exercises to prevent contractures?",
+    "options": [
+      "Once a week",
+      "3 times/day",
+      "Once every 48 hours",
+      "Only upon discharge"
+    ],
+    "answer": 1,
+    "explanation_en": "Passive ROM exercises are recommended 3 times/day to prevent contractures."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which finding during the evaluation phase indicates the absence of DVT?",
+    "options": [
+      "No calf pain or swelling",
+      "Presence of redness over bony prominences",
+      "Severe dyspnea while lying flat",
+      "Inability to dorsiflex the foot"
+    ],
+    "answer": 0,
+    "explanation_en": "Evaluation criteria include no DVT signs such as calf pain or swelling."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Explaining the positioning procedure to the patient helps gain cooperation and reduce anxiety.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Explaining the procedure is a core principle to gain cooperation and reduce anxiety."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Suffocation can occur as a complication of the prone position if the patient's face is not turned to the side.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "In the prone position, the face must be turned to the side to prevent suffocation; pressure on genitalia and breasts is also a complication."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The knee-chest position is very embarrassing for patients, so the nurse should provide privacy and keep it short.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The handout notes that the knee-chest position is very embarrassing and requires privacy and a short duration."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Trendelenburg position is recommended for patients with increased intracranial pressure (ICP).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Trendelenburg is contraindicated in patients with increased ICP because it worsens intracranial pressure."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Nerve compression is a neurological complication of improper positioning and immobility.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Nerve compression is listed as the neurological complication of improper positioning and immobility."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Supine with legs elevated helps prevent DVT, reduces edema, and improves venous return.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Raising the legs 15–20 cm above heart level aids DVT prevention, edema, varicose veins, mild shock, and venous return."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Deep breathing and coughing exercises should be encouraged every 2 hours in High Fowler's position.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "During implementation, nurses encourage deep breathing and coughing q2h in High Fowler's position."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Providing a back massage during repositioning helps improve circulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Back massage during repositioning is implemented to improve circulation."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "An unconscious patient requires less attention to limb positioning than an alert patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Unconscious patients require extra care and frequent checking of limb positions."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Lateral (side-lying) position is indicated for rest, pressure relief, postpartum perineal care, enemas, rectal exams, and unconscious patients to prevent aspiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "All of these are listed indications for the lateral (side-lying) position."
+  }
+]

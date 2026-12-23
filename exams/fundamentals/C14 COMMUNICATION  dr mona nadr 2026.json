@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "From which Latin word is the term 'communication' derived, and what does it mean?",
+    "options": [
+      "Communis, meaning common (to share or participate)",
+      "Communi, meaning silent observation",
+      "Communicare, meaning medical treatment",
+      "Comitas, meaning personal isolation"
+    ],
+    "answer": 0,
+    "explanation_en": "The word 'communication' is derived from the Latin word 'communis', meaning common, which refers to sharing or participating."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "How is therapeutic communication best defined?",
+    "options": [
+      "Casual conversation between friends outside the hospital",
+      "Communication between a health care professional and a patient (and family) aimed at enhancing comfort, safety, trust, health, and well-being",
+      "One-way public speaking to a large university audience",
+      "Written documentation stored strictly in administrative archives"
+    ],
+    "answer": 1,
+    "explanation_en": "Therapeutic communication occurs between a health care professional and a patient (as well as the patient's family) to enhance comfort, safety, trust, health, and well-being."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a purpose of therapeutic communication?",
+    "options": [
+      "To collect healthcare information about the patient",
+      "To develop trust and show caring",
+      "To explore feelings and assess behavior",
+      "To establish a personal friendship outside professional boundaries"
+    ],
+    "answer": 3,
+    "explanation_en": "Therapeutic communication collects information, provides feedback/education, assesses and modifies behavior, develops trust, shows caring, and explores feelings—it is kept strictly professional, not a friendship."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "How many primary levels of communication are described in the lecture?",
+    "options": [
+      "Three",
+      "Four",
+      "Five",
+      "Six"
+    ],
+    "answer": 2,
+    "explanation_en": "There are five levels of communication: intrapersonal, interpersonal, small group, public, and mass communication."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which level of communication involves internal dialogue with oneself, such as self-reflection and processing thoughts?",
+    "options": [
+      "Interpersonal communication",
+      "Intrapersonal communication",
+      "Public communication",
+      "Mass communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Intrapersonal communication is internal dialogue with oneself, including self-reflection, visualizing, and analyzing one's own experiences."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "One-on-one communication between two people, such as a phone call or direct conversation, is known as:",
+    "options": [
+      "Intrapersonal communication",
+      "Interpersonal communication",
+      "Small group communication",
+      "Mass communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Interpersonal communication is one-on-one interaction between two people."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Small group communication typically involves how many people?",
+    "options": [
+      "1 person",
+      "2 people",
+      "3 to 12 people",
+      "More than 100 people"
+    ],
+    "answer": 2,
+    "explanation_en": "Small group communication involves interactions among a small group, typically 3 to 12 people, centered around a shared goal."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "A university lecture or public speech where one speaker addresses a large audience in a largely one-way interaction is an example of:",
+    "options": [
+      "Public communication",
+      "Interpersonal communication",
+      "Intrapersonal communication",
+      "Small group communication"
+    ],
+    "answer": 0,
+    "explanation_en": "Public communication involves one speaker addressing a large audience and is largely one-way."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Disseminating messages to a vast, widespread audience via television, radio, newspapers, or social media campaigns is called:",
+    "options": [
+      "Interpersonal communication",
+      "Mass communication",
+      "Intrapersonal communication",
+      "Small group communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Mass communication relies on specialized media channels to reach a vast, widespread audience."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "In the communication process, who is the person that initiates and encodes the message?",
+    "options": [
+      "Receiver",
+      "Sender",
+      "Channel",
+      "Feedback"
+    ],
+    "answer": 1,
+    "explanation_en": "The sender (encoder/source) is the person who initiates, encodes, and conveys the message to another person."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which element of the communication process represents the thought, idea, or emotion being conveyed?",
+    "options": [
+      "Channel",
+      "Message",
+      "Receiver",
+      "Feedback"
+    ],
+    "answer": 1,
+    "explanation_en": "The message is the thought, idea, information, or emotion conveyed through spoken/written words and nonverbal behaviors."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Face-to-face interaction, emails, phone calls, and broadcast media are examples of which element of communication?",
+    "options": [
+      "Feedback",
+      "Channel",
+      "Decoder",
+      "Sender"
+    ],
+    "answer": 1,
+    "explanation_en": "The channel is the medium used to transmit the message."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which element of the communication process is responsible for receiving and decoding/interpreting the message?",
+    "options": [
+      "Sender",
+      "Receiver",
+      "Channel",
+      "Message"
+    ],
+    "answer": 1,
+    "explanation_en": "The receiver (decoder) is the intended target or recipient who interprets/decodes the message."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is the purpose of 'feedback' in the communication process?",
+    "options": [
+      "To block the channel with noise",
+      "To indicate whether the message was understood",
+      "To replace the sender entirely",
+      "To eliminate nonverbal behaviors"
+    ],
+    "answer": 1,
+    "explanation_en": "Feedback is the receiver's response to the sender that indicates whether the message was understood."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which method of communication uses spoken words or signed language to orally share information and ideas?",
+    "options": [
+      "Non-verbal communication",
+      "Verbal communication",
+      "Visual communication",
+      "Written communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Verbal communication involves the use of spoken words or signed language to share information and ideas."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of non-verbal communication?",
+    "options": [
+      "Sending a printed email report",
+      "Facial expressions, gestures, eye contact, and body language",
+      "Drawing a bar graph on a chart",
+      "Delivering a spoken speech"
+    ],
+    "answer": 1,
+    "explanation_en": "Non-verbal communication expresses information without words through facial expressions, gestures, body language, posture, eye contact, paralanguage, and proxemics."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which method of communication uses text, numbers, and printed symbols to create a permanent record?",
+    "options": [
+      "Verbal communication",
+      "Written communication",
+      "Non-verbal communication",
+      "Visual communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Written communication exchanges information using text, numbers, and printed symbols (e.g., emails, reports, messages) to create a permanent record."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Using signs, charts, graphs, images, and videos to simplify complex data is known as:",
+    "options": [
+      "Visual communication",
+      "Intrapersonal communication",
+      "Paralanguage",
+      "Written communication"
+    ],
+    "answer": 0,
+    "explanation_en": "Visual communication utilizes signs, charts, graphs, images, and videos to simplify complex data and reinforce messages visually."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Voice tone, pitch, and volume are components of which type of non-verbal communication?",
+    "options": [
+      "Proxemics",
+      "Paralanguage",
+      "Eye contact",
+      "Written symbols"
+    ],
+    "answer": 1,
+    "explanation_en": "Paralanguage refers to vocal cues such as voice tone, pitch, and volume."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Noise, lack of privacy, and a rushed clinical environment belong to which category of factors affecting communication?",
+    "options": [
+      "Physiological",
+      "Environmental",
+      "Sociocultural",
+      "Developmental"
+    ],
+    "answer": 1,
+    "explanation_en": "Environmental factors include noise, lack of privacy, and a rushed clinical environment that disrupt focus."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "A patient's severe pain, exhaustion, or cognitive decline blocking understanding is which factor affecting communication?",
+    "options": [
+      "Environmental",
+      "Physiological",
+      "Psychological",
+      "Sociocultural"
+    ],
+    "answer": 1,
+    "explanation_en": "Physiological factors include severe pain, exhaustion, or cognitive decline that hinder comprehension."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "High anxiety, fear of a diagnosis, or a nurse's defensive attitude cutting off dialogue are examples of:",
+    "options": [
+      "Psychological factors",
+      "Environmental factors",
+      "Developmental factors",
+      "Visual factors"
+    ],
+    "answer": 0,
+    "explanation_en": "Psychological factors include high anxiety, fear of a diagnosis, and defensive attitudes."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Language differences, low health literacy, and cultural rules regarding eye contact or gender fall under which factor?",
+    "options": [
+      "Physiological",
+      "Sociocultural",
+      "Environmental",
+      "Developmental"
+    ],
+    "answer": 1,
+    "explanation_en": "Sociocultural factors encompass language differences, low health literacy, and cultural norms regarding eye contact or gender."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Using play to communicate with children or clear pacing for older adults illustrates which factor affecting communication?",
+    "options": [
+      "Developmental",
+      "Environmental",
+      "Psychological",
+      "Physiological"
+    ],
+    "answer": 0,
+    "explanation_en": "Developmental factors require adapting the message to age differences, such as using play for children or clear pacing for older adults."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which key of effective communication helps both the sender and the receiver organize their thoughts?",
+    "options": [
+      "Interrupting frequently",
+      "Maintaining silence",
+      "Avoiding eye contact",
+      "Using closed-ended questions only"
+    ],
+    "answer": 1,
+    "explanation_en": "Maintaining silence helps both the sender and the receiver organize their thoughts."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "In effective communication, what is the purpose of 'good listening'?",
+    "options": [
+      "To prepare a defensive response",
+      "To allow understanding of the entire message and facilitate trust",
+      "To shorten the conversation immediately",
+      "To avoid asking related questions"
+    ],
+    "answer": 1,
+    "explanation_en": "Good listening allows understanding of the entire message and facilitates trust."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What does 'acceptance' mean as a key to effective communication?",
+    "options": [
+      "Full agreement with everything the patient says",
+      "Avoiding judgment and showing willingness to hear the person's message, even when you do not agree",
+      "Ignoring the patient's emotional reactions",
+      "Refusing to offer health information"
+    ],
+    "answer": 1,
+    "explanation_en": "Acceptance means avoiding judgment and being willing to hear the message; it does not necessarily mean full agreement."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which questioning technique is listed as a key of effective communication to allow the patient to share information logically?",
+    "options": [
+      "Asking unrelated personal questions",
+      "Asking related and open-ended questions",
+      "Using judgmental 'why' questions",
+      "Maintaining a one-sided conversation"
+    ],
+    "answer": 1,
+    "explanation_en": "Asking related questions and using open-ended questions help the patient provide information logically."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "How does observing the receiver's reactions through their behavior help communication?",
+    "options": [
+      "It provides feedback on the intended received message",
+      "It creates a barrier to communication",
+      "It replaces verbal communication entirely",
+      "It increases patient anxiety"
+    ],
+    "answer": 0,
+    "explanation_en": "Observing the receiver's behavioral reactions provides feedback on whether the intended message was received."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Why should a nurse offer information and avoid one-sided conversations?",
+    "options": [
+      "To help the patient with decision-making",
+      "To limit the patient's right to know about their illness",
+      "To decrease the time spent with patients",
+      "To increase false perception"
+    ],
+    "answer": 0,
+    "explanation_en": "Offering information and avoiding one-sided conversations helps support the patient's decision-making."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following is listed as a barrier of communication?",
+    "options": [
+      "Good listening",
+      "False perception and interpretation of the message",
+      "Maintaining silence",
+      "Empathy and acceptance"
+    ],
+    "answer": 1,
+    "explanation_en": "False perception and interpretation of the message is a major barrier to communication."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which situation can result in limited communication between a patient and a nurse?",
+    "options": [
+      "A patient placed in a private room and a nurse responsible for multiple patients",
+      "A nurse practicing active listening and empathy",
+      "Providing clear privacy and warmth",
+      "Asking open-ended questions"
+    ],
+    "answer": 0,
+    "explanation_en": "Limited communication may occur when a patient is in a private room or when the nurse is responsible for more than one patient."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Misunderstanding a patient's rights—including their right to know more about their illness—acts as a:",
+    "options": [
+      "Key to effective communication",
+      "Barrier of communication",
+      "Level of communication",
+      "Method of visual communication"
+    ],
+    "answer": 1,
+    "explanation_en": "Misunderstanding patients' rights, including the right to know about their illness, is a barrier to communication."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "In establishing a nurse–patient relationship, what is described as 'a key to communication'?",
+    "options": [
+      "Personal friendship",
+      "Empathy and accepting the client's feelings",
+      "Judging the client's lifestyle",
+      "Denying negative feelings"
+    ],
+    "answer": 1,
+    "explanation_en": "The nurse should show empathy and accept the client's feelings, which is described as 'a key to communication'."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "When viewing every patient as a unique individual without being judgmental, the nurse considers:",
+    "options": [
+      "Only the patient's medical diagnosis",
+      "Age, religion, nationality, education, occupation, and lifestyle",
+      "Only the patient's room number",
+      "Only the physician's schedule"
+    ],
+    "answer": 1,
+    "explanation_en": "Every patient should be considered unique taking into account age, religion, nationality, education, occupation, and lifestyle without judgment."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the role of 'warmth' in the nurse–patient relationship?",
+    "options": [
+      "To allow the patient to express feelings freely without fear",
+      "To turn the relationship into a personal friendship",
+      "To replace medical treatment",
+      "To avoid discussing the patient's choices"
+    ],
+    "answer": 0,
+    "explanation_en": "Warmth provides an environment where the patient can express feelings freely without fear."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does 'reassurance' involve in establishing a patient–nurse relationship?",
+    "options": [
+      "Giving false guarantees about a cure",
+      "Respecting the person, understanding their feelings, and restoring their self-confidence",
+      "Ignoring the patient's fears",
+      "Making all decisions without the patient's input"
+    ],
+    "answer": 1,
+    "explanation_en": "Reassurance involves respect for the other person, understanding their feelings, and restoring their self-confidence."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "At what level should the nurse–patient relationship be maintained?",
+    "options": [
+      "A personal friendship level",
+      "A professional level",
+      "A strictly one-sided authoritative level",
+      "A casual social media level"
+    ],
+    "answer": 1,
+    "explanation_en": "The nurse–patient relationship is not personal and should not be a friendship; it must be kept on a professional level."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which of the following statements would BLOCK communication?",
+    "options": [
+      "\"You look kind of tired today.\"",
+      "\"Why do you always put so much salt on your food?\"",
+      "\"It sounds like this has been a hard time for you.\"",
+      "\"If you use your oxygen when you walk, you may be able to walk farther.\""
+    ],
+    "answer": 1,
+    "explanation_en": "Asking 'Why do you always...' is judgmental and accusatory, which puts the patient on the defensive and blocks communication."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "How should a nurse handle their own negative feelings or attitudes toward a client?",
+    "options": [
+      "Be aware of their own feelings and attitudes and not deny negative feelings",
+      "Act out the negative feelings toward the patient",
+      "Refuse to provide care to the patient immediately",
+      "Complain about the patient in front of other patients"
+    ],
+    "answer": 0,
+    "explanation_en": "The nurse should be aware of their own feelings and attitudes toward the client and should not deny their own negative feelings."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Communication is the process of transmitting information, ideas, and attitudes from one person to another.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Communication is defined as the art/process of transmitting information, ideas, and attitudes from one person to another."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Public communication is a two-way one-on-one conversation between two friends.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "One-on-one communication is interpersonal; public communication involves one speaker addressing a large audience in a largely one-way interaction."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The message in the communication process includes both spoken/written words and nonverbal behaviors like facial expressions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The message encompasses spoken or written words as well as nonverbal behaviors such as facial expressions."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Acceptance in communication means the nurse must fully agree with everything the patient says.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Acceptance means avoiding judgment and being willing to listen; it does not mean full agreement."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Focusing on a specific topic helps limit the area of discussion during effective communication.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Focusing on a specific topic is a key of effective communication that limits the area of discussion."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Decrease in the time physicians spend with patients is listed as a barrier of communication.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Reduced time spent by physicians with patients is explicitly listed among the barriers to communication."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The nurse–patient relationship should develop into a close personal friendship to build trust.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The nurse–patient relationship is not personal and should not be a friendship; it must remain professional."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Encouraging the patient to share their choices helps the nurse determine the patient's needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Encouraging patients to share their choices helps identify their needs in the nurse–patient relationship."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Keeping the patient's privacy is an important role of the nurse in establishing a patient–nurse relationship.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Maintaining patient privacy and building trust are essential parts of the nurse's role."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Building trust is important for interpersonal relationships in general and client–nurse relationships specifically.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Building trust is explicitly stated as important for interpersonal relationships generally and client–nurse relationships specially."
+  }
+]

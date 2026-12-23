@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How is a burn injury defined in the lecture?",
+    "options": [
+      "An injury to the skin resulting from contact with heat, chemical agents, radiation, or electrical currents",
+      "A chronic autoimmune inflammation of the dermis without external exposure",
+      "A fungal infection limited to the fingernails",
+      "A temporary decrease in peripheral venous pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines burn injury as skin injury caused by heat, chemical agents, radiation, or electrical currents."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which of the following is a moist thermal burn injury?",
+    "options": [
+      "Scald injury caused by steam or hot fluids",
+      "Flame injury caused by house fires",
+      "Sunburn caused by ultraviolet radiation",
+      "Contact burn from a hot iron"
+    ],
+    "answer": 0,
+    "explanation_en": "Thermal burns include dry/flame burns, moist/scald burns from steam or hot fluids, and contact burns from hot surfaces."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What causes a chemical burn injury according to the lecture?",
+    "options": [
+      "A strong acid or strong alkali",
+      "Low-frequency sound waves",
+      "Seasonal allergies",
+      "Mild dehydration"
+    ],
+    "answer": 0,
+    "explanation_en": "Chemical burn injuries are caused by strong acids or strong alkalis."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What immediate life-threatening event may occur at the time of an electrical burn injury?",
+    "options": [
+      "Cardiac arrest",
+      "Seasonal rhinitis",
+      "Psoriasis flare",
+      "Ingrown toenail"
+    ],
+    "answer": 0,
+    "explanation_en": "Passage of electrical current through the body can cause cardiac arrest at the time of injury."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which type of burn is described as less critical than the other types in the lecture?",
+    "options": [
+      "Radiation burn injury (e.g., sunburn)",
+      "Electrical burn injury",
+      "Chemical burn injury",
+      "Fourth-degree flame burn"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that radiation burn injury, such as sunburn, is less critical than the other burn types."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which classification system is NOT one of the three TBSA methods listed in the lecture?",
+    "options": [
+      "Glasgow Coma Scale",
+      "Rule of Nines",
+      "Lund and Browder Assessment Chart",
+      "Rule of Five (Rule of Palms)"
+    ],
+    "answer": 0,
+    "explanation_en": "TBSA classifications listed are Rule of Nines, Lund and Browder Assessment Chart, and Rule of Five/Palms."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which burn degree is characterized by reddening of the epidermis without blisters and regeneration in 3–7 days?",
+    "options": [
+      "First-degree (superficial) burn",
+      "Third-degree (full-thickness) burn",
+      "Fourth-degree burn",
+      "Deep electrical exit burn"
+    ],
+    "answer": 0,
+    "explanation_en": "First-degree burns cause epidermal redness without blisters and regenerate in 3–7 days."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which feature characterizes superficial partial-thickness (second-degree) burns?",
+    "options": [
+      "Destroys epidermis and part of dermis with blisters, moist surface, blanching, and severe pain",
+      "Complete absence of pain due to total nerve destruction",
+      "Charring of bone and tendons",
+      "No involvement of the epidermis"
+    ],
+    "answer": 0,
+    "explanation_en": "Partial-thickness second-degree burns involve epidermis and part of the dermis, blister, blanch with pressure, and are very painful."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the estimated healing/regeneration time for deep partial-thickness burns in the lecture?",
+    "options": [
+      "3 to 8 weeks",
+      "1 to 2 hours",
+      "12 to 24 hours",
+      "6 months minimum"
+    ],
+    "answer": 0,
+    "explanation_en": "Deep partial-thickness burns extend into the deep dermis and heal/regenerate in 3–8 weeks."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Why is there typically no pain in a third-degree (full-thickness) burn?",
+    "options": [
+      "Nerve endings are destroyed",
+      "Cooling water anesthetizes the dermis",
+      "Only the stratum corneum is affected",
+      "Capillary refill is 100%"
+    ],
+    "answer": 0,
+    "explanation_en": "Third-degree burns destroy all skin layers and nerve endings, resulting in no pain at the burn site."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which tissues are completely destroyed in a fourth-degree burn?",
+    "options": [
+      "All skin layers plus muscle, fat, bone, and tendons",
+      "Only the stratum corneum",
+      "Only the papillary dermis",
+      "Only hair follicles"
+    ],
+    "answer": 0,
+    "explanation_en": "Fourth-degree burns destroy all skin layers as well as muscle, fat, bone, and tendons."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "In the adult Rule of Nines diagram, what percentage is assigned to the anterior trunk?",
+    "options": [
+      "18%",
+      "1%",
+      "4.5%",
+      "9%"
+    ],
+    "answer": 0,
+    "explanation_en": "The Rule of Nines diagram assigns 18% to the anterior trunk, 18% to the posterior trunk, 9% to the head/neck total (4.5% front/back), 1% to genitalia, and 9% per leg."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "In the Rule of Five / Rule of Palms, the area of the patient's palm equals approximately what TBSA?",
+    "options": [
+      "1%",
+      "5%",
+      "9%",
+      "18%"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture's Rule of Five / Rule of Palms states that the palm area equals 1% TBSA."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which organization's classification system (major, moderate, minor) helps determine referral to a specialized burn unit?",
+    "options": [
+      "American Burn Association",
+      "World Health Organization",
+      "International Red Cross",
+      "National Institutes of Health"
+    ],
+    "answer": 0,
+    "explanation_en": "The American Burn Association classifies burns as major, moderate, or minor to guide burn-unit referral."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which burn locations carry higher danger/severity according to the lecture?",
+    "options": [
+      "Head, chest, feet, hands, perineum, and circumferential burns",
+      "Earlobe and fingertip calluses only",
+      "Unexposed upper back only",
+      "Superficial ankle scratches"
+    ],
+    "answer": 0,
+    "explanation_en": "Burns involving the head, chest, feet, hands, perineum, or circumferential areas are more dangerous."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which age groups have higher mortality risk after burn injury?",
+    "options": [
+      "Children and older adults",
+      "Young athletes aged 20–25 only",
+      "Middle-aged adults without comorbidities",
+      "Adolescents with minor sunburn"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes high mortality among children and old age."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Pre-existing history of which systems increases danger in burn injury?",
+    "options": [
+      "Cardiovascular, pulmonary, renal, or neurological problems",
+      "Mild myopia",
+      "Seasonal hay fever",
+      "Controlled astigmatism"
+    ],
+    "answer": 0,
+    "explanation_en": "History of cardiovascular, pulmonary, renal, or neurological disease increases burn severity and risk."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which finding is a clinical sign of smoke inhalation injury?",
+    "options": [
+      "Singed nasal/facial hair, hoarseness, copious sputum, or smoke smell on clothes",
+      "Brittle toenails",
+      "Bradycardia with warm dry feet",
+      "Absence of coughing in a closed-space fire"
+    ],
+    "answer": 0,
+    "explanation_en": "Smoke inhalation signs include singed hairs (nasal, beard, eyelids/eyelashes), copious sputum, hoarseness, and smoke odor on clothes."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is Curling's ulcer as listed under burn complications?",
+    "options": [
+      "Ulceration of the duodenum and stomach",
+      "Corneal abrasion from welding flash",
+      "Contracture of the elbow joint",
+      "Hypertrophic scar on the neck"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines Curling's ulcer as ulceration of the duodenum and stomach."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Decreased urine output (oliguria) after a burn may lead to which complication?",
+    "options": [
+      "Renal failure",
+      "Hyperthyroidism",
+      "Gastric volvulus",
+      "Dental caries"
+    ],
+    "answer": 0,
+    "explanation_en": "Oliguria is listed as a complication that may progress to renal failure."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following is listed among systemic complications of burn injury?",
+    "options": [
+      "Fluid and electrolyte imbalance, hypovolemic shock, anemia, and immune impairment",
+      "Acute appendicitis",
+      "Osteoporosis from sunlight",
+      "Migraine aura"
+    ],
+    "answer": 0,
+    "explanation_en": "Complications include fluid/electrolyte imbalance, hypovolemic shock, anemia, and impairment of the immune system."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is Step 1 of first aid for burns?",
+    "options": [
+      "Ensure safety (remove patient from source and protect yourself and victim)",
+      "Apply butter immediately",
+      "Burst all blisters with a needle",
+      "Give oral fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 1 is ensuring safety by removing the patient from the injury source and protecting rescuer and victim."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "If a person's clothing is on fire, what sequence should be used to stop the burning process?",
+    "options": [
+      "Stop, Drop, Roll",
+      "Push, Run, Jump",
+      "Sit, Cough, Wave",
+      "Cover, Lift, Walk"
+    ],
+    "answer": 0,
+    "explanation_en": "Stop, Drop, and Roll extinguishes burning clothing."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How long should a thermal burn be cooled under cool running water according to the lecture?",
+    "options": [
+      "20 minutes (ideally within 3 hours)",
+      "10 seconds",
+      "2 hours with ice cubes",
+      "No cooling is needed"
+    ],
+    "answer": 0,
+    "explanation_en": "Cool the burn under cool running water for 20 minutes, ideally within 3 hours; do not use ice."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which items should be removed during burn first aid if safe to do so?",
+    "options": [
+      "Rings, watches, belts, and non-stuck tight clothing",
+      "Adherent charred skin grafts",
+      "Sterile dressings",
+      "Splints over fractures"
+    ],
+    "answer": 0,
+    "explanation_en": "Remove rings, watches, belts, and tight clothing only if not stuck to burned skin."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How should a burn be covered after cooling?",
+    "options": [
+      "Loosely with a sterile, non-stick dressing",
+      "Tightly wrapped with adhesive tape",
+      "Packed with flour and oil",
+      "Covered with plastic wrap soaked in ice"
+    ],
+    "answer": 0,
+    "explanation_en": "Cover loosely with a sterile, non-stick dressing rather than wrapping tightly."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which substance is explicitly listed under 'What NOT to do' for burns?",
+    "options": [
+      "Butter, toothpaste, oil, flour, or ice",
+      "Cool running tap water",
+      "Sterile non-stick gauze",
+      "Thermal blanket for shock prevention"
+    ],
+    "answer": 0,
+    "explanation_en": "Do not apply ice, butter, toothpaste, oil, flour, or home remedies to a fresh burn."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is Step 1 in first aid for an electrical burn injury?",
+    "options": [
+      "Disconnect electricity",
+      "Apply toothpaste to entry wounds",
+      "Give the victim water to drink",
+      "Remove stuck clothing forcefully"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 1 for electrical burns is disconnecting the electricity source before touching the victim."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "After disconnecting electricity and calling emergency services in an electrical burn, what comes next?",
+    "options": [
+      "Check ABCs and start CPR/AED if indicated",
+      "Schedule an outpatient dermatology visit",
+      "Apply ice packs to the head",
+      "Discharge the victim home"
+    ],
+    "answer": 0,
+    "explanation_en": "The electrical burn table lists: disconnect electricity, call emergency services, check ABCs, start CPR/AED if indicated, cool, cover, and prevent shock."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "For a chemical eye burn injury, how long should you flush the eye with clean, lukewarm running water?",
+    "options": [
+      "At least 20 minutes",
+      "1 minute",
+      "5 seconds",
+      "Until the next morning"
+    ],
+    "answer": 0,
+    "explanation_en": "Flush the eye with clean, lukewarm running water for at least 20 minutes while holding eyelids open."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What should be done with contact lenses during a chemical eye burn if easily possible?",
+    "options": [
+      "Remove them",
+      "Leave them in place permanently",
+      "Coat them with oil",
+      "Push them under the upper lid"
+    ],
+    "answer": 0,
+    "explanation_en": "Remove contact lenses if easily possible while flushing the eye."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which musculoskeletal complication can follow deep burns across joints?",
+    "options": [
+      "Contracture and limited range of motion",
+      "Greenstick clavicle fracture only",
+      "Gouty tophi",
+      "Osteomalacia"
+    ],
+    "answer": 0,
+    "explanation_en": "Contracture and limited range of motion are listed among burn complications."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which dermal complication is listed alongside contractures in the lecture?",
+    "options": [
+      "Hypertrophic scarring",
+      "Alopecia areata",
+      "Vitiligo",
+      "Seborrheic keratosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypertrophic scarring is explicitly listed as a complication of burn injury."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "To prevent shock in a severe burn victim, what should you avoid giving?",
+    "options": [
+      "Food or drink",
+      "Warmth/blanket",
+      "Monitoring of breathing",
+      "Lying-down positioning"
+    ],
+    "answer": 0,
+    "explanation_en": "Keep the victim warm, monitor breathing/consciousness, and do not give food or drink if the burn is severe."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What does a fourth-degree burn typically require in terms of surgical management according to the lecture?",
+    "options": [
+      "Excision and extensive skin grafting (amputation is common)",
+      "Topical aloe vera only",
+      "Oral antihistamines",
+      "No follow-up"
+    ],
+    "answer": 0,
+    "explanation_en": "Fourth-degree burns require excision and extensive skin grafting, and amputation is common."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which of the following describes a contact burn injury?",
+    "options": [
+      "Burn caused by contact with hot surfaces",
+      "Burn caused by ultraviolet sunlight",
+      "Burn caused by alkaline drain cleaner",
+      "Burn caused by high-voltage lightning only"
+    ],
+    "answer": 0,
+    "explanation_en": "Contact burn injury results from contact with hot surfaces."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which warning applies specifically to electrical burn wounds in the 'What NOT to do' slide?",
+    "options": [
+      "Do not ignore small entry and exit wounds",
+      "Do not call emergency services",
+      "Do not check breathing",
+      "Do not disconnect the breaker"
+    ],
+    "answer": 0,
+    "explanation_en": "Electrical burns can have small external entry/exit wounds despite severe internal damage."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which skin surface finding is noted for partial-thickness (second-degree) burns compared to dry first-degree burns?",
+    "options": [
+      "Moist surface with blisters (and blanching with pressure)",
+      "Calcified eschar",
+      "Intact hair shafts without erythema",
+      "Complete absence of fluid loss"
+    ],
+    "answer": 0,
+    "explanation_en": "Superficial partial-thickness burns present with a moist surface, blistering, and blanching with pressure."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is the main purpose of the Lund and Browder Assessment Chart?",
+    "options": [
+      "Age-adjusted estimation of Total Body Surface Area (TBSA)",
+      "Measuring arterial blood gases",
+      "Recording ECG intervals",
+      "Calculating BMI"
+    ],
+    "answer": 0,
+    "explanation_en": "Lund and Browder charts estimate TBSA across age groups from birth to adulthood."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is a respiratory complication listed in the lecture?",
+    "options": [
+      "Inhalation injury (smoke inhalation) and respiratory distress",
+      "Pneumoconiosis from asbestos only",
+      "Sleep apnea from obesity only",
+      "Nasal septum deviation"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists inhalation injury (such as smoke inhalation) and respiratory distress."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Blisters should be intentionally popped/burst during burn first aid.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture explicitly warns: do not burst or break blisters."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Cooling a burn with ice or iced water is recommended in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Use cool running water—never ice or iced water."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Clothing that is firmly stuck to burned skin should not be forcefully removed.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Remove clothing only if it is not stuck to the burned skin."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Electrical burn injuries are generally considered more dangerous than many other mechanisms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly states that electrical burns are more dangerous."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Second-degree burns can cause loss of body fluids including plasma and electrolytes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes loss of body fluids (plasma and electrolytes) in second-degree burns."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "In a chemical eye burn, you should hold the eyelids open while rinsing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Hold the eyelids open while flushing continuously for at least 20 minutes."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "First-degree burns involve full destruction of bone and tendons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "First-degree burns are superficial and affect the epidermis without blisters."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "You should touch a victim still in contact with a live electrical source to pull them away immediately.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Disconnect the electricity first; do not touch the victim before disconnecting the source."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "TBSA percentage is one of the factors determining burn injury severity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "TBSA, mechanism, location, age, and general health status all influence severity."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Keeping the victim warm helps prevent shock after a burn injury.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping the victim warm is a key step in shock prevention."
+  }
+]

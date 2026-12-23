@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is the definition of body mechanics according to the lecture?",
+    "options": [
+      "Only sleeping position",
+      "The coordinated and efficient use of body parts (bones, joints, muscles, and ligaments) to produce movement and maintain balance",
+      "Muscle strength only",
+      "Joint flexibility without balance"
+    ],
+    "answer": 1,
+    "explanation_en": "Body mechanics is the coordinated and efficient use of bones, joints, muscles, and ligaments to produce movement and maintain balance or equilibrium."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is body alignment (posture)?",
+    "options": [
+      "The alignment of body parts that permits optimal musculoskeletal balance and promotes healthy physiologic functioning",
+      "The speed at which a nurse walks down a corridor",
+      "The maximum weight a person can lift from the floor",
+      "The height of a hospital mattress"
+    ],
+    "answer": 0,
+    "explanation_en": "Body alignment or posture allows optimal musculoskeletal balance and operation and promotes healthy physiologic functioning."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which of the following is a stated purpose of using proper body mechanics?",
+    "options": [
+      "Increasing back muscle workload",
+      "Preventing undue muscle strain and saving effort, time, and energy",
+      "Encouraging jerky movements",
+      "Eliminating the need for leg muscles"
+    ],
+    "answer": 1,
+    "explanation_en": "Proper body mechanics maintain alignment, demonstrate accurate movement, promote comfort, prevent undue muscle strain, and save effort, time, and energy."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Where is the center of gravity located in the human body?",
+    "options": [
+      "In the head",
+      "In the chest",
+      "In the pelvis about the level of the second sacral vertebra",
+      "At the knee joint"
+    ],
+    "answer": 2,
+    "explanation_en": "The center of gravity is located in the pelvis at approximately the level of the second sacral vertebra."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the base of support?",
+    "options": [
+      "An imaginary vertical line passing through the pelvis",
+      "The area located at the base of an object that provides stability, especially when the line of gravity passes through it",
+      "The upper curve of the thoracic spine",
+      "The muscle group in the fingers"
+    ],
+    "answer": 1,
+    "explanation_en": "The base of support is the area at the base of an object that provides stability when the line of gravity passes through it."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What is the line of gravity?",
+    "options": [
+      "A horizontal line across the shoulders",
+      "An imaginary vertical line passing through the center of gravity and base of support",
+      "The curve of the lumbar spine",
+      "The angle of knee flexion"
+    ],
+    "answer": 1,
+    "explanation_en": "The line of gravity is an imaginary vertical line passing through the center of gravity and the base of support."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How does the width of the base of support affect stability?",
+    "options": [
+      "The wider the base of support, the less stable the object",
+      "The wider the base of support, the greater the stability of an object",
+      "It has no effect on stability",
+      "It always causes imbalance"
+    ],
+    "answer": 1,
+    "explanation_en": "A wider base of support increases the stability of an object."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How does the height of the center of gravity affect stability?",
+    "options": [
+      "The lower the center of gravity, the greater the stability",
+      "The higher the center of gravity, the greater the stability",
+      "Lowering the center of gravity eliminates balance",
+      "Center of gravity height has no effect"
+    ],
+    "answer": 0,
+    "explanation_en": "Lowering the center of gravity increases the stability of an object."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "When lifting a load from the floor, what is the correct technique?",
+    "options": [
+      "Keep the back bent and knees straight",
+      "Flex your knees and stoop down, keep your back straight, and lift using leg and hip muscles",
+      "Lift using only the back muscles",
+      "Twist the spine while lifting"
+    ],
+    "answer": 1,
+    "explanation_en": "Flex the knees and stoop down, keep the back straight, and use leg and hip muscles for power."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Why should a load be carried close to the body?",
+    "options": [
+      "To widen the room around the nurse",
+      "To keep the center of gravity over the base of support and reduce back muscle strain",
+      "To increase leverage on the lumbar spine",
+      "To make the object feel heavier"
+    ],
+    "answer": 1,
+    "explanation_en": "Carrying a load close to the body keeps the center of gravity over the base of support and reduces strain on back muscles."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "When moving a load, why should you use your hand rather than just your fingers?",
+    "options": [
+      "Finger muscles fatigue more slowly",
+      "Hand muscles are larger and stronger than finger muscles",
+      "Fingers provide better spinal alignment",
+      "Hands do not require coordination"
+    ],
+    "answer": 1,
+    "explanation_en": "The hand muscles are larger and stronger than the finger muscles."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "How does facing the direction of movement help protect the body?",
+    "options": [
+      "It increases knee flexion",
+      "It prevents abnormal twisting of the spine",
+      "It raises the center of gravity",
+      "It shortens stride length"
+    ],
+    "answer": 1,
+    "explanation_en": "Facing the direction of movement prevents abnormal twisting of the spine."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which action is easier than lifting an object?",
+    "options": [
+      "Twisting while holding it",
+      "Pulling, pushing, or rolling it",
+      "Carrying it at arm's length",
+      "Stopping and starting it repeatedly"
+    ],
+    "answer": 1,
+    "explanation_en": "It is easier to pull, push, or roll an object than to lift it."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "How should body movements be performed according to the general principles?",
+    "options": [
+      "Jerky and rapid",
+      "Smooth and coordinated rather than jerky",
+      "Slow and twisted",
+      "Limited to the waist"
+    ],
+    "answer": 1,
+    "explanation_en": "Movements should be smooth and coordinated rather than jerky."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does the lecture state about energy needed to keep an object moving?",
+    "options": [
+      "More energy is needed to keep it moving than to start it",
+      "Less energy or force is required to keep an object moving than to start and stop it",
+      "Starting and stopping require zero force",
+      "Energy depends only on arm length"
+    ],
+    "answer": 1,
+    "explanation_en": "Less energy or force is required to keep an object moving than to start and stop it."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which muscles should be used as much as possible and as little as possible during physical tasks?",
+    "options": [
+      "Back muscles as much as possible; leg muscles as little as possible",
+      "Arm and leg muscles as much as possible; back muscles as little as possible",
+      "Neck muscles as much as possible; hip muscles as little as possible",
+      "Finger muscles only"
+    ],
+    "answer": 1,
+    "explanation_en": "Use arm and leg muscles as much as possible and back muscles as little as possible."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "How does keeping work at a comfortable height help?",
+    "options": [
+      "It avoids excessive bending at the waist",
+      "It narrows the base of support",
+      "It increases lumbar lordosis",
+      "It reduces hand grip strength"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping work at a comfortable height avoids excessive bending at the waist."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What helps reduce fatigue during prolonged tasks?",
+    "options": [
+      "Holding one posture without moving",
+      "Alternating periods of rest and activity",
+      "Bending only at the waist",
+      "Skipping footstools for high shelves"
+    ],
+    "answer": 1,
+    "explanation_en": "Alternating periods of rest and activity helps reduce fatigue."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "In proper standing, how should the head and chin be positioned?",
+    "options": [
+      "Head down and chin tucked against the chest",
+      "Stand erect with head high and chin pointed slightly downward",
+      "Head tilted to the left",
+      "Chin jutted forward"
+    ],
+    "answer": 1,
+    "explanation_en": "Stand erect with head high and chin pointed slightly downward for stability."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "In proper standing, how should the knees be held?",
+    "options": [
+      "Locked rigidly backward",
+      "Straight but relaxed",
+      "Bent at 90 degrees",
+      "Crossed over each other"
+    ],
+    "answer": 1,
+    "explanation_en": "Keep the knees straight but relaxed to promote comfort."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "In proper standing, how should the feet be positioned?",
+    "options": [
+      "Tightly together with toes turned inward",
+      "Slightly apart with toes pointed straight ahead",
+      "One foot behind the other at 90 degrees",
+      "On tiptoes"
+    ],
+    "answer": 1,
+    "explanation_en": "Keep the feet slightly apart with toes pointed straight ahead to maintain stability."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Why should you tighten your abdominal muscles while standing properly?",
+    "options": [
+      "To maintain good back posture",
+      "To restrict breathing",
+      "To widen the shoulders",
+      "To shorten stride length"
+    ],
+    "answer": 0,
+    "explanation_en": "Tightening abdominal muscles helps maintain good back posture."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which improper standing posture terms are shown in Figure 2 of the lecture?",
+    "options": [
+      "Sway back (lumbar lordosis), thoracic kyphosis, and forward head",
+      "Scoliosis and flat foot only",
+      "Cervical hyperextension only",
+      "Pelvic tilt absent"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 2 illustrates sway back (lumbar lordosis), thoracic kyphosis, and forward head as improper standing postures."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "In proper walking, what is the sequence of foot contact in each stride?",
+    "options": [
+      "Toes first, then arch, then heel",
+      "Heel first, then outside part of the sole, then forefoot",
+      "Inside edge of the sole only",
+      "Flat foot drop all at once"
+    ],
+    "answer": 1,
+    "explanation_en": "Push forward with the back foot in an even, rhythmic stride: heel first, then outside part of the sole, then forefoot."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "How should the arms move during proper walking?",
+    "options": [
+      "Folded tightly across the chest",
+      "Swung easily as you walk",
+      "Held straight up overhead",
+      "Locked behind the back"
+    ],
+    "answer": 1,
+    "explanation_en": "Swing your arms easily as you walk."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How should the feet be aligned while walking properly?",
+    "options": [
+      "Parallel and close to each other",
+      "Wide apart with toes turned out 90 degrees",
+      "Crossing over the midline",
+      "Dragging the back foot"
+    ],
+    "answer": 0,
+    "explanation_en": "Keep the feet parallel and close to each other to maintain balance."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "When lifting an object above shoulder level from a footstool, why do you stand with a wide base of support on the stool?",
+    "options": [
+      "To increase reach distance",
+      "To decrease the distance to reach the object and maintain balance",
+      "To avoid stepping off the stool",
+      "To bend the spine backward"
+    ],
+    "answer": 1,
+    "explanation_en": "Standing on a footstool with a wide base of support decreases the distance to reach the object and maintains balance."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "When reaching for a high object on a footstool, where should one foot be placed?",
+    "options": [
+      "Forward in the direction of reach",
+      "Hanging off the edge of the stool",
+      "Behind the opposite heel",
+      "Sideways off the ladder"
+    ],
+    "answer": 0,
+    "explanation_en": "Place one foot forward in the direction of reach to maintain stability."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is the final step when lifting an object from a high level using a stool or ladder?",
+    "options": [
+      "Jump down with the object",
+      "Step off the stool or ladder to avoid back strain",
+      "Twist while still on the top rung",
+      "Lean backward off the stool"
+    ],
+    "answer": 1,
+    "explanation_en": "Step off the stool or ladder to avoid back strain."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "When lifting an object below waist level (from a low level), what is the recommended posture?",
+    "options": [
+      "Lock the knees and bend sharply at the waist",
+      "Start standing, flex the knees while keeping the back slightly bent, and hold up with smooth coordinated movements",
+      "Lift with one hand while twisting",
+      "Sit on the floor and pull it over the head"
+    ],
+    "answer": 1,
+    "explanation_en": "Flex the knees while keeping the back slightly bent to maintain balance, comfort, and alignment."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "In proper sitting, how should the back be positioned?",
+    "options": [
+      "Slouched forward away from the backrest",
+      "Straight against the chair",
+      "Twisted toward the armrest",
+      "Hyperextended backward"
+    ],
+    "answer": 1,
+    "explanation_en": "Sit with the back straight against the chair to prevent back strain and provide stability."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "How far should the thighs be supported by the chair seat during proper sitting?",
+    "options": [
+      "Only at the hips",
+      "As far as the curve of the knees",
+      "Past the calves",
+      "Not supported at all"
+    ],
+    "answer": 1,
+    "explanation_en": "Thighs should be supported by the chair seat as far as the curve of the knees to prevent pressure on the popliteal artery."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Why should thighs not press against the edge of a chair seat at the back of the knee?",
+    "options": [
+      "To prevent pressure on the popliteal artery",
+      "To make the chair easier to slide",
+      "To increase lumbar lordosis",
+      "To raise the center of gravity"
+    ],
+    "answer": 0,
+    "explanation_en": "Supporting thighs as far as the curve of the knees prevents pressure on the popliteal artery."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "During proper sitting, where should the feet be placed?",
+    "options": [
+      "Dangling in midair",
+      "Flat on the floor",
+      "Crossed tightly at the ankles",
+      "Resting on the chair rungs"
+    ],
+    "answer": 1,
+    "explanation_en": "Sit with feet flat on the floor to maintain comfort and stability."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is recommended when sitting for a long time?",
+    "options": [
+      "Use a soft sagging sofa without moving",
+      "Choose a firm, erect chair and change position frequently",
+      "Lean forward on the elbows continuously",
+      "Keep the knees locked straight"
+    ],
+    "answer": 1,
+    "explanation_en": "When sitting for a long time, choose a firm, erect chair and change position frequently to maintain comfort."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What kind of mattress is recommended for proper lying down and body alignment?",
+    "options": [
+      "A sagging mattress",
+      "A firm mattress that supports all parts of the body equally",
+      "An inflatable pool float",
+      "A thin board without padding"
+    ],
+    "answer": 1,
+    "explanation_en": "Sleep on a firm mattress that supports all parts of the body equally to keep alignment."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What can a sagging mattress cause?",
+    "options": [
+      "Improved lumbar support",
+      "Backache and poor body alignment",
+      "Lower center of gravity",
+      "Better footstool balance"
+    ],
+    "answer": 1,
+    "explanation_en": "A sagging mattress causes backache and poor body alignment."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "How should you rise from bed to prevent orthostatic hypotension?",
+    "options": [
+      "Sit straight up using only abdominal muscles in one fast jerk",
+      "Swing your legs off the edge of the bed, then push with both arms to assume a sitting position",
+      "Roll onto the floor and stand immediately",
+      "Keep legs straight on the mattress while pulling on the headboard"
+    ],
+    "answer": 1,
+    "explanation_en": "Swinging the legs off the edge and pushing with both arms to sit helps prevent orthostatic hypotension."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT one of the four listed harms prevented by proper body mechanics?",
+    "options": [
+      "Excessive fatigue",
+      "Muscle strains or tears",
+      "Skeletal injuries and injury to the patient",
+      "Normal bone remodeling"
+    ],
+    "answer": 3,
+    "explanation_en": "Proper body mechanics prevent excessive fatigue, muscle strains or tears, skeletal injuries, and injury to the patient."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "In proper standing, moving the chest out slightly and shoulders back serves which purpose?",
+    "options": [
+      "To promote stability and alignment",
+      "To narrow the base of support",
+      "To encourage thoracic kyphosis",
+      "To replace abdominal contraction"
+    ],
+    "answer": 0,
+    "explanation_en": "Standing erect with chest out slightly and shoulders back supports stability and good posture."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The line of gravity is an imaginary vertical line that passes through the center of gravity and base of support of an object.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This matches the exact definition given in the lecture."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "It is easier to lift an object than to pull, push, or roll it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It is easier to pull, push, or roll an object than to lift it."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "When carrying a load, you should hold it far away from your body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Keep the load close to your body to keep the center of gravity over the base of support."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Sleeping on a sagging mattress helps keep your body in correct alignment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Sleep on a firm mattress; a sagging mattress causes backache and poor body alignment."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "When rising from bed, swinging your legs off the edge and pushing with both arms to sit helps prevent orthostatic hypotension.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This is the recommended technique in the lecture."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The wider the base of support, the greater the stability of an object.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Widening the base of support increases stability."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Finger muscles are larger and stronger than hand muscles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hand muscles are larger and stronger than finger muscles."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Facing the direction of movement helps prevent abnormal twisting of the spine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Aligning the body with the direction of movement reduces spinal torsion."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "In proper sitting, thighs should be supported by the chair seat as far as the curve of the knees.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This prevents pressure on the popliteal artery."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Less energy or force is required to keep an object moving than to start and stop it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Maintaining motion requires less force than starting and stopping."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is described as the easiest and most important way to prevent the spread of infection?",
+    "options": [
+      "Wearing a surgical mask",
+      "Hand hygiene",
+      "Taking prophylactic antibiotics",
+      "Isolating all patients"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture states that hand hygiene is the easiest and most important way to prevent the spread of infection in healthcare."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a purpose of hand hygiene?",
+    "options": [
+      "To clean contaminated hands",
+      "To remove dirt",
+      "To completely sterilize the skin",
+      "To prevent cross and nosocomial infection"
+    ],
+    "answer": 2,
+    "explanation_en": "Hand hygiene minimizes the number of microorganisms, removes dirt, cleans contaminated hands, and prevents cross and nosocomial infection, rather than sterilizing the skin."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which type of microorganism is normally found in the creases of the skin?",
+    "options": [
+      "Transient microbes",
+      "Resident microbes",
+      "Spore-forming pathogens",
+      "Nosocomial viruses"
+    ],
+    "answer": 1,
+    "explanation_en": "Resident microbes are normally found in the creases of the skin, whereas transient microbes are picked up during daily activities."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which type of microorganism is normally picked up by the hands in the usual activities of daily living?",
+    "options": [
+      "Resident microbes",
+      "Transient microbes",
+      "Fungal spores",
+      "Deep tissue bacteria"
+    ],
+    "answer": 1,
+    "explanation_en": "Transient microbes are normally picked up by the hands in the usual activities of daily living and can be removed by hand hygiene."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "According to the WHO 'Your 5 Moments for Hand Hygiene', which of the following is Moment 1?",
+    "options": [
+      "After touching a patient",
+      "Before clean/aseptic procedure",
+      "Before touching a patient",
+      "After body fluid exposure risk"
+    ],
+    "answer": 2,
+    "explanation_en": "Moment 1 of the 5 Moments for Hand Hygiene is 'Before touching a patient'."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which of the following is Moment 2 of the '5 Moments for Hand Hygiene'?",
+    "options": [
+      "Before clean/aseptic procedure",
+      "After touching patient surroundings",
+      "Before touching a patient",
+      "After touching a patient"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 2 is 'Before clean/aseptic procedure' (also labeled 'Before aseptic task')."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which of the following is Moment 3 of the '5 Moments for Hand Hygiene'?",
+    "options": [
+      "After touching a patient",
+      "After body fluid exposure risk",
+      "Before touching a patient",
+      "After touching patient surroundings"
+    ],
+    "answer": 1,
+    "explanation_en": "Moment 3 is 'After body fluid exposure risk'."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which of the following is Moment 5 of the '5 Moments for Hand Hygiene'?",
+    "options": [
+      "Before clean/aseptic procedure",
+      "After touching a patient",
+      "After body fluid exposure risk",
+      "After touching patient surroundings"
+    ],
+    "answer": 3,
+    "explanation_en": "Moment 5 is 'After touching patient surroundings'."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which of the following is an indication for hand hygiene before preparing and administering medications?",
+    "options": [
+      "Only if hands are visibly soiled",
+      "It is always essential",
+      "Only for intravenous medications",
+      "It is not required if wearing gloves"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture lists 'Before preparing and administering medications' as one of the essential indications for hand hygiene."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "When should hand hygiene be performed in relation to disposable gloves?",
+    "options": [
+      "Only before putting them on",
+      "Never, because gloves prevent all contamination",
+      "After removing disposable gloves",
+      "Only if the gloves tear"
+    ],
+    "answer": 2,
+    "explanation_en": "Hand hygiene is essential after removing disposable gloves."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which of the following organic materials is explicitly mentioned as requiring hand hygiene after contact?",
+    "options": [
+      "Dry hair",
+      "Feces, wound drainage, and mucus",
+      "Intact clothing",
+      "Sterile gauze"
+    ],
+    "answer": 1,
+    "explanation_en": "Hand hygiene is essential after contact with organic material such as feces, wound drainage, and mucus."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "In preparation for which type of procedure is hand hygiene essential?",
+    "options": [
+      "Invasive procedures such as suction catheterization or injections",
+      "Taking a patient's history",
+      "Adjusting the room temperature",
+      "Delivering a meal tray"
+    ],
+    "answer": 0,
+    "explanation_en": "Hand hygiene is essential in preparation for an invasive procedure, such as suction catheterization or injections."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is defined as 'washing hands with plain soap and water'?",
+    "options": [
+      "Surgical antisepsis",
+      "Alcohol-based hand rub",
+      "Hand washing (Routine hand washing)",
+      "Antiseptic hand wash"
+    ],
+    "answer": 2,
+    "explanation_en": "Hand washing (routine hand washing) is defined as washing hands with plain soap and water."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which type of hand hygiene involves washing hands with water and soap or another antiseptic agent?",
+    "options": [
+      "Antiseptic hand wash",
+      "Plain hand washing",
+      "Alcohol-based hand rub",
+      "Waterless cleansing"
+    ],
+    "answer": 0,
+    "explanation_en": "Antiseptic hand wash involves washing hands with water and soap or another antiseptic agent."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is surgical antisepsis?",
+    "options": [
+      "Washing hands with plain soap after using the toilet",
+      "Hand washing with antiseptic soap or alcohol-based handrub before operations by surgical personnel",
+      "Rubbing hands with water only",
+      "Wearing double gloves without washing"
+    ],
+    "answer": 1,
+    "explanation_en": "Surgical antisepsis is hand washing with antiseptic soap or alcohol-based handrub before operations by surgical personnel."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "After caring for a patient with known or suspected Clostridium difficile, which hand hygiene method is required?",
+    "options": [
+      "Alcohol-based hand rub only",
+      "Routine hand washing with soap and water",
+      "Wiping hands with a dry paper towel",
+      "Rinsing with cold water only"
+    ],
+    "answer": 1,
+    "explanation_en": "Soap and water are required for Clostridium difficile or other spore-forming pathogens because alcohol does not kill these spores; mechanical washing is needed to remove them."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which method is described as the 'GOLD STANDARD' for routine hand hygiene if hands are NOT visibly soiled?",
+    "options": [
+      "Plain soap and water",
+      "Alcohol-based hand rub (ABHR)",
+      "Surgical scrub",
+      "Warm water rinse only"
+    ],
+    "answer": 1,
+    "explanation_en": "Alcohol-based hand rub (ABHR) is the gold standard for routine hand hygiene when hands are not visibly soiled."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Why should rings and jewelry be removed before hand hygiene?",
+    "options": [
+      "They react chemically with plain soap",
+      "Skin underneath rings is more heavily colonized with microorganisms",
+      "They make hands too heavy to wash",
+      "They damage the paper towels"
+    ],
+    "answer": 1,
+    "explanation_en": "Studies demonstrate that skin underneath rings is more heavily colonized than comparable areas of skin on fingers without rings, and jewelry makes proper cleansing difficult."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is the maximum recommended length for fingernails according to the lecture?",
+    "options": [
+      "Not exceeding 1/2 inch",
+      "Not exceeding 1/4 inch",
+      "Not exceeding 1 inch",
+      "Length does not matter"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture advises keeping fingernails short, not exceeding 1/4 inch."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Why should false nails and nail polish be avoided?",
+    "options": [
+      "They are too expensive for nursing students",
+      "They prevent water from reaching the nails to clean them properly",
+      "They absorb alcohol hand rub too quickly",
+      "They cause allergic reactions to towels"
+    ],
+    "answer": 1,
+    "explanation_en": "False nails and nail polish prevent water from reaching the nails and cleaning them properly, and nails harbor microbes."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which areas of the hand are most often missed during hand washing according to the diagram?",
+    "options": [
+      "The center of the palm",
+      "The wrists only",
+      "The fingertips, thumbs, and web spaces between fingers",
+      "The forearm"
+    ],
+    "answer": 2,
+    "explanation_en": "The diagram highlighting areas most often missed shows the thumbs, fingertips/nails, and areas between the fingers in red (most often missed)."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "How long should hand washing with soap and water take according to the NHS poster in the lecture?",
+    "options": [
+      "5\u201310 seconds",
+      "15\u201330 seconds",
+      "1\u20132 minutes",
+      "3\u20135 minutes"
+    ],
+    "answer": 1,
+    "explanation_en": "The NHS hand-washing technique poster states that hand washing should take 15\u201330 seconds."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is the recommended duration for the entire alcohol-based handrub procedure according to the WHO poster?",
+    "options": [
+      "5\u201310 seconds",
+      "10\u201315 seconds",
+      "20\u201330 seconds",
+      "60 seconds"
+    ],
+    "answer": 2,
+    "explanation_en": "The WHO 'How to Handrub?' poster specifies a duration of 20\u201330 seconds for the entire procedure."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as required equipment for hand washing?",
+    "options": [
+      "Sink with warm and cold running water",
+      "Tissue paper or small towels",
+      "Trash can and nail cleaner",
+      "Sterile surgical gown"
+    ],
+    "answer": 3,
+    "explanation_en": "Required equipment includes a sink with warm and cold running water, tissue paper or small towels, a trash can, a nail cleaner, and a soap dispenser or soap with a soap dish."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "During pre-procedure assessment, what should be done if open cuts or breaks in the skin are found on the hands?",
+    "options": [
+      "Leave them uncovered to air dry",
+      "Cover them with a waterproof plaster",
+      "Wash them only with alcohol rub",
+      "Apply nail polish over them"
+    ],
+    "answer": 1,
+    "explanation_en": "Open cuts or sore hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Why should uniform sleeves be pushed above the wrists and wristwatches removed before washing?",
+    "options": [
+      "To keep the uniform fashionable",
+      "To provide complete access to fingers, hands, and wrists",
+      "To avoid getting water on the floor",
+      "To make the water warmer"
+    ],
+    "answer": 1,
+    "explanation_en": "Pushing sleeves above the wrists and removing the wristwatch provides complete access to the fingers, hands, and wrists."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Why must you avoid allowing your clothing to touch the sink during hand washing?",
+    "options": [
+      "The sink is considered contaminated and wet clothes promote bacterial growth",
+      "The sink might stain the uniform",
+      "It blocks the water flow",
+      "It damages the soap dispenser"
+    ],
+    "answer": 0,
+    "explanation_en": "The sink is considered contaminated; clothing may carry organisms from place to place, and wet clothes are a good area for bacterial growth."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What water temperature is recommended for hand washing and why?",
+    "options": [
+      "Ice cold water to kill bacteria instantly",
+      "Boiling hot water to sterilize the skin",
+      "Warm water because it is comfortable and helps open pores without removing skin oils",
+      "Cold water because it closes pores"
+    ],
+    "answer": 2,
+    "explanation_en": "Warm water is more comfortable and helps open pores, aiding the removal of microorganisms without removing skin oils."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "How should the hands be positioned relative to the elbows when wetting them under running water?",
+    "options": [
+      "Hands higher than elbows",
+      "Hands lower than elbows so water flows toward fingertips",
+      "Hands strictly level with the shoulders",
+      "Elbows submerged inside the sink"
+    ],
+    "answer": 1,
+    "explanation_en": "Hands should be kept lower than the elbows so water flows from the cleaner area (forearm) toward the more contaminated area (fingertips)."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the rationale for using friction with firm rubbing and circular motions during hand washing?",
+    "options": [
+      "To dry the hands faster",
+      "To warm up cold water",
+      "To help loosen dirt and organisms",
+      "To avoid using soap"
+    ],
+    "answer": 2,
+    "explanation_en": "Friction caused by firm rubbing and circular motions helps to loosen dirt and microorganisms from the skin."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "When applying soap, what is the main rationale for lathering vigorously?",
+    "options": [
+      "Soap cleans fat and oil, and lather facilitates the removal of microorganisms",
+      "Lather makes the sink look clean",
+      "It cools the hands down",
+      "It replaces the need to rinse"
+    ],
+    "answer": 0,
+    "explanation_en": "Soap cleans fat and oil, and lather facilitates the removal of microorganisms."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "How many circular strokes with friction are recommended when rubbing hands together vigorously in the procedure table?",
+    "options": [
+      "2 circular strokes",
+      "5 circular strokes",
+      "10 circular strokes",
+      "15 circular strokes"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture procedure states to rub hands together vigorously following 5 circular strokes with friction."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which step specifically cleans the thumbs during hand washing?",
+    "options": [
+      "Rubbing hands palm to palm",
+      "Rotational rubbing of left thumb clasped in right palm and vice versa",
+      "Rubbing backs of fingers to opposing palms",
+      "Rubbing each wrist with the opposite hand"
+    ],
+    "answer": 1,
+    "explanation_en": "Thumbs are cleaned by rotational rubbing of the left thumb clasped in the right palm and vice versa."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "In which direction should hands be rinsed under running water?",
+    "options": [
+      "From wrist to fingertips",
+      "From fingertips to wrist",
+      "Side to side across the palm",
+      "Direction does not matter"
+    ],
+    "answer": 1,
+    "explanation_en": "Hands are rinsed under running water from fingertips to wrist so running water rinses microorganisms and dirt into the sink."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "How should a hand-operated faucet be turned off after washing hands?",
+    "options": [
+      "With bare clean fingers",
+      "Using a clean dry paper towel and discarding it",
+      "Using the edge of your uniform",
+      "Leaving the water running continuously"
+    ],
+    "answer": 1,
+    "explanation_en": "To protect clean hands from contact with a solid contaminated surface, use a clean dry paper towel to turn off a hand faucet and then discard it."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "In what direction should hands be dried with a paper towel after washing?",
+    "options": [
+      "From forearm to fingertips",
+      "From fingers (cleanest) to wrist (least clean)",
+      "Only the palms need drying",
+      "Air drying on the uniform"
+    ],
+    "answer": 1,
+    "explanation_en": "Hands should be dried thoroughly from fingers (cleanest area) to wrist (least clean area) and the paper towel discarded immediately."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which of the following is listed as a benefit of alcohol-based hand rubs (ABHR)?",
+    "options": [
+      "They are more irritating to skin than soap and water",
+      "They require more time than hand washing",
+      "They act quickly to kill microorganisms and are less irritating to skin",
+      "They kill Clostridium difficile spores effectively"
+    ],
+    "answer": 2,
+    "explanation_en": "Benefits of ABHR include requiring less time, acting quickly to kill microorganisms, reducing bacterial counts, and being less irritating to skin than soap and water."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "When using the alcohol gel technique shown on slide 36, what do you do after squirting gel into your left palm?",
+    "options": [
+      "Rinse it off with warm water immediately",
+      "Dip your right hand fingers into the gel making contact with your left palm",
+      "Wipe it onto a paper towel",
+      "Blow on it until dry"
+    ],
+    "answer": 1,
+    "explanation_en": "The technique shows squirting gel into the left palm, then dipping the right hand fingers into the gel making contact with the left palm, and vice versa."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which of the following is a benefit of aseptic hand hygiene?",
+    "options": [
+      "It promotes the growth of resident microorganisms",
+      "It removes transient microorganisms and inhibits growth of resident microorganisms",
+      "It is only used after touching intact skin",
+      "It requires completely different steps from routine hand washing"
+    ],
+    "answer": 1,
+    "explanation_en": "Aseptic hand hygiene removes transient microorganisms and inhibits the growth of resident microorganisms; it is used prior to contact with mucous membranes, non-intact skin, or invasive medical devices."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is the total score listed on the hand washing procedure evaluation checklist at the end of the lecture?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "25"
+    ],
+    "answer": 2,
+    "explanation_en": "The evaluation checklist at the end of the lecture lists a total score of 20."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Alcohol-based hand rub is effective at killing Clostridium difficile spores.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Alcohol does not kill Clostridium difficile or other spore-forming pathogens; mechanical washing with soap and water is required."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Hands should be washed with soap and water whenever they are visibly soiled.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Routine hand washing with soap and water is required when hands are visibly dirty or soiled with blood or body fluids."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Skin underneath rings is less heavily colonized with microorganisms than skin on fingers without rings.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Studies demonstrate that skin underneath rings is more heavily colonized than comparable areas of skin on fingers without rings."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Fingernails should be kept short, not exceeding 1/4 inch.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Fingernails should be trimmed and kept short, not exceeding 1/4 inch, and artificial nails and nail polish should be avoided."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "During hand washing, the sink is considered a clean, sterile surface.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The sink is considered contaminated, so clothing must not touch it during the procedure."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Hand hygiene is essential at the beginning and end of the nursing shift.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Performing hand hygiene at the beginning and end of the shift is one of the 10 listed indications."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "When wetting hands, you should keep your hands higher than your elbows.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hands should be kept lower than the elbows so water flows from the cleaner area (forearm) toward the more contaminated area (fingertips)."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Once dry after using alcohol-based hand rub for 20\u201330 seconds, your hands are safe.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The WHO poster states that the procedure takes 20\u201330 seconds and once dry, your hands are safe."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Alcohol-based hand rubs are more irritating to the skin than soap and water.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. One of the listed benefits of alcohol-based hand rubs is that they are less irritating to the skin than soap and water."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Open cuts on the hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Open cuts or sore hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster."
+  }
+]

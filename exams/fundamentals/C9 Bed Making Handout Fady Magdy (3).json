@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "According to the student handout, how is bed making defined?",
+    "options": [
+      "A fundamental nursing procedure involving the preparation, arrangement, or changing of bed linens to provide a clean, comfortable, safe, and organized environment",
+      "An administrative task for assigning hospital room numbers",
+      "A sterile operating room procedure for surgical instruments",
+      "A physical therapy exercise performed out of bed"
+    ],
+    "answer": 0,
+    "explanation_en": "Bed making is defined as a fundamental nursing procedure involving the preparation, arrangement, or changing of bed linens to provide a clean, comfortable, safe, and organized environment for the patient."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which five elements are combined in the single everyday nursing procedure of bed making according to Potter et al. (2023) cited in the handout?",
+    "options": [
+      "Diagnosis, prescribing, surgery, billing, and discharge",
+      "Infection prevention, patient safety, comfort, body mechanics, and respect for dignity",
+      "Nutrition, hydration, medication administration, exercise, and sleep",
+      "Lab testing, imaging, vital signs, charting, and handoff"
+    ],
+    "answer": 1,
+    "explanation_en": "The handout states that bed making combines infection prevention, patient safety, comfort, body mechanics, and respect for dignity."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which of the following is a stated purpose of bed making?",
+    "options": [
+      "To reduce skin irritation associated with damp or wrinkled linens",
+      "To replace the need for patient repositioning",
+      "To eliminate the need for hand hygiene during care",
+      "To keep the patient confined to bed permanently"
+    ],
+    "answer": 0,
+    "explanation_en": "Bed making reduces skin irritation associated with damp or wrinkled linens, promotes comfort, and maintains safety and dignity."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which statement about pressure injuries is correct according to the handout?",
+    "options": [
+      "Bed making alone completely prevents pressure injuries",
+      "Wrinkled sheets help prevent pressure injuries",
+      "Bed making alone does not prevent pressure injuries; repositioning, skin assessment, moisture management, nutrition, and pressure redistribution are also required",
+      "Bed making has no relation to patient comfort or skin irritation"
+    ],
+    "answer": 2,
+    "explanation_en": "Bed making alone does not prevent pressure injuries; it must be combined with repositioning, skin assessment, moisture management, nutrition, and pressure redistribution."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which type of hospital bed is prepared when the patient is NOT in the bed?",
+    "options": [
+      "Occupied bed",
+      "Unoccupied bed",
+      "Surgical recovery bed only",
+      "Intensive care bed"
+    ],
+    "answer": 1,
+    "explanation_en": "An unoccupied bed is prepared when the patient is not in the bed, such as for a new admission, after discharge, or when the patient is safely out of bed."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "How does a closed bed differ from an open bed?",
+    "options": [
+      "A closed bed has no mattress, while an open bed has one",
+      "A closed bed is completely made with upper linens covering the bed, whereas an open bed has upper linens folded back for easy access",
+      "An open bed is made while the patient remains in it",
+      "A closed bed is used only for postoperative transfers"
+    ],
+    "answer": 1,
+    "explanation_en": "A closed bed is fully covered and prepared for a new patient, while an open bed has upper linens folded back to allow easy access."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which bed is commonly prepared for a new patient admission?",
+    "options": [
+      "Occupied bed",
+      "Closed bed",
+      "Postoperative bed",
+      "Soiled bed"
+    ],
+    "answer": 1,
+    "explanation_en": "A closed bed is completely made with the upper linens covering the bed and is commonly prepared for a new patient."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which bed is made while the patient remains in bed because getting out of bed is not possible, appropriate, or safe?",
+    "options": [
+      "Closed bed",
+      "Open bed",
+      "Unoccupied bed",
+      "Occupied bed"
+    ],
+    "answer": 3,
+    "explanation_en": "An occupied bed is made while the patient remains in bed due to limited mobility, weakness, fatigue, bed rest, or unsafe transfer risks."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the key focus when making a postoperative bed?",
+    "options": [
+      "Neat appearance for visitors only",
+      "Immediate access for the receiving team and safe positioning of a patient returning from surgery",
+      "Keeping the bed tightly closed and fully tucked",
+      "Saving clean sheets by reusing old linen"
+    ],
+    "answer": 1,
+    "explanation_en": "A postoperative bed facilitates the safe transfer of a patient returning from surgery or a procedure, providing access for the team and safe positioning."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "In Figure 2 (Layers of a made bed), which item is a routine layer placed directly over the mattress to provide a clean sleeping surface?",
+    "options": [
+      "Bedspread or cover",
+      "Blanket",
+      "Bottom or fitted sheet",
+      "Drawsheet"
+    ],
+    "answer": 2,
+    "explanation_en": "The bottom or fitted sheet is a routine item that covers the mattress directly and provides a clean, smooth sleeping surface."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "According to Figure 2, which of the following is considered a routine item (solid outline) rather than policy/need-dependent?",
+    "options": [
+      "Waterproof or absorbent pad",
+      "Drawsheet",
+      "Top sheet",
+      "Blanket"
+    ],
+    "answer": 2,
+    "explanation_en": "In Figure 2, the routine items (solid outline) are the bottom/fitted sheet, top sheet, and pillow + pillowcase."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is the purpose of a drawsheet?",
+    "options": [
+      "To support the patient's head",
+      "To facilitate positioning and protect the bed surface when indicated",
+      "To provide an orderly outer appearance to the bed",
+      "To collect contaminated laundry"
+    ],
+    "answer": 1,
+    "explanation_en": "A drawsheet is used to facilitate patient positioning and protect the bed surface when indicated."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which item protects the mattress from moisture when needed?",
+    "options": [
+      "Top sheet",
+      "Bedspread",
+      "Waterproof or absorbent pad",
+      "Pillowcase"
+    ],
+    "answer": 2,
+    "explanation_en": "A waterproof or absorbent pad protects the mattress from moisture when needed."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is the purpose of a bedspread or bed cover?",
+    "options": [
+      "To protect the nurse from body fluids",
+      "To provide an orderly bed appearance when used",
+      "To replace the bottom sheet",
+      "To prevent cross-contamination"
+    ],
+    "answer": 1,
+    "explanation_en": "A bedspread or cover provides an orderly bed appearance when used."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is the purpose of a linen hamper or designated laundry bag?",
+    "options": [
+      "To store clean folded sheets",
+      "To collect used linen safely",
+      "To support the patient's back during turning",
+      "To keep extra blankets warm"
+    ],
+    "answer": 1,
+    "explanation_en": "A linen hamper or designated laundry bag collects used linen safely."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "When should disposable gloves be used during bed making?",
+    "options": [
+      "According to the anticipated exposure risk and standard precautions (e.g., blood, body fluids, or contaminated linen)",
+      "Only after finishing the bed",
+      "Never during unoccupied bed making",
+      "Only when opening a clean pillowcase"
+    ],
+    "answer": 0,
+    "explanation_en": "Disposable gloves protect the nurse when contact with blood, body fluids, or contaminated linen is anticipated."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What determines which specific equipment is required for a bed-making procedure?",
+    "options": [
+      "The patient's needs, the type of bed, and the facility's policy",
+      "Only the time of day",
+      "The nurse's personal preference",
+      "The color of the room walls"
+    ],
+    "answer": 0,
+    "explanation_en": "Equipment depends on the patient's needs, the type of bed, and facility policy; not every item is necessary every time."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which of the following is a correct infection-prevention practice for handling used linen?",
+    "options": [
+      "Shake used linen gently to remove debris",
+      "Hold used linen away from the uniform and place it directly into the designated laundry container",
+      "Place used linen on the floor temporarily",
+      "Mix clean linen with used linen to save time"
+    ],
+    "answer": 1,
+    "explanation_en": "Always hold used linen away from the uniform and place it directly into the designated laundry container."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is defined as the transfer of microorganisms between people, objects, or surfaces?",
+    "options": [
+      "Body mechanics",
+      "Mitered corner",
+      "Cross-contamination",
+      "Pressure redistribution"
+    ],
+    "answer": 2,
+    "explanation_en": "Cross-contamination is the transfer of microorganisms between people, objects, or surfaces."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is a breach of the safe linen-handling pathway shown in Figure 3?",
+    "options": [
+      "Rolling used linen inward",
+      "Keeping clean linen separate and arranged in order of use",
+      "Shaking used linen or placing it on the floor",
+      "Performing hand hygiene before and after the procedure"
+    ],
+    "answer": 2,
+    "explanation_en": "Common breaches to avoid are shaking used linen, placing linen on the floor, reusing contaminated linen, and mixing clean with used linen."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which patient safety principle should be followed during an occupied bed change?",
+    "options": [
+      "Leave the patient uncovered to speed up the process",
+      "Keep the patient covered and maintain privacy throughout the procedure",
+      "Pull or drag the patient across the bed alone",
+      "Skip explaining the procedure to the patient"
+    ],
+    "answer": 1,
+    "explanation_en": "The nurse must explain the procedure, maintain privacy, keep the patient covered, and avoid pulling or dragging the patient."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "After bed making, the bed should usually be returned to:",
+    "options": [
+      "Its highest position",
+      "Its lowest safe position, with the call bell accessible",
+      "Any random height",
+      "A tilted position without side rails"
+    ],
+    "answer": 1,
+    "explanation_en": "Returning the bed to its lowest safe position when appropriate and keeping the call bell accessible promotes patient safety."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Why should the bed be adjusted to a comfortable working height before starting care?",
+    "options": [
+      "To reduce musculoskeletal strain on the nurse",
+      "To make the patient sit up straighter",
+      "To save clean linen",
+      "To avoid performing hand hygiene"
+    ],
+    "answer": 0,
+    "explanation_en": "Adjusting the bed to a comfortable working height is a key body-mechanics rule that reduces musculoskeletal strain."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following reflects proper spinal alignment during bed making?",
+    "options": [
+      "Bending excessively at the waist",
+      "Keeping the back in a neutral position and bending the knees and hips",
+      "Twisting the trunk while lifting",
+      "Holding loads far away from the body"
+    ],
+    "answer": 1,
+    "explanation_en": "Proper body mechanics involve keeping the back neutral, bending at the knees and hips, keeping the load close, and avoiding twisting."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "According to proper body mechanics, what should the nurse do instead of reaching excessively across the bed?",
+    "options": [
+      "Lean over the patient's chest",
+      "Move around the bed",
+      "Twist the lower back",
+      "Ask the patient to pull the sheet"
+    ],
+    "answer": 1,
+    "explanation_en": "Spatial movement principles state to move around the bed rather than reaching excessively across it."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How should clean linen be organized before starting the bed-making procedure?",
+    "options": [
+      "Arranged in the order in which it will be used",
+      "Placed randomly on the floor",
+      "Mixed with the used linen in the hamper",
+      "Left in a different ward"
+    ],
+    "answer": 0,
+    "explanation_en": "Organization requires gathering equipment before starting and arranging clean linen in the order it will be used."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "In Phase 1 (Before) of making an unoccupied bed, what should you inspect after removing used linen?",
+    "options": [
+      "The mattress for moisture, damage, or contamination (clean and dry per policy)",
+      "Only the ceiling lights",
+      "The patient's shoes",
+      "The hallway floor"
+    ],
+    "answer": 0,
+    "explanation_en": "After removing and disposing of used linen, inspect the mattress and clean and dry it according to facility policy if necessary."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the first step in making BOTH an unoccupied and an occupied bed?",
+    "options": [
+      "Loosen the bottom sheet",
+      "Perform hand hygiene",
+      "Apply the clean pillowcase",
+      "Lower the bed"
+    ],
+    "answer": 1,
+    "explanation_en": "Performing hand hygiene is Step 1 before both unoccupied and occupied bed-making procedures."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Before turning a patient during an occupied bed change, what must you assess?",
+    "options": [
+      "The patient's condition, mobility, pain, and ability to assist",
+      "Only the room temperature",
+      "The color of the bedspread",
+      "The number of visitors expected"
+    ],
+    "answer": 0,
+    "explanation_en": "Before making an occupied bed, assess the patient's condition, mobility, pain, and ability to assist."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What must be checked regarding tubes, drains, and catheters before repositioning a patient in an occupied bed?",
+    "options": [
+      "That they are not pulled, compressed, or under tension",
+      "That they are completely removed",
+      "That they are tucked tightly under the pillow",
+      "That they are disconnected from all therapy"
+    ],
+    "answer": 0,
+    "explanation_en": "Checking tubes, drains, and catheters before and after repositioning prevents dislodgement or interruption of therapy."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "In Phase 2 (During) of making an occupied bed, how is the used linen handled once the patient turns onto one side?",
+    "options": [
+      "Shaken vigorously into the room",
+      "Rolled inward toward the patient's back without shaking it",
+      "Thrown immediately onto the floor",
+      "Left flat under the clean sheet"
+    ],
+    "answer": 1,
+    "explanation_en": "After assisting the patient to turn onto one side, roll the used linen inward toward the patient's back without shaking it."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Where is the clean bottom linen placed on the mattress during an occupied bed change?",
+    "options": [
+      "On the exposed portion of the mattress, rolled or positioned toward the patient",
+      "Directly over the soiled bottom sheet",
+      "On the floor next to the hamper",
+      "Folded over the footboard"
+    ],
+    "answer": 0,
+    "explanation_en": "Place clean linen on the exposed portion of the mattress and roll or position it toward the patient before turning them onto the clean side."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "After the patient turns onto the clean side of the bed, what is the next step?",
+    "options": [
+      "Remove the used linen and unfold the clean linen on the opposite side",
+      "Lower the bed and leave the room immediately",
+      "Replace the used linen back under the patient",
+      "Remove the mattress cover"
+    ],
+    "answer": 0,
+    "explanation_en": "Once the patient is turned safely onto the clean side, remove the used linen and unfold and secure the clean linen on the opposite side."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "According to the safety note for occupied beds, what is required for patients who cannot be repositioned safely by one nurse?",
+    "options": [
+      "Pull them alone quickly",
+      "Obtain appropriate assistance",
+      "Leave the soiled linen unchanged indefinitely",
+      "Ask the patient to jump to the other side"
+    ],
+    "answer": 1,
+    "explanation_en": "Patients who cannot be repositioned safely by one nurse require appropriate assistance to avoid injury to both patient and nurse."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which of the following is the final step in Phase 3 (After) of making an occupied bed?",
+    "options": [
+      "Dispose of used linen correctly and perform hand hygiene",
+      "Loosen the top sheet",
+      "Raise the bed to working height",
+      "Roll the patient onto the dirty side"
+    ],
+    "answer": 0,
+    "explanation_en": "After reassessing the patient, checking devices, lowering the bed, and placing the call bell, dispose of used linen correctly and perform hand hygiene."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the potential consequence of the error 'shaking used linen'?",
+    "options": [
+      "Dispersal of contaminated particles",
+      "Musculoskeletal strain",
+      "Dislodgement of drains",
+      "Loss of patient warmth"
+    ],
+    "answer": 0,
+    "explanation_en": "Shaking used linen disperses contaminated particles into the air and environment."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What is the potential consequence of leaving damp or wrinkled sheets under a patient?",
+    "options": [
+      "Cross-contamination of the hamper",
+      "Skin irritation and increased pressure-related risk",
+      "Interruption of oxygen therapy",
+      "Reduced workload for the nurse"
+    ],
+    "answer": 1,
+    "explanation_en": "Leaving damp or wrinkled sheets can cause skin irritation and increased pressure-related risk."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the potential consequence of leaving the bed high after care?",
+    "options": [
+      "Increased risk of injury if the patient attempts to get out",
+      "Contamination of the mattress",
+      "Loss of privacy",
+      "Wrinkled pillowcases"
+    ],
+    "answer": 0,
+    "explanation_en": "Leaving the bed high after care increases the risk of injury if the patient tries to get out of bed."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is a mitered corner?",
+    "options": [
+      "A folded sheet corner that secures the sheet neatly around the mattress",
+      "A type of waterproof mattress pad",
+      "A bag used for dirty laundry",
+      "A safety rule for lifting patients"
+    ],
+    "answer": 0,
+    "explanation_en": "A mitered corner is a folded sheet corner that secures the sheet neatly around the mattress."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which key term describes the principles of body positioning and movement used to reduce physical strain?",
+    "options": [
+      "Cross-contamination",
+      "Body mechanics",
+      "Drawsheet",
+      "Open bed"
+    ],
+    "answer": 1,
+    "explanation_en": "Body mechanics refers to the principles of body positioning and movement used to reduce physical strain."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Bed making alone is sufficient to prevent pressure injuries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Bed making does not replace repositioning, skin assessment, moisture management, nutrition, and pressure redistribution."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "An open bed has its upper linens folded back to facilitate patient access.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. A closed bed is fully covered, whereas an open bed has its upper linens folded back for easy access."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "A postoperative bed is arranged to facilitate the safe transfer of a patient returning from surgery.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. It provides immediate access for the receiving team and allows safe positioning."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Every item of bed-making equipment is necessary for every single procedure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Equipment required depends on the patient's needs, the type of bed, and facility policy."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Used linen should be held away from the uniform and never placed on the floor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. These are core infection-prevention rules for safe linen handling."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "When using proper body mechanics, you should twist your trunk while lifting or repositioning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Avoid twisting the trunk while lifting or repositioning to prevent musculoskeletal strain."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "During an occupied bed change, the nurse should keep the patient covered to maintain privacy and warmth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Leaving the patient uncovered leads to loss of privacy and warmth."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Reusing contaminated linen can lead to cross-contamination.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Contaminated linen must always be replaced with clean linen."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Ignoring tubes or drains during bed making can cause dislodgement or interruption of therapy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Always check device placement before and after repositioning."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Hand hygiene is performed only before bed making and is not needed afterward.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hand hygiene must be performed both before and after the bed-making procedure."
+  }
+]

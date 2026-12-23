@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which term refers to the presence and growth of microorganisms within a host without tissue invasion or damage?",
+    "options": [
+      "Colonization",
+      "Infection",
+      "Disease",
+      "Sterilization"
+    ],
+    "answer": 0,
+    "explanation_en": "Colonization is defined as the presence and growth of microorganisms within a host without tissue invasion or damage."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "How is an infection defined in the lecture?",
+    "options": [
+      "The presence of normal flora without any multiplication",
+      "The invasion and multiplication of an infectious agent in the tissues of the host",
+      "The complete absence of disease-causing organisms",
+      "The physical removal of dirt from inanimate surfaces"
+    ],
+    "answer": 1,
+    "explanation_en": "An infection is the invasion and multiplication of an infectious agent (like bacteria, viruses, or fungi) in the tissues of the host."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "When do pathogens result in disease?",
+    "options": [
+      "Whenever microorganisms exist on the skin",
+      "Only if the pathogens multiply and alter normal tissue function",
+      "Only when a patient is admitted to the hospital",
+      "Whenever resident flora remain on body surfaces"
+    ],
+    "answer": 1,
+    "explanation_en": "Disease occurs only if the pathogens multiply and alter normal tissue function."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which of the following is considered a local sign of infection?",
+    "options": [
+      "Fever",
+      "Fatigue",
+      "Redness and heat",
+      "Chills and sweats"
+    ],
+    "answer": 2,
+    "explanation_en": "Local signs of infection include pain, redness, swelling, heat, and pus."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "A yellow or greenish discharge present especially from a wound is which local sign of infection?",
+    "options": [
+      "Heat",
+      "Swelling",
+      "Pus",
+      "Redness"
+    ],
+    "answer": 2,
+    "explanation_en": "Pus is a yellow or greenish discharge that may be present at a local site of infection, especially a wound."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which of the following is a systemic sign of infection?",
+    "options": [
+      "Swelling at the wound site",
+      "Fever",
+      "Localized redness",
+      "Yellow discharge from a cut"
+    ],
+    "answer": 1,
+    "explanation_en": "Systemic signs of infection include fever (sometimes the only sign), chills and sweats, fatigue, and general body aches and pains."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which age groups are specifically noted as being at greater risk of infection?",
+    "options": [
+      "Adolescents and young adults",
+      "Infants and older adults",
+      "Middle-aged adults only",
+      "School-aged children only"
+    ],
+    "answer": 1,
+    "explanation_en": "Defenses against infection change with aging, placing infants and older adults at greater risk."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How do sex hormones influence immune responses during infections?",
+    "options": [
+      "Estrogens promote and androgens suppress immune responses",
+      "Androgens promote and estrogens suppress immune responses",
+      "Both estrogens and androgens completely block immunity",
+      "Sex hormones have no effect on immune responses"
+    ],
+    "answer": 0,
+    "explanation_en": "Estrogens (female sex hormones) promote immune responses during infections, whereas androgens (male sex hormones) suppress them."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How does continuous or intense stress decrease resistance to infection?",
+    "options": [
+      "By increasing antibody production during sleep",
+      "By causing elevated cortisone levels",
+      "By improving adaptive immunity",
+      "By eliminating resident flora"
+    ],
+    "answer": 1,
+    "explanation_en": "Continuous or intense stress leads to elevated cortisone levels, resulting in decreased resistance to infection."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which medications and medical therapies increase susceptibility to infection?",
+    "options": [
+      "Radiation treatment, anti-neoplastic drugs, anti-inflammatory drugs, and surgery",
+      "Oral hydration and vitamin supplements",
+      "Plain soap and water",
+      "Moderate daily walking"
+    ],
+    "answer": 0,
+    "explanation_en": "Medications and medical therapies that increase susceptibility include radiation treatment, anti-neoplastic drugs, anti-inflammatory drugs, and surgery."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "How does sleep help strengthen the body's adaptive immune response?",
+    "options": [
+      "By increasing cortisone levels",
+      "By enhancing the production of antibodies",
+      "By suppressing white blood cells",
+      "By increasing skin dryness"
+    ],
+    "answer": 1,
+    "explanation_en": "Sleep helps strengthen the body's adaptive immune response by enhancing the production of antibodies."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What type of regular exercise is recommended to enhance immune function?",
+    "options": [
+      "Exhaustive high-intensity sprinting for 3 hours daily",
+      "Regular, moderate-intensity exercise such as a daily 20–30 minute walk",
+      "Complete bed rest for several days",
+      "Exercising only once a month"
+    ],
+    "answer": 1,
+    "explanation_en": "Regular, moderate-intensity exercise, such as a daily 20–30 minute walk, cycling, or playing golf, can enhance immune function."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which occupational risk is specifically mentioned for coal miners and health care workers?",
+    "options": [
+      "Coal miners are at risk for black lung; health care workers are at risk of infection from infected patients",
+      "Both groups are only at risk for allergic rashes",
+      "Coal miners are at risk for nosocomial UTIs",
+      "Health care workers are immune to communicable diseases"
+    ],
+    "answer": 0,
+    "explanation_en": "Coal miners are at risk for black lung, and health care workers are at risk of getting infections while dealing with infected patients."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT one of the six links in the chain of infection?",
+    "options": [
+      "Infectious agent (pathogen)",
+      "Reservoir",
+      "Portal of exit",
+      "Sterilization"
+    ],
+    "answer": 3,
+    "explanation_en": "The six links are infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What are resident organisms (normal flora)?",
+    "options": [
+      "Temporary pathogens that always cause severe disease",
+      "Permanent residents of the skin and body that survive and multiply without causing illness",
+      "Viruses transmitted exclusively through contaminated needles",
+      "Bacterial spores that survive sterilization"
+    ],
+    "answer": 1,
+    "explanation_en": "Resident organisms (normal flora) are permanent residents of the skin and within the body where they survive and multiply without causing illness."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "In the chain of infection, what is a reservoir?",
+    "options": [
+      "The way a microorganism enters a susceptible host",
+      "A place where microorganisms survive, multiply, and await transfer to a susceptible host",
+      "A sterile container for sharp instruments",
+      "The immune response of an older adult"
+    ],
+    "answer": 1,
+    "explanation_en": "A reservoir is a place where microorganisms survive, multiply, and await transfer to a susceptible host (e.g., humans, animals, insects, food, water, fomites)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What are frequent reservoirs for healthcare-associated infections (HAIs)?",
+    "options": [
+      "Health care workers (especially their hands), patients, equipment, and the environment",
+      "Only sterile surgical instruments",
+      "Only sealed food packages",
+      "Only outdoor soil"
+    ],
+    "answer": 0,
+    "explanation_en": "Frequent reservoirs for HAIs include health care workers (especially their hands), patients, equipment, and the environment."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "In a person with the flu, coughing and sneezing represent which link in the chain of infection?",
+    "options": [
+      "Susceptible host",
+      "Portal of exit",
+      "Infectious agent",
+      "Reservoir"
+    ],
+    "answer": 1,
+    "explanation_en": "A portal of exit describes the way a microorganism leaves the reservoir, such as coughing and sneezing in flu or feces and vomit in gastroenteritis."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "In gastroenteritis, microorganisms are commonly transmitted out of the reservoir through:",
+    "options": [
+      "Feces or vomit",
+      "Intact skin only",
+      "Hair follicles",
+      "Fingernails"
+    ],
+    "answer": 0,
+    "explanation_en": "In gastroenteritis, microorganisms leave the reservoir via feces or vomit."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which link describes how microorganisms are transmitted from one person or place to another (e.g., hands, objects, air, bodily fluid)?",
+    "options": [
+      "Mode of transmission",
+      "Portal of entry",
+      "Susceptible host",
+      "Reservoir"
+    ],
+    "answer": 0,
+    "explanation_en": "The mode of transmission describes how microorganisms move from one person or place to another."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a portal of entry?",
+    "options": [
+      "Landing on a mucous membrane, being breathed in, or entering via a wound or catheter",
+      "Washing hands with soap and water",
+      "Disposing of soiled linen in a labeled bag",
+      "Using a black waste bag"
+    ],
+    "answer": 0,
+    "explanation_en": "A portal of entry is how the infection enters another individual, such as via mucous membranes, inhalation, a wound, or a tube like a catheter."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which term describes infections developed by a patient after admission to a hospital that were neither present nor incubating at admission?",
+    "options": [
+      "Community-acquired infections",
+      "Nosocomial infections (hospital-acquired infections)",
+      "Normal flora colonization",
+      "Occupational lung disease"
+    ],
+    "answer": 1,
+    "explanation_en": "Nosocomial (hospital-acquired) infections develop after hospital admission and were neither present nor in the incubation period at admission."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which of the following is one of the 5 steps to break the chain of transmission shown in the lecture diagram?",
+    "options": [
+      "Stop at the source",
+      "Recap all used needles",
+      "Shake soiled linen before bagging",
+      "Fill sharps containers to 100%"
+    ],
+    "answer": 0,
+    "explanation_en": "The 5 steps are: stop at the source, block the portal of exit, interrupt mode of transportation, protect portal of entry, and increase host's defenses."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "To whom are Standard Precautions applied?",
+    "options": [
+      "Only patients with confirmed tuberculosis",
+      "All patients, whether they have a known infection or not",
+      "Only surgical patients in the operating room",
+      "Only patients who are elderly"
+    ],
+    "answer": 1,
+    "explanation_en": "Standard precautions are measures taken to prevent the spread of infection among all patients, regardless of known infection status."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "For how long should hands be rubbed with soap under running water during routine hand washing?",
+    "options": [
+      "5–10 seconds",
+      "15–20 seconds",
+      "40–60 seconds",
+      "3–5 minutes"
+    ],
+    "answer": 2,
+    "explanation_en": "Hand washing with plain soap and water involves rubbing hands under running water for 40–60 seconds."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Against which organisms are alcohol-based antiseptic hand rubs less effective, requiring soap and water instead?",
+    "options": [
+      "Transient skin bacteria only",
+      "Norovirus, Clostridioides difficile, and other spores",
+      "Common cold viruses only",
+      "All fungi equally"
+    ],
+    "answer": 1,
+    "explanation_en": "Alcohol-based hand rubs are less effective against norovirus, Clostridioides difficile, and spores, and cannot physically remove harmful chemicals."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which type of hand hygiene removes and destroys dirt and microorganisms from hands and fingers by chemical action and mechanical friction?",
+    "options": [
+      "Routine hand washing",
+      "Alcohol-based hand rub",
+      "Surgical hand washing",
+      "Environmental cleaning"
+    ],
+    "answer": 2,
+    "explanation_en": "Surgical hand washing removes and destroys dirt and microorganisms using chemical action and mechanical friction."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of Personal Protective Equipment (PPE)?",
+    "options": [
+      "Gowns, gloves, masks, goggles, and head covers",
+      "Black general waste bags",
+      "Syringes and IV tubing",
+      "Soiled bed linens"
+    ],
+    "answer": 0,
+    "explanation_en": "Medical PPE includes gowns, gloves, masks, goggles, face shields, respirators, head covers, and shoe covers."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "According to respiratory hygiene and cough etiquette, coughing persons in a waiting room should be separated from others by at least:",
+    "options": [
+      "1 foot",
+      "3 feet",
+      "10 feet",
+      "20 feet"
+    ],
+    "answer": 1,
+    "explanation_en": "Coughing individuals should be separated at least 3 feet away from others in a waiting room or given a separate seating arrangement."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Safe injection practices include using aseptic technique and:",
+    "options": [
+      "Recapping contaminated needles before disposal",
+      "Disposing of contaminated syringes in an appropriate container",
+      "Reusing sterile injection equipment on multiple patients",
+      "Placing loose needles in black general waste bags"
+    ],
+    "answer": 1,
+    "explanation_en": "Safe injection practices require aseptic technique and correct disposal of contaminated syringes in an appropriate container."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "How is 'asepsis' defined?",
+    "options": [
+      "The presence of normal flora in the gut",
+      "The absence of disease-causing organisms",
+      "The process of filling a red biomedical waste bag",
+      "The development of fever after surgery"
+    ],
+    "answer": 1,
+    "explanation_en": "Asepsis is the absence of disease-causing organisms; its two types are medical asepsis and surgical asepsis."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What is the primary role of routine environmental cleaning?",
+    "options": [
+      "To sterilize all hospital walls and floors",
+      "To reduce the number of infectious agents on surfaces and minimize cross-infection",
+      "To replace hand hygiene entirely",
+      "To destroy all bacterial spores on skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Environmental cleaning reduces the number of infectious agents on surfaces and minimizes the risk of transfer and cross-infection."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "In reprocessing reusable medical equipment, which process physically removes contamination but does NOT necessarily destroy pathogens?",
+    "options": [
+      "Cleaning",
+      "Disinfection",
+      "Sterilization",
+      "Asepsis"
+    ],
+    "answer": 0,
+    "explanation_en": "Cleaning physically removes contamination without necessarily destroying pathogens."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Why does disinfection not necessarily remove all potential for infection?",
+    "options": [
+      "Because it only works on living human skin",
+      "Because bacterial spores may remain present",
+      "Because it requires running water for 60 seconds",
+      "Because it increases the number of viruses"
+    ],
+    "answer": 1,
+    "explanation_en": "Disinfection reduces pathogens on object surfaces, but bacterial spores may remain present."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which process makes an object free from all viable pathogens, including viruses and bacterial spores?",
+    "options": [
+      "Cleaning",
+      "Disinfection",
+      "Sterilization",
+      "Routine hand washing"
+    ],
+    "answer": 2,
+    "explanation_en": "Sterilization makes an object free from all viable pathogens, including viruses and bacterial spores."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which color bag is used for biomedical waste such as tubing, IV sets, catheters, and urine bags?",
+    "options": [
+      "Black bag",
+      "Red bag",
+      "Blue bag",
+      "Clear bag"
+    ],
+    "answer": 1,
+    "explanation_en": "Biomedical waste (e.g., tubing, bottles, IV sets, catheters, urine bags, syringes without needles) goes in a red bag."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which color bag is used for general waste?",
+    "options": [
+      "Red bag",
+      "Black bag",
+      "Yellow sharps container",
+      "Green bag"
+    ],
+    "answer": 1,
+    "explanation_en": "General waste is disposed of in a black bag."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "According to WHO Guidelines (2014) for safe handling of sharps, to what level should sharps containers be filled?",
+    "options": [
+      "One-quarter (1/4) full",
+      "One-half (1/2) full",
+      "Three-quarters (3/4) full",
+      "Completely (100%) full"
+    ],
+    "answer": 2,
+    "explanation_en": "Sharps containers should be filled only to 3/4 full, then securely closed for disposal."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What rule applies to used needles prior to disposal in a sharps container?",
+    "options": [
+      "Always recap needles with two hands",
+      "Do not recap needles prior to disposal",
+      "Bend the needle tip before throwing it away",
+      "Place needles in the red biomedical bag"
+    ],
+    "answer": 1,
+    "explanation_en": "WHO guidelines state not to recap needles prior to disposal to prevent needlestick injuries."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which practice is correct when handling and disposing of soiled linens?",
+    "options": [
+      "Shake soiled linen vigorously to remove debris before bagging",
+      "Bag soiled linens at the location where they were used, avoid shaking, and wear PPE",
+      "Carry dirty linen loosely against the nurse's uniform",
+      "Place dirty linen in unlabeled open baskets"
+    ],
+    "answer": 1,
+    "explanation_en": "Soiled linens must be bagged where used, transported in labeled/color-coded leak-proof bags, never shaken, and handled with PPE."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Most microorganisms are harmless, and some are beneficial by performing essential functions in the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that most microorganisms are harmless and some are even beneficial."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The mere presence of a pathogen guarantees that an infection will occur.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The presence of a pathogen does not mean an infection will occur; infection depends on all six links of the chain of infection."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Inadequate nutrition can make a person more susceptible to infectious diseases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Inadequate nutrition is listed as a factor that increases susceptibility to infection."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Disinfectants are substances applied to living human skin to sterilize it completely.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Disinfectants are substances applied to nonliving objects to destroy microorganisms living on those objects."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Fatigue and general body aches are examples of systemic signs of infection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Systemic signs of infection include fever, chills and sweats, fatigue, and general body aches or muscle pain."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Standard precautions protect both healthcare workers and patients from the spread of infection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Standard precautions protect both healthcare workers and patients from the spread of infection."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Alcohol-based hand rubs can physically remove harmful chemicals from the hands.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Alcohol-based hand rubs cannot physically remove harmful chemicals; soap and water are required."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The two types of asepsis are medical asepsis and surgical asepsis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly states that the two types of asepsis are medical asepsis and surgical asepsis."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Shaking soiled linen into the environment is recommended to air it out before placing it in a bag.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Linen handling guidelines explicitly state: do not shake linen into the environment."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Health care workers' hands are a frequent reservoir for healthcare-associated infections (HAIs).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Frequent reservoirs for HAIs include health care workers, especially their hands, as well as patients, equipment, and the environment."
+  }
+]

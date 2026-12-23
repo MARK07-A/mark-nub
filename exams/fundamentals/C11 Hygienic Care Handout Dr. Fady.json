@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which of the following best defines hygiene?",
+    "options": [
+      "A series of practices performed to maintain health and prevent the spread of diseases",
+      "A medical treatment prescribed exclusively for dermatological conditions",
+      "A surgical technique used to sterilize open wounds",
+      "A physical therapy routine designed to restore joint mobility"
+    ],
+    "answer": 0,
+    "explanation_en": "Hygiene is defined as a series of practices performed to maintain health and prevent the spread of diseases."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What are the three primary outcomes ensured by personal hygiene care?",
+    "options": [
+      "Nutrition, hydration, and rest",
+      "Cleanliness, comfort, and infection prevention",
+      "Diagnosis, treatment, and rehabilitation",
+      "Mobility, sensation, and temperature regulation"
+    ],
+    "answer": 1,
+    "explanation_en": "Personal hygiene care ensures patient cleanliness and comfort and helps prevent infection."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a purpose of nurse-provided hygiene?",
+    "options": [
+      "To clean the patient's skin",
+      "To assess the patient's physical condition",
+      "To increase circulation",
+      "To prescribe topical antibiotics"
+    ],
+    "answer": 3,
+    "explanation_en": "The purposes of nurse-provided hygiene are to clean the skin, assess physical condition, increase circulation, and provide comfort."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "A patient who cannot perform any hygiene care and relies on the nurse to provide all of it is classified as:",
+    "options": [
+      "Independent",
+      "Partial dependent",
+      "Total dependent",
+      "Ambulatory"
+    ],
+    "answer": 2,
+    "explanation_en": "A total dependent patient cannot perform hygiene care, so the nurse provides all of it."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which functional level describes a patient who performs part of their hygiene care while the nurse completes the rest?",
+    "options": [
+      "Total dependent",
+      "Partial dependent",
+      "Independent",
+      "Unassisted"
+    ],
+    "answer": 1,
+    "explanation_en": "In the partial dependent functional level, the patient and nurse share the hygiene care."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which functional level requires the least amount of nurse involvement?",
+    "options": [
+      "Total dependent",
+      "Partial dependent",
+      "Independent",
+      "Assisted dependent"
+    ],
+    "answer": 2,
+    "explanation_en": "An independent patient performs their own hygiene care without nurse assistance, requiring the least nurse involvement."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Beliefs about bathing, modesty, and who may provide care are examples of which factor affecting personal hygiene?",
+    "options": [
+      "Developmental stage",
+      "Cultural / religious beliefs",
+      "Mobility",
+      "Physical illness"
+    ],
+    "answer": 1,
+    "explanation_en": "Cultural and religious factors include beliefs about bathing, modesty, and who may provide care."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How does the developmental stage factor influence personal hygiene?",
+    "options": [
+      "It determines the patient's preferred brand of soap",
+      "Infants and older adults need different levels of assistance",
+      "It restricts bathing to once a week",
+      "It only affects patients with skeletal impairments"
+    ],
+    "answer": 1,
+    "explanation_en": "Developmental stage affects hygiene because infants and older adults require different levels of assistance."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Low mood reducing a patient's motivation for self-care is an example of which factor?",
+    "options": [
+      "Emotional factor",
+      "Cultural factor",
+      "Personal preference",
+      "Developmental stage"
+    ],
+    "answer": 0,
+    "explanation_en": "Emotional factors, such as low mood, can reduce a patient's motivation to perform self-care."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Pain or fatigue limiting a patient's ability to perform hygiene is classified under which factor?",
+    "options": [
+      "Personal preference",
+      "Cultural / religious",
+      "Physical illness",
+      "Emotional"
+    ],
+    "answer": 2,
+    "explanation_en": "Physical illness causes symptoms like pain or fatigue that can limit the ability to perform hygiene."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Preferred timing, products, and routines are examples of which factor affecting personal hygiene?",
+    "options": [
+      "Mobility",
+      "Personal preference",
+      "Developmental stage",
+      "Emotional"
+    ],
+    "answer": 1,
+    "explanation_en": "Personal preference encompasses a patient's preferred timing, products, and hygiene routines."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT one of the ten body areas included in hygiene care?",
+    "options": [
+      "Perineal area",
+      "Nails",
+      "Internal organs",
+      "Ears"
+    ],
+    "answer": 2,
+    "explanation_en": "The ten areas of hygiene care are skin, hair, eyes, ears, nose, mouth, teeth, nails, feet, and the perineal area."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "When a patient is unable to perform some or all hygiene activities, this condition is termed:",
+    "options": [
+      "Altered venous circulation",
+      "Self-care deficit",
+      "Independent functioning",
+      "Therapeutic bath"
+    ],
+    "answer": 1,
+    "explanation_en": "A self-care deficit exists when a patient cannot perform some or all hygiene activities and requires nurse assistance."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which of the following is a listed etiology (cause) of self-care deficit?",
+    "options": [
+      "Skeletal impairment",
+      "Excessive hydration",
+      "Personal preference",
+      "High motivation"
+    ],
+    "answer": 0,
+    "explanation_en": "Skeletal impairment is one of the six common etiologies of self-care deficit listed in the handout."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which set correctly lists three common etiologies of self-care deficit?",
+    "options": [
+      "Visual impairment, pain or discomfort, therapeutic procedures",
+      "Hair color, eye color, height",
+      "Cultural beliefs, vitamin production, fluid balance",
+      "Shower chair, warm water, privacy"
+    ],
+    "answer": 0,
+    "explanation_en": "The etiologies include visual impairment, activity intolerance or weakness, pain or discomfort, mental impairment, therapeutic procedures, and skeletal impairment."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the first nursing implication when managing a patient with a self-care deficit?",
+    "options": [
+      "Automatically perform all care without asking the patient",
+      "Identify the cause of the deficit, determine the functional level, and provide needed assistance",
+      "Discontinue all bathing activities until discharge",
+      "Order a therapeutic bath immediately"
+    ],
+    "answer": 1,
+    "explanation_en": "Nurses should identify the cause of the deficit, determine the patient's functional level, and provide the amount of assistance needed."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which organ is defined as the largest organ of the body, covering all of its surface?",
+    "options": [
+      "The liver",
+      "The lungs",
+      "The skin",
+      "The brain"
+    ],
+    "answer": 2,
+    "explanation_en": "The skin is the largest organ of the body and covers all of its surface."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "How does the skin perform its protection function?",
+    "options": [
+      "By pumping blood to the extremities",
+      "By acting as a barrier unless there is a break in it",
+      "By producing red blood cells",
+      "By absorbing nutrients from food"
+    ],
+    "answer": 1,
+    "explanation_en": "The skin protects the body unless there is a break in the skin barrier, which allows harmful substances and microorganisms to enter."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which stimuli are detected by the sensation function of the skin?",
+    "options": [
+      "Light waves and sound frequencies",
+      "Temperature, pain, light touch, and pressure or heavy touch",
+      "Taste and smell",
+      "Blood glucose and oxygen levels"
+    ],
+    "answer": 1,
+    "explanation_en": "The skin detects temperature, pain, light touch, and pressure or heavy touch."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT a function of the skin?",
+    "options": [
+      "Fluid balance",
+      "Temperature regulation",
+      "Vitamin production",
+      "Digestion of proteins"
+    ],
+    "answer": 3,
+    "explanation_en": "Skin functions include protection, sensation, fluid balance, temperature regulation, vitamin production, and immune response."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following patients is at increased risk for skin problems?",
+    "options": [
+      "A patient with full mobility and normal nutrition",
+      "A patient with altered level of consciousness",
+      "A patient who showers independently daily",
+      "A patient with intact sensation and normal circulation"
+    ],
+    "answer": 1,
+    "explanation_en": "Patients with an altered level of consciousness are at risk for skin problems."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which combination represents patients at risk for skin problems?",
+    "options": [
+      "Dehydration, immobility, and secretions on skin",
+      "Normal weight, high fluid intake, and ambulation",
+      "Intact skin barrier, normal sensation, and good hygiene",
+      "Independent level, personal preference, and warm water"
+    ],
+    "answer": 0,
+    "explanation_en": "Risk factors for skin problems include dehydration, immobility, secretions on skin, altered nutrition, altered sensation, altered LOC, devices/casts/restraints, and altered venous circulation."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Devices, casts, and restraints put patients at risk for which condition?",
+    "options": [
+      "Skin problems and pressure injuries",
+      "Improved self-image",
+      "Increased vitamin production",
+      "Enhanced mobility"
+    ],
+    "answer": 0,
+    "explanation_en": "Devices, casts, and restraints are identified as risk factors for skin problems and are linked to pressure injury risk."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How does cleansing the skin during a bath help the patient?",
+    "options": [
+      "It removes perspiration and bacteria, minimizing irritation and infection risk",
+      "It permanently eliminates all microorganisms from the body",
+      "It lowers the patient's core body temperature dangerously",
+      "It prevents the need for skin assessment"
+    ],
+    "answer": 0,
+    "explanation_en": "Bathing removes perspiration and bacteria, which minimizes skin irritation and reduces the chance of infection."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "In which direction should gentle strokes be applied during a bath to increase circulation and promote venous return?",
+    "options": [
+      "Proximal to distal",
+      "Distal to proximal",
+      "Circular over joints only",
+      "From the head straight to the toes"
+    ],
+    "answer": 1,
+    "explanation_en": "Strokes directed from distal to proximal (farthest from the trunk toward the trunk) promote venous return and stimulate circulation."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which purpose of bathing promotes a feeling of being refreshed and relaxed?",
+    "options": [
+      "Cleansing the skin",
+      "Stimulation of circulation",
+      "Improving self-image",
+      "Fluid balance"
+    ],
+    "answer": 2,
+    "explanation_en": "Improving self-image is achieved by promoting a feeling of being refreshed and relaxed."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which of the following is a piece of patient information assessed during bathing?",
+    "options": [
+      "Skin turgor",
+      "Blood type",
+      "Electrocardiogram rhythm",
+      "Chest X-ray results"
+    ],
+    "answer": 0,
+    "explanation_en": "During bathing, the nurse assesses patient information such as history, relationships, weight loss or gain, and skin turgor."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which observation should a nurse specifically look for while bathing a patient?",
+    "options": [
+      "Pain on movement, level of consciousness, injuries, and scars",
+      "Favorite television programs",
+      "Previous hospital billing statements",
+      "Dietary fiber intake"
+    ],
+    "answer": 0,
+    "explanation_en": "Observations during the bath include pain on movement, level of consciousness, injuries, and scars."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which type of cleansing bath involves the nurse bathing the entire body of a dependent patient in bed?",
+    "options": [
+      "Self-help bath",
+      "Partial bath",
+      "Complete bed bath",
+      "Tub bath"
+    ],
+    "answer": 2,
+    "explanation_en": "In a complete bed bath, the nurse bathes the entire body of a dependent patient in bed."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "A patient confined to bed who is able to bathe themselves with some help receives which type of bath?",
+    "options": [
+      "Complete bed bath",
+      "Self-help bath",
+      "Shower",
+      "Therapeutic bath"
+    ],
+    "answer": 1,
+    "explanation_en": "A self-help bath is for patients confined to bed who are able to bathe themselves with some assistance."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "In which type of bath are some parts of the body washed by the patient and some by the nurse?",
+    "options": [
+      "Partial bath",
+      "Complete bed bath",
+      "Shower",
+      "Therapeutic bath"
+    ],
+    "answer": 0,
+    "explanation_en": "In a partial bath, the patient and nurse share the washing of body parts."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which cleansing bath is described as much easier for bathing and rinsing than in a bed and varies in style?",
+    "options": [
+      "Complete bed bath",
+      "Self-help bath",
+      "Tub bath",
+      "Partial bath"
+    ],
+    "answer": 2,
+    "explanation_en": "A tub bath is much easier for bathing and rinsing than in a bed and varies in style."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which type of bath is used by ambulatory patients who require only minimal assistance and can be used with a shower chair?",
+    "options": [
+      "Complete bed bath",
+      "Partial bath",
+      "Shower",
+      "Therapeutic bath"
+    ],
+    "answer": 2,
+    "explanation_en": "A shower is used by ambulatory patients needing minimal assistance and can incorporate a shower chair."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which bath is used for treatment and usually requires a doctor's order?",
+    "options": [
+      "Shower",
+      "Tub bath",
+      "Therapeutic bath",
+      "Self-help bath"
+    ],
+    "answer": 2,
+    "explanation_en": "A therapeutic bath is used for treatment purposes and usually requires a doctor's order."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "In general, cleansing baths are arranged from greatest to least nurse involvement in which order?",
+    "options": [
+      "Shower, tub bath, partial bath, self-help bath, complete bed bath",
+      "Complete bed bath, self-help bath, partial bath, tub bath, shower",
+      "Tub bath, shower, complete bed bath, partial bath, self-help bath",
+      "Partial bath, complete bed bath, tub bath, self-help bath, shower"
+    ],
+    "answer": 1,
+    "explanation_en": "From greatest to least nurse involvement: complete bed bath, self-help bath, partial bath, tub bath, and shower."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the aim of the bathing guideline 'Provide privacy'?",
+    "options": [
+      "To speed up the bathing procedure",
+      "To protect the patient's dignity and comfort",
+      "To keep the water warm longer",
+      "To avoid assessing the patient's skin"
+    ],
+    "answer": 1,
+    "explanation_en": "Providing privacy protects the patient's dignity and comfort during bathing."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which bathing guideline aims to prevent injury to the patient during the bath?",
+    "options": [
+      "Maintain warmth",
+      "Maintain safety",
+      "Provide privacy",
+      "Promote independence"
+    ],
+    "answer": 1,
+    "explanation_en": "Maintaining safety aims to prevent injury to the patient during the bath."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the purpose of maintaining warmth during a bath?",
+    "options": [
+      "To keep the patient comfortably warm",
+      "To eliminate the need for a towel",
+      "To prevent the patient from moving",
+      "To replace the skin's temperature regulation function permanently"
+    ],
+    "answer": 0,
+    "explanation_en": "Maintaining warmth keeps the patient comfortably warm throughout the bath."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "How does a nurse follow the guideline 'Promote independence'?",
+    "options": [
+      "By doing everything for the patient to save time",
+      "By encouraging the patient to do as much as possible independently",
+      "By leaving the patient completely unattended in the tub",
+      "By refusing to assist with hard-to-reach areas"
+    ],
+    "answer": 1,
+    "explanation_en": "Promoting independence means encouraging the patient to do as much of their care as possible independently."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does the term 'distal to proximal' mean?",
+    "options": [
+      "From the trunk outward toward the fingers or toes",
+      "From the part of a limb farthest from the trunk toward the trunk",
+      "From the left side of the body to the right side",
+      "From the front of the body to the back"
+    ],
+    "answer": 1,
+    "explanation_en": "Distal to proximal refers to strokes directed from the part of a limb farthest from the trunk toward the trunk, promoting venous return."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "All hospitalized patients are completely able to provide their own hygiene care without nurse assistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Some patients are unable to provide hygiene care for themselves and must rely on nurses for assistance."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "A break in the skin barrier allows harmful substances and microorganisms to enter the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The skin barrier is central to protection; any break allows harmful substances and microorganisms to enter."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Nurses should consider each patient individually when assessing factors affecting personal hygiene.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Factors affecting hygiene vary, so the nurse should assess each patient individually."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Altered venous circulation is a risk factor for developing skin problems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered venous circulation is listed among the conditions that put patients at risk for skin problems."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Mental impairment is NOT a recognized etiology of self-care deficit.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Mental impairment is one of the six common etiologies of self-care deficit."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The skin contributes to the body's immune response function.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Immune response function is one of the six key functions of the skin."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "A therapeutic bath is the standard daily cleansing bath used for all ambulatory patients without an order.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "A therapeutic bath is used for treatment and usually requires a doctor's order; ambulatory patients typically use a shower."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Bathing provides the nurse with an opportunity to assess the patient's weight loss or gain and scars.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "During bathing, the nurse assesses patient history, relationships, weight loss or gain, skin turgor, pain on movement, LOC, injuries, and scars."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Warm water and gentle strokes from distal to proximal decrease circulation and block venous return.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Warm water and gentle strokes from distal to proximal increase circulation and promote venous return."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Mouth, teeth, nose, eyes, and feet are all areas included in hygiene care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Hygiene care includes skin, hair, eyes, ears, nose, mouth, teeth, nails, feet, and the perineal area."
+  }
+]

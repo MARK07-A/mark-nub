@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "According to the lecture, how is health characterized beyond the mere absence of disease?",
+    "options": [
+      "As a static lab value measured once at admission",
+      "As a dynamic state influenced by context that includes physical, mental, and social well-being",
+      "As strictly the absence of genetic mutations",
+      "As an administrative metric tracked only by insurers"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture notes that health is broader than disease (physical, mental, and social well-being), dynamic over time, and influenced by context."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the primary nursing implication of viewing health as broader than disease?",
+    "options": [
+      "Focus only on the primary medical diagnosis",
+      "Assess the whole person, not only the diagnosis",
+      "Defer education until discharge paperwork is signed",
+      "Limit care to acute pharmacological orders"
+    ],
+    "answer": 1,
+    "explanation_en": "Nursing implication: assess the whole person—not only the diagnosis."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which statement matches the WHO definition of health promotion in the lecture?",
+    "options": [
+      "The process of enabling people to increase control over, and to improve, their health",
+      "The clinical diagnosis of preclinical metabolic disorders",
+      "The surgical correction of established organ failure",
+      "The mandatory quarantine of healthy communities"
+    ],
+    "answer": 0,
+    "explanation_en": "WHO defines health promotion as the process of enabling people to increase control over, and to improve, their health."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "How does health promotion differ from disease prevention?",
+    "options": [
+      "Health promotion is narrower and focuses only on vaccines",
+      "Health promotion has a broad focus on improving well-being and quality of life, whereas disease prevention focuses on reducing risk, early detection, or limiting impact",
+      "Disease prevention applies only to healthy infants",
+      "They are identical terms with no distinction in nursing"
+    ],
+    "answer": 1,
+    "explanation_en": "Health promotion broadly improves well-being and quality of life; disease prevention takes focused actions to reduce risk, detect early, or limit impact."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of health promotion rather than disease prevention?",
+    "options": [
+      "Blood pressure screening",
+      "Healthy eating skills and stress management",
+      "Stroke rehabilitation",
+      "Cancer screening"
+    ],
+    "answer": 1,
+    "explanation_en": "Healthy eating skills, physical activity, and stress management are examples of health promotion."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which of the following is listed as a goal of health promotion?",
+    "options": [
+      "Reduce avoidable health inequalities",
+      "Eliminate family involvement in care",
+      "Prioritize hospital admission over community care",
+      "Standardize health advice without cultural adaptation"
+    ],
+    "answer": 0,
+    "explanation_en": "Goals include improving quality of life, increasing health literacy, encouraging healthy behaviors, reducing avoidable health inequalities, and strengthening capacity."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which dimension of health encompasses safe air, water, housing, and spaces?",
+    "options": [
+      "Spiritual",
+      "Environmental",
+      "Emotional",
+      "Social"
+    ],
+    "answer": 1,
+    "explanation_en": "The environmental dimension covers safe air, water, housing, and spaces."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Thinking, coping, and learning belong to which dimension of health?",
+    "options": [
+      "Mental",
+      "Physical",
+      "Environmental",
+      "Social"
+    ],
+    "answer": 0,
+    "explanation_en": "The mental dimension refers to thinking, coping, and learning."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Meaning, values, and purpose describe which dimension of health?",
+    "options": [
+      "Emotional",
+      "Spiritual",
+      "Physical",
+      "Social"
+    ],
+    "answer": 1,
+    "explanation_en": "The spiritual dimension relates to meaning, values, and purpose."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Recognizing and expressing feelings corresponds to which dimension of health?",
+    "options": [
+      "Emotional",
+      "Environmental",
+      "Physical",
+      "Spiritual"
+    ],
+    "answer": 0,
+    "explanation_en": "The emotional dimension involves recognizing and expressing feelings."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which group of factors affecting health includes age, sex, genetics, and family history?",
+    "options": [
+      "Individual characteristics",
+      "Wider conditions",
+      "Social networks",
+      "Living and working conditions"
+    ],
+    "answer": 0,
+    "explanation_en": "Individual characteristics include age, sex, genetics, and family history."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Income distribution, culture, public policy, and the natural environment fall under which category of health influences?",
+    "options": [
+      "Wider conditions",
+      "Personal lifestyle",
+      "Individual characteristics",
+      "Primary prevention"
+    ],
+    "answer": 0,
+    "explanation_en": "Wider conditions encompass income distribution, culture, public policy, and the natural environment."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "In the underlying determinants of health diagram, which element is explicitly shown alongside housing, education, and transportation?",
+    "options": [
+      "Food security and access to nutritious food",
+      "Elective cosmetic surgery rates",
+      "Private banking interest rates",
+      "Airline loyalty programs"
+    ],
+    "answer": 0,
+    "explanation_en": "Underlying determinants include food security, housing, environmental quality, transportation, education, health care, neighborhood/community, income/employment, and discrimination/stress/trauma."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is the main aim of primary prevention?",
+    "options": [
+      "Prevent disease before it occurs and reduce risk",
+      "Detect asymptomatic disease via screening",
+      "Restore function after permanent disability",
+      "Manage terminal hospital complications"
+    ],
+    "answer": 0,
+    "explanation_en": "Primary prevention acts before disease develops to reduce risk and prevent occurrence."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of primary prevention?",
+    "options": [
+      "Influenza vaccination and hand hygiene education",
+      "Colonoscopy screening in an asymptomatic adult",
+      "Cardiac rehabilitation after myocardial infarction",
+      "Daily foot care in established diabetes"
+    ],
+    "answer": 0,
+    "explanation_en": "Immunization, health education, hand hygiene, healthy eating, physical activity, and smoking prevention are primary prevention examples."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "When does secondary prevention take place?",
+    "options": [
+      "At an early or preclinical stage of disease",
+      "Before any risk factors exist",
+      "Only after severe irreversible organ failure",
+      "During post-mortem auditing"
+    ],
+    "answer": 0,
+    "explanation_en": "Secondary prevention targets early or preclinical disease for early diagnosis and prompt treatment."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of secondary prevention?",
+    "options": [
+      "Blood pressure screening, blood glucose testing, cancer screening, or vision screening",
+      "Childhood measles vaccination",
+      "Stroke physical therapy",
+      "Smoking prevention in schools"
+    ],
+    "answer": 0,
+    "explanation_en": "BP screening, blood glucose testing, cancer screening, and vision screening are secondary prevention examples."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is the main aim of tertiary prevention?",
+    "options": [
+      "Limit complications, disability, and deterioration after disease is established",
+      "Prevent exposure to environmental hazards before birth",
+      "Conduct mass population screening",
+      "Replace medical diagnosis with herbal tea"
+    ],
+    "answer": 0,
+    "explanation_en": "Tertiary prevention reduces complications, disability, and deterioration while improving function after disease is established."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which scenario from the lecture's 'Quick practice' represents tertiary prevention?",
+    "options": [
+      "A patient attends rehabilitation after a stroke",
+      "A nurse gives an influenza vaccine to a healthy adult",
+      "A community clinic offers blood pressure checks",
+      "A school nurse teaches handwashing to prevent infection"
+    ],
+    "answer": 0,
+    "explanation_en": "Stroke rehabilitation and teaching daily foot inspection to a person with diabetes are tertiary prevention."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "In the prevention timeline diagram, which level is positioned before primary prevention to prevent the development of risk factors?",
+    "options": [
+      "Primordial prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Palliative care"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows primordial prevention as preventing the development of risk factors prior to primary prevention."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How is health education defined in the lecture?",
+    "options": [
+      "A planned learning process that develops knowledge, attitudes, and skills for informed health decisions",
+      "An unscheduled brochure handed out at exit",
+      "A diagnostic test ordered by radiology",
+      "A legal consent form for surgery"
+    ],
+    "answer": 0,
+    "explanation_en": "Health education is a planned learning process developing knowledge, attitudes, and skills for informed health decisions."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which health education method involves showing a skill and having the learner practice it?",
+    "options": [
+      "Demonstration",
+      "Group discussion",
+      "Individual teaching",
+      "Silent reading"
+    ],
+    "answer": 0,
+    "explanation_en": "Demonstration involves showing and practicing a skill."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is 'teach-back' in effective patient teaching?",
+    "options": [
+      "Asking the patient to explain key points in their own words",
+      "Having the nurse repeat medical jargon faster",
+      "Giving a written quiz without verbal discussion",
+      "Delegating all teaching to a textbook"
+    ],
+    "answer": 0,
+    "explanation_en": "Teach-back asks the patient to explain key points in their own words to confirm understanding."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which principle of effective patient teaching helps prevent cognitive overload?",
+    "options": [
+      "Setting one or two realistic learning objectives",
+      "Presenting twenty technical guidelines at once",
+      "Using dense Latin terminology",
+      "Skipping readiness assessment"
+    ],
+    "answer": 0,
+    "explanation_en": "Effective patient teaching sets one or two realistic learning objectives and uses clear, simple language."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which nurse's role in health promotion focuses on promoting access, dignity, and patient rights?",
+    "options": [
+      "Advocate",
+      "Role model",
+      "Collaborator",
+      "Care provider"
+    ],
+    "answer": 0,
+    "explanation_en": "The advocate role promotes access, dignity, and patient rights."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Demonstrating safe and healthy practices represents which nurse's role in health promotion?",
+    "options": [
+      "Role model",
+      "Counselor",
+      "Educator",
+      "Advocate"
+    ],
+    "answer": 0,
+    "explanation_en": "The role model demonstrates safe and healthy practices."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Coordinating with families and health professionals corresponds to which role?",
+    "options": [
+      "Collaborator",
+      "Educator",
+      "Care provider",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "The collaborator role coordinates with families and health professionals."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Supporting informed decisions and behavior change describes which nursing role?",
+    "options": [
+      "Counselor",
+      "Care provider",
+      "Role model",
+      "Collaborator"
+    ],
+    "answer": 0,
+    "explanation_en": "The counselor supports informed decisions and behavior change."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which of the following is a priority area for health promotion listed in the lecture?",
+    "options": [
+      "Nutrition, physical activity, personal hygiene, and sleep/rest",
+      "Tobacco prevention/cessation and environmental health",
+      "Mental well-being",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation_en": "All of these—nutrition, physical activity, hygiene, sleep/rest, mental well-being, tobacco prevention/cessation, and environmental health—are priority areas."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which environmental health elements are highlighted among priority areas for health promotion?",
+    "options": [
+      "Clean water, safe housing, air quality, and workplace safety",
+      "Only hospital cafeteria menus",
+      "Private gym memberships",
+      "Cosmetic packaging standards"
+    ],
+    "answer": 0,
+    "explanation_en": "Environmental health includes clean water, safe housing, air quality, and workplace safety."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following is a barrier to health promotion mentioned in the lecture?",
+    "options": [
+      "Financial limitations, food insecurity, stigma, or misinformation",
+      "Interactive teach-back sessions",
+      "Culturally respectful communication",
+      "Community resource referrals"
+    ],
+    "answer": 0,
+    "explanation_en": "Barriers include low health literacy, financial limitations/food insecurity, cultural beliefs/stigma/misinformation, limited access, time pressures, and language/disability barriers."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "How can nurses reduce language or communication barriers in health promotion?",
+    "options": [
+      "Use interpreters or accessible materials when needed",
+      "Speak louder in the same unfamiliar language",
+      "Rely exclusively on discharge summaries",
+      "Avoid involving family members"
+    ],
+    "answer": 0,
+    "explanation_en": "Using interpreters or accessible materials and culturally respectful plain language helps reduce barriers."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "When helping a patient overcome time pressures and low confidence, what strategy does the lecture recommend?",
+    "options": [
+      "Agree on small steps that fit the person's routine and resources",
+      "Mandate an abrupt overhaul of all habits overnight",
+      "Cancel follow-up visits",
+      "Ignore the person's caregiving responsibilities"
+    ],
+    "answer": 0,
+    "explanation_en": "Agreeing on small, realistic steps tailored to routines and resources supports sustainable behavior change."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "When involving family or support networks in health promotion, what condition must the nurse respect?",
+    "options": [
+      "With the person's permission",
+      "Regardless of patient confidentiality",
+      "Only after a formal court order",
+      "Without informing the patient"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses should involve family or support networks with the person's permission."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which action supports long-term adherence after an initial health promotion plan is set?",
+    "options": [
+      "Follow up, reinforce progress, and revise the plan together",
+      "Terminate contact after one pamphlet",
+      "Blame the patient if barriers persist",
+      "Keep the plan unchanged despite new obstacles"
+    ],
+    "answer": 0,
+    "explanation_en": "Following up, reinforcing progress, and revising the plan collaboratively help sustain health promotion."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which method of health education centers on shared learning and questions among peers?",
+    "options": [
+      "Group discussion",
+      "Individual teaching",
+      "Demonstration",
+      "Passive observation"
+    ],
+    "answer": 0,
+    "explanation_en": "Group discussion promotes shared learning and questions."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Before delivering patient education, which learner factors should the nurse assess?",
+    "options": [
+      "Readiness to learn, literacy, language, and preferred learning style",
+      "Only insurance coverage and room number",
+      "Only blood pressure and height",
+      "Only family income"
+    ],
+    "answer": 0,
+    "explanation_en": "Principles of effective teaching begin with assessing readiness to learn, literacy, language, and preferred learning style."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Teaching a patient with diabetes how to perform daily foot inspection is classified in the lecture's practice examples as:",
+    "options": [
+      "Tertiary prevention",
+      "Primary prevention",
+      "Primordial prevention only",
+      "Administrative policy"
+    ],
+    "answer": 0,
+    "explanation_en": "In the lecture's quick practice, teaching daily foot inspection to a person with diabetes is an example of tertiary prevention to limit complications."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which Ottawa Charter pillar is explicitly listed in the lecture's health promotion graphic?",
+    "options": [
+      "Building healthy public policy",
+      "Eliminating primary care clinics",
+      "Restricting health literacy programs",
+      "Privatizing all public sanitation"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture's Ottawa Charter graphic lists building healthy public policy and creating supportive environments among its action areas."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is part of personal lifestyle factors affecting health?",
+    "options": [
+      "Diet, activity, tobacco use, sleep, and hygiene",
+      "Genetics and sex chromosomes",
+      "National income distribution",
+      "Hospital accreditation laws"
+    ],
+    "answer": 0,
+    "explanation_en": "Personal lifestyle includes diet, activity, tobacco use, sleep, and hygiene."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "A person's health status is static and cannot change over time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture explicitly states that health is dynamic and can change over time."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Health promotion aims to strengthen individual, family, and community capacity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Strengthening individual, family, and community capacity is one of the stated goals of health promotion."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Social networks such as family, friends, and community support influence health.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Social networks are listed among the factors affecting health."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Primary prevention occurs after a disease has already caused permanent disability.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Primary prevention occurs before disease develops; limiting impact after established disease is tertiary prevention."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Cancer screening and vision screening are examples of secondary prevention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Secondary prevention includes BP screening, blood glucose testing, cancer screening, and vision screening."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Pressure injury prevention in an established patient is listed under tertiary prevention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac/stroke rehabilitation, diabetic foot care, and pressure injury prevention are listed under tertiary prevention."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Health education is most effective when it is interactive, relevant, and adapted to the learner.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that health education is most effective when interactive, relevant, and adapted to the learner."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Effective patient teaching encourages unnecessary medical jargon to sound authoritative.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Principles of effective patient teaching specify using clear, simple language and avoiding unnecessary medical jargon."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Evaluating understanding and documenting education are part of effective patient teaching.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists evaluating understanding and documenting education as appropriate."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Caregiving responsibilities and limited access to transport can act as barriers to health promotion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Limited access to healthcare, transport, or safe activity spaces and caregiving responsibilities are barriers to health promotion."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which department prepared the 'Ethical and Legal Issues in Nursing' lecture at Nahda University?",
+    "options": [
+      "Medical-surgical department",
+      "Pediatric nursing department",
+      "Community health department",
+      "Psychiatric nursing department"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture was prepared by Dr. Rasha Kamel in the medical-surgical department, Faculty of Nursing, Nahda University."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a lecture objective?",
+    "options": [
+      "Define ethics",
+      "Differentiate between moral and ethics",
+      "Compare between 2 different theories of ethics",
+      "Draft a national nursing licensure law"
+    ],
+    "answer": 3,
+    "explanation_en": "The listed objectives cover defining ethics, importance of ethics, morals vs. ethics, comparing 2 theories, applying ethical principles, and recognizing the code of ethics."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "According to the introduction, what does the image of any organization depend upon?",
+    "options": [
+      "The behavior of the people who constitute it",
+      "The size of the hospital building",
+      "The number of administrative forms used",
+      "The cost of medical equipment"
+    ],
+    "answer": 0,
+    "explanation_en": "The image of any organization depends upon the behavior of people who constitute it, and the way nurses behave reflects that organization's image."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is the origin of the word 'Ethics'?",
+    "options": [
+      "The Greek word 'Ethos', meaning customs or guiding beliefs (character)",
+      "The Latin word 'Ethica', meaning written law",
+      "The Greek word 'Logos', meaning logical punishment",
+      "The Arabic word 'Akhlaq', meaning social status"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is derived from the Greek word 'Ethos', which means customs or guiding beliefs (character)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "How is ethics defined as a philosophical study in the lecture?",
+    "options": [
+      "The philosophical study of moral principles and standards of right and wrong that guide human behavior and decision-making",
+      "The study of human anatomy and surgical procedures",
+      "The enforcement of hospital billing policies",
+      "The memorization of personal religious rituals only"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is the philosophical study of moral principles and standards of right and wrong that guide human behavior and decision-making."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which three elements does ethics study according to slide 6?",
+    "options": [
+      "Good conduct, character, and motives",
+      "Salary, workload, and seniority",
+      "Diagnosis, treatment, and discharge",
+      "Anatomy, physiology, and pathology"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is defined as the study of good conduct, character, and motives."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How does slide 7 summarize ethics in our social world?",
+    "options": [
+      "The study of principles that govern human behavior in our social world, defining what is right or wrong",
+      "A set of optional habits with no social impact",
+      "Private personal feelings kept secret from others",
+      "Strict financial regulations for clinics"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is defined as the study of principles that govern human behavior in our social world and defines what is right or wrong."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How are 'Morals' defined in comparison to 'Ethics'?",
+    "options": [
+      "Private, personal, or group standards of right and wrong based on custom, tradition, and beliefs",
+      "A formal, systematic process using specific rules and theories",
+      "Laws passed exclusively by a national parliament",
+      "Rules of conduct that ignore religion and tradition"
+    ],
+    "answer": 0,
+    "explanation_en": "Morals are private, personal, or group standards of right and wrong according to custom and tradition, usually reflecting professional or religious beliefs."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which statement accurately describes 'Ethics' in contrast to 'Morals'?",
+    "options": [
+      "Ethics is a systematic study of right and wrong using a formal process, specific rules, theories, and principles",
+      "Ethics refers only to private habits an individual believes are right",
+      "Ethics is based purely on emotion without logical reasoning",
+      "Ethics has no connection to societal norms or group conduct"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is a systematic study of right and wrong and a formal process of making logical decisions using specific rules, theories, principles, and perspectives."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which phrase best describes morals on slide 8?",
+    "options": [
+      "Habits or behaviors with respect to what an individual believes is right or wrong",
+      "Rules of conduct strictly enforced by courts",
+      "Formal academic theories taught in philosophy departments",
+      "Hospital accreditation checklists"
+    ],
+    "answer": 0,
+    "explanation_en": "Morals are described as habits or behaviors with respect to what an individual believes is right or wrong."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which phrase best describes ethics on slide 8?",
+    "options": [
+      "Rules of conduct or societal norms with respect to a group or culture",
+      "Private traditions kept only within one family",
+      "Personal superstitions without logic",
+      "Random impulses in clinical practice"
+    ],
+    "answer": 0,
+    "explanation_en": "Ethics is described as rules of conduct or societal norms with respect to a group or culture."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Why is studying ethics significant in nursing according to slide 10?",
+    "options": [
+      "Nurses work with human beings as the central focus and need ethics to make decisions and resolve conflicting situations",
+      "Ethics eliminates the need for clinical skills",
+      "Ethics prevents nurses from interacting with families",
+      "Ethics allows nurses to ignore team members"
+    ],
+    "answer": 0,
+    "explanation_en": "Because nurses work with human beings in varied settings and face conflicting situations, knowledge of ethics enables sound decision-making and issue resolution."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "In which settings do nurses encounter conflicting situations where ethics help resolve issues?",
+    "options": [
+      "Both hospital and community settings",
+      "Only in operating rooms",
+      "Only in university classrooms",
+      "Only in private pharmacies"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses may come across various conflicting situations while working in hospital and community settings, where ethics help resolve the issues."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What are the two ethical theories compared in the lecture?",
+    "options": [
+      "Deontology and Consequentialism",
+      "Utilitarianism and Marxism",
+      "Paternalism and Autonomy",
+      "Fidelity and Justice"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture compares two ethical theories: Deontology and Consequentialism."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "According to Deontology, how should an action be judged?",
+    "options": [
+      "People have to do the right action, even if it brings bad results, disregarding consequences",
+      "An action is right only if it produces the greatest good for the greatest number",
+      "The end always justifies the means",
+      "An action is right if it avoids all rules"
+    ],
+    "answer": 0,
+    "explanation_en": "Deontology states that people have to do the right action even if it brings bad results, disregarding the consequences when determining right and wrong."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which summary statement belongs to Deontology?",
+    "options": [
+      "The end does not justify the means",
+      "The end justifies the means",
+      "Consequences are the only measure of morality",
+      "Rules should be ignored if outcomes are popular"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 summarizes Deontology as 'The end does not justify the means.'"
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "According to Consequentialism, how is an action judged right or wrong?",
+    "options": [
+      "On the basis of its consequences",
+      "Strictly by the nurse's personal tradition",
+      "Without considering outcomes",
+      "Only by whether it follows religious custom"
+    ],
+    "answer": 0,
+    "explanation_en": "Consequentialism states that an action should be judged right or wrong on the basis of its consequences."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which concept forms the basis of Consequentialism?",
+    "options": [
+      "The greatest good for the greatest number",
+      "Duty regardless of harm",
+      "Limiting autonomy for tradition",
+      "Strict confidentiality without exceptions"
+    ],
+    "answer": 0,
+    "explanation_en": "Consequentialism is based on the concept of 'the greatest good for the greatest number.'"
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which summary statement belongs to Consequentialism?",
+    "options": [
+      "The end justifies the means",
+      "The end does not justify the means",
+      "Consequences never matter",
+      "Private habits define universal truth"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 summarizes Consequentialism as 'The end justifies the means.'"
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How many principles of ethics are listed on slide 14?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation_en": "Slide 14 lists 8 principles: Respect for Autonomy, Beneficence, Non-maleficence, Justice, Fidelity, Confidentiality, Paternalism, and Respect for Persons."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as one of the 8 principles of ethics on slide 14?",
+    "options": [
+      "Respect for Autonomy",
+      "Beneficence",
+      "Paternalism",
+      "Malpractice"
+    ],
+    "answer": 3,
+    "explanation_en": "Malpractice is not one of the 8 ethical principles listed on slide 14."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "How is 'Autonomy' defined in the lecture?",
+    "options": [
+      "Self-determining action and freedom of choice",
+      "Limiting another person's freedom for their own good",
+      "Keeping all patient data hidden from the healthcare team",
+      "Treating unequal cases identically without fairness"
+    ],
+    "answer": 0,
+    "explanation_en": "Autonomy is defined as self-determining action and freedom of choice."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What does 'Respect for autonomy' require from the nurse?",
+    "options": [
+      "Respecting other people's wishes and supporting them in their decisions",
+      "Making surgical decisions on behalf of competent patients",
+      "Withholding the pros and cons of surgery",
+      "Forcing patients to accept every recommended treatment"
+    ],
+    "answer": 0,
+    "explanation_en": "Respect for autonomy means respecting other people's wishes and supporting them in their decisions."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "In the lecture's example of Respect for Autonomy, what should happen before a patient decides about surgery?",
+    "options": [
+      "The nurse explains the pros and cons of surgery, and the patient determines the decision",
+      "The nurse signs the consent form for the patient",
+      "The family overrides a competent patient's choice",
+      "The physician hides the risks of surgery"
+    ],
+    "answer": 0,
+    "explanation_en": "Once the nurse has explained the pros and cons of surgery, the decision should be determined by the patient himself/herself."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "How is 'Beneficence' defined in the lecture?",
+    "options": [
+      "The principle of doing well and providing care to others",
+      "The obligation not to inflict harm on others",
+      "The accurate transfer of information",
+      "Treating like cases alike"
+    ],
+    "answer": 0,
+    "explanation_en": "Beneficence is defined as the principle of doing well and providing care to others (promotion of well-being and caring)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which phrase appears with Beneficence on slide 16?",
+    "options": [
+      "Care for others by first caring for yourself",
+      "The end justifies the means",
+      "Top secret confidential",
+      "Leave medical decisions to us"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 emphasizes caring and the promotion of well-being with the phrase 'Care for others by first caring for yourself.'"
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "How is 'Non-maleficence' defined in the lecture?",
+    "options": [
+      "Obligation not to inflict harm on others, as well as to prevent and remove harm",
+      "Freedom of choice and self-determination",
+      "Keeping promises and being faithful",
+      "Distributing resources only to wealthy patients"
+    ],
+    "answer": 0,
+    "explanation_en": "Non-maleficence is the obligation not to inflict harm on others, as well as to prevent and remove harm."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the principle of 'Justice' about according to slide 18?",
+    "options": [
+      "Meeting everyone's individual needs fairly",
+      "Always doing what brings bad results",
+      "Limiting a patient's liberty without justification",
+      "Disclosing patient secrets to neighbors"
+    ],
+    "answer": 0,
+    "explanation_en": "Justice is about meeting everyone's individual needs fairly."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which classic rule is stated under the principle of Justice?",
+    "options": [
+      "Like cases should be treated alike",
+      "Every patient must receive the exact same medication dose",
+      "Older patients always come before emergency patients",
+      "Consequences override fairness"
+    ],
+    "answer": 0,
+    "explanation_en": "Justice states that like cases should be treated alike."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "How does slide 19 define 'Fidelity' regarding communication?",
+    "options": [
+      "The accurate transfer of information in a way that is suitable for the individual to understand",
+      "Using complex medical jargon to confuse the patient",
+      "Hiding information from the patient to save time",
+      "Sharing patient records publicly"
+    ],
+    "answer": 0,
+    "explanation_en": "Fidelity includes the accurate transfer of information in a way that is suitable for the individual to understand."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which traits describe Fidelity on slide 19?",
+    "options": [
+      "Being faithful, keeping promises, always doing what is right, and being trustworthy",
+      "Overriding patient wishes based on authority",
+      "Avoiding all interaction with families",
+      "Focusing solely on outcomes over honesty"
+    ],
+    "answer": 0,
+    "explanation_en": "Fidelity is about being faithful, keeping promises, always doing what is right, and being trustworthy."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which concept is directly related to 'Confidentiality'?",
+    "options": [
+      "Privacy",
+      "Paternalism",
+      "Deontology",
+      "Justice"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 20 states that confidentiality relates to the concept of privacy."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "When may confidential information obtained from an individual be disclosed to another person?",
+    "options": [
+      "Only if it will benefit the person or there is a direct threat to the social good",
+      "Whenever a curious friend asks for an update",
+      "To post an interesting case on social media",
+      "Whenever the nurse feels bored during a shift"
+    ],
+    "answer": 0,
+    "explanation_en": "Confidential information will not be disclosed to another unless it will benefit the person or there is a direct threat to the social good."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What is 'Paternalism' in nursing ethics?",
+    "options": [
+      "The intentional limitation of another's autonomy, justified by an appeal to beneficence or the welfare/needs of another",
+      "Always letting a patient refuse life-saving care without explanation",
+      "Disclosing private records to the press",
+      "Treating like cases alike"
+    ],
+    "answer": 0,
+    "explanation_en": "Paternalism is the intentional limitation of another's autonomy, justified by an appeal to beneficence or the welfare or needs of another."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Under the principle of Paternalism, what takes precedence?",
+    "options": [
+      "The prevention of evil or harm takes precedence over any potential evil caused by interference with autonomy or liberty",
+      "Patient liberty always takes precedence over preventing harm",
+      "Hospital profit takes precedence over patient welfare",
+      "Personal tradition takes precedence over clinical safety"
+    ],
+    "answer": 0,
+    "explanation_en": "Under paternalism, preventing evil or harm takes precedence over interfering with the individual's autonomy or liberty."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "A nurse decides to withhold a patient's decision-making option saying, 'You just can't be trusted with making medical decisions... leave that to us.' Which principle is illustrated?",
+    "options": [
+      "Paternalism",
+      "Respect for Autonomy",
+      "Justice",
+      "Fidelity"
+    ],
+    "answer": 0,
+    "explanation_en": "That exact quote appears in the cartoon on slide 21 illustrating Paternalism."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "A nurse ensures a patient understands the risks and benefits of a procedure and then supports the patient's own choice. Which principle is applied?",
+    "options": [
+      "Respect for Autonomy",
+      "Paternalism",
+      "Confidentiality",
+      "Consequentialism"
+    ],
+    "answer": 0,
+    "explanation_en": "Supporting a patient's informed, self-determined decision applies Respect for Autonomy."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "A nurse keeps a promise to return in 15 minutes to check on a patient's pain and explains the care plan clearly. Which principle is demonstrated?",
+    "options": [
+      "Fidelity",
+      "Paternalism",
+      "Justice",
+      "Non-maleficence"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping promises, being trustworthy, and accurately transferring information demonstrate Fidelity."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "A nurse refuses to share a patient's diagnosis with an unauthorized visitor. Which principle is the nurse upholding?",
+    "options": [
+      "Confidentiality",
+      "Paternalism",
+      "Beneficence",
+      "Justice"
+    ],
+    "answer": 0,
+    "explanation_en": "Protecting patient information from unauthorized disclosure upholds Confidentiality (privacy)."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which principle focuses on preventing and removing harm as well as not inflicting harm?",
+    "options": [
+      "Non-maleficence",
+      "Beneficence",
+      "Autonomy",
+      "Fidelity"
+    ],
+    "answer": 0,
+    "explanation_en": "Non-maleficence is the obligation not to inflict harm, as well as to prevent and remove harm."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The way nurses behave reflects the image of the health care organization.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 5 states that the way nurses behave reflects the image of that organization."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Ethics is derived from a Greek word 'Ethos' meaning customs or guiding beliefs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. 'Ethos' is the Greek root meaning customs or guiding beliefs (character)."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Morals and ethics are completely identical terms with no differences between them.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Morals are private/personal/group standards based on custom and tradition, while ethics is a formal, systematic study of right and wrong using rules and theories."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "According to Deontology, people should disregard the consequences of actions when determining what is right and wrong.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Deontology requires doing the right action even if it brings bad results, disregarding consequences."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Consequentialism is summarized by the phrase 'The end does not justify the means.'",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. That phrase summarizes Deontology; Consequentialism is summarized by 'The end justifies the means.'"
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Beneficence is defined as the obligation not to inflict harm on others.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. That is Non-maleficence. Beneficence is the principle of doing well and providing care to others."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Justice states that like cases should be treated alike.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 18 explicitly states that justice is about meeting individual needs fairly and that like cases should be treated alike."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Confidential information may be disclosed if there is a direct threat to the social good.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 20 states information will not be disclosed unless it benefits the person or there is a direct threat to the social good."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Fidelity includes being faithful, keeping promises, and being trustworthy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 19 defines fidelity with those exact qualities."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Paternalism promotes unlimited patient autonomy even when serious harm occurs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Paternalism is the intentional limitation of another's autonomy to prevent harm or promote their welfare."
+  }
+]

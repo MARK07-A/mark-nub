@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which of the following best defines a human need?",
+    "options": [
+      "A condition or requirement necessary for an individual's survival, well-being, growth, and effective functioning",
+      "A luxury item desired solely for social status",
+      "A medical diagnosis prescribed by a physician during hospitalization",
+      "An optional habit that has no effect on health or quality of life"
+    ],
+    "answer": 0,
+    "explanation_en": "A human need is defined as a condition or requirement necessary for an individual's survival, well-being, growth, and effective functioning."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What may happen when a human need is not met?",
+    "options": [
+      "The person always achieves self-actualization immediately",
+      "The person may experience discomfort, stress, illness, or a reduced quality of life",
+      "The person becomes completely independent of nursing care",
+      "The person no longer requires physiological support"
+    ],
+    "answer": 1,
+    "explanation_en": "When a need is unmet, a person may experience discomfort, stress, illness, or a reduced quality of life."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which dimensions can human needs encompass?",
+    "options": [
+      "Physical only",
+      "Physical and psychological only",
+      "Physical, psychological, social, emotional, or spiritual",
+      "Financial and legal only"
+    ],
+    "answer": 2,
+    "explanation_en": "Human needs may be physical, psychological, social, emotional, or spiritual."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which of the following can affect a person's ability to meet basic human needs independently?",
+    "options": [
+      "Illness, hospitalization, disability, and changes in daily life",
+      "Only advanced university education",
+      "Only having a stable job",
+      "Only cultural celebrations"
+    ],
+    "answer": 0,
+    "explanation_en": "Illness, hospitalization, disability, and changes in daily life can affect a person's ability to meet their needs independently."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "In the '6 Human Needs' table, which need is described as assurance that you can avoid pain and gain pleasure, safety, and security?",
+    "options": [
+      "Variety",
+      "Certainty",
+      "Significance",
+      "Contribution"
+    ],
+    "answer": 1,
+    "explanation_en": "Certainty is the assurance that you can avoid pain and gain pleasure, safety, and security (e.g., stable job, financial security, safe home)."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Traveling to new places, trying new foods, or taking risks are examples of which of the 6 human needs?",
+    "options": [
+      "Certainty",
+      "Variety",
+      "Connection/Love",
+      "Growth"
+    ],
+    "answer": 1,
+    "explanation_en": "Variety is the need for the unknown, change, new stimuli, and adventure."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Feeling unique, valued, important, special, or needed—such as receiving awards or being recognized at work—represents:",
+    "options": [
+      "Significance",
+      "Contribution",
+      "Certainty",
+      "Variety"
+    ],
+    "answer": 0,
+    "explanation_en": "Significance is the need to feel unique, valued, important, special, or needed."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which of the 6 human needs is described as a sense of service and focus on helping, giving, and supporting others (e.g., volunteering or donating)?",
+    "options": [
+      "Growth",
+      "Contribution",
+      "Significance",
+      "Variety"
+    ],
+    "answer": 1,
+    "explanation_en": "Contribution involves a sense of service and focusing on helping, giving, and supporting others."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which characteristic of human needs means that all people have basic needs, although the way they meet them may differ?",
+    "options": [
+      "Dynamic",
+      "Universal",
+      "Prioritized",
+      "Individualized"
+    ],
+    "answer": 1,
+    "explanation_en": "Universal means all people share basic needs, even though they may meet them in different ways."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which characteristic states that meeting one need may influence other needs?",
+    "options": [
+      "Interrelated",
+      "Dynamic",
+      "Universal",
+      "Prioritized"
+    ],
+    "answer": 0,
+    "explanation_en": "Interrelated means that meeting or failing to meet one need can influence other needs."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "The characteristic 'Dynamic' means that human needs:",
+    "options": [
+      "Never change throughout life",
+      "Can change with age, health status, environment, and life circumstances",
+      "Are identical in priority for every patient",
+      "Are completely unaffected by culture"
+    ],
+    "answer": 1,
+    "explanation_en": "Dynamic means needs change over time with age, health status, environment, and life circumstances."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which characteristic of human needs highlights that people differ in their priorities, abilities, beliefs, and preferences?",
+    "options": [
+      "Individualized",
+      "Universal",
+      "Interrelated",
+      "Static"
+    ],
+    "answer": 0,
+    "explanation_en": "Individualized means each person has unique priorities, abilities, beliefs, and preferences."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which characteristic explains why some needs must be met before others, especially when survival is threatened?",
+    "options": [
+      "Prioritized",
+      "Dynamic",
+      "Variety",
+      "Influenced by culture"
+    ],
+    "answer": 0,
+    "explanation_en": "Prioritized means certain needs (such as survival needs) must be met before others."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "In the extended Maslow's Hierarchy of Needs, which group includes Physiological, Safety, Belonging and Love, and Esteem needs?",
+    "options": [
+      "Growth (B) Needs",
+      "Deficiency (D) Needs",
+      "Transcendence Needs",
+      "Aesthetic Needs"
+    ],
+    "answer": 1,
+    "explanation_en": "In the extended Maslow's hierarchy diagram, Physiological, Safety, Belonging/Love, and Esteem needs are classified as Deficiency (D) Needs."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which of the following is classified as a Physiological Need?",
+    "options": [
+      "Oxygen and adequate breathing",
+      "Financial security",
+      "Family support and friendship",
+      "Achieving personal potential"
+    ],
+    "answer": 0,
+    "explanation_en": "Physiological needs are required for survival and normal body functioning, including oxygen, food, water, elimination, rest/sleep, activity, temperature regulation, hygiene, and pain relief."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as an example of physiological needs?",
+    "options": [
+      "Elimination of body wastes",
+      "Personal hygiene and skin integrity",
+      "Relief from pain and physical discomfort",
+      "Prevention of falls and protection from abuse"
+    ],
+    "answer": 3,
+    "explanation_en": "Prevention of falls and protection from abuse are examples of Safety and Security needs, not physiological needs."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Clear information about treatment, prevention of infections, and a safe environment belong to which category of needs?",
+    "options": [
+      "Physiological needs",
+      "Safety and security needs",
+      "Love and belonging needs",
+      "Self-actualization needs"
+    ],
+    "answer": 1,
+    "explanation_en": "Safety and security needs protect a person from physical and psychological harm, including fall/infection prevention, protection from abuse, financial security, and clear treatment information."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Family support, friendship, social interaction, and feeling included are examples of:",
+    "options": [
+      "Love and belonging needs",
+      "Esteem needs",
+      "Physiological needs",
+      "Safety and security needs"
+    ],
+    "answer": 0,
+    "explanation_en": "Love and belonging needs encompass affection, acceptance, communication, family support, friendship, and social interaction."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How can nurses support a patient's esteem needs?",
+    "options": [
+      "By respecting privacy, involving patients in decisions, and encouraging self-care",
+      "By making all decisions without consulting the patient",
+      "By keeping the patient strictly isolated from family",
+      "By ignoring the patient's dignity during hygiene care"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses support esteem needs (self-respect, dignity, independence, confidence, recognition) by respecting privacy, involving patients in decisions, and encouraging self-care."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Achieving personal potential, meaningful goals, creativity, learning, and personal growth relate to:",
+    "options": [
+      "Self-actualization needs",
+      "Safety needs",
+      "Physiological needs",
+      "Love and belonging needs"
+    ],
+    "answer": 0,
+    "explanation_en": "Self-actualization relates to realizing one's potential, goals, creativity, learning, and personal growth."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Reassurance, hope, and support in coping with fear or anxiety are examples of which type of needs?",
+    "options": [
+      "Emotional needs",
+      "Cognitive needs",
+      "Physiological needs",
+      "Spiritual needs"
+    ],
+    "answer": 0,
+    "explanation_en": "Emotional needs include reassurance, hope, and support in coping with fear or anxiety."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Information, understanding, and learning belong to which category of needs?",
+    "options": [
+      "Cognitive needs",
+      "Spiritual needs",
+      "Physiological needs",
+      "Emotional needs"
+    ],
+    "answer": 0,
+    "explanation_en": "Cognitive needs involve information, understanding, and learning."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Meaning, faith, religious practices, hope, and connection with personal beliefs describe:",
+    "options": [
+      "Spiritual needs",
+      "Cognitive needs",
+      "Safety needs",
+      "Physiological needs"
+    ],
+    "answer": 0,
+    "explanation_en": "Spiritual needs include meaning, faith, religious practices, hope, and connection with personal beliefs."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "In Maslow's 5-level Hierarchy of Needs, which level is at the base (Level 1)?",
+    "options": [
+      "Safety needs",
+      "Physiological needs",
+      "Love and belonging",
+      "Esteem"
+    ],
+    "answer": 1,
+    "explanation_en": "Level 1 (the base) consists of physiological needs such as oxygen, food, water, sleep, elimination, and temperature regulation."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which level is Level 3 in Maslow's Hierarchy of Needs?",
+    "options": [
+      "Safety needs",
+      "Love and belonging",
+      "Esteem",
+      "Self-actualization"
+    ],
+    "answer": 1,
+    "explanation_en": "The 5 levels in order are: 1. Physiological, 2. Safety, 3. Love and belonging, 4. Esteem, 5. Self-actualization."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "A patient with severe difficulty breathing needs immediate respiratory assessment and intervention before the nurse focuses on social interaction. This demonstrates:",
+    "options": [
+      "Prioritizing physiological needs over higher-level needs when survival is at risk",
+      "Prioritizing self-actualization over physiological needs",
+      "Ignoring the patient's safety needs",
+      "Treating all needs with equal urgency regardless of risk"
+    ],
+    "answer": 0,
+    "explanation_en": "Basic physiological needs like breathing take priority over higher-level needs such as social interaction or long-term personal goals."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "In nursing practice, how must priorities always be determined when applying Maslow's hierarchy?",
+    "options": [
+      "Strictly by age without assessing the patient",
+      "Based on the patient's actual condition, preferences, and immediate risks",
+      "By focusing on self-actualization first",
+      "By ignoring the patient's preferences"
+    ],
+    "answer": 1,
+    "explanation_en": "In nursing, priorities must always be based on the patient's actual condition, preferences, and immediate risks."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which of the following is listed as a factor affecting human needs?",
+    "options": [
+      "Age and developmental stage",
+      "Physical health, illness, disability, and level of consciousness",
+      "Socioeconomic status and access to health services",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation_en": "Factors affecting human needs include age/developmental stage, physical health/illness/disability/LOC, psychological status, culture/religion/values, family/social support, socioeconomic status, environment, and past experiences."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which factor affecting human needs includes stress, anxiety, and coping ability?",
+    "options": [
+      "Psychological status",
+      "Environment and climate",
+      "Socioeconomic status",
+      "Developmental stage"
+    ],
+    "answer": 0,
+    "explanation_en": "Psychological status encompasses stress, anxiety, and coping ability."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Housing, climate, and available resources belong to which factor affecting human needs?",
+    "options": [
+      "Environment",
+      "Culture and religion",
+      "Physical health",
+      "Psychological status"
+    ],
+    "answer": 0,
+    "explanation_en": "The environment factor includes housing, climate, and available resources."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following is a key role of the nurse in meeting human needs?",
+    "options": [
+      "Assessing the patient's physical, psychological, social, cultural, and spiritual needs",
+      "Providing basic nursing care such as hygiene, nutrition, hydration, mobility, rest, and comfort",
+      "Maintaining a safe, clean environment and following infection-prevention measures",
+      "All of the above"
+    ],
+    "answer": 3,
+    "explanation_en": "Nurses perform holistic assessment, basic care, infection prevention, communication, education, advocacy, collaboration, and evaluation."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Why should nurses educate patients and families about illness, treatment, self-care, and health promotion?",
+    "options": [
+      "To encourage independence and participation in care whenever possible",
+      "To avoid collaborating with the healthcare team",
+      "To prevent the need for evaluation",
+      "To replace physical assessment"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient and family education supports understanding, self-care, independence, and active participation in care."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What should the nurse do when a patient requires additional support beyond the nurse's scope?",
+    "options": [
+      "Collaborate with the healthcare team and refer the patient",
+      "Ignore the unmet need",
+      "Discharge the patient without a care plan",
+      "Keep the issue confidential from the healthcare team"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses collaborate with the healthcare team and refer patients when additional support is needed."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "In applying the nursing process to human needs, which step involves collecting subjective and objective data through observation, interview, physical exam, and record review?",
+    "options": [
+      "Assessment",
+      "Nursing diagnosis",
+      "Planning",
+      "Evaluation"
+    ],
+    "answer": 0,
+    "explanation_en": "Assessment is the systematic collection of subjective and objective data via observation, interview, physical examination, and review of records."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Identifying actual or potential problems related to unmet needs—such as impaired mobility, anxiety, or inadequate nutrition—occurs in which step of the nursing process?",
+    "options": [
+      "Assessment",
+      "Nursing diagnosis",
+      "Implementation",
+      "Evaluation"
+    ],
+    "answer": 1,
+    "explanation_en": "Nursing diagnosis identifies actual or potential problems related to unmet human needs."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which step of the nursing process focuses on setting measurable, patient-centered goals and choosing appropriate nursing interventions?",
+    "options": [
+      "Assessment",
+      "Nursing diagnosis",
+      "Planning",
+      "Evaluation"
+    ],
+    "answer": 2,
+    "explanation_en": "Planning involves setting measurable, patient-centered goals and selecting appropriate interventions."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Providing the planned care, communicating with the patient, documenting interventions, and coordinating with the healthcare team describes:",
+    "options": [
+      "Assessment",
+      "Nursing diagnosis",
+      "Planning",
+      "Implementation"
+    ],
+    "answer": 3,
+    "explanation_en": "Implementation is the execution of planned care, including communication, documentation, and coordination."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the purpose of the 'Evaluation' step in the nursing process?",
+    "options": [
+      "To collect initial baseline data only",
+      "To determine whether goals were achieved and needs were met, revising the plan if required",
+      "To write the nursing diagnosis for the first time",
+      "To ignore unmet needs"
+    ],
+    "answer": 1,
+    "explanation_en": "Evaluation determines whether goals were achieved and needs were met, and involves revising the care plan if needed."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "In the 6 Human Needs model, learning new skills, reading books, or pursuing self-improvement is an example of:",
+    "options": [
+      "Growth",
+      "Certainty",
+      "Variety",
+      "Connection/Love"
+    ],
+    "answer": 0,
+    "explanation_en": "Growth is an expansion of capacity, capability, or understanding, such as learning new skills or pursuing self-improvement."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "According to the lecture conclusion, understanding human needs helps nurses enable patients to achieve:",
+    "options": [
+      "Comfort, safety, recovery, independence, and a better quality of life",
+      "Complete isolation from family",
+      "Dependence on hospital care permanently",
+      "Elimination of all cultural beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "By assessing the whole person and applying the nursing process, nurses help patients achieve comfort, safety, recovery, independence, and a better quality of life."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Nursing is described as a patient-centered profession focused on assessing needs, supporting independence, and evaluating outcomes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that nursing is a patient-centered profession."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Cultural beliefs, family practices, and personal values have no effect on how human needs are expressed and met.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Human needs are explicitly influenced by culture, family practices, and personal values."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Maintaining body temperature and adequate hydration are examples of physiological needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Both maintaining body temperature and fluids/hydration are listed as physiological needs."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Protection from abuse and financial security are examples of safety and security needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Safety and security needs include protection from abuse, fall/infection prevention, financial security, and clear treatment information."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "In Maslow's extended hierarchy, Cognitive, Aesthetic, Self-Actualization, and Transcendence are classified as Growth (B) Needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The extended pyramid divides needs into Deficiency (D) Needs (bottom four) and Growth (B) Needs (top four)."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Nurses should provide judgmental feedback when supporting a patient's spiritual needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Nurses should provide respectful, non-judgmental support for emotional, cognitive, and spiritual needs."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Patients may pursue self-actualization goals through rehabilitation, education, hobbies, and participating in decisions about their lives.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Rehabilitation, education, hobbies, and participating in life decisions are listed ways patients pursue self-actualization."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "A nurse should always prioritize long-term personal goals over severe difficulty breathing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Immediate physiological needs such as severe difficulty breathing must be addressed before social interaction or long-term personal goals."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "During evaluation, the nurse modifies or revises the care plan if the patient's needs have not been met.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Evaluation involves determining if goals were met and revising the care plan when necessary."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Previous experiences and individual preferences are factors that affect human needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Previous experiences and individual preferences are explicitly listed among the factors affecting human needs."
+  }
+]
