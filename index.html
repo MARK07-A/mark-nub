@@ -137,58 +137,67 @@
       align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted);
     }
 
-    /* نافذة المعاينة والامتحان بوضع شاشة كاملة */
-    dialog {
-      width: 100vw; max-width: 100vw;
-      height: 100vh; max-height: 100vh;
-      margin: 0; padding: 24px clamp(16px, 4vw, 48px);
-      background: #070d1a; color: var(--text);
-      border: 0; border-radius: 0;
+    /* نافذة شاشة كاملة حقيقية للامتحانات والفيديوهات والملفات */
+    dialog#viewerDialog[open] {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      max-width: 100vw;
+      height: 100dvh;
+      max-height: 100dvh;
+      margin: 0;
+      padding: 20px clamp(14px, 3vw, 40px);
+      background: #060b16;
+      color: var(--text);
+      border: 0;
+      border-radius: 0;
       overflow-y: auto;
+      z-index: 10000;
     }
-    dialog::backdrop { background: rgba(3, 7, 15, 0.96); }
-    .modal-shell { max-width: 1120px; margin: 0 auto; min-height: 100%; display: flex; flex-direction: column; }
+    dialog#viewerDialog::backdrop { background: rgba(2, 6, 14, 0.98); }
+
+    .modal-shell { width: 100%; max-width: 1360px; margin: 0 auto; min-height: 100%; display: flex; flex-direction: column; }
     .modal-head {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-      gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+      gap: 12px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
     }
-    .modal-title { font-size: clamp(19px, 2.4vw, 26px); font-weight: 900; color: var(--gold); }
+    .modal-title { font-size: clamp(20px, 2.5vw, 28px); font-weight: 900; color: var(--gold); }
     .modal-actions { display: flex; gap: 8px; align-items: center; }
-    .modal-img { width: 100%; max-height: 82vh; object-fit: contain; border-radius: 12px; background: #070b14; }
+    .modal-img { width: 100%; height: calc(100dvh - 130px); object-fit: contain; border-radius: 12px; background: #070b14; }
     .modal-frame, .modal-video {
-      width: 100%; height: 80vh; border: 1px solid var(--border); border-radius: 12px; background: #070b14;
+      width: 100%; height: calc(100dvh - 130px); border: 1px solid var(--border); border-radius: 12px; background: #070b14;
     }
 
     .exam-meta {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
       gap: 12px; margin-bottom: 16px;
     }
-    .exam-badge { font-size: clamp(16px, 1.8vw, 20px); font-weight: 900; color: var(--gold); }
+    .exam-badge { font-size: clamp(17px, 2vw, 22px); font-weight: 900; color: var(--gold); }
     .exam-timer {
-      padding: 8px 18px; border-radius: 999px; background: var(--card);
+      padding: 8px 20px; border-radius: 999px; background: var(--card);
       border: 1px solid var(--cyan); color: var(--cyan);
-      font-size: clamp(17px, 2vw, 22px); font-weight: 900;
+      font-size: clamp(18px, 2.2vw, 24px); font-weight: 900;
     }
     .q-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-      padding: clamp(18px, 3vw, 30px); margin-bottom: 18px;
+      padding: clamp(20px, 3.2vw, 34px); margin-bottom: 18px;
     }
-    .q-text-ar { font-size: clamp(20px, 2.3vw, 27px); font-weight: 900; line-height: 1.65; margin-bottom: 8px; }
-    .q-text-en { color: var(--muted); font-size: clamp(15px, 1.6vw, 18px); margin-bottom: 16px; }
+    .q-text-ar { font-size: clamp(22px, 2.6vw, 30px); font-weight: 900; line-height: 1.65; margin-bottom: 10px; }
+    .q-text-en { color: var(--muted); font-size: clamp(16px, 1.8vw, 20px); margin-bottom: 18px; }
     .q-opt {
-      display: block; width: 100%; text-align: right; margin: 10px 0;
-      padding: 15px 18px; border-radius: 12px; border: 1px solid var(--border);
+      display: block; width: 100%; text-align: right; margin: 12px 0;
+      padding: 16px 20px; border-radius: 12px; border: 1px solid var(--border);
       background: #0f172a; color: var(--text); cursor: pointer;
-      font-family: inherit; font-size: clamp(16px, 1.8vw, 20px); font-weight: 700; line-height: 1.5;
+      font-family: inherit; font-size: clamp(17px, 2vw, 22px); font-weight: 800; line-height: 1.5;
     }
     .q-opt.correct { border-color: #22c55e; background: rgba(34, 197, 94, 0.24); }
     .q-opt.wrong { border-color: #ef4444; background: rgba(239, 68, 68, 0.24); }
     .q-exp {
       margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);
-      font-size: clamp(15px, 1.7vw, 19px); line-height: 1.7; font-weight: 700;
+      font-size: clamp(16px, 1.9vw, 21px); line-height: 1.7; font-weight: 800;
     }
-    .exam-nav { display: flex; gap: 10px; flex-wrap: wrap; justify-content: space-between; }
-    .exam-nav .btn { padding: 13px 18px; font-size: 15px; }
+    .exam-nav { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; margin-top: auto; }
+    .exam-nav .btn { padding: 14px 20px; font-size: 16px; }
 
     @media (max-width: 780px) { .main-sections { grid-template-columns: repeat(2, 1fr); } }
     @media (prefers-reduced-motion: reduce) { .bg-layer__video, .mark-splash__video { display: none; } }
@@ -251,6 +260,7 @@
       <div class="modal-head">
         <strong id="viewerTitle" class="modal-title"></strong>
         <div class="modal-actions">
+          <button class="btn" id="fullscreenBtn" type="button">ملء الشاشة</button>
           <a id="viewerDownloadLink" class="btn btn--primary" download>تحميل</a>
           <a id="viewerTabLink" class="btn" target="_blank" rel="noopener">فتح في تبويب</a>
           <button class="btn" id="closeViewerBtn" type="button">إغلاق</button>
@@ -385,6 +395,21 @@
       return null;
     }
 
+    function requestDialogFullscreen() {
+      const dlg = document.getElementById("viewerDialog");
+      if (dlg?.requestFullscreen && !document.fullscreenElement) {
+        dlg.requestFullscreen().catch(() => {});
+      }
+    }
+
+    document.getElementById("fullscreenBtn")?.addEventListener("click", () => {
+      if (document.fullscreenElement) {
+        document.exitFullscreen().catch(() => {});
+      } else {
+        requestDialogFullscreen();
+      }
+    });
+
     async function openExam(exam) {
       if (typeof activeExamCleanup === "function") activeExamCleanup();
 
@@ -395,6 +420,7 @@
       const body = document.getElementById("viewerBody");
       body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
       dlg.showModal();
+      requestDialogFullscreen();
 
       let questions = [];
       try {
@@ -577,6 +603,7 @@
         document.getElementById("viewerBody").innerHTML = `<img class="modal-img" src="${item.url}" alt="${item.title}" />`;
       }
       dlg.showModal();
+      if (type === "videos") requestDialogFullscreen();
     }
 
     function renderAll() {
@@ -646,6 +673,7 @@
 
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
       if (typeof activeExamCleanup === "function") activeExamCleanup();
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
       document.getElementById("viewerBody").innerHTML = "";
       document.getElementById("viewerDialog")?.close();
     });
