@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How is physiology defined in the lecture?",
+    "options": [
+      "The study of the normal function of living things",
+      "The study of surgical procedures only",
+      "The microscopic study of dead tissues",
+      "The classification of infectious bacteria"
+    ],
+    "answer": 0,
+    "explanation_en": "Physiology is defined as the study of the normal function of living things, and human physiology concerns how the human body works."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Approximately how many cells make up the human body according to the lecture?",
+    "options": [
+      "100 trillion cells",
+      "10 million cells",
+      "1 billion cells",
+      "500 thousand cells"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that the human body is made up of about 100 trillion cells."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is formed by a collection of cells with similar properties?",
+    "options": [
+      "Tissues (e.g., muscular tissue)",
+      "Organ systems (e.g., cardiovascular system)",
+      "Whole organisms",
+      "Membrane phospholipids"
+    ],
+    "answer": 0,
+    "explanation_en": "Collections of cells with similar properties form tissues, different tissues form organs, and organs of complementary functions form systems."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What percentage of total body weight is total body water (TBW) in a normal adult male?",
+    "options": [
+      "60%",
+      "40%",
+      "75%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation_en": "Total body water constitutes 60% of total body weight in a normal adult male (and 40% solids)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of total body weight is total body water in infants?",
+    "options": [
+      "75%",
+      "55%",
+      "45%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation_en": "In infants, total body water is about 75% of total body weight."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Why is total body water less than 60% in adult females and obese individuals?",
+    "options": [
+      "Due to a high content of fat in their bodies",
+      "Due to larger bone mass",
+      "Due to absence of interstitial fluid",
+      "Due to higher plasma sodium levels"
+    ],
+    "answer": 0,
+    "explanation_en": "TBW is less than 60% in adult females (diagram shows 55% fluids, 45% solids) and obese people due to higher body fat content."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What fraction of total body water and percentage of total body weight does the intracellular fluid (ICF) account for?",
+    "options": [
+      "2/3 of TBW or 40% of total body weight",
+      "1/3 of TBW or 20% of total body weight",
+      "1/2 of TBW or 30% of total body weight",
+      "1/4 of TBW or 15% of total body weight"
+    ],
+    "answer": 0,
+    "explanation_en": "ICF is water inside the cells and accounts for 2/3 of total body water, or 40% of total body weight."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "How is extracellular fluid (ECF) (20% of total body weight) distributed between interstitial fluid (ISF) and intravascular fluid (IVF)?",
+    "options": [
+      "ISF 15% and IVF (plasma) 5% of total body weight",
+      "ISF 5% and IVF 15% of total body weight",
+      "ISF 10% and IVF 10% of total body weight",
+      "ISF 18% and IVF 2% of total body weight"
+    ],
+    "answer": 0,
+    "explanation_en": "ECF makes up 1/3 of TBW (20% of total body weight), distributed as interstitial fluid (15%) and intravascular fluid/plasma (5%)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "In the lecture's diagram of ECF subcompartments, what percentages of ECF are interstitial fluid and plasma?",
+    "options": [
+      "80% interstitial fluid and 20% plasma",
+      "50% interstitial fluid and 50% plasma",
+      "20% interstitial fluid and 80% plasma",
+      "60% interstitial fluid and 40% plasma"
+    ],
+    "answer": 0,
+    "explanation_en": "Of the ECF, 80% is interstitial fluid bathing tissue cells and 20% is plasma in blood capillaries."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "According to the electrolyte table, what is the sodium (Na+) concentration in ICF versus plasma (ECF) in mmol/L?",
+    "options": [
+      "ICF: 14 mmol/L; Plasma: 145 mmol/L",
+      "ICF: 145 mmol/L; Plasma: 14 mmol/L",
+      "ICF: 140 mmol/L; Plasma: 4.5 mmol/L",
+      "ICF: 290 mmol/L; Plasma: 290 mmol/L"
+    ],
+    "answer": 0,
+    "explanation_en": "The table lists Na+ as 14 mmol/L in ICF, 145 mmol/L in plasma, and 150 mmol/L in ISF."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "According to the electrolyte table, what is the potassium (K+) concentration in ICF versus plasma (ECF) in mmol/L?",
+    "options": [
+      "ICF: 140 mmol/L; Plasma: 4.5 mmol/L",
+      "ICF: 4.5 mmol/L; Plasma: 140 mmol/L",
+      "ICF: 14 mmol/L; Plasma: 145 mmol/L",
+      "ICF: 0.1 mmol/L; Plasma: 4.0 mmol/L"
+    ],
+    "answer": 0,
+    "explanation_en": "The table lists K+ as 140 mmol/L in ICF, 4.5 mmol/L in plasma, and 4.0 mmol/L in ISF."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is the osmolarity listed for ICF, plasma, and ISF in the comparison table?",
+    "options": [
+      "290 mOsm/L in all three",
+      "145 mOsm/L in ICF and 290 mOsm/L in ECF",
+      "350 mOsm/L in plasma and 140 mOsm/L in ISF",
+      "14 mOsm/L in ICF and 150 mOsm/L in ISF"
+    ],
+    "answer": 0,
+    "explanation_en": "ICF, plasma, and ISF all have an equal osmolarity of 290 mOsm/L in the comparison table."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What constitutes the internal environment of the body's cells?",
+    "options": [
+      "The interstitial fluid surrounding the cells",
+      "The air inside the lungs",
+      "The bone matrix",
+      "The hair follicles on the skin"
+    ],
+    "answer": 0,
+    "explanation_en": "Cells are surrounded by interstitial fluid, which constitutes the internal environment for those cells."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What does homeostasis mean?",
+    "options": [
+      "Keeping the conditions in the internal environment constant",
+      "Increasing body temperature continuously",
+      "Stopping all transport across the cell membrane",
+      "Breaking down all body proteins into lipids"
+    ],
+    "answer": 0,
+    "explanation_en": "Homeostasis means keeping the conditions in the internal environment constant within narrow limits compatible with life."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What are the three components of protoplasm listed in the lecture?",
+    "options": [
+      "The cytoplasm, the cell organelles, and the nucleus",
+      "Phospholipids, cholesterol, and carbohydrates",
+      "Plasma, interstitial fluid, and lymph",
+      "Arteries, veins, and capillaries"
+    ],
+    "answer": 0,
+    "explanation_en": "The cell consists of a mass of protoplasm (cytoplasm, cell organelles, and nucleus) surrounded by the cell membrane."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Approximately what percentage of the cell membrane is composed of proteins?",
+    "options": [
+      "55%",
+      "15%",
+      "90%",
+      "5%"
+    ],
+    "answer": 0,
+    "explanation_en": "The cell membrane is composed mainly of proteins (55%) and lipids (phospholipids, cholesterol, and other lipids)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Why are phospholipids described as amphipathic?",
+    "options": [
+      "They have a hydrophilic (polar) phosphate head and two hydrophobic (nonpolar) fatty acid tails",
+      "They are composed solely of carbohydrates",
+      "They are completely insoluble in both water and lipids",
+      "They contain only sodium and potassium ions"
+    ],
+    "answer": 0,
+    "explanation_en": "Phospholipids are amphipathic because they possess a water-soluble (hydrophilic, polar) phosphate head and two water-insoluble (hydrophobic, nonpolar) fatty acid tails."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Where are the hydrophobic fatty acid tails of phospholipids oriented in the lipid bilayer?",
+    "options": [
+      "Meeting in the water-poor interior of the membrane",
+      "Facing outward into the extracellular fluid",
+      "Floating freely in the cytoplasm",
+      "Attached only to the nucleus"
+    ],
+    "answer": 0,
+    "explanation_en": "The hydrophobic, nonpolar fatty acid tails meet in the water-poor interior of the lipid bilayer, contributing to selective permeability."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What are the three separate ways substances can pass through a cell membrane?",
+    "options": [
+      "Diffusion, active transport, and vesicular transport",
+      "Respiration, digestion, and excretion",
+      "Filtration, evaporation, and condensation",
+      "Mitosis, meiosis, and apoptosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Substances cross the cell membrane via diffusion, active transport, and vesicular transport."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How is simple diffusion characterized?",
+    "options": [
+      "Passive movement along the concentration gradient without binding to carrier proteins",
+      "Active pumping against the concentration gradient using ATP",
+      "Engulfing large bacteria inside vesicles",
+      "Releasing wastes from vesicles fusing with the membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "Simple diffusion occurs passively down a concentration gradient without binding to carrier proteins."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which of the following are examples of lipid-soluble substances that diffuse directly through the lipid bilayer?",
+    "options": [
+      "Oxygen and nitrogen",
+      "Glucose and galactose",
+      "Large plasma proteins",
+      "Bacteria and dead tissue"
+    ],
+    "answer": 0,
+    "explanation_en": "Lipid-soluble substances such as oxygen and nitrogen diffuse directly through the lipid bilayer at a rate proportional to their lipid solubility."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which lipid-insoluble molecule is given as an example that passes through the lipid bilayer because it is small and uncharged?",
+    "options": [
+      "Urea",
+      "Starch",
+      "Albumin",
+      "Hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Urea molecules are lipid-insoluble but small enough and uncharged to diffuse through the lipid bilayer."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "How do voltage-gated protein channels open and close?",
+    "options": [
+      "In response to changes in membrane electric potential (e.g., Na+ channels)",
+      "Only when bound to acetylcholine",
+      "They remain open all the time without gates",
+      "By hydrolyzing glucose molecules"
+    ],
+    "answer": 0,
+    "explanation_en": "Voltage-gated channels (e.g., Na+ channels) respond to changes in membrane electrical potential."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following is an example of a ligand-gated channel?",
+    "options": [
+      "Acetylcholine receptors",
+      "Non-gated leak channels",
+      "Phospholipid bilayers",
+      "Pinocytic vesicles"
+    ],
+    "answer": 0,
+    "explanation_en": "Ligand-gated channels open or close when bound to a ligand, such as acetylcholine receptors."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which large molecules are transported passively by facilitated diffusion (carrier-mediated diffusion)?",
+    "options": [
+      "Glucose and amino acids",
+      "Oxygen and nitrogen",
+      "Bacteria and cellular debris",
+      "Urea only"
+    ],
+    "answer": 0,
+    "explanation_en": "Facilitated diffusion uses carrier proteins to transport large molecules such as glucose and amino acids passively down their concentration gradient."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which characteristic applies to facilitated diffusion?",
+    "options": [
+      "Competition between similar substances (e.g., glucose and galactose) for the same carrier protein",
+      "Requires direct ATP hydrolysis for every molecule transported",
+      "Rate increases infinitely with no maximum limit",
+      "Moves substances only against their concentration gradient"
+    ],
+    "answer": 0,
+    "explanation_en": "Facilitated diffusion exhibits specificity, competition between similar substances (glucose and galactose), and a maximum transport rate (saturation)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is osmotic pressure?",
+    "options": [
+      "The pressure necessary to prevent solvent (water) migration into a more concentrated solution",
+      "The mass of a single solute molecule divided by temperature",
+      "The voltage across a resting nerve membrane",
+      "The rate of active sodium pumping"
+    ],
+    "answer": 0,
+    "explanation_en": "Osmotic pressure is the pressure needed to prevent solvent movement to a region of greater solute concentration."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What determines the osmotic pressure of a solution?",
+    "options": [
+      "The number of particles (molecules or ions) per unit volume of fluid, not their mass",
+      "The molecular weight/mass of the particles only",
+      "The color of the solution",
+      "The thickness of the cell membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "Osmotic pressure depends on the number of particles per unit volume of fluid, not the mass of the particles, and is measured in mmHg."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In which unit is osmotic pressure measured according to the lecture?",
+    "options": [
+      "mmHg",
+      "mmol/kg",
+      "Litres per minute",
+      "Millivolts"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly states that osmotic pressure is measured in mmHg."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is tonicity?",
+    "options": [
+      "The osmotic power of a solution relative to that of plasma",
+      "The speed of simple diffusion through lipids",
+      "The electrical potential of voltage-gated channels",
+      "The total weight of body solids"
+    ],
+    "answer": 0,
+    "explanation_en": "Tonicity is defined as the osmotic power of a solution relative to that of plasma."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following are examples of isotonic solutions (same osmolality as plasma, 300 mOsm/L)?",
+    "options": [
+      "0.9% NaCl or 5% Glucose solution",
+      "5% NaCl solution",
+      "Pure distilled water",
+      "20% Glucose solution"
+    ],
+    "answer": 0,
+    "explanation_en": "An isotonic solution has the same osmolality as plasma (300 mOsm/L), such as 0.9% NaCl or 5% glucose solution."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "How is active transport defined?",
+    "options": [
+      "Transport of a substance against an electrochemical gradient using specific carrier proteins and ATP energy",
+      "Passive movement of water down its concentration gradient",
+      "Movement of oxygen directly through the lipid bilayer",
+      "Diffusion without any carrier proteins or energy"
+    ],
+    "answer": 0,
+    "explanation_en": "Active transport moves substances against an electrochemical gradient, depends on specific carrier proteins, and requires ATP energy."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "How many intracellular Na+ binding sites and extracellular K+ binding sites does the Na+/K+ ATPase pump have?",
+    "options": [
+      "3 intracellular sites for Na+ and 2 extracellular sites for K+",
+      "2 intracellular sites for Na+ and 3 extracellular sites for K+",
+      "1 intracellular site for Na+ and 1 extracellular site for K+",
+      "4 intracellular sites for K+ and 2 extracellular sites for Na+"
+    ],
+    "answer": 0,
+    "explanation_en": "The Na+/K+ ATPase pump has 3 intracellular binding sites for Na+ and 2 extracellular binding sites for K+."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What drives glucose uptake across the membrane in secondary active transport?",
+    "options": [
+      "The Na+ concentration gradient established by the primary active Na+/K+ pump",
+      "Direct binding of oxygen to glucose",
+      "Passive osmosis of water out of the cell",
+      "Pinocytosis of glucose crystals"
+    ],
+    "answer": 0,
+    "explanation_en": "Na+ moving down the gradient created by the Na+-K+ pump drives glucose transport against its concentration gradient."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is vesicular transport?",
+    "options": [
+      "The movement of macromolecules enclosed inside cell membrane-bound vesicles",
+      "Simple diffusion of gases across the bilayer",
+      "Passive flow of water through non-gated channels",
+      "Direct pumping of single Na+ ions via ATPase"
+    ],
+    "answer": 0,
+    "explanation_en": "Vesicular transport moves macromolecules enclosed inside membrane-bound vesicles via endocytosis or exocytosis."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is pinocytosis?",
+    "options": [
+      "Cell drinking—taking in large water-soluble macromolecules (e.g., proteins) in small fluid vesicles",
+      "Cell eating—engulfing large particulate matter like bacteria",
+      "Releasing cellular wastes outside the cell",
+      "Pumping potassium ions into the cytoplasm"
+    ],
+    "answer": 0,
+    "explanation_en": "Pinocytosis ('cell drinking') brings large water-soluble macromolecules such as proteins into the cell in small vesicles containing ECF."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which cells are given as an example of cells capable of phagocytosis ('cell eating')?",
+    "options": [
+      "Some white blood cells",
+      "All red blood cells",
+      "Mature skin keratin cells only",
+      "Platelets exclusively"
+    ],
+    "answer": 0,
+    "explanation_en": "Phagocytosis involves large particulate matter such as bacteria and dead tissue, performed by certain cells like some white blood cells."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is exocytosis?",
+    "options": [
+      "The movement of substances enclosed in vesicles from inside the cell to the outside",
+      "The entry of extracellular fluid into the cytoplasm",
+      "The diffusion of urea into the cell",
+      "The opening of voltage-gated Na+ channels"
+    ],
+    "answer": 0,
+    "explanation_en": "Exocytosis is the movement of materials (such as wastes) from inside the cell to the outside as a vesicle fuses with the cell membrane."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is the osmolality of a hypertonic solution compared to plasma?",
+    "options": [
+      "Higher osmolality than plasma",
+      "Lower osmolality than plasma",
+      "Equal osmolality to plasma",
+      "Zero osmolality"
+    ],
+    "answer": 0,
+    "explanation_en": "A hypertonic solution has a higher osmolality than plasma, whereas a hypotonic solution has a lower osmolality."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which pathway allows water molecules to pass directly across the cell membrane during simple diffusion?",
+    "options": [
+      "Both directly through the lipid bilayer and through protein channels",
+      "Exclusively via pinocytosis",
+      "Exclusively via the Na+/K+ ATPase pump",
+      "Water cannot cross the cell membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "Water molecules are small with enough kinetic energy to pass directly through the lipid bilayer as well as through protein channels."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The cell membrane is a thin, elastic, and semipermeable structure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture describes the cell membrane as very thin, elastic, and semipermeable."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Non-gated protein channels are closed all the time and never allow ions to pass.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Non-gated channels are open all the time."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The phosphate head of a phospholipid is hydrophilic (polar) and faces the aqueous environments.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The hydrophilic polar head is exposed to the aqueous exterior and cytoplasm."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "A hypotonic solution has a higher osmolality than plasma.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "A hypotonic solution has a lower osmolality than plasma."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Facilitated diffusion requires ATP energy directly from the cell.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Facilitated diffusion occurs passively down a concentration gradient without ATP."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The intracellular fluid (ICF) contains a higher concentration of potassium (K+) than the extracellular fluid (ECF).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "K+ is 140 mmol/L in ICF compared to 4.5 mmol/L in plasma and 4.0 mmol/L in ISF."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Endocytosis is the movement of substances from outside the cell to the inside.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Endocytosis (pinocytosis and phagocytosis) brings substances into the cell."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Primary active transport moves ions down their concentration gradient without energy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Primary active transport uses ATP to move ions against their electrochemical gradient."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Different tissues combine to form organs such as the heart, brain, and liver.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Different tissues combine to form organs, and organs of complementary functions constitute systems."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The osmotic pressure of a solution depends on the mass of the solute particles rather than the number of particles per unit volume.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Osmotic pressure is determined by the number of particles per unit volume of fluid, not their mass."
+  }
+]

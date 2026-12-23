@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which type of proteins are required for the formation of the globin part of hemoglobin?",
+    "options": [
+      "High biological value proteins of animal origin containing all essential amino acids",
+      "Simple carbohydrates from refined sugars",
+      "Saturated triglycerides only",
+      "Inorganic sulfate salts"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that high biological value proteins (containing all essential amino acids) of animal origin are needed for the globin part of hemoglobin."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which two main functions of vitamin B12 are listed in the lecture?",
+    "options": [
+      "DNA synthesis/nuclear maturation in RBCs and metabolism of the myelin sheath of nerves",
+      "Oxygen binding to heme and blood coagulation",
+      "Capillary pore blockade and urine acidification",
+      "Calcium absorption in bone and bile secretion"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin B12 is essential for DNA synthesis and nuclear maturation in RBCs, as well as for the metabolism of the myelin sheath of nerves."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which cells in the stomach secrete intrinsic factor?",
+    "options": [
+      "Parietal cells",
+      "Chief cells",
+      "Goblet cells",
+      "Alpha pancreatic cells"
+    ],
+    "answer": 0,
+    "explanation_en": "Parietal cells of the stomach secrete intrinsic factor, a glycoprotein that unites with vitamin B12 to protect it from GIT enzyme digestion."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Where is vitamin B12 absorbed into the bloodstream?",
+    "options": [
+      "The terminal ileum",
+      "The descending colon",
+      "The oral cavity",
+      "The gallbladder"
+    ],
+    "answer": 0,
+    "explanation_en": "United with intrinsic factor, vitamin B12 is absorbed from the terminal ileum and passes into the blood."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What develops in the bone marrow when vitamin B12 deficiency causes failure of nuclear maturation and division of erythroblasts?",
+    "options": [
+      "Megaloblasts and megalocytes",
+      "Microcytes and spherocytes",
+      "Platelet aggregates",
+      "Neutrophil granules"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin B12 deficiency impairs nuclear maturation/division, so erythroblasts enlarge into megaloblasts and megalocytes, causing megaloblastic/macrocytic anemia."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which clinical feature accompanies vitamin B12 deficiency in addition to macrocytic anemia?",
+    "options": [
+      "Neurological symptoms",
+      "Acute hypercalcemia",
+      "Renal stone formation",
+      "Excessive hair growth"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin B12 deficiency causes megaloblastic/macrocytic anemia and neurological symptoms (due to its role in myelin sheath metabolism)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is the primary function of folic acid in erythropoiesis?",
+    "options": [
+      "DNA synthesis, division, and maturation of RBCs",
+      "Reduction of ferric iron to ferrous iron",
+      "Synthesis of intrinsic factor in the stomach",
+      "Storage of excess iron in ferritin"
+    ],
+    "answer": 0,
+    "explanation_en": "Folic acid is needed for DNA synthesis, division, and maturation of RBCs; its deficiency leads to macrocytic anemia."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "In which two proteins is iron utilized according to the lecture?",
+    "options": [
+      "Hemoglobin (Hb) in RBCs and myoglobin in muscles",
+      "Albumin and fibrinogen in plasma",
+      "Keratin and collagen in skin",
+      "Insulin and glucagon in islets"
+    ],
+    "answer": 0,
+    "explanation_en": "Iron is required for the formation of Hb in RBCs and myoglobin in muscles."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How does gastric HCl assist iron absorption?",
+    "options": [
+      "It reduces ferric iron (Fe3+) to the more readily absorbed ferrous state (Fe2+)",
+      "It converts ferrous iron (Fe2+) into insoluble phosphates",
+      "It destroys transferrin in the duodenum",
+      "It prevents iron from reaching the small intestine"
+    ],
+    "answer": 0,
+    "explanation_en": "Most dietary iron is in the ferric (Fe3+) form; gastric HCl reduces Fe3+ to Fe2+, which is more readily absorbed."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which dietary vitamin also helps iron absorption by converting Fe3+ to Fe2+?",
+    "options": [
+      "Vitamin C (ascorbic acid)",
+      "Vitamin D",
+      "Vitamin K",
+      "Vitamin E"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin C (ascorbic acid) in the diet changes Fe3+ to Fe2+, thereby aiding iron absorption."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which substances prevent iron absorption by forming insoluble salts with iron?",
+    "options": [
+      "Phytic acid (in cereals), oxalates, and phosphates",
+      "Ascorbic acid and hydrochloric acid",
+      "Intrinsic factor and pepsin",
+      "Transferrin and ferritin"
+    ],
+    "answer": 0,
+    "explanation_en": "Phytic acid, oxalates, and phosphates inhibit iron absorption because they form insoluble salts with iron."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Where does iron absorption primarily occur?",
+    "options": [
+      "In the upper part of the small intestine (duodenum)",
+      "In the terminal ileum only",
+      "In the stomach fundus",
+      "In the rectum"
+    ],
+    "answer": 0,
+    "explanation_en": "Iron absorption occurs in the upper part of the small intestine (duodenum) before passing into the blood."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which plasma protein transports absorbed iron in the blood to the bone marrow and muscles?",
+    "options": [
+      "Transferrin",
+      "Ferritin",
+      "Prothrombin",
+      "Myoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Absorbed iron is carried in the blood by plasma proteins (transferrin) to bone marrow and muscles."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "In what form and where is excess iron stored?",
+    "options": [
+      "As ferritin in the liver and spleen",
+      "As transferrin in the lungs",
+      "As bilirubin in the kidneys",
+      "As hemoglobin in platelets"
+    ],
+    "answer": 0,
+    "explanation_en": "Excess iron is stored in the liver and spleen as ferritin."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which agents are listed as capable of destroying the bone marrow?",
+    "options": [
+      "X-rays, atomic radiation, antibiotics, sulpha drugs, and malignant tumors",
+      "Dietary vitamin C and leafy vegetables",
+      "Isotonic saline and glucose solutions",
+      "Normal thyroid hormones"
+    ],
+    "answer": 0,
+    "explanation_en": "Bone marrow may be destroyed by X-rays, atomic radiation, antibiotics, sulpha drugs, and malignant tumors."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What condition results from bone marrow destruction causing a decrease in RBCs, WBCs, and platelets?",
+    "options": [
+      "Aplastic anemia",
+      "Hemolytic jaundice",
+      "Polycythemia vera",
+      "Pernicious gout"
+    ],
+    "answer": 0,
+    "explanation_en": "Bone marrow destruction reduces all blood cell types (RBCs, WBCs, and platelets), a condition called aplastic anemia."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which three roles of the liver in erythropoiesis are listed in the lecture?",
+    "options": [
+      "Forms globin of Hb, stores vitamin B12 and iron, and produces 15% of erythropoietin",
+      "Secretes intrinsic factor, absorbs iron, and destroys platelets",
+      "Produces 85% of erythropoietin, synthesizes myelin, and filters urine",
+      "Stores calcium, pumps sodium, and generates action potentials"
+    ],
+    "answer": 0,
+    "explanation_en": "The liver supports erythropoiesis by forming globin, storing vitamin B12 and iron, and producing 15% of erythropoietin."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which hormone is released by the thyroid gland and increases the rate of erythropoiesis?",
+    "options": [
+      "Thyroxin",
+      "Insulin",
+      "Oxytocin",
+      "Melatonin"
+    ],
+    "answer": 0,
+    "explanation_en": "Thyroxin (released by the thyroid gland) increases the rate of erythropoiesis."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How do androgens affect erythropoiesis?",
+    "options": [
+      "They stimulate erythropoietin formation",
+      "They block iron absorption in the duodenum",
+      "They destroy bone marrow stem cells",
+      "They inhibit DNA synthesis in erythroblasts"
+    ],
+    "answer": 0,
+    "explanation_en": "Androgens stimulate erythropoietin formation, increasing erythropoiesis."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which gland secretes glucocorticoids that increase erythropoiesis?",
+    "options": [
+      "Suprarenal cortex",
+      "Posterior pituitary",
+      "Parathyroid gland",
+      "Pineal gland"
+    ],
+    "answer": 0,
+    "explanation_en": "Glucocorticoids are secreted by the suprarenal cortex and increase the rate of erythropoiesis."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How is anemia defined in the lecture?",
+    "options": [
+      "A decrease in the O2-carrying power of blood",
+      "An increase in plasma protein concentration above 10 g/dl",
+      "A temporary elevation of arterial blood pressure",
+      "An excess of platelets in circulation"
+    ],
+    "answer": 0,
+    "explanation_en": "Anemia is defined as a decrease in the oxygen-carrying power of blood."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which three parameters are reduced in anemia according to the lecture?",
+    "options": [
+      "RBC count, hemoglobin content, and packed cell volume",
+      "Blood pH, plasma sodium, and albumin",
+      "Leukocyte count, fibrinogen, and blood glucose",
+      "Heart rate, respiratory rate, and body temperature"
+    ],
+    "answer": 0,
+    "explanation_en": "Anemia is characterized by a reduction in RBC count, hemoglobin content, and packed cell volume."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "In normocytic normochromic anemia, what is true of MCV and MCH?",
+    "options": [
+      "Both MCV (RBC size) and MCH (Hb per RBC) are normal, while RBC number is decreased",
+      "Both MCV and MCH are decreased",
+      "MCV is increased and MCH is markedly elevated",
+      "MCV is decreased and MCH is normal"
+    ],
+    "answer": 0,
+    "explanation_en": "Normocytic normochromic anemia has normal MCV and normal MCH with a decreased number of RBCs."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which of the following is a cause of normocytic normochromic anemia?",
+    "options": [
+      "Acute hemorrhage",
+      "Chronic iron deficiency from diet",
+      "Vitamin B12 deficiency",
+      "Folic acid deficiency"
+    ],
+    "answer": 0,
+    "explanation_en": "Causes of normocytic normochromic anemia include acute hemorrhage, bone marrow depression, and hemolytic anemia."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which two additional causes of normocytic normochromic anemia are listed besides acute hemorrhage?",
+    "options": [
+      "Bone marrow depression and hemolytic anemia",
+      "Pernicious gastritis and celiac disease",
+      "Dietary phytic acid and oxalates",
+      "Hypothyroidism and scurvy"
+    ],
+    "answer": 0,
+    "explanation_en": "Normocytic normochromic anemia is caused by acute hemorrhage, bone marrow depression, and hemolytic anemia."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "In microcytic hypochromic anemia, what is the status of MCV and MCH?",
+    "options": [
+      "Both MCV and MCH are decreased",
+      "MCV is normal and MCH is decreased",
+      "MCV is increased and MCH is normal",
+      "Both MCV and MCH are increased"
+    ],
+    "answer": 0,
+    "explanation_en": "Microcytic hypochromic anemia features a decreased RBC size (MCV) and decreased hemoglobin in each RBC (MCH)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is the underlying cause of microcytic hypochromic anemia?",
+    "options": [
+      "Iron deficiency",
+      "Vitamin B12 deficiency",
+      "Folic acid deficiency",
+      "Acute blood transfusion reaction"
+    ],
+    "answer": 0,
+    "explanation_en": "Microcytic hypochromic anemia is caused by iron deficiency."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which three factors may cause the iron deficiency behind microcytic hypochromic anemia?",
+    "options": [
+      "Chronic hemorrhage, deficient iron in diet, and deficient iron absorption",
+      "Acute hemorrhage, hemolytic anemia, and bone marrow depression",
+      "Lack of intrinsic factor, terminal ileitis, and hypothyroidism",
+      "Excessive vitamin C, high protein intake, and exercise"
+    ],
+    "answer": 0,
+    "explanation_en": "Iron deficiency may result from chronic hemorrhage, deficient dietary iron, or deficient iron absorption."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is the defining RBC size change in macrocytic (megaloblastic) anemia?",
+    "options": [
+      "RBC size (MCV) is increased",
+      "RBC size (MCV) is decreased",
+      "RBC size is absent",
+      "RBCs are fragmented into tiny platelets"
+    ],
+    "answer": 0,
+    "explanation_en": "Macrocytic (megaloblastic) anemia is characterized by an increased size of RBCs (MCV)."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which two deficiencies cause macrocytic (megaloblastic) anemia?",
+    "options": [
+      "Vitamin B12 deficiency and folic acid deficiency",
+      "Iron deficiency and copper deficiency",
+      "Calcium deficiency and sodium deficiency",
+      "Protein excess and fluid overload"
+    ],
+    "answer": 0,
+    "explanation_en": "Macrocytic (megaloblastic) anemia is caused by vitamin B12 deficiency and folic acid deficiency."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Why do megaloblasts and megalocytes have a shorter lifespan than normal erythrocytes?",
+    "options": [
+      "Because vitamin B12 deficiency impairs nuclear maturation and division, producing enlarged immature cells",
+      "Because they contain excess hemoglobin crystals",
+      "Because they lack iron completely",
+      "Because they are produced in the kidneys"
+    ],
+    "answer": 0,
+    "explanation_en": "Failure of nuclear maturation/division in B12 deficiency produces enlarged megaloblasts/megalocytes with a shorter lifespan than normal erythrocytes."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What happens to intrinsic factor when it unites with extrinsic factor (vitamin B12)?",
+    "options": [
+      "It protects vitamin B12 from digestion by GIT enzymes",
+      "It precipitates vitamin B12 as an insoluble salt in feces",
+      "It converts vitamin B12 into hemoglobin",
+      "It stops vitamin B12 from crossing the ileum"
+    ],
+    "answer": 0,
+    "explanation_en": "Intrinsic factor unites with vitamin B12 (extrinsic factor) to protect it from digestion by gastrointestinal enzymes."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which classification of anemia is associated with chronic hemorrhage rather than acute hemorrhage?",
+    "options": [
+      "Microcytic hypochromic anemia",
+      "Normocytic normochromic anemia",
+      "Macrocytic anemia",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation_en": "Chronic hemorrhage causes iron deficiency leading to microcytic hypochromic anemia, whereas acute hemorrhage causes normocytic normochromic anemia."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a bone marrow-destroying agent in the lecture?",
+    "options": [
+      "Vitamin C",
+      "X-rays",
+      "Atomic radiation",
+      "Sulpha drugs"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin C promotes iron absorption; bone marrow destruction is linked to X-rays, atomic radiation, antibiotics, sulpha drugs, and malignant tumors."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which hormone group stimulates erythropoietin formation?",
+    "options": [
+      "Androgens",
+      "Glucocorticoids",
+      "Thyroxin",
+      "Estrogens"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture specifically states that androgens stimulate erythropoietin formation."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which organ stores excess iron as ferritin alongside the liver?",
+    "options": [
+      "Spleen",
+      "Stomach",
+      "Pancreas",
+      "Thyroid"
+    ],
+    "answer": 0,
+    "explanation_en": "Excess iron is stored in the liver and spleen as ferritin."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What is the effect of folic acid deficiency on RBC maturation?",
+    "options": [
+      "Failure of maturation of RBCs and development of macrocytes",
+      "Increased iron binding to transferrin",
+      "Normal MCV with elevated MCH",
+      "Increased platelet count"
+    ],
+    "answer": 0,
+    "explanation_en": "Folic acid deficiency causes failure of RBC maturation and development of macrocytes (macrocytic anemia)."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which of the following accurately pairs a factor affecting erythropoiesis with its source?",
+    "options": [
+      "Thyroxin — thyroid gland",
+      "Intrinsic factor — spleen",
+      "Transferrin — parietal cells",
+      "Androgens — duodenum"
+    ],
+    "answer": 0,
+    "explanation_en": "Thyroxin is released by the thyroid gland; intrinsic factor comes from gastric parietal cells."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Why is ferric iron (Fe3+) less readily absorbed than ferrous iron (Fe2+)?",
+    "options": [
+      "Ferrous iron (Fe2+) is the reduced state more readily absorbed in the duodenum",
+      "Ferric iron is a gas that evaporates in the stomach",
+      "Ferric iron cannot bind to ferritin",
+      "Ferrous iron is destroyed by vitamin C"
+    ],
+    "answer": 0,
+    "explanation_en": "Gastric HCl and vitamin C reduce Fe3+ to Fe2+, which is the form more readily absorbed."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is a main category of anemia classification in the lecture?",
+    "options": [
+      "Normocytic normochromic, microcytic hypochromic, and macrocytic (megaloblastic) anemia",
+      "Hypovolemic, cardiogenic, and septic anemia",
+      "Transverse, oblique, and spiral anemia",
+      "Primary, secondary, and tertiary anemia"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture classifies anemia into normocytic normochromic, microcytic hypochromic, and macrocytic (megaloblastic) anemia."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Intrinsic factor is secreted by the parietal cells of the stomach.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Parietal cells of the stomach secrete intrinsic factor to protect vitamin B12 during digestion."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Phytic acid in cereals enhances iron absorption in the duodenum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Phytic acid, oxalates, and phosphates prevent iron absorption by forming insoluble salts."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Aplastic anemia is caused by bone marrow destruction and leads to a decrease in RBCs, WBCs, and platelets.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Bone marrow destruction decreases all three blood cell lines, resulting in aplastic anemia."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Vitamin B12 is absorbed mainly in the duodenum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Vitamin B12 (bound to intrinsic factor) is absorbed from the terminal ileum; iron is absorbed in the duodenum."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Excess iron is stored in the liver and spleen as ferritin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that excess iron is stored in the liver and spleen as ferritin."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "In macrocytic (megaloblastic) anemia, the size of RBCs (MCV) is decreased.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "In macrocytic (megaloblastic) anemia, the size of RBCs (MCV) is increased."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Acute hemorrhage is a cause of normocytic normochromic anemia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Normocytic normochromic anemia is caused by acute hemorrhage, bone marrow depression, and hemolytic anemia."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "High biological value proteins of animal origin are required for the globin part of hemoglobin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Animal-origin high biological value proteins supply essential amino acids for globin synthesis."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Glucocorticoids are secreted by the suprarenal cortex and increase erythropoiesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Glucocorticoids from the suprarenal cortex are among the hormones that increase erythropoiesis."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Anemia is characterized by an increase in packed cell volume.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Anemia is characterized by a reduction in RBC count, hemoglobin content, and packed cell volume."
+  }
+]

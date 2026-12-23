@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How does the lecture define respiration?",
+    "options": [
+      "The process by which oxygen is taken in and carbon dioxide is given out",
+      "The pumping of blood through the systemic circulation",
+      "The filtration of urine in the nephron",
+      "The electrical depolarization of cardiac muscle"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiration is the process by which oxygen is taken in and carbon dioxide is given out."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is external respiration?",
+    "options": [
+      "Breathing or pulmonary ventilation (inspiration + expiration)",
+      "Cellular metabolic processes using O2 and producing CO2",
+      "Diffusion of ions across the Na+-K+ pump",
+      "Secretion of surfactant by type II cells"
+    ],
+    "answer": 0,
+    "explanation_en": "External respiration is breathing or pulmonary ventilation (inspiration + expiration), whereas internal respiration is cellular metabolism."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which structures belong to the upper respiratory tract?",
+    "options": [
+      "Nose/nasal cavity, pharynx, and larynx",
+      "Trachea, bronchi, bronchioles, and alveoli",
+      "Diaphragm, ribs, and pleural membranes",
+      "Pulmonary arterioles and venules"
+    ],
+    "answer": 0,
+    "explanation_en": "The upper respiratory passages include the nose, pharynx, and larynx, functioning to warm, humidify, and clean air."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which structure is described as the functional unit of respiration?",
+    "options": [
+      "Alveoli",
+      "Trachea",
+      "Epiglottis",
+      "Larynx"
+    ],
+    "answer": 0,
+    "explanation_en": "Lower respiratory passages include trachea, bronchi, bronchioles, and alveoli (the functional unit of respiration)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the role of the epiglottis during swallowing?",
+    "options": [
+      "Covers the larynx during swallowing",
+      "Produces sound waves",
+      "Secretes surfactant",
+      "Contracts the diaphragm"
+    ],
+    "answer": 0,
+    "explanation_en": "The epiglottis covers the larynx during swallowing to protect the airway."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which two functional zones divide the lower respiratory passages?",
+    "options": [
+      "Conducting zone and respiratory zone",
+      "Upper zone and pleural zone",
+      "Ventilatory zone and metabolic zone",
+      "Bronchial zone and diaphragmatic zone"
+    ],
+    "answer": 0,
+    "explanation_en": "The lower respiratory passages are divided into the conducting zone and the respiratory zone."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is the extent of the conducting zone?",
+    "options": [
+      "From the trachea to the terminal bronchioles",
+      "From the respiratory bronchioles to alveolar sacs",
+      "From the nostrils to the vocal cords",
+      "From the pleural cavity to the heart"
+    ],
+    "answer": 0,
+    "explanation_en": "The conducting zone extends from the trachea to the terminal bronchioles."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which of the following is a function of the conducting zone?",
+    "options": [
+      "Transport, humidification, warming, and removal of dust, bacteria, and noxious gases",
+      "Primary site of O2 and CO2 gas exchange",
+      "Production of red blood cells",
+      "Active contraction of the rib cage"
+    ],
+    "answer": 0,
+    "explanation_en": "The conducting zone transports air, humidifies and warms it, and removes dust, bacteria, and noxious gases."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the extent and primary function of the respiratory zone?",
+    "options": [
+      "Extends from respiratory bronchioles to alveolar sacs; site of gas exchange",
+      "Extends from trachea to terminal bronchioles; sound production",
+      "Extends from mouth to esophagus; digestion",
+      "Extends across the diaphragm; mechanical recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "The respiratory zone extends from respiratory bronchioles to alveolar sacs and is the site of gas exchange."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Approximately how many alveoli are in adult lungs, and what is their combined surface area?",
+    "options": [
+      "About 300 million alveoli; combined surface area of ~70–80 m^2",
+      "About 30 million alveoli; combined surface area of ~7–8 m^2",
+      "About 3 billion alveoli; combined surface area of ~700 m^2",
+      "About 100,000 alveoli; combined surface area of ~2 m^2"
+    ],
+    "answer": 0,
+    "explanation_en": "Adult lungs contain about 300 million alveoli with a combined surface area of approximately 70–80 m^2."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "How does cigarette smoke affect the alveoli according to the lecture?",
+    "options": [
+      "It can destroy alveoli and decrease alveolar surface area for gas exchange",
+      "It increases surfactant synthesis in premature infants",
+      "It thickens the diaphragm muscle permanently",
+      "It doubles the number of terminal bronchioles"
+    ],
+    "answer": 0,
+    "explanation_en": "Cigarette smoke can destroy alveoli, reducing the alveolar surface area available for gas exchange."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is the thickness of the respiratory (alveolar-capillary) membrane in some places?",
+    "options": [
+      "0.5 micrometers",
+      "50 micrometers",
+      "5 millimeters",
+      "0.005 micrometers"
+    ],
+    "answer": 0,
+    "explanation_en": "The alveolar-capillary membrane is exceedingly thin, reaching 0.5 micrometers in some places."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is the normal quiet respiratory rate in an adult according to the lecture?",
+    "options": [
+      "12 to 16 breaths per minute",
+      "6 to 10 breaths per minute",
+      "20 to 28 breaths per minute",
+      "30 to 40 breaths per minute"
+    ],
+    "answer": 0,
+    "explanation_en": "During quiet breathing in an adult, the respiratory cycle ranges from 12 to 16 breaths per minute."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which three phases compose the respiratory cycle?",
+    "options": [
+      "Inspiration, expiration, and expiratory pause",
+      "Ventilation, perfusion, and diffusion",
+      "Apnea, tachypnea, and bradypnea",
+      "Depolarization, repolarization, and recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "The respiratory cycle consists of inspiration, expiration, and expiratory pause."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Why is inspiration described as an active process?",
+    "options": [
+      "It involves contraction of the diaphragm and external intercostal muscles, increasing thoracic volume and lowering pressure",
+      "It occurs solely by elastic recoil of the lungs without muscle work",
+      "It arches the diaphragm upward to expel air",
+      "It requires ATP-dependent exocytosis in the alveoli"
+    ],
+    "answer": 0,
+    "explanation_en": "Inspiration is active because inspiratory muscles contract, expanding thoracic volume and decreasing pressure so air enters."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Why is quiet expiration described as a passive process?",
+    "options": [
+      "Inspiratory muscles relax and lungs recoil, raising intra-alveolar pressure to push air out",
+      "The diaphragm contracts forcefully downward",
+      "External intercostals elevate the ribs and sternum",
+      "Alveolar surface tension drops to zero"
+    ],
+    "answer": 0,
+    "explanation_en": "Quiet expiration does not require muscle contraction; relaxation and lung recoil raise intra-alveolar pressure and expel air."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which cells secrete pulmonary surfactant?",
+    "options": [
+      "Type II alveolar cells",
+      "Capillary endothelial cells",
+      "Goblet cells of the pharynx",
+      "Schwann cells"
+    ],
+    "answer": 0,
+    "explanation_en": "Surfactant is secreted by type II alveolar cells."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is the biochemical nature and primary effect of surfactant?",
+    "options": [
+      "Phospholipid molecules that greatly reduce surface tension of the fluid lining the alveoli",
+      "Proteins that increase surface tension to keep alveoli collapsed",
+      "Lipopolysaccharides that block CO2 diffusion",
+      "Electrolytes that thicken the capillary basement membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "Surfactant is composed of phospholipid molecules that form a layer between air and fluid, lowering alveolar surface tension."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "At approximately which gestational week is surfactant synthesis almost always present in the fetus?",
+    "options": [
+      "Week 35 (out of 40 weeks of gestation)",
+      "Week 12",
+      "Week 20",
+      "Week 42"
+    ],
+    "answer": 0,
+    "explanation_en": "In the fetus, surfactant synthesis is almost always present by gestational week 35."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Why can premature infants develop infant respiratory distress syndrome (IRDS)?",
+    "options": [
+      "Lack of surfactant makes inflating the lungs difficult",
+      "Excessive surfactant causes airway obstruction",
+      "Thickened pleural membranes prevent venous return",
+      "Overactive diaphragm causes hyperventilation"
+    ],
+    "answer": 0,
+    "explanation_en": "Premature infants may lack surfactant, causing IRDS and difficulty inflating the lungs at birth."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which hormonal/metabolic conditions are listed as causes of surfactant deficiency?",
+    "options": [
+      "Hypocorticism (low cortisol) and hyperinsulinism",
+      "Hyperthyroidism and hypokalemia",
+      "Hypercalcemia and polycythemia",
+      "Hypoglycemia and alkalosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Surfactant deficiency occurs in IRDS, cigarette smoking, hypocorticism (low cortisol), and hyperinsulinism (insulin inhibits secretion)."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Why is there an increased risk of RDS in infants born to diabetic mothers according to the lecture?",
+    "options": [
+      "Prolonged fetal hyperglycemia causes fetal hyperinsulinism, which inhibits surfactant secretion",
+      "Maternal hypoglycemia destroys alveolar epithelium",
+      "Fetal anemia prevents surfactant transport",
+      "Elevated cortisol blocks lung recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "Prolonged fetal hyperglycemia leads to fetal hyperinsulinism, and insulin inhibits surfactant secretion."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "How does the lecture define hypoxia?",
+    "options": [
+      "Oxygen deficiency at body tissues",
+      "Excess carbon dioxide in arterial blood",
+      "Complete absence of breathing movements",
+      "Elevated systemic arterial blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxia means oxygen deficiency at body tissues."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What are the four types of hypoxia listed in the lecture?",
+    "options": [
+      "Hypoxic, anemic, stagnant, and histotoxic hypoxia",
+      "Acute, chronic, metabolic, and respiratory hypoxia",
+      "Obstructive, restrictive, central, and peripheral hypoxia",
+      "Arterial, venous, capillary, and alveolar hypoxia"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture classifies hypoxia into hypoxic, anemic, stagnant, and histotoxic types."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which type of hypoxia is defined by decreased O2 in arterial blood?",
+    "options": [
+      "Hypoxic hypoxia",
+      "Anemic hypoxia",
+      "Stagnant hypoxia",
+      "Histotoxic hypoxia"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxic hypoxia is defined as decreased O2 in arterial blood."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which of the following is a cause of hypoxic hypoxia?",
+    "options": [
+      "High altitudes, mines, or pulmonary disorders (bronchial asthma, lung collapse, fibrosis)",
+      "Cyanide poisoning inhibiting oxidative enzymes",
+      "Insufficient hemoglobin in anemia",
+      "Excessive cortisol secretion"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxic hypoxia results from low inspired O2 (high altitude/mines) or obstructive/restrictive pulmonary diseases."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What defines anemic hypoxia?",
+    "options": [
+      "Deficiency of hemoglobin (Hb) capable of carrying O2 (insufficient or abnormal Hb)",
+      "Slow circulation prolonging blood-tissue contact",
+      "Inhibition of tissue oxidative enzymes",
+      "Collapse of the diaphragm during inspiration"
+    ],
+    "answer": 0,
+    "explanation_en": "Anemic hypoxia occurs when there is insufficient or abnormal Hb to carry oxygen."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the underlying mechanism of stagnant hypoxia?",
+    "options": [
+      "Slow circulation resulting in insufficient O2 supply to tissues",
+      "Low partial pressure of O2 in inspired air",
+      "Destruction of alveolar-capillary basement membranes",
+      "Blockade of mitochondrial ATP synthase by cyanide"
+    ],
+    "answer": 0,
+    "explanation_en": "Stagnant hypoxia is caused by slow circulation, which can be generalized (heart failure) or localized (thrombosis/embolism)."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which example illustrates generalized vs. localized stagnant hypoxia?",
+    "options": [
+      "Generalized: heart failure; Localized: thrombosis or embolism",
+      "Generalized: anemia; Localized: high altitude",
+      "Generalized: cyanide; Localized: asthma",
+      "Generalized: smoking; Localized: IRDS"
+    ],
+    "answer": 0,
+    "explanation_en": "Generalized stagnant hypoxia occurs in heart failure; localized stagnant hypoxia occurs with vascular obstruction like thrombosis or embolism."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What defines histotoxic hypoxia, and what example is given?",
+    "options": [
+      "Tissues cannot utilize O2 due to inhibition of oxidative enzymes; e.g., cyanide poisoning",
+      "Decreased arterial O2 due to fibrosis",
+      "Reduced Hb concentration due to bleeding",
+      "Slow venous return from the lower limbs"
+    ],
+    "answer": 0,
+    "explanation_en": "In histotoxic hypoxia, tissues cannot utilize O2 because oxidative enzymes are inhibited, such as in cyanide poisoning."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which structure is described as the skeletal muscle of respiration?",
+    "options": [
+      "Diaphragm",
+      "Epiglottis",
+      "Trachea",
+      "Pleural membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram identifies the diaphragm as the skeletal muscle of respiration."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which structure is the common passageway for air, food, and liquid?",
+    "options": [
+      "Pharynx (throat)",
+      "Larynx (voice box)",
+      "Trachea (windpipe)",
+      "Alveoli"
+    ],
+    "answer": 0,
+    "explanation_en": "The pharynx is the common passageway for air, food, and liquid."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the function of the larynx?",
+    "options": [
+      "Production of sound",
+      "Gas exchange with pulmonary capillaries",
+      "Pumping blood to the lungs",
+      "Covering the pleural cavity"
+    ],
+    "answer": 0,
+    "explanation_en": "The larynx (voice box) is responsible for sound production."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What happens to the ribs, sternum, and diaphragm during inspiration?",
+    "options": [
+      "Ribs and sternum are raised; diaphragm contracts and moves downward",
+      "Ribs and sternum return to original position; diaphragm arches upward",
+      "Diaphragm arches upward; thoracic volume decreases",
+      "Intrapulmonary pressure rises above atmospheric pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "During inspiration, the diaphragm contracts and ribs/sternum are raised, increasing thoracic volume."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What happens to the diaphragm during expiration?",
+    "options": [
+      "It relaxes and arches upward, decreasing thoracic volume",
+      "It contracts downward, expanding the rib cage",
+      "It remains fixed while alveoli expand",
+      "It pulls the lungs away from the pleura"
+    ],
+    "answer": 0,
+    "explanation_en": "During expiration, the diaphragm relaxes and arches upward as thoracic volume decreases."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which layer is part of the alveolar-capillary membrane listed in the lecture?",
+    "options": [
+      "Endothelial cells of the capillary",
+      "Stratified squamous keratinized skin",
+      "Smooth muscle of the aorta",
+      "Cartilage rings of the trachea"
+    ],
+    "answer": 0,
+    "explanation_en": "The alveolar-capillary membrane includes alveolar fluid, epithelium, epithelial basement membrane, interstitial space, capillary basement membrane, and capillary endothelium."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which pulmonary disorder is listed as an obstructive cause of hypoxic hypoxia?",
+    "options": [
+      "Bronchial asthma",
+      "Lung fibrosis",
+      "Cyanide poisoning",
+      "Iron-deficiency anemia"
+    ],
+    "answer": 0,
+    "explanation_en": "Bronchial asthma is cited as an obstructive pulmonary disorder, whereas lung collapse and fibrosis are restrictive."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which pulmonary conditions are listed as restrictive causes of hypoxic hypoxia?",
+    "options": [
+      "Lung collapse and fibrosis",
+      "Bronchial asthma and emphysema only",
+      "Thrombosis and embolism",
+      "Heart failure and shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Lung collapse and fibrosis are examples of restrictive pulmonary diseases causing hypoxic hypoxia."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which vessels are labeled alongside the terminal bronchiole in the alveolar diagram?",
+    "options": [
+      "Pulmonary arteriole and pulmonary venule",
+      "Coronary artery and coronary sinus",
+      "Carotid artery and jugular vein",
+      "Renal artery and renal vein"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows the terminal bronchiole accompanied by the pulmonary arteriole and pulmonary venule."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What do the pleural membranes do?",
+    "options": [
+      "Cover the lungs and line the chest cavity",
+      "Filter dust from inspired air",
+      "Store oxygen inside red blood cells",
+      "Conduct impulses to the phrenic nerve"
+    ],
+    "answer": 0,
+    "explanation_en": "The pleural membranes cover the lungs and line the chest cavity."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Internal respiration refers to breathing (inspiration and expiration).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "External respiration is breathing/pulmonary ventilation; internal respiration is cellular metabolic use of O2 and production of CO2."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The conducting zone extends from the trachea to the terminal bronchioles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The conducting zone extends from the trachea to the terminal bronchioles."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Quiet expiration is normally an active process requiring strong diaphragm contraction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Quiet expiration is passive, driven by inspiratory muscle relaxation and lung recoil."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Surfactant is secreted by type II alveolar cells and decreases alveolar surface tension.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Type II alveolar cells secrete phospholipid surfactant, reducing surface tension."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Cigarette smoke inhibits surfactant secretion and can destroy alveoli.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that cigarette smoke can destroy alveoli and inhibits surfactant secretion."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Surfactant synthesis in the fetus is almost always present by gestational week 35.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Fetal surfactant synthesis is almost always present at gestational week 35."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Hypoxic hypoxia is caused by inhibition of tissue oxidative enzymes such as cyanide poisoning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Inhibition of oxidative enzymes (e.g., cyanide) causes histotoxic hypoxia; hypoxic hypoxia involves decreased arterial O2."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Heart failure can cause generalized stagnant hypoxia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Generalized stagnant hypoxia results from inadequate blood flow to the whole body, such as in heart failure."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Anemic hypoxia includes both insufficient hemoglobin and abnormal forms of hemoglobin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Anemic hypoxia is caused by insufficient Hb (anemia) or abnormal forms of Hb."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The adult quiet respiratory rate ranges from 12 to 16 breaths per minute.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Quiet breathing in an adult ranges from 12 to 16 breaths per minute."
+  }
+]

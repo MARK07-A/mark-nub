@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is the basic structural unit of nervous tissue, specialized for the transmission of action potentials?",
+    "options": [
+      "Neuron",
+      "Synapse",
+      "Myelin sheath",
+      "Node of Ranvier"
+    ],
+    "answer": 0,
+    "explanation_en": "The neuron is the basic structural unit of nervous tissue, specialized for transmitting action potentials."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What are the three major parts of a typical spinal motor neuron?",
+    "options": [
+      "Soma, dendrites, and axon",
+      "Synaptic cleft, vesicles, and receptors",
+      "Myelin, Schwann cell, and K+ channel",
+      "Brain, spinal cord, and ganglia"
+    ],
+    "answer": 0,
+    "explanation_en": "The typical spinal motor neuron consists of three major parts: the soma (cell body), the dendrites, and the axon."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the role of the soma (cell body) of a neuron?",
+    "options": [
+      "It is the main cell body and acts as the life-support center for the nerve fiber",
+      "It forms the fatty insulating sheath around the axon",
+      "It serves as the gap between two neurons",
+      "It releases neurotransmitters directly into the synaptic cleft"
+    ],
+    "answer": 0,
+    "explanation_en": "The soma is the main cell body of the neuron and acts as its life-support center."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is the primary function of dendrites?",
+    "options": [
+      "They are antenna-like processes that increase surface area to receive signals from other neurons",
+      "They carry action potentials away from the cell body to effectors",
+      "They store neurotransmitter vesicles at the axon terminal",
+      "They pump Na+ ions out of the axon"
+    ],
+    "answer": 0,
+    "explanation_en": "Dendrites project from the soma and increase the cell surface area for receiving signals from other neurons."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the function of the axon (nerve fiber)?",
+    "options": [
+      "Passes messages (action potentials) away from the cell body to other neurons, muscles, or glands",
+      "Receives incoming signals from adjacent neurons",
+      "Contains the cell's main nucleus and life-support organelles",
+      "Produces cerebrospinal fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "The axon is an elongated process that conducts messages away from the cell body to other neurons, muscles, or glands."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What are the terminal buttons (synaptic knobs) at the end of an axon?",
+    "options": [
+      "End structures containing vesicles where neurotransmitters are stored",
+      "Gaps in the myelin sheath along the axon",
+      "Receptors on the postsynaptic membrane",
+      "Antenna-like branches projecting from the soma"
+    ],
+    "answer": 0,
+    "explanation_en": "The axon ends in synaptic knobs (terminal buttons) that contain vesicles storing neurotransmitters."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is the function of the myelin sheath that covers some axons?",
+    "options": [
+      "It helps speed up neural impulses",
+      "It blocks all electrical conduction along the axon",
+      "It produces neurotransmitters",
+      "It receives messages from other cells"
+    ],
+    "answer": 0,
+    "explanation_en": "The myelin sheath covers the axon of some neurons and helps speed neural impulses."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is the resting membrane potential (RMP) defined as?",
+    "options": [
+      "The electrical potential difference across the cell membrane when the cell is in a resting state",
+      "The peak positive voltage reached during depolarization",
+      "The voltage across the synaptic cleft",
+      "The energy stored inside mitochondria"
+    ],
+    "answer": 0,
+    "explanation_en": "RMP is the electrical potential difference across the cell membrane when the cell is at rest."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What are the typical values of the resting membrane potential in large neurons vs. medium-sized neurons?",
+    "options": [
+      "-90 mV in large neurons and -70 mV in medium-sized neurons",
+      "+35 mV in large neurons and +90 mV in medium-sized neurons",
+      "-65 mV in large neurons and -30 mV in medium-sized neurons",
+      "0 mV in large neurons and -10 mV in medium-sized neurons"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states RMP is -90 mV in large neurons and -70 mV in medium-sized neurons."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What does the negative sign in the resting membrane potential (-90 mV) indicate?",
+    "options": [
+      "The inside of the membrane is negative in relation to the outside",
+      "The outside of the membrane is negative in relation to the inside",
+      "Both sides of the membrane are electrically neutral",
+      "No ions are present inside the neuron"
+    ],
+    "answer": 0,
+    "explanation_en": "The negative sign indicates that the inside of the cell membrane is negative relative to the outside."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which two causes create the resting membrane potential (RMP)?",
+    "options": [
+      "Selective permeability of the cell membrane and the Na+-K+ pump",
+      "Voltage-gated Ca2+ channels and exocytosis",
+      "Myelin sheath thickness and neurotransmitter reuptake",
+      "Synaptic cleft width and Schwann cell division"
+    ],
+    "answer": 0,
+    "explanation_en": "RMP is created by selective permeability of the cell membrane and the Na+-K+ pump."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "At rest, how much more permeable is the cell membrane to K+ than to Na+?",
+    "options": [
+      "100 times more permeable to K+ than to Na+",
+      "10 times more permeable to Na+ than to K+",
+      "Equally permeable to both ions",
+      "Completely impermeable to K+"
+    ],
+    "answer": 0,
+    "explanation_en": "The resting cell membrane is 100 times more permeable to K+ than to Na+, so K+ outflow exceeds Na+ inflow."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "How much of the resting membrane potential (-90 mV) is contributed by selective permeability?",
+    "options": [
+      "-86 mV (93% of the RMP)",
+      "-4 mV (7% of the RMP)",
+      "-45 mV (50% of the RMP)",
+      "-90 mV (100% of the RMP)"
+    ],
+    "answer": 0,
+    "explanation_en": "Selective permeability contributes -86 mV (93% of the RMP), while the Na+-K+ pump contributes -4 mV (7%)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "How many Na+ and K+ ions are moved by the Na+-K+ pump per cycle?",
+    "options": [
+      "3 Na+ ions are pumped out while 2 K+ ions are pumped in",
+      "2 Na+ ions are pumped out while 3 K+ ions are pumped in",
+      "3 Na+ ions are pumped in while 2 K+ ions are pumped out",
+      "1 Na+ ion is pumped out while 1 K+ ion is pumped in"
+    ],
+    "answer": 0,
+    "explanation_en": "The Na+-K+ pump moves 3 Na+ ions out and 2 K+ ions in, accumulating positive charges outside."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "How much of the resting membrane potential is contributed by the Na+-K+ pump?",
+    "options": [
+      "-4 mV (7% of the RMP)",
+      "-86 mV (93% of the RMP)",
+      "-35 mV (39% of the RMP)",
+      "0 mV (0% of the RMP)"
+    ],
+    "answer": 0,
+    "explanation_en": "The Na+-K+ pump contributes -4 mV (7%) to the resting membrane potential."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Why do intracellular proteins and organic anions contribute to the negative interior of a resting neuron?",
+    "options": [
+      "They carry a negative charge and the membrane is impermeable to them",
+      "They are actively pumped into the cell from the ECF",
+      "They convert K+ into Na+ ions",
+      "They open voltage-gated Na+ channels continuously"
+    ],
+    "answer": 0,
+    "explanation_en": "The resting membrane is impermeable to negatively charged intracellular proteins and organic anions, helping keep the inside negative."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is an action potential?",
+    "options": [
+      "A series of rapid changes of membrane potential following stimulation by an adequate stimulus",
+      "A permanent state of electrical neutrality across the membrane",
+      "The slow passive diffusion of oxygen across the myelin sheath",
+      "The chemical breakdown of neurotransmitters in the synaptic cleft"
+    ],
+    "answer": 0,
+    "explanation_en": "An action potential is a series of rapid changes in membrane potential following an adequate stimulus, occurring in nerve and muscle fibers."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which event causes the depolarization phase of an action potential?",
+    "options": [
+      "Opening of voltage-gated Na+ channels leading to Na+ influx",
+      "Closure of Na+ channels and opening of K+ channels",
+      "Influx of negatively charged proteins",
+      "Opening of voltage-gated Ca2+ channels in the dendrites"
+    ],
+    "answer": 0,
+    "explanation_en": "During depolarization, the stimulus opens voltage-gated Na+ channels, causing Na+ influx down its concentration gradient."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What voltage is reached during reversal of polarity at the peak of depolarization?",
+    "options": [
+      "+35 mV",
+      "-90 mV",
+      "-65 mV",
+      "0 mV"
+    ],
+    "answer": 0,
+    "explanation_en": "Na+ influx makes the inside of the membrane positive relative to the outside (+35 mV), called reversal of polarity."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What happens during the repolarization phase of an action potential?",
+    "options": [
+      "At +35 mV, Na+ channels inactivate and voltage-gated K+ channels open, causing K+ efflux",
+      "Voltage-gated Na+ channels remain wide open",
+      "K+ ions rush into the cell rapidly",
+      "The membrane becomes even more positive (+70 mV)"
+    ],
+    "answer": 0,
+    "explanation_en": "During repolarization, Na+ channels close/inactivate and voltage-gated K+ channels open, allowing K+ efflux to restore negativity inside."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What causes hyperpolarization after repolarization in the action potential diagram?",
+    "options": [
+      "Voltage-gated K+ channels remain open after the potential reaches resting level",
+      "Voltage-gated Na+ channels reopen at -90 mV",
+      "The Na+-K+ pump stops working",
+      "Neurotransmitters remain trapped in the cleft"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyperpolarization occurs because voltage-gated K+ channels remain open briefly after the membrane potential reaches the resting level."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which mechanism re-establishes the Na+ and K+ gradients after an action potential?",
+    "options": [
+      "The Na+-K+ pump",
+      "Passive diffusion of proteins",
+      "Exocytosis of synaptic vesicles",
+      "Inactivation of K+ channels only"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that Na+ and K+ gradients are re-established after an action potential by the Na+-K+ pump."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is the approximate duration of an action potential shown in the lecture diagram?",
+    "options": [
+      "1–4 ms",
+      "10–20 seconds",
+      "1–2 minutes",
+      "100–200 ms"
+    ],
+    "answer": 0,
+    "explanation_en": "The action potential graph indicates a duration of 1–4 ms."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is the threshold level shown on the action potential diagram?",
+    "options": [
+      "-65 mV",
+      "-90 mV",
+      "+35 mV",
+      "0 mV"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows RMP at -90 mV, threshold level at -65 mV, and peak depolarization at +35 mV."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "How does an action potential propagate along an axon?",
+    "options": [
+      "The action potential generated in one location acts as a stimulus for action potentials in adjacent regions",
+      "It jumps directly from the soma to the muscle without touching the axon",
+      "It is carried backward from the terminal buttons to the nucleus only",
+      "It stops completely at the first node of Ranvier"
+    ],
+    "answer": 0,
+    "explanation_en": "Propagation occurs because the action potential generated at one site stimulates the adjacent region of the axon."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What are the gaps along a myelinated axon shown in the propagation diagram called?",
+    "options": [
+      "Nodes of Ranvier",
+      "Synaptic clefts",
+      "Dendritic spines",
+      "Terminal buttons"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the gaps between myelin sheath segments on a myelinated axon as nodes of Ranvier."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is a synapse?",
+    "options": [
+      "A junction between an axon terminal of one neuron (presynaptic) and a second neuron (postsynaptic)",
+      "The outer covering of the brain",
+      "A single long nerve fiber covered by myelin",
+      "A bundle of skeletal muscle fibers"
+    ],
+    "answer": 0,
+    "explanation_en": "A synapse is the junction between the presynaptic neuron's axon terminal and the postsynaptic neuron."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What are the three components of a synapse?",
+    "options": [
+      "Synaptic knob, synaptic cleft, and postsynaptic membrane",
+      "Soma, dendrite, and myelin sheath",
+      "Na+-K+ pump, nucleus, and axon hillock",
+      "Brain, spinal cord, and cranial nerves"
+    ],
+    "answer": 0,
+    "explanation_en": "The three components of a synapse are the synaptic knob (presynaptic terminal), synaptic cleft, and postsynaptic membrane."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is the width of the synaptic cleft, and what fluid does it contain?",
+    "options": [
+      "About 30–50 nm wide; contains extracellular fluid (ECF)",
+      "About 3–5 mm wide; contains blood plasma",
+      "About 1–2 micrometers wide; contains intracellular fluid",
+      "0 nm (direct fused membranes); no fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "The synaptic cleft is the space between the two neurons, about 30–50 nm wide, containing ECF."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which ion channels open when an action potential arrives at the synaptic knob?",
+    "options": [
+      "Voltage-gated Ca2+ channels",
+      "Voltage-gated Cl- channels",
+      "Mechanically gated K+ channels",
+      "Ligand-gated Na+ channels on the presynaptic membrane"
+    ],
+    "answer": 0,
+    "explanation_en": "Arrival of an action potential at the synaptic knob opens voltage-gated Ca2+ channels."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What does the entry of Ca2+ ions into the synaptic knob trigger?",
+    "options": [
+      "Exocytosis of neurotransmitter from synaptic vesicles",
+      "Repolarization of the presynaptic axon",
+      "Breakdown of the myelin sheath",
+      "Immediate cell death of the presynaptic neuron"
+    ],
+    "answer": 0,
+    "explanation_en": "Ca2+ ions enter the synaptic knob down their concentration gradient and trigger exocytosis of the neurotransmitter."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What happens when the neurotransmitter binds to its receptors on the postsynaptic membrane?",
+    "options": [
+      "It leads to changes in the postsynaptic membrane potential",
+      "It prevents any future action potentials permanently",
+      "It pumps Ca2+ out of the synaptic cleft into blood",
+      "It destroys the presynaptic vesicles"
+    ],
+    "answer": 0,
+    "explanation_en": "Binding of the neurotransmitter to receptors on the postsynaptic membrane alters the membrane potential."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which three mechanisms remove the neurotransmitter from the synaptic cleft after signaling?",
+    "options": [
+      "Enzymatic destruction, reuptake, and diffusion away",
+      "Phagocytosis, clotting, and vasoconstriction",
+      "Filtration, secretion, and excretion in urine",
+      "Osmosis, active transport of proteins, and pinocytosis"
+    ],
+    "answer": 0,
+    "explanation_en": "The neurotransmitter is removed by enzymatic destruction, reuptake, or diffusion away from the cleft."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which part of the neuron is shown wrapping around the axon to form the myelin sheath in the peripheral nerve diagram?",
+    "options": [
+      "Schwann cell",
+      "Dendrite",
+      "Synaptic vesicle",
+      "Postsynaptic receptor"
+    ],
+    "answer": 0,
+    "explanation_en": "The neuron structure diagram labels the Schwann cell associated with the myelin sheath along the axon."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which electrode is shown measuring the resting membrane potential (-90 mV) in the diagram?",
+    "options": [
+      "Silver–silver chloride electrode filled with KCl",
+      "Copper electrode filled with NaCl",
+      "Glass electrode filled with CaCl2",
+      "Platinum electrode filled with glucose"
+    ],
+    "answer": 0,
+    "explanation_en": "The RMP measurement diagram depicts a silver–silver chloride electrode containing KCl."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "During the resting membrane potential, the inside of the neuron is:",
+    "options": [
+      "Negative compared to the outside",
+      "Positive compared to the outside",
+      "Electrically neutral",
+      "The same voltage as the outside"
+    ],
+    "answer": 0,
+    "explanation_en": "At rest, the inside of the neuron is negative relative to the outside (-70 mV to -90 mV)."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "The Central Nervous System (CNS) is composed of the:",
+    "options": [
+      "Brain and spinal cord",
+      "Brain and spinal nerves",
+      "Brain and cranial nerves",
+      "Spinal cord and spinal nerves"
+    ],
+    "answer": 0,
+    "explanation_en": "The CNS is composed of the brain and spinal cord."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "The 'Rest and Digest' response is primarily associated with which division of the autonomic nervous system?",
+    "options": [
+      "Parasympathetic",
+      "Sympathetic",
+      "Somatic",
+      "Central"
+    ],
+    "answer": 0,
+    "explanation_en": "The 'Rest and Digest' response is mediated by the parasympathetic nervous system."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "The space between the presynaptic and postsynaptic neurons is called the:",
+    "options": [
+      "Synaptic cleft",
+      "Synaptic knob",
+      "Synaptic vesicle",
+      "Terminal button"
+    ],
+    "answer": 0,
+    "explanation_en": "The synaptic cleft is the 30–50 nm ECF-filled space between the presynaptic and postsynaptic neurons."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is the rapid influx of sodium ions (Na+) during an action potential responsible for?",
+    "options": [
+      "Depolarization",
+      "Repolarization",
+      "Hyperpolarization",
+      "Resting potential"
+    ],
+    "answer": 0,
+    "explanation_en": "Opening of voltage-gated Na+ channels and rapid Na+ influx drives the depolarization phase."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The resting cell membrane is 100 times more permeable to Na+ than to K+.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The resting cell membrane is 100 times more permeable to K+ than to Na+."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Selective permeability contributes -86 mV (93%) to the resting membrane potential.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Selective permeability accounts for -86 mV (93%) of the RMP, and the Na+-K+ pump accounts for -4 mV (7%)."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The Na+-K+ pump moves 3 Na+ ions into the cell and 2 K+ ions out of the cell.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The Na+-K+ pump moves 3 Na+ ions OUT of the cell and 2 K+ ions INTO the cell."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Reversal of polarity at the peak of depolarization reaches +35 mV.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Na+ influx reverses polarity so the inside becomes positive (+35 mV) relative to the outside."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "During repolarization, voltage-gated K+ channels open and K+ ions leave the cell (efflux).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "At +35 mV, Na+ channels inactivate and voltage-gated K+ channels open, allowing K+ efflux."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The synaptic cleft is about 30–50 nm wide and contains extracellular fluid (ECF).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The synaptic cleft measures about 30–50 nm and is filled with ECF."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Arrival of an action potential at the synaptic knob triggers exocytosis by opening voltage-gated Ca2+ channels.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Ca2+ influx through voltage-gated Ca2+ channels triggers neurotransmitter exocytosis."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Dendrites pass electrical messages away from the cell body to other neurons or muscles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Dendrites receive messages from other cells; the axon passes messages away from the cell body."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The neurotransmitter is removed from the synaptic cleft only by enzymatic destruction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The neurotransmitter is removed by enzymatic destruction, reuptake, or diffusion away."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The myelin sheath helps speed up neural impulses along the axon.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The myelin sheath covers the axon of some neurons and speeds up neural impulse conduction."
+  }
+]

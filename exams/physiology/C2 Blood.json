@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which body fluid compartment does blood belong to?",
+    "options": [
+      "Extracellular fluid (ECF)",
+      "Intracellular fluid (ICF)",
+      "Synovial fluid",
+      "Cerebrospinal fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that blood is part of the ECF and circulates within the cardiovascular system."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the average volume of blood in a normal adult?",
+    "options": [
+      "5.6 L (about 8% of body weight)",
+      "3.2 L (about 5% of body weight)",
+      "8.5 L (about 12% of body weight)",
+      "10.0 L (about 15% of body weight)"
+    ],
+    "answer": 0,
+    "explanation_en": "The average blood volume in a normal adult is 5.6 L, which is about 8% of body weight."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the normal reaction and pH of blood?",
+    "options": [
+      "Slightly alkaline, pH 7.4",
+      "Strongly acidic, pH 5.5",
+      "Neutral, pH 7.0",
+      "Strongly alkaline, pH 8.8"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood is slightly alkaline, and its pH under normal conditions is 7.4."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What percentage of total blood volume is constituted by plasma?",
+    "options": [
+      "55%",
+      "45%",
+      "75%",
+      "25%"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma is the fluid part of the blood and constitutes 55% of total blood volume."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What percentage of total blood volume is made up of red blood cells (erythrocytes) according to the blood tube diagram?",
+    "options": [
+      "45%",
+      "55%",
+      "10%",
+      "Less than 1%"
+    ],
+    "answer": 0,
+    "explanation_en": "In the blood composition diagram, erythrocytes account for 45% of blood volume, while WBCs and platelets make up less than 1%."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which of the following is the correct composition of plasma?",
+    "options": [
+      "90% water, 9.1% organic substances, and 0.9% inorganic substances",
+      "75% water, 20% organic substances, and 5% inorganic substances",
+      "50% water, 45% organic substances, and 5% inorganic substances",
+      "95% water, 4% organic substances, and 1% inorganic substances"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma consists of 90% water, 9.1% organic substances, 0.9% inorganic substances, plus gases (O2, CO2, N2)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which percentage of leukocytes is made up of neutrophils according to the lecture diagram?",
+    "options": [
+      "55–70%",
+      "20–40%",
+      "2–8%",
+      "0.5–1%"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram lists neutrophils at 55–70%, lymphocytes at 20–40%, monocytes at 2–8%, eosinophils at 1–4%, and basophils at 0.5–1%."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is the normal total concentration of plasma proteins?",
+    "options": [
+      "7.2–7.4 g/dl",
+      "3.5–5.0 g/dl",
+      "13–14 g/dl",
+      "15–16 g/dl"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal plasma protein concentration is 7.2–7.4 g/dl."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which plasma protein is the most numerous and has a normal concentration of 3.5–5 g/dl?",
+    "options": [
+      "Albumin",
+      "Globulins",
+      "Fibrinogen",
+      "Prothrombin"
+    ],
+    "answer": 0,
+    "explanation_en": "Albumin is the most numerous plasma protein, with a concentration of 3.5–5 g/dl."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which plasma protein is described as the heaviest?",
+    "options": [
+      "Fibrinogen",
+      "Albumin",
+      "Prothrombin",
+      "Gamma globulin"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture identifies fibrinogen (0.4 g/dl) as the heaviest plasma protein."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is the normal plasma concentration of prothrombin listed in the lecture?",
+    "options": [
+      "0.01 g/dl",
+      "0.4 g/dl",
+      "2.5 g/dl",
+      "3.5–5 g/dl"
+    ],
+    "answer": 0,
+    "explanation_en": "Prothrombin has a normal concentration of 0.01 g/dl in plasma."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Where are albumin, fibrinogen, and prothrombin synthesized?",
+    "options": [
+      "In the liver",
+      "In plasma cells",
+      "In the spleen",
+      "In the kidneys"
+    ],
+    "answer": 0,
+    "explanation_en": "Albumin, fibrinogen, and prothrombin are formed in the liver."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which plasma protein is formed outside the liver in plasma cells?",
+    "options": [
+      "Gamma globulin",
+      "Albumin",
+      "Fibrinogen",
+      "Prothrombin"
+    ],
+    "answer": 0,
+    "explanation_en": "50% of globulins (gamma globulins) are synthesized in plasma cells, while the other 50% are synthesized in the liver."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which plasma protein is primarily responsible for maintaining blood osmotic pressure and preventing edema?",
+    "options": [
+      "Albumin",
+      "Fibrinogen",
+      "Prothrombin",
+      "Hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma proteins, especially albumin, maintain blood osmotic pressure to keep water within the blood and prevent edema."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "How do plasma proteins regulate capillary permeability?",
+    "options": [
+      "By partially blocking the pores of the capillary membrane",
+      "By dissolving the lipid bilayer of endothelial cells",
+      "By widening capillary pores completely",
+      "By pumping water out of the vessels using ATP"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma proteins regulate capillary permeability by partially blocking the pores of the capillary membrane."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which plasma proteins act as carriers to transport hormones, vitamins, lipids, and minerals?",
+    "options": [
+      "Albumin and alpha/beta globulins",
+      "Fibrinogen and prothrombin",
+      "Gamma globulins only",
+      "Platelets and RBCs"
+    ],
+    "answer": 0,
+    "explanation_en": "Albumin and alpha/beta globulins act as carriers to transport substances and prevent their loss in urine."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which plasma proteins are essential for immune defense against microorganisms and their toxins?",
+    "options": [
+      "Gamma globulins (antibodies)",
+      "Albumin and fibrinogen",
+      "Prothrombin and fibrinogen",
+      "All plasma proteins equally"
+    ],
+    "answer": 0,
+    "explanation_en": "Gamma globulins act as antibodies to defend the body against microorganisms and their toxins."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which two plasma proteins are essential for blood coagulation (clotting)?",
+    "options": [
+      "Prothrombin and fibrinogen",
+      "Albumin and gamma globulin",
+      "Alpha globulin and beta globulin",
+      "Albumin and prothrombin"
+    ],
+    "answer": 0,
+    "explanation_en": "Prothrombin and fibrinogen are essential for blood clotting."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How viscous is plasma compared to water according to the lecture?",
+    "options": [
+      "1.5 times as viscous as water",
+      "5 times as viscous as water",
+      "0.5 times as viscous as water",
+      "10 times as viscous as water"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma is 1.5 times as viscous as water, and blood viscosity is important for maintaining blood pressure."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is the role of plasma proteins as buffers?",
+    "options": [
+      "Maintaining blood pH constant at 7.4 despite the addition of acids or alkalis",
+      "Increasing blood acidity during exercise",
+      "Blocking oxygen from binding to hemoglobin",
+      "Converting urea into sodium ions"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma proteins act as buffers to maintain blood pH constant at 7.4 despite the addition of acids or alkalis."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is the shape and nuclear status of mature red blood cells (RBCs)?",
+    "options": [
+      "Non-nucleated biconcave discs",
+      "Nucleated spherical cells",
+      "Non-nucleated cuboidal cells",
+      "Multinucleated spindle cells"
+    ],
+    "answer": 0,
+    "explanation_en": "RBCs (erythrocytes) are non-nucleated biconcave discs."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is the normal volume and lifespan of an RBC?",
+    "options": [
+      "Volume: 90 µm³; lifespan: 120 days",
+      "Volume: 50 µm³; lifespan: 30 days",
+      "Volume: 120 µm³; lifespan: 90 days",
+      "Volume: 150 µm³; lifespan: 10 days"
+    ],
+    "answer": 0,
+    "explanation_en": "RBCs have a volume of 90 µm³ and a lifespan of 120 days."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is the normal RBC count in an adult male and an adult female?",
+    "options": [
+      "Male: 5.4 million/mm³; Female: 4.8 million/mm³",
+      "Male: 4.8 million/mm³; Female: 5.4 million/mm³",
+      "Male: 3.5 million/mm³; Female: 2.8 million/mm³",
+      "Male: 7.5 million/mm³; Female: 6.5 million/mm³"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal RBC count is 5.4 million/mm³ in adult males and 4.8 million/mm³ in adult females."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "In which of the following conditions is the RBC count normally higher?",
+    "options": [
+      "Newborn infants, athletes, and at high altitudes",
+      "Old age only",
+      "Severe iron deficiency",
+      "Acute hemorrhage"
+    ],
+    "answer": 0,
+    "explanation_en": "RBC count is higher in newborn infants, athletes, and at high altitudes, and decreased in old age."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What are the advantages of the biconcave shape of RBCs?",
+    "options": [
+      "Maximum surface area for gas diffusion and enhanced flexibility to squeeze through small capillaries without rupture",
+      "Allows RBCs to store extra nuclei and divide rapidly",
+      "Prevents gases from diffusing across the membrane",
+      "Makes RBCs rigid so they block small capillaries"
+    ],
+    "answer": 0,
+    "explanation_en": "The biconcave shape maximizes surface area relative to volume for gas diffusion and enhances flexibility in small capillaries."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is the diameter and thickness of an RBC shown in the lecture diagram?",
+    "options": [
+      "Diameter 7.5 µm and thickness 2.0 µm",
+      "Diameter 2.0 µm and thickness 7.5 µm",
+      "Diameter 15 µm and thickness 5.0 µm",
+      "Diameter 4.0 µm and thickness 1.0 µm"
+    ],
+    "answer": 0,
+    "explanation_en": "The RBC diagram shows a top-view diameter of 7.5 µm and a side-view thickness of 2.0 µm."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is the normal hemoglobin (Hb) level for an adult male?",
+    "options": [
+      "15–16 g/dl",
+      "13–14 g/dl",
+      "10–12 g/dl",
+      "19 g/dl"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal Hb% is 15–16 g/dl in adult males, 13–14 g/dl in adult females, and 19 g/dl in newborns."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the normal hemoglobin (Hb) level for a newborn?",
+    "options": [
+      "19 g/dl",
+      "15–16 g/dl",
+      "13–14 g/dl",
+      "10–11 g/dl"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists the normal hemoglobin level in newborns as 19 g/dl."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which metal ion is located at the center of each ringed heme molecule in hemoglobin?",
+    "options": [
+      "Iron ion (Fe2+)",
+      "Sodium ion (Na+)",
+      "Calcium ion (Ca2+)",
+      "Potassium ion (K+)"
+    ],
+    "answer": 0,
+    "explanation_en": "The hemoglobin diagram describes heme as a ringed molecule with an iron ion (Fe2+) in the center."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What are the two main functions of hemoglobin listed in the lecture?",
+    "options": [
+      "Transport of O2 and CO2, and buffering action",
+      "Blood coagulation and antibody production",
+      "Osmotic pressure regulation and lipid digestion",
+      "Urea synthesis and vitamin storage"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemoglobin transports oxygen from lungs to tissues, carbon dioxide from tissues to lungs, and acts as a good protein buffer."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What is the definition of erythropoiesis?",
+    "options": [
+      "The process of formation of new RBCs",
+      "The breakdown of old platelets in the spleen",
+      "The synthesis of albumin in the liver",
+      "The transport of oxygen by hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythropoiesis is defined as the process of formation of new red blood cells (RBCs)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Where are RBCs formed during fetal life?",
+    "options": [
+      "In the liver and spleen",
+      "In the red bone marrow of flat bones only",
+      "In the kidneys",
+      "In the lungs"
+    ],
+    "answer": 0,
+    "explanation_en": "In the fetus, RBCs are formed in the liver and spleen."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "After the age of 20, which bones produce RBCs?",
+    "options": [
+      "Flat membranous bones such as ribs, vertebrae, pelvis, sternum, and skull",
+      "Only the shafts of long bones in the arms and legs",
+      "The spleen and liver",
+      "The carpal and tarsal bones only"
+    ],
+    "answer": 0,
+    "explanation_en": "After age 20, RBCs are produced by the bone marrow of flat membranous bones such as ribs, vertebrae, pelvis, sternum, and skull."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which nutrients are essential for DNA synthesis during erythropoiesis?",
+    "options": [
+      "Vitamin B12 and folic acid",
+      "Sodium and chloride",
+      "Glucose and lipids",
+      "Calcium and vitamin D"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin B12 and folic acid are essential for DNA synthesis during erythropoiesis."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which organs secrete erythropoietin and in what proportions?",
+    "options": [
+      "Kidney (85%) and liver (15%)",
+      "Liver (85%) and spleen (15%)",
+      "Bone marrow (90%) and kidney (10%)",
+      "Lungs (70%) and heart (30%)"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythropoietin is secreted mainly by the kidney (85%) and liver (15%)."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the main stimulant for the secretion of erythropoietin?",
+    "options": [
+      "Tissue hypoxia",
+      "High blood glucose",
+      "High plasma albumin",
+      "Excessive oxygen tension"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxia (tissue hypoxia) is the primary stimulant for the release of erythropoietin."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Why does high altitude increase the rate of RBC production?",
+    "options": [
+      "Hypoxia due to decreased O2 tension in atmospheric air",
+      "Loss of RBCs through bleeding",
+      "Decreased blood flow in vessels",
+      "Impaired DNA synthesis in the liver"
+    ],
+    "answer": 0,
+    "explanation_en": "At high altitude, decreased O2 tension in atmospheric air causes hypoxia, stimulating erythropoietin and RBC production."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Why does heart failure cause hypoxia that stimulates RBC production?",
+    "options": [
+      "Decreased blood flow in vessels",
+      "Decreased O2 tension in atmospheric air",
+      "Loss of RBCs from hemorrhage",
+      "Absence of erythropoietin receptors"
+    ],
+    "answer": 0,
+    "explanation_en": "In heart failure, hypoxia results from decreased blood flow in blood vessels."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which nutrient listed in the lecture is specifically needed for hemoglobin formation?",
+    "options": [
+      "Iron",
+      "Chloride",
+      "Vitamin K",
+      "Bicarbonate"
+    ],
+    "answer": 0,
+    "explanation_en": "Iron is required for hemoglobin formation (alongside proteins, vitamin B12, and folic acid for erythropoiesis)."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Why does the lecture state that athletes have an increased rate of RBC production?",
+    "options": [
+      "They have a relative oxygen deficiency because their oxygen requirements are higher than normal",
+      "They suffer from chronic kidney failure",
+      "They have decreased atmospheric oxygen tension at sea level",
+      "Their RBC lifespan is reduced to 10 days"
+    ],
+    "answer": 0,
+    "explanation_en": "Athletes experience a relative oxygen deficiency because they have higher oxygen requirements than normal."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Blood normally has a slightly acidic pH of 6.4.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Blood is slightly alkaline with a normal pH of 7.4."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Inorganic substances make up 0.9% of plasma composition.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma consists of 90% water, 9.1% organic substances, and 0.9% inorganic substances (Na+, Cl-, HCO3-, and other ions)."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "All plasma proteins are synthesized exclusively in the liver.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Albumin, fibrinogen, and prothrombin are made in the liver, but 50% of globulins (gamma globulins) are synthesized in plasma cells."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Mature human red blood cells (RBCs) contain a nucleus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "RBCs are non-nucleated biconcave discs."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The normal hemoglobin level in an adult female is 13–14 g/dl.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists adult female Hb% as 13–14 g/dl."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "RBC count is normally lower in old age.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that RBC count is decreased in old age."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "After birth, RBCs are formed in the red bone marrow of long bones.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "After birth, RBCs are formed in the red bone marrow of long bones, and after age 20 in flat membranous bones."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Erythropoietin is secreted mainly by the liver (85%) and kidney (15%).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Erythropoietin is secreted mainly by the kidney (85%) and liver (15%)."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "In lung diseases, hypoxia occurs due to decreased oxygen diffusion from the lungs to the blood.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explains that lung diseases cause hypoxia through decreased oxygen diffusion from the lungs to the blood."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Blood viscosity is important for maintaining blood pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Plasma is 1.5 times as viscous as water, and viscosity is important to maintain blood pressure."
+  }
+]

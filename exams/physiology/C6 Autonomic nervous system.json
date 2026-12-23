@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What are the two main anatomical divisions of the nervous system?",
+    "options": [
+      "Central nervous system (CNS) and peripheral nervous system (PNS)",
+      "Sympathetic nervous system and enteric nervous system",
+      "Somatic nervous system and sensory nervous system",
+      "Cerebral cortex and cerebellar cortex"
+    ],
+    "answer": 0,
+    "explanation_en": "Anatomically, the nervous system is divided into the central nervous system (CNS) and the peripheral nervous system (PNS)."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which structures make up the brain in the CNS?",
+    "options": [
+      "Cerebral hemispheres, brainstem (midbrain, pons, medulla), and cerebellum",
+      "Spinal cord, dorsal roots, and sympathetic ganglia",
+      "Thalamus, pituitary stalk, and vagus nerve",
+      "Anterior horns, lateral horns, and cauda equina"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that the brain is formed of the cerebral hemispheres, brainstem (midbrain, pons, and medulla oblongata), and cerebellum."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "How many pairs of spinal nerves arise from the 31 segments of the spinal cord?",
+    "options": [
+      "31 pairs (8 cervical, 12 thoracic, 5 lumbar, 5 sacral, and 1 coccygeal)",
+      "12 pairs (6 cranial and 6 spinal)",
+      "24 pairs (12 thoracic and 12 lumbar)",
+      "30 pairs (8 cervical, 10 thoracic, 6 lumbar, 6 sacral)"
+    ],
+    "answer": 0,
+    "explanation_en": "The spinal cord has 31 segments giving rise to 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, and 1 coccygeal pair of spinal nerves."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which horn of the spinal cord grey matter contains the cell bodies of autonomic neurons?",
+    "options": [
+      "Lateral horns",
+      "Anterior (ventral) horns",
+      "Posterior (dorsal) horns",
+      "Central canal"
+    ],
+    "answer": 0,
+    "explanation_en": "Lateral horns contain autonomic neurons, anterior horns contain motor neurons, and posterior horns contain sensory neurons."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which horn of the spinal cord grey matter is the location of motor neurons?",
+    "options": [
+      "Anterior (ventral) horns",
+      "Posterior (dorsal) horns",
+      "Lateral horns",
+      "Lateral columns"
+    ],
+    "answer": 0,
+    "explanation_en": "Anterior horns of the spinal cord grey matter contain motor neurons."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which horn of the spinal cord grey matter is the location of sensory neurons?",
+    "options": [
+      "Posterior (dorsal) horns",
+      "Anterior (ventral) horns",
+      "Lateral horns",
+      "Anterior columns"
+    ],
+    "answer": 0,
+    "explanation_en": "Posterior (dorsal) horns of the spinal cord grey matter are the location of sensory neurons."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How many pairs of cranial nerves originate from the brain?",
+    "options": [
+      "Twelve pairs",
+      "Eight pairs",
+      "Ten pairs",
+      "Thirty-one pairs"
+    ],
+    "answer": 0,
+    "explanation_en": "Twelve pairs of cranial nerves originate from the brain and may contain sensory, motor, or mixed fibers."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What type of nerves are all spinal nerves according to the lecture?",
+    "options": [
+      "Mixed nerves (containing both sensory and motor components)",
+      "Purely sensory nerves only",
+      "Purely motor nerves only",
+      "Unmyelinated autonomic ganglia"
+    ],
+    "answer": 0,
+    "explanation_en": "Spinal nerves have both sensory and motor components, so they are all mixed nerves."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which nerve fiber group is heavily myelinated and transmits impulses at the fastest rate?",
+    "options": [
+      "Group A nerve fibers",
+      "Group B nerve fibers",
+      "Group C nerve fibers",
+      "Postganglionic unmyelinated fibers only"
+    ],
+    "answer": 0,
+    "explanation_en": "Group A fibers are heavily myelinated with the largest diameters and fastest conduction velocity."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How are Group C nerve fibers characterized in the lecture?",
+    "options": [
+      "Unmyelinated fibers with smaller diameter and low conduction velocity",
+      "Heavily myelinated fibers with fastest velocity",
+      "Intermediate diameter myelinated fibers",
+      "Exclusive to voluntary skeletal muscle"
+    ],
+    "answer": 0,
+    "explanation_en": "Group C fibers are unmyelinated, usually have a smaller diameter, and exhibit low conduction velocity."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which fibers carry nerve impulses from the periphery to the central nervous system?",
+    "options": [
+      "Afferent nerve fibers",
+      "Efferent nerve fibers",
+      "Preganglionic sympathetic fibers",
+      "Somatic motor fibers"
+    ],
+    "answer": 0,
+    "explanation_en": "Afferent nerve fibers travel from the periphery to the CNS, whereas efferent fibers travel from the CNS to effector organs."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which division of the nervous system controls voluntary skeletal muscles?",
+    "options": [
+      "Somatic nervous system",
+      "Autonomic nervous system",
+      "Parasympathetic nervous system",
+      "Enteric ganglion system"
+    ],
+    "answer": 0,
+    "explanation_en": "The somatic nervous system affects voluntary skeletal muscles."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which effectors are controlled by the autonomic nervous system?",
+    "options": [
+      "Involuntary smooth muscles, the heart (cardiac muscle), and secreting glands",
+      "Voluntary skeletal muscles of the limbs only",
+      "Bone marrow stem cells only",
+      "Cranial periosteum"
+    ],
+    "answer": 0,
+    "explanation_en": "The autonomic nervous system controls involuntary smooth muscles, cardiac muscle, and exocrine/secreting glands."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "How many efferent neurons form the pathway from the spinal cord to the effector in the somatic vs. autonomic nervous system?",
+    "options": [
+      "Somatic: single neuron; Autonomic: two neurons (preganglionic and postganglionic)",
+      "Somatic: two neurons; Autonomic: single neuron",
+      "Both use three neurons",
+      "Both use zero ganglia"
+    ],
+    "answer": 0,
+    "explanation_en": "The comparison table shows a single efferent neuron for somatic NS and two neurons (pre- and postganglionic) for autonomic NS."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is the neurotransmitter of the somatic nervous system?",
+    "options": [
+      "Acetylcholine",
+      "Norepinephrine only",
+      "Dopamine",
+      "Serotonin"
+    ],
+    "answer": 0,
+    "explanation_en": "Somatic motor neurons release acetylcholine (ACh) onto skeletal muscle."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What are the two subdivisions of the autonomic nervous system?",
+    "options": [
+      "Sympathetic and parasympathetic nervous systems",
+      "Somatic and sensory nervous systems",
+      "Central and peripheral nervous systems",
+      "Afferent and efferent nervous systems"
+    ],
+    "answer": 0,
+    "explanation_en": "The autonomic nervous system is subdivided into the sympathetic and parasympathetic nervous systems."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is the main functional state associated with the sympathetic nervous system?",
+    "options": [
+      "Fight or flight (stress)",
+      "Rest and digest (peace)",
+      "Sleep spindle generation",
+      "Bone calcification"
+    ],
+    "answer": 0,
+    "explanation_en": "The sympathetic nervous system mediates the 'fight or flight' stress response."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is the main functional state associated with the parasympathetic nervous system?",
+    "options": [
+      "Rest and digest",
+      "Fight or flight",
+      "Emergency vasoconstriction",
+      "Adrenal medullary catecholamine surge"
+    ],
+    "answer": 0,
+    "explanation_en": "The parasympathetic nervous system mediates the 'rest and digest' response."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which outflow describes the origin of the sympathetic nervous system?",
+    "options": [
+      "Thoracolumbar outflow",
+      "Craniosacral outflow",
+      "Cervicococcygeal outflow",
+      "Spinocerebellar outflow"
+    ],
+    "answer": 0,
+    "explanation_en": "The sympathetic nervous system is also known as the thoracolumbar outflow."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which outflow describes the origin of the parasympathetic nervous system?",
+    "options": [
+      "Craniosacral region (cranial nerves III, VII, IX, X and sacral S2–S4)",
+      "Thoracolumbar region (T1–L5)",
+      "Cervical region (C1–C8)",
+      "Coccygeal nerve only"
+    ],
+    "answer": 0,
+    "explanation_en": "The parasympathetic nervous system originates from the craniosacral region (cranial nerves III, VII, IX, X and sacral S2–S4)."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which neurotransmitters are listed for the sympathetic nervous system in the comparison table?",
+    "options": [
+      "Acetylcholine and norepinephrine",
+      "Acetylcholine only",
+      "GABA and glycine",
+      "Histamine and heparin"
+    ],
+    "answer": 0,
+    "explanation_en": "The comparison table lists acetylcholine and norepinephrine for the sympathetic system, and acetylcholine for the parasympathetic system."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "How does sympathetic stimulation affect the heart?",
+    "options": [
+      "Increases heart rate and force of contraction",
+      "Decreases heart rate only",
+      "Stops cardiac pacemaker activity",
+      "Has no effect on the heart"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation increases heart rate and force of contraction, whereas parasympathetic stimulation decreases heart rate."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "How does the parasympathetic nervous system affect the bronchi?",
+    "options": [
+      "Constricts bronchi",
+      "Dilates bronchi",
+      "Secretes surfactant into alveoli",
+      "Has no effect on airways"
+    ],
+    "answer": 0,
+    "explanation_en": "Parasympathetic stimulation constricts bronchi, whereas sympathetic stimulation dilates bronchi."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What are the opposing effects of the sympathetic and parasympathetic systems on the digestive system?",
+    "options": [
+      "Sympathetic inhibits digestion; parasympathetic stimulates digestion",
+      "Sympathetic stimulates digestion; parasympathetic inhibits digestion",
+      "Both inhibit digestion",
+      "Both stimulate digestion"
+    ],
+    "answer": 0,
+    "explanation_en": "The sympathetic nervous system inhibits digestion, while the parasympathetic nervous system stimulates digestion."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "How do sympathetic and parasympathetic stimulation affect pupil size?",
+    "options": [
+      "Sympathetic dilates the pupil; parasympathetic constricts the pupil",
+      "Sympathetic constricts the pupil; parasympathetic dilates the pupil",
+      "Both dilate the pupil",
+      "Both constrict the pupil"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation dilates the pupil, and parasympathetic stimulation constricts it."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How does sympathetic stimulation affect the urinary bladder?",
+    "options": [
+      "Relaxes the bladder wall (urine retention)",
+      "Contracts the bladder wall (urination)",
+      "Increases glomerular filtration rate",
+      "Blocks ureteric peristalsis completely"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation relaxes the bladder wall (urine retention), while parasympathetic stimulation contracts it (urination)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is the effect of sympathetic stimulation on most blood vessels and blood pressure?",
+    "options": [
+      "Constricts most vessels and increases BP (except dilating skeletal muscle vessels and heart)",
+      "Dilates all vessels and lowers BP",
+      "No effect on any blood vessels",
+      "Causes immediate venous thrombosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation constricts most blood vessels and increases BP, except that it dilates skeletal muscle vessels and the heart."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is the effect of the parasympathetic nervous system on most blood vessels?",
+    "options": [
+      "No major effect (most vessels are not innervated)",
+      "Strong generalized vasoconstriction",
+      "Severe arterial hypertension",
+      "Complete cessation of capillary flow"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that the parasympathetic nervous system has no major effect on blood vessels because most vessels are not innervated."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "How does sympathetic stimulation affect the adrenal medulla?",
+    "options": [
+      "Stimulates it to secrete epinephrine and norepinephrine",
+      "Inhibits cortisol synthesis",
+      "Has no effect on the adrenal medulla",
+      "Causes permanent atrophy"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation stimulates the adrenal medulla to secrete epinephrine and norepinephrine; parasympathetic has no effect."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which autonomic fibers are described as myelinated vs. unmyelinated in the comparison table?",
+    "options": [
+      "Myelinated B fibers and non-myelinated C fibers",
+      "Only myelinated A-alpha fibers",
+      "Only unmyelinated A-delta fibers",
+      "Non-myelinated D fibers"
+    ],
+    "answer": 0,
+    "explanation_en": "The comparison table lists myelinated B fibers (preganglionic) and non-myelinated C fibers (postganglionic) for the autonomic NS."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which spinal cord center is listed for the autonomic nervous system in the comparison table?",
+    "options": [
+      "LHCS (Lateral horn cells of spinal cord)",
+      "AHCS (Anterior horn cells of spinal cord)",
+      "Cerebellar cortex",
+      "Olfactory bulb"
+    ],
+    "answer": 0,
+    "explanation_en": "The somatic NS uses AHCS, whereas the autonomic NS uses LHCS (lateral horn cells of the spinal cord)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which spinal cord center is listed for the somatic nervous system in the comparison table?",
+    "options": [
+      "AHCS (Anterior horn cells of spinal cord)",
+      "LHCS (Lateral horn cells of spinal cord)",
+      "Medullary pyramids",
+      "Sacral plexus"
+    ],
+    "answer": 0,
+    "explanation_en": "The somatic nervous system center is AHCS (anterior horn cells)."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which white matter columns surround the grey matter of the spinal cord?",
+    "options": [
+      "Posterior (dorsal), anterior (ventral), and lateral columns",
+      "Superior and inferior horns only",
+      "Medial and lateral ventricles",
+      "Anterior and posterior roots only"
+    ],
+    "answer": 0,
+    "explanation_en": "Spinal cord white matter is divided into posterior (dorsal), anterior (ventral), and lateral columns."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which nerve fiber group has an intermediate diameter and intermediate conduction velocity?",
+    "options": [
+      "Group B nerve fibers",
+      "Group A nerve fibers",
+      "Group C nerve fibers",
+      "Sensory dorsal root fibers only"
+    ],
+    "answer": 0,
+    "explanation_en": "Group B nerve fibers are myelinated and have an intermediate diameter and velocity."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which of the following is a cranial nerve listed in the parasympathetic craniosacral outflow?",
+    "options": [
+      "Vagus nerve (cranial nerve X)",
+      "Olfactory nerve (cranial nerve I)",
+      "Optic nerve (cranial nerve II)",
+      "Accessory nerve (cranial nerve XI)"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists cranial nerves III, VII, IX, and X (vagus) along with sacral S2–S4 as the parasympathetic outflow."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which sacral segments contribute to the parasympathetic outflow?",
+    "options": [
+      "S2–S4",
+      "S1–S2",
+      "S4–S5",
+      "L1–L5"
+    ],
+    "answer": 0,
+    "explanation_en": "Parasympathetic outflow originates from cranial nerves III, VII, IX, X and sacral segments S2–S4."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "In the autonomic motor pathway diagram, what is the role of the autonomic ganglion?",
+    "options": [
+      "Junction where the preganglionic neuron synapses with the postganglionic neuron",
+      "Site of red blood cell production",
+      "Center for voluntary skeletal muscle contraction",
+      "Chamber where cerebrospinal fluid is filtered"
+    ],
+    "answer": 0,
+    "explanation_en": "Autonomic efferent pathways consist of a preganglionic neuron synapsing at an autonomic ganglion with a postganglionic neuron."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which division of the autonomic nervous system promotes urination by contracting the bladder wall?",
+    "options": [
+      "Parasympathetic nervous system",
+      "Sympathetic nervous system",
+      "Somatic nervous system",
+      "Enteric sensory system"
+    ],
+    "answer": 0,
+    "explanation_en": "Parasympathetic stimulation contracts the bladder wall to promote urination."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which division of the autonomic nervous system dilates the bronchi to allow more air?",
+    "options": [
+      "Sympathetic nervous system",
+      "Parasympathetic nervous system",
+      "Somatic motor system",
+      "Vestibular system"
+    ],
+    "answer": 0,
+    "explanation_en": "Sympathetic stimulation dilates the bronchi, whereas parasympathetic stimulation constricts them."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is part of the brainstem in the CNS?",
+    "options": [
+      "Midbrain, pons, and medulla oblongata",
+      "Cerebellum and corpus callosum",
+      "Thalamus and basal ganglia",
+      "Hippocampus and amygdala"
+    ],
+    "answer": 0,
+    "explanation_en": "The brainstem consists of the midbrain (mesencephalon), pons, and medulla oblongata."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "All spinal nerves are mixed nerves containing both sensory and motor components.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Each spinal cord segment has a pair of mixed spinal nerves with sensory and motor components."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Group A nerve fibers are unmyelinated and have the lowest conduction velocity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Group A fibers are heavily myelinated with the fastest conduction velocity; Group C fibers are unmyelinated with low velocity."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "The somatic nervous system uses a single efferent neuron to innervate skeletal muscle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Somatic efferent pathways consist of a single neuron, whereas autonomic pathways use two neurons."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The sympathetic nervous system is also called the craniosacral outflow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The sympathetic nervous system is the thoracolumbar outflow; the parasympathetic is the craniosacral outflow."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Sympathetic stimulation decreases heart rate and stimulates digestion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Sympathetic stimulation increases heart rate and force of contraction and inhibits digestion."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Parasympathetic stimulation constricts the pupil.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Parasympathetic stimulation constricts the pupil, while sympathetic stimulation dilates it."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Sympathetic stimulation stimulates the adrenal medulla to secrete epinephrine and norepinephrine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The adrenal medulla is stimulated by the sympathetic nervous system to release epinephrine and norepinephrine."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Lateral horns of the spinal cord grey matter contain autonomic neurons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Lateral horns house autonomic neurons, anterior horns house motor neurons, and posterior horns house sensory neurons."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Most blood vessels have major parasympathetic innervation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The parasympathetic nervous system has no major effect on most blood vessels because most are not innervated."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Afferent nerve fibers carry impulses from the central nervous system to effector organs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Afferent fibers carry impulses from the periphery to the CNS; efferent fibers carry impulses from the CNS to effector organs."
+  }
+]

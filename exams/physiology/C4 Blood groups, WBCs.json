@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "On what basis is blood divided into four groups (A, B, AB, O) in the ABO system?",
+    "options": [
+      "The presence or absence of antigen A and antigen B on RBCs",
+      "The number of platelets in plasma",
+      "The concentration of hemoglobin in newborns",
+      "The presence of leukocytes in lymph"
+    ],
+    "answer": 0,
+    "explanation_en": "Based on the presence or absence of antigen A and antigen B on red blood cells, blood is divided into four groups: A, B, AB, and O."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which antigens are on RBCs and which antibodies are in plasma for blood group A?",
+    "options": [
+      "A antigen on RBCs; anti-B antibodies in plasma",
+      "B antigen on RBCs; anti-A antibodies in plasma",
+      "Both A and B antigens; no antibodies",
+      "No antigens; both anti-A and anti-B antibodies"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood group A has A antigen on RBCs and anti-B antibodies in the plasma."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which antigens are on RBCs and which antibodies are in plasma for blood group B?",
+    "options": [
+      "B antigen on RBCs; anti-A antibodies in plasma",
+      "A antigen on RBCs; anti-B antibodies in plasma",
+      "No antigens; anti-A and anti-B antibodies",
+      "A and B antigens; anti-A antibodies"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood group B has B antigen on RBCs and anti-A antibodies in the plasma."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which antigens are present on RBCs and which antibodies are in plasma for blood group AB?",
+    "options": [
+      "Both A and B antigens on RBCs; no anti-A or anti-B antibodies in plasma",
+      "Only A antigen on RBCs; both anti-A and anti-B antibodies in plasma",
+      "No antigens on RBCs; no antibodies in plasma",
+      "Only B antigen on RBCs; anti-B antibodies in plasma"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood group AB has both A and B antigens on RBCs, and its plasma contains no anti-A or anti-B antibodies."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which antigens are on RBCs and which antibodies are in plasma for blood group O?",
+    "options": [
+      "Neither A nor B antigen on RBCs; both anti-A and anti-B antibodies in plasma",
+      "Both A and B antigens on RBCs; no antibodies in plasma",
+      "A antigen on RBCs; anti-B antibodies in plasma",
+      "B antigen on RBCs; anti-A antibodies in plasma"
+    ],
+    "answer": 0,
+    "explanation_en": "Group O RBCs lack both A and B antigens, and the plasma contains both anti-A and anti-B antibodies."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Why are people with blood group O called universal donors?",
+    "options": [
+      "Because O group blood has no A or B antigens on RBCs",
+      "Because O group blood has no antibodies in plasma",
+      "Because O group blood has both A and B antigens",
+      "Because O group blood is always Rh positive"
+    ],
+    "answer": 0,
+    "explanation_en": "O group blood can be given to any blood group because it has no A or B antigens on the red blood cells."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Why are people with blood group AB called universal recipients?",
+    "options": [
+      "Because AB group blood has no anti-A or anti-B antibodies in plasma",
+      "Because AB group blood has no A or B antigens on RBCs",
+      "Because AB group blood contains both anti-A and anti-B antibodies",
+      "Because AB group blood lacks D antigen"
+    ],
+    "answer": 0,
+    "explanation_en": "AB group persons can receive blood from any blood group because their plasma contains no anti-A or anti-B antibodies."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "In an emergency, which blood types are compatible with a blood group A recipient?",
+    "options": [
+      "A and O",
+      "B and O",
+      "A and B",
+      "AB and B"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture table lists A and O as compatible blood types for a group A recipient in an emergency."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "In an emergency, which blood types are compatible with a blood group B recipient?",
+    "options": [
+      "B and O",
+      "A and O",
+      "A and AB",
+      "AB and O"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture table lists B and O as compatible blood types for a group B recipient in an emergency."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What are the surface antigens on RBCs and antibodies in plasma also called in the lecture table?",
+    "options": [
+      "Antigens = agglutinogens; Antibodies = agglutinins",
+      "Antigens = thrombocytes; Antibodies = leukocytes",
+      "Antigens = fibrinogens; Antibodies = albumins",
+      "Antigens = opsonins; Antibodies = histamines"
+    ],
+    "answer": 0,
+    "explanation_en": "The table identifies antigens on RBCs as agglutinogens and antibodies in plasma as agglutinins."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "In which animal was the Rh factor (D antigen) first discovered?",
+    "options": [
+      "Rhesus monkeys",
+      "Laboratory rabbits",
+      "Domestic horses",
+      "Guinea pigs"
+    ],
+    "answer": 0,
+    "explanation_en": "The Rh factor (D antigen) is an antigen on RBCs that was first discovered in Rhesus monkeys."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What distinguishes a person as Rh positive versus Rh negative?",
+    "options": [
+      "Rh positive has D antigen on RBCs; Rh negative lacks D antigen",
+      "Rh positive has anti-D antibodies naturally; Rh negative has D antigen",
+      "Rh positive has A antigen; Rh negative has B antigen",
+      "Rh positive has no plasma proteins; Rh negative has excess plasma proteins"
+    ],
+    "answer": 0,
+    "explanation_en": "Persons having D antigen on their RBCs are Rh positive, and those without D antigen are Rh negative."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "How does the Rh system differ from the ABO system regarding naturally occurring antibodies?",
+    "options": [
+      "An Rh-negative person does not have anti-D antibodies naturally",
+      "An Rh-positive person always has anti-D antibodies naturally",
+      "ABO antibodies never occur naturally",
+      "Rh antibodies disappear after 24 hours"
+    ],
+    "answer": 0,
+    "explanation_en": "Unlike the ABO system, an Rh-negative person does not have anti-D antibodies naturally; they form them only after exposure to Rh-positive blood."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "When an Rh-negative person receives Rh-positive blood for the first time, how soon do Rh antibodies develop?",
+    "options": [
+      "Within one month",
+      "Within 5 minutes",
+      "Within 24 hours",
+      "After 5 years"
+    ],
+    "answer": 0,
+    "explanation_en": "The recipient is not affected the first time, but Rh antibodies develop within one month and remain in the body forever."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What happens if a sensitized Rh-negative person receives Rh-positive blood a second time?",
+    "options": [
+      "Donor RBCs are agglutinated and severe transfusion reactions occur immediately",
+      "Nothing happens because antibodies are destroyed",
+      "The person converts to Rh positive permanently",
+      "Only platelets are affected without hemolysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Because the Rh antibodies remain forever, a second transfusion of Rh-positive blood causes immediate agglutination and severe transfusion reactions."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "In erythroblastosis fetalis, what are the Rh types of the mother and fetus?",
+    "options": [
+      "Rh-negative mother and Rh-positive fetus",
+      "Rh-positive mother and Rh-negative fetus",
+      "Rh-negative mother and Rh-negative fetus",
+      "Rh-positive mother and Rh-positive fetus"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythroblastosis fetalis occurs when an Rh-negative mother carries an Rh-positive fetus, particularly in a second pregnancy after sensitization."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "When does fetal Rh antigen typically leak into an Rh-negative mother's blood in the first pregnancy?",
+    "options": [
+      "During delivery",
+      "During the first week of life after birth",
+      "Only during breast-feeding",
+      "Before conception"
+    ],
+    "answer": 0,
+    "explanation_en": "During delivery of the first Rh-positive fetus, Rh antigen may leak into the Rh-negative mother's blood, causing her to develop anti-Rh antibodies."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What happens in a second pregnancy if a sensitized Rh-negative mother carries another Rh-positive fetus?",
+    "options": [
+      "Maternal Rh antibodies cross the placental barrier and cause agglutination and hemolysis of fetal RBCs",
+      "Fetal RBCs protect the mother from jaundice",
+      "Maternal antibodies are blocked completely by the placenta",
+      "Only the mother develops severe hemolysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Maternal anti-Rh antibodies cross the placenta and agglutinate fetal RBCs, causing severe hemolysis, jaundice, and potentially fetal death."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Within what timeframe should anti-D antibodies be administered to an Rh-negative mother to prevent erythroblastosis fetalis?",
+    "options": [
+      "Within 48 hours of delivery or abortion",
+      "Within 6 months of delivery",
+      "Within 10 minutes before conception",
+      "After the second child is born"
+    ],
+    "answer": 0,
+    "explanation_en": "Administering anti-D antibodies within 48 hours of delivery or abortion prevents the formation of Rh antibodies in the mother's blood."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What causes backache, anginal pain, and limb pain in an incompatible blood transfusion reaction?",
+    "options": [
+      "Blockage of capillaries by clumps of agglutinated RBCs",
+      "Excessive secretion of erythropoietin",
+      "Low plasma potassium levels",
+      "Increased albumin concentration"
+    ],
+    "answer": 0,
+    "explanation_en": "Pains (backache, anginal pain, limb pain) result from blockage of capillaries by clumps of agglutinated RBCs."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What causes circulatory shock and decreased arterial blood pressure during an incompatible blood transfusion?",
+    "options": [
+      "Liberation of histamine",
+      "Precipitation of calcium",
+      "Inhibition of platelets",
+      "Excess heparin synthesis"
+    ],
+    "answer": 0,
+    "explanation_en": "Circulatory shock and decreased arterial blood pressure occur due to the liberation of histamine."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What causes renal failure in an incompatible blood transfusion reaction?",
+    "options": [
+      "Precipitation of hemoglobin in the renal tubules",
+      "Blockage of ureters by white blood cells",
+      "Excessive urine dilution by albumin",
+      "Increased sodium reabsorption"
+    ],
+    "answer": 0,
+    "explanation_en": "Renal failure results from precipitation of free hemoglobin inside the renal tubules."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What causes cardiac arrhythmia during an incompatible blood transfusion reaction?",
+    "options": [
+      "Hyperkalemia",
+      "Hypokalemia",
+      "Hypoglycemia",
+      "Hypernatremia"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemolysis releases potassium from RBCs, causing hyperkalemia, which leads to cardiac arrhythmia."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is the normal total count of white blood cells (WBCs / leukocytes)?",
+    "options": [
+      "4,000–11,000/mm³",
+      "150,000–400,000/mm³",
+      "4.8–5.4 million/mm³",
+      "500–1,000/mm³"
+    ],
+    "answer": 0,
+    "explanation_en": "The total normal WBC count is 4,000–11,000/mm³ of blood."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is the medical term for a decreased WBC count?",
+    "options": [
+      "Leucopenia",
+      "Leukocytosis",
+      "Anemia",
+      "Hemolysis"
+    ],
+    "answer": 0,
+    "explanation_en": "A decrease in WBC count is called leucopenia, while an increase is called leukocytosis."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is the medical term for an increased WBC count?",
+    "options": [
+      "Leukocytosis",
+      "Leucopenia",
+      "Agranulocytosis",
+      "Erythropoiesis"
+    ],
+    "answer": 0,
+    "explanation_en": "An increase in WBC count is called leukocytosis."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which WBCs are classified as granulocytes?",
+    "options": [
+      "Neutrophils, eosinophils, and basophils",
+      "Lymphocytes and monocytes",
+      "Erythrocytes and platelets",
+      "Monocytes and neutrophils only"
+    ],
+    "answer": 0,
+    "explanation_en": "Granulocytes include neutrophils, eosinophils, and basophils; agranulocytes include lymphocytes and monocytes."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which WBCs are classified as agranulocytes?",
+    "options": [
+      "Lymphocytes and monocytes",
+      "Neutrophils and eosinophils",
+      "Basophils and neutrophils",
+      "Eosinophils and basophils"
+    ],
+    "answer": 0,
+    "explanation_en": "Agranulocytes consist of lymphocytes and monocytes."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What percentage of WBCs are neutrophils, and which is the most numerous WBC?",
+    "options": [
+      "60–70%; neutrophils are the most numerous WBC",
+      "20–30%; lymphocytes are the most numerous WBC",
+      "2–8%; monocytes are the most numerous WBC",
+      "0–1%; basophils are the most numerous WBC"
+    ],
+    "answer": 0,
+    "explanation_en": "Neutrophils make up 60–70% of WBCs and are the most numerous white blood cells."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the main function of neutrophils as the first line of defense?",
+    "options": [
+      "Phagocytosis of invading bacteria and necrotic tissue",
+      "Production of antibodies",
+      "Release of heparin to prevent clotting",
+      "Oxygen transport to tissues"
+    ],
+    "answer": 0,
+    "explanation_en": "Neutrophils are the first line of defense against invading organisms by ingesting bacteria and necrotic tissue via phagocytosis."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which percentage of WBCs are eosinophils?",
+    "options": [
+      "2–6%",
+      "60–70%",
+      "20–30%",
+      "0–1%"
+    ],
+    "answer": 0,
+    "explanation_en": "Eosinophils account for 2–6% of total WBCs."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "In which two conditions do eosinophils increase in number?",
+    "options": [
+      "Parasitic infestations and allergic conditions",
+      "Acute hemorrhage and iron deficiency",
+      "Viral hepatitis and bone marrow failure",
+      "Hypothyroidism and dehydration"
+    ],
+    "answer": 0,
+    "explanation_en": "Eosinophils increase in parasitic infestations and allergic conditions."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which percentage of WBCs are basophils?",
+    "options": [
+      "0–1%",
+      "2–6%",
+      "2–8%",
+      "20–30%"
+    ],
+    "answer": 0,
+    "explanation_en": "Basophils are the least numerous WBCs, making up 0–1%."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which two substances do basophils contain, and what are their functions?",
+    "options": [
+      "Histamine (increases capillary permeability) and heparin (anticoagulant)",
+      "Hemoglobin (carries O2) and albumin (maintains osmotic pressure)",
+      "Intrinsic factor (absorbs B12) and HCl (reduces iron)",
+      "Transferrin (carries iron) and ferritin (stores iron)"
+    ],
+    "answer": 0,
+    "explanation_en": "Basophils contain histamine (which increases capillary permeability) and heparin (an anticoagulant)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which type of WBC is the largest leukocyte in size?",
+    "options": [
+      "Monocyte",
+      "Neutrophil",
+      "Lymphocyte",
+      "Basophil"
+    ],
+    "answer": 0,
+    "explanation_en": "Monocytes (2–8% of WBCs) are the largest leukocytes."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "When and where do monocytes migrate during inflammation?",
+    "options": [
+      "Soon after neutrophils to sites of inflammation to phagocytose bacteria, dead neutrophils, and destroyed tissues",
+      "Before neutrophils to release heparin",
+      "Into the bone marrow to produce RBCs",
+      "Only into the kidneys to filter hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Monocytes migrate to sites of inflammation soon after neutrophils to phagocytose bacteria, dead neutrophils, and tissue remnants."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What percentage of WBCs are lymphocytes, and where are they formed?",
+    "options": [
+      "20–30%; formed in lymphoid tissues and enter circulation via lymphatic vessels",
+      "60–70%; formed in the liver and spleen",
+      "2–8%; formed in the renal cortex",
+      "0–1%; formed in gastric parietal cells"
+    ],
+    "answer": 0,
+    "explanation_en": "Lymphocytes make up 20–30% of WBCs, are formed in lymphoid tissues, and enter the circulation via lymphatic vessels."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the main role of lymphocytes according to the lecture's MCQ?",
+    "options": [
+      "Antibody production and immune response",
+      "Phagocytosis of debris",
+      "Histamine release",
+      "Clot retraction"
+    ],
+    "answer": 0,
+    "explanation_en": "Lymphocytes play an important role in the body's defense through antibody production and the immune response."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What causes hemolytic jaundice in an incompatible blood transfusion reaction?",
+    "options": [
+      "Rapid destruction of red blood cells",
+      "Deficiency of vitamin B12",
+      "Low white blood cell count",
+      "Increased capillary permeability from basophils"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemolytic jaundice occurs due to the rapid destruction (hemolysis) of red blood cells."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is the general function of white blood cells (leukocytes)?",
+    "options": [
+      "Defense of the body against pathogenic organisms and their toxins",
+      "Transport of oxygen from lungs to tissues",
+      "Maintaining osmotic pressure of plasma",
+      "Primary blood coagulation"
+    ],
+    "answer": 0,
+    "explanation_en": "WBCs defend the body against pathogenic organisms and their toxins."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Blood group AB persons have both A and B antigens on their RBCs and no anti-A or anti-B antibodies in their plasma.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "AB blood has both A and B antigens and lacks anti-A and anti-B antibodies, making them universal recipients."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "An Rh-negative person naturally possesses anti-D antibodies from birth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Rh-negative individuals do not have anti-D antibodies naturally; they develop them only after exposure to Rh-positive blood."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Anti-D antibodies should be given to an Rh-negative mother within 48 hours of delivery or abortion to prevent erythroblastosis fetalis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Giving anti-D antibodies within 48 hours prevents the mother from forming her own anti-Rh antibodies."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "When an Rh-negative person receives Rh-positive blood for the first time, severe transfusion reactions always occur immediately.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The first transfusion does not affect the recipient immediately, but Rh antibodies develop within one month and cause severe reactions upon a second exposure."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Neutrophils are agranulocytes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Neutrophils, eosinophils, and basophils are granulocytes."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Eosinophils increase in number in parasitic infestations and allergic conditions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Eosinophils (2–6%) rise in parasitic infestations and allergic conditions."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Basophils contain histamine and heparin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Basophils contain histamine (increases capillary permeability) and heparin (anticoagulant)."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Monocytes are the smallest white blood cells in the circulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Monocytes are the largest leukocytes."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "A decreased WBC count is called leucopenia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Decreased WBC count is leucopenia, and increased WBC count is leukocytosis."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Group O blood is called the universal donor because it has no A or B antigens on RBCs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Group O RBCs lack both A and B antigens, so O group blood can be given to any blood group."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How are platelets (thrombocytes) described in the lecture?",
+    "options": [
+      "Small, colorless, non-nucleated oval bodies that are cell fragments split from megakaryocytes",
+      "Large, red, nucleated biconcave discs formed in the spleen",
+      "Colorless, nucleated cells formed in lymphoid tissues",
+      "Plasma proteins synthesized by the liver"
+    ],
+    "answer": 0,
+    "explanation_en": "Platelets (thrombocytes) are small, colorless, non-nucleated oval bodies formed as cell fragments split from megakaryocytes."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is the normal platelet count and lifespan stated in the lecture?",
+    "options": [
+      "About 300,000/mm³ of blood; lifespan of about 8 days",
+      "About 4,000–11,000/mm³ of blood; lifespan of about 120 days",
+      "About 5.4 million/mm³ of blood; lifespan of about 30 days",
+      "About 50,000/mm³ of blood; lifespan of about 24 hours"
+    ],
+    "answer": 0,
+    "explanation_en": "The normal platelet count is about 300,000/mm³ of blood, and platelets have a lifespan of about 8 days."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "How is hemostasis defined in the lecture?",
+    "options": [
+      "Stoppage of bleeding",
+      "Formation of red blood cells",
+      "Destruction of old leukocytes",
+      "Transport of oxygen in plasma"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemostasis is defined as the stoppage of bleeding."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is the correct order of the three stages of hemostasis?",
+    "options": [
+      "Vasoconstriction (blood vessel spasm), platelet plug formation, coagulation of blood",
+      "Blood coagulation, platelet plug formation, vasoconstriction",
+      "Platelet plug formation, blood coagulation, vasoconstriction",
+      "Vasoconstriction, blood coagulation, platelet plug formation"
+    ],
+    "answer": 0,
+    "explanation_en": "The stages of hemostasis occur in order: vasoconstriction (vessel spasm), platelet plug formation, and coagulation of blood."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which three mechanisms cause vasoconstriction immediately after blood vessel injury?",
+    "options": [
+      "Nervous reflexes, local myogenic contraction, and chemical substances (serotonin and thromboxane A2)",
+      "Antibody binding, complement activation, and histamine release",
+      "Heparin secretion, vitamin K absorption, and fibrin lysis",
+      "Sodium pumping, osmosis, and pinocytosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Vasoconstriction is caused by nervous reflexes (from pain), local myogenic contraction (direct vessel damage), and chemical substances (serotonin and thromboxane A2 from platelets)."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which substances released by activated platelets cause vasoconstriction?",
+    "options": [
+      "Serotonin and thromboxane A2",
+      "Heparin and antithrombin III",
+      "Bilirubin and albumin",
+      "Transferrin and ferritin"
+    ],
+    "answer": 0,
+    "explanation_en": "Serotonin and thromboxane A2 liberated from platelets cause vasoconstriction."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "To what structure do platelets adhere during the formation of a platelet plug?",
+    "options": [
+      "Collagen in the subendothelial surface of the injured blood vessel",
+      "Erythrocyte hemoglobin molecules",
+      "Plasma albumin proteins",
+      "Intact outer epidermis"
+    ],
+    "answer": 0,
+    "explanation_en": "Platelets adhere to the collagen present in the subendothelial surface of the injured blood vessel."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is released by activated platelets to attract more platelets in platelet aggregation?",
+    "options": [
+      "ADP and thromboxane A2",
+      "Heparin and vitamin K",
+      "Oxalates and citrates",
+      "Erythropoietin and thyroxin"
+    ],
+    "answer": 0,
+    "explanation_en": "Activated platelets release ADP, thromboxane A2, and Ca2+; ADP and thromboxane A2 attract more platelets (platelet aggregation)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "How does aspirin reduce clot formation and help prevent myocardial infarctions?",
+    "options": [
+      "It inhibits COX (cyclooxygenase), decreasing thromboxane A2 synthesis",
+      "It precipitates calcium ions in the blood",
+      "It destroys vitamin K in the liver",
+      "It directly dissolves fibrin strands"
+    ],
+    "answer": 0,
+    "explanation_en": "Aspirin inhibits the cyclooxygenase (COX) enzyme, thereby decreasing thromboxane A2 synthesis and reducing clot formation."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What are the three main steps of blood coagulation (clotting)?",
+    "options": [
+      "Formation of prothrombin activator, conversion of prothrombin to thrombin, conversion of fibrinogen to fibrin",
+      "Vasoconstriction, phagocytosis, antibody synthesis",
+      "Hemolysis, erythropoiesis, fibrinolysis",
+      "Activation of platelets, release of histamine, capillary dilation"
+    ],
+    "answer": 0,
+    "explanation_en": "Coagulation involves forming prothrombin activator, converting prothrombin to thrombin, and converting fibrinogen to fibrin."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What initiates the intrinsic pathway of blood coagulation?",
+    "options": [
+      "Contact of blood with subendothelial collagen of a damaged vessel",
+      "Tissue thromboplastin released from damaged tissues",
+      "Administration of oral warfarin",
+      "Release of heparin from mast cells"
+    ],
+    "answer": 0,
+    "explanation_en": "The intrinsic pathway is initiated by contact of blood with subendothelial collagen of a damaged vessel."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What initiates the extrinsic pathway of blood coagulation?",
+    "options": [
+      "Tissue thromboplastin (tissue factor) released from damaged tissues",
+      "Exposure of blood to subendothelial collagen",
+      "Release of calcium from red blood cells",
+      "Contact with silicon-coated glass tubes"
+    ],
+    "answer": 0,
+    "explanation_en": "The extrinsic pathway is initiated by tissue thromboplastin released from damaged tissues."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Where do the phospholipids (PF3) involved in the intrinsic pathway arise from?",
+    "options": [
+      "Platelets",
+      "Red blood cells",
+      "Basophils",
+      "Liver Kupffer cells"
+    ],
+    "answer": 0,
+    "explanation_en": "In the intrinsic pathway, the phospholipids involved arise from platelets (PF3)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which coagulation factor is common to both the intrinsic and extrinsic pathways according to the lecture?",
+    "options": [
+      "Factor X",
+      "Factor XII",
+      "Factor IX",
+      "Factor VII"
+    ],
+    "answer": 0,
+    "explanation_en": "Factor X is the common factor where both the intrinsic and extrinsic pathways converge."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which factor is responsible for cross-linking fibrin in the coagulation cascade diagram?",
+    "options": [
+      "Factor XIIIa",
+      "Factor XIIa",
+      "Factor VIIa",
+      "Factor IXa"
+    ],
+    "answer": 0,
+    "explanation_en": "The coagulation cascade diagram shows Factor XIII activated to XIIIa to cross-link fibrin (Ia)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the role of thrombin (Factor IIa) in coagulation?",
+    "options": [
+      "It converts fibrinogen (I) into fibrin (Ia)",
+      "It initiates the extrinsic pathway",
+      "It removes calcium ions from plasma",
+      "It prevents platelet adhesion to collagen"
+    ],
+    "answer": 0,
+    "explanation_en": "Thrombin converts fibrinogen (Factor I) into fibrin (Factor Ia)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "How do oxalates act as in vitro anticoagulants?",
+    "options": [
+      "They precipitate Ca2+ ions as calcium salts",
+      "They bind vitamin K receptors in the liver",
+      "They activate Factor XII directly",
+      "They stimulate platelet aggregation"
+    ],
+    "answer": 0,
+    "explanation_en": "Oxalates act in vitro by precipitating Ca2+ ions as insoluble calcium salts."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "How do citrates (used in blood transfusions) act as in vitro anticoagulants?",
+    "options": [
+      "They bind Ca2+ ions",
+      "They precipitate hemoglobin",
+      "They destroy fibrinogen",
+      "They increase thromboxane A2"
+    ],
+    "answer": 0,
+    "explanation_en": "Citrates are used in blood transfusions to prevent clotting by binding Ca2+ ions."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How do silicon-coated tubes prevent blood clotting in vitro?",
+    "options": [
+      "They prevent the activation of Factor XII",
+      "They precipitate calcium as salts",
+      "They inhibit vitamin K synthesis",
+      "They release tissue thromboplastin"
+    ],
+    "answer": 0,
+    "explanation_en": "Silicon-coated tubes prevent blood clotting outside the body by preventing the activation of Factor XII."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is the origin of heparin according to the comparison table?",
+    "options": [
+      "Mast cells and basophils",
+      "Plants",
+      "Parietal cells of the stomach",
+      "Renal cortex"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin originates from mast cells and basophils, whereas dicumarol (warfarin) originates from plants."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is the origin of dicumarol (warfarin)?",
+    "options": [
+      "Plant",
+      "Mast cells and basophils",
+      "Platelets",
+      "Liver"
+    ],
+    "answer": 0,
+    "explanation_en": "The comparison table lists plant as the origin of dicumarol (warfarin)."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is the mode of action of heparin?",
+    "options": [
+      "Facilitates the action of Antithrombin III, which binds and blocks active factors IX, X, XI, and XII",
+      "Competitively inhibits vitamin K receptors in the liver",
+      "Inhibits COX enzyme in platelets",
+      "Precipitates Ca2+ ions in the kidneys"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin facilitates Antithrombin III, which binds to active factors IX, X, XI, and XII and blocks their activity."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which coagulation factors are inhibited by dicumarol (warfarin) through competitive inhibition of vitamin K?",
+    "options": [
+      "II, VII, IX, and X",
+      "I, V, VIII, and XIII",
+      "IX, X, XI, and XII",
+      "I, II, III, and IV"
+    ],
+    "answer": 0,
+    "explanation_en": "Dicumarol competitively inhibits vitamin K receptors in the liver, preventing the formation of factors II, VII, IX, and X."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How do heparin and dicumarol (warfarin) differ in their site of action?",
+    "options": [
+      "Heparin acts both in vivo and in vitro; dicumarol acts only in vivo",
+      "Heparin acts only in vitro; dicumarol acts only in vivo",
+      "Both act only in vitro",
+      "Heparin acts only in vivo; dicumarol acts both in vivo and in vitro"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin works both in vivo and in vitro, whereas dicumarol (warfarin) works only in vivo (because it acts on liver vitamin K receptors)."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "How do heparin and dicumarol (warfarin) differ in onset and duration of action?",
+    "options": [
+      "Heparin: rapid onset, short duration; Dicumarol: slow onset, long duration",
+      "Heparin: slow onset, long duration; Dicumarol: rapid onset, short duration",
+      "Both have rapid onset and short duration",
+      "Both have slow onset and long duration"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin has a rapid onset and short duration, while dicumarol has a slow onset and long duration."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "By which routes are heparin and dicumarol (warfarin) administered?",
+    "options": [
+      "Heparin: I.V. and I.M.; Dicumarol: orally",
+      "Heparin: orally; Dicumarol: I.V. and I.M.",
+      "Both are administered orally only",
+      "Both are administered intrathecally"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin is administered I.V. and I.M., whereas dicumarol (warfarin) is administered orally."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What platelet count threshold defines thrombocytopenic purpura in the lecture?",
+    "options": [
+      "Below 50,000/mm³",
+      "Below 300,000/mm³",
+      "Above 500,000/mm³",
+      "Below 11,000/mm³"
+    ],
+    "answer": 0,
+    "explanation_en": "Thrombocytopenic purpura is due to a decreased platelet count below 50,000/mm³."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which clinical sign and lab finding characterize thrombocytopenic purpura?",
+    "options": [
+      "Subcutaneous hemorrhages and prolonged bleeding time",
+      "Severe jaundice and decreased clotting time",
+      "Hyperkalemia and cardiac arrhythmia",
+      "Increased RBC count and shortened bleeding time"
+    ],
+    "answer": 0,
+    "explanation_en": "Thrombocytopenic purpura is characterized by subcutaneous hemorrhages and a prolonged bleeding time."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Where is vitamin K continuously formed in the body?",
+    "options": [
+      "By the intestinal flora",
+      "By the gastric parietal cells",
+      "By the bone marrow megakaryocytes",
+      "By the renal tubules"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin K is continuously formed by the intestinal flora."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is required for the absorption of vitamin K, since it is fat-soluble?",
+    "options": [
+      "Bile",
+      "Intrinsic factor",
+      "Vitamin C",
+      "Thrombin"
+    ],
+    "answer": 0,
+    "explanation_en": "Vitamin K is fat-soluble and requires bile for its absorption."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which of the following is a cause of vitamin K deficiency due to absence of intestinal flora?",
+    "options": [
+      "Newborns and prolonged oral antibiotics",
+      "Obstructive jaundice",
+      "Hemophilia A",
+      "Aspirin therapy"
+    ],
+    "answer": 0,
+    "explanation_en": "Absence of intestinal flora occurs in newborns and with prolonged oral antibiotic use."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Why does obstructive jaundice cause vitamin K deficiency?",
+    "options": [
+      "Absence of bile prevents absorption of fat-soluble vitamin K",
+      "It directly destroys platelets",
+      "It activates Factor XII prematurely",
+      "It blocks erythropoietin secretion"
+    ],
+    "answer": 0,
+    "explanation_en": "Obstructive jaundice causes an absence of bile, impairing the absorption of fat-soluble vitamin K."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the inheritance pattern of hemophilia described in the lecture?",
+    "options": [
+      "Congenital sex-linked recessive disease carried on the X chromosome, transmitted by females to their male sons",
+      "Autosomal dominant disease affecting only females",
+      "Acquired bacterial infection of bone marrow",
+      "Y-linked disease transmitted from mothers to daughters"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemophilia is a congenital sex-linked recessive disease on the X chromosome, transmitted by females to their male sons."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Hemophilia A (classical hemophilia) accounts for 85% of cases and is due to absence of which factor?",
+    "options": [
+      "Factor VIII",
+      "Factor IX",
+      "Factor XI",
+      "Factor X"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemophilia A is caused by the absence of Factor VIII and accounts for 85% of cases."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Hemophilia B accounts for 10% of cases and is due to deficiency of which factor?",
+    "options": [
+      "Factor IX",
+      "Factor VIII",
+      "Factor XI",
+      "Factor VII"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemophilia B is due to deficiency of Factor IX (10% of cases)."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Hemophilia C accounts for 5% of cases and is due to deficiency of which factor?",
+    "options": [
+      "Factor XI",
+      "Factor VIII",
+      "Factor IX",
+      "Factor XII"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemophilia C is due to deficiency of Factor XI (5% of cases)."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What coagulation lab abnormality is associated with both vitamin K deficiency and hemophilia?",
+    "options": [
+      "Prolonged clotting time",
+      "Shortened clotting time",
+      "Decreased platelet count below 10,000/mm³",
+      "Zero hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Both vitamin K deficiency and hemophilia are associated with a prolonged clotting time."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "In the intrinsic pathway diagram, Factor XIIa activates which factor next?",
+    "options": [
+      "Factor XI to XIa",
+      "Factor VII to VIIa",
+      "Prothrombin to thrombin",
+      "Fibrinogen to fibrin"
+    ],
+    "answer": 0,
+    "explanation_en": "The intrinsic pathway cascade proceeds: XII -> XIIa -> XI -> XIa -> IX -> IXa -> X -> Xa."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which ion is required for blood coagulation and removed by oxalates and citrates in vitro?",
+    "options": [
+      "Calcium (Ca2+)",
+      "Potassium (K+)",
+      "Sodium (Na+)",
+      "Chloride (Cl-)"
+    ],
+    "answer": 0,
+    "explanation_en": "Removal of Ca2+ ions by oxalates (precipitation) or citrates (binding) prevents blood clotting outside the body."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which anticoagulant can be used both in vitro (in blood tubes) and in vivo (inside the body)?",
+    "options": [
+      "Heparin",
+      "Dicumarol (warfarin)",
+      "Oxalates",
+      "Silicon-coated tubes"
+    ],
+    "answer": 0,
+    "explanation_en": "Heparin is effective both in vitro and in vivo, whereas dicumarol acts only in vivo."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Platelets have a lifespan of about 120 days.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Platelets have a lifespan of about 8 days (RBCs have a lifespan of 120 days)."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Local myogenic contraction after vessel injury is due to direct damage of the blood vessel.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Local myogenic contraction occurs due to direct damage of the blood vessels, contributing to vasoconstriction."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Daily intake of small amounts of aspirin increases thromboxane A2 synthesis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Aspirin inhibits COX and therefore decreases thromboxane A2 synthesis, reducing clot formation."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Dicumarol (warfarin) has a slow onset and a long duration of action.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "According to the comparison table, dicumarol has a slow onset and long duration and is given orally."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Thrombocytopenic purpura is associated with a prolonged bleeding time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Thrombocytopenic purpura (platelets < 50,000/mm³) causes subcutaneous hemorrhages and prolonged bleeding time."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Vitamin K is water-soluble and does not require bile for absorption.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Vitamin K is fat-soluble and requires bile for its absorption."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Hemophilia A is due to deficiency of Factor VIII and accounts for 85% of cases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemophilia A (classical hemophilia) is caused by absence of Factor VIII (85% of cases)."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Silicon-coated tubes prevent blood coagulation in vitro by activating Factor XII.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Silicon-coated tubes prevent the activation of Factor XII."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The extrinsic pathway of blood coagulation is initiated by tissue thromboplastin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Tissue thromboplastin released from damaged tissues initiates the extrinsic pathway."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Heparin is administered orally and inhibits vitamin K receptors in the liver.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Heparin is administered I.V. and I.M. and facilitates Antithrombin III; dicumarol (warfarin) is given orally and inhibits vitamin K receptors."
+  }
+]
