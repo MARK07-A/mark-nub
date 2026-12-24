@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which lecturer and institution are credited on the title slide of C11 Nervous system.pdf?",
+    "options": [
+      "Dr. Naguib Nagy Naguib; Faculty of Nursing - Nahda University",
+      "Dr. Fady Magdy; Cairo University",
+      "Dr. Ahmed Hassan; Ain Shams University",
+      "Dr. Sara Mansour; Alexandria University"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide credits Dr. Naguib Nagy Naguib, Lecturer at Faculty of Nursing - Nahda University."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What does the Central Nervous System (CNS) consist of according to the lecture?",
+    "options": [
+      "The brain and spinal cord",
+      "Cranial nerves and peripheral nerves",
+      "Sensory and motor ganglia only",
+      "Autonomic plexuses and roots"
+    ],
+    "answer": 0,
+    "explanation_en": "The CNS consists of the brain and spinal cord and acts as the main control center."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which neuron type is listed as contained in the CNS?",
+    "options": [
+      "Relay neurons (interneurons)",
+      "Purkinje fibers only",
+      "Baroreceptors",
+      "Pacinian corpuscles"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists relay neurons (interneurons) inside the CNS."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which components make up the Peripheral Nervous System (PNS)?",
+    "options": [
+      "Cranial nerves, spinal nerves, and peripheral nerves",
+      "Brainstem, cerebellum, and thalamus",
+      "Ventricles, dura mater, and arachnoid",
+      "Dorsal horn and ventral horn"
+    ],
+    "answer": 0,
+    "explanation_en": "The PNS comprises cranial nerves, spinal nerves, and peripheral nerves."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which neuron types are listed as contained in the PNS?",
+    "options": [
+      "Sensory neurons and motor neurons",
+      "Bipolar retinal neurons only",
+      "Ependymal cells only",
+      "Astrocytes and microglia"
+    ],
+    "answer": 0,
+    "explanation_en": "The PNS contains sensory neurons and motor neurons."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "In the brain overview diagram, which function is paired with the frontal lobe?",
+    "options": [
+      "Consciousness",
+      "Vision",
+      "Movement co-ordination",
+      "Basic vital functions like breathing"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the frontal lobe with consciousness."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which function is paired with the occipital lobe on the brain diagram?",
+    "options": [
+      "Vision",
+      "Speech recognition",
+      "Consciousness",
+      "Basic vital functions"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the occipital lobe with vision."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which function is paired with the cerebellum on the brain diagram?",
+    "options": [
+      "Movement co-ordination",
+      "Speech recognition",
+      "Vision",
+      "Consciousness"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the cerebellum with movement co-ordination."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which subdivisions of the autonomic nervous system are shown on the diagram?",
+    "options": [
+      "Parasympathetic (Rest and Digest) and Sympathetic (Fight or Flight)",
+      "Afferent and efferent",
+      "Cervical and lumbar",
+      "Dural and pial"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels parasympathetic (rest and digest) and sympathetic (fight or flight)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How is the somatic nervous system described on the diagram?",
+    "options": [
+      "Voluntary, muscle movement",
+      "Subconscious control systems",
+      "CSF reabsorption",
+      "Hormone secretion"
+    ],
+    "answer": 0,
+    "explanation_en": "The somatic division is labeled as voluntary, muscle movement."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which structures are labeled on the neuron diagram?",
+    "options": [
+      "Dendrite, cell body, nucleus, Schwann cell, myelin sheath, node of Ranvier, axon, axon terminal",
+      "Glomerulus, Bowman's capsule, loop of Henle, collecting duct",
+      "Alveoli, bronchioles, trachea, pleura",
+      "Atria, ventricles, valves, septum"
+    ],
+    "answer": 0,
+    "explanation_en": "All listed structures appear on the neuron diagram."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "How many cervical, thoracic, and lumbar vertebrae are indicated on the spinal anatomy slide?",
+    "options": [
+      "7 cervical, 12 thoracic, and 5 lumbar vertebrae",
+      "5 cervical, 10 thoracic, and 7 lumbar vertebrae",
+      "12 cervical, 7 thoracic, and 5 lumbar vertebrae",
+      "7 cervical, 5 thoracic, and 12 lumbar vertebrae"
+    ],
+    "answer": 0,
+    "explanation_en": "The spinal anatomy slide lists 7 cervical, 12 thoracic, and 5 lumbar vertebrae."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What are the three protective membranes of the meninges?",
+    "options": [
+      "Dura mater, arachnoid, and pia mater",
+      "Epidermis, dermis, and hypodermis",
+      "Pericardium, myocardium, and endocardium",
+      "Periosteum, endosteum, and synovium"
+    ],
+    "answer": 0,
+    "explanation_en": "The meninges consist of the dura mater, arachnoid, and pia mater."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is the role of cerebrospinal fluid (CSF) according to the lecture?",
+    "options": [
+      "A clear fluid that cushions the brain and spinal cord and provides nutrients",
+      "A clotting protein that blocks cerebral arteries",
+      "A myelin-producing cell in the PNS",
+      "A neurotransmitter depleted in Parkinson's disease"
+    ],
+    "answer": 0,
+    "explanation_en": "CSF cushions the brain and spinal cord and supplies nutrients."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "How does the lecture define neuropathy?",
+    "options": [
+      "Damage or dysfunction of peripheral nerves causing pain, numbness, or weakness",
+      "Inflammation of the meninges caused by infection",
+      "Bleeding inside the brain due to ruptured vessels",
+      "Loss of voluntary muscle movement of one limb"
+    ],
+    "answer": 0,
+    "explanation_en": "Neuropathy is peripheral nerve damage or dysfunction causing pain, numbness, or weakness."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is encephalitis?",
+    "options": [
+      "Inflammation of the brain, usually due to viral infection",
+      "Inflammation of the meninges",
+      "Loss of coordination due to cerebellar dysfunction",
+      "Excessive electrical activity without seizures"
+    ],
+    "answer": 0,
+    "explanation_en": "Encephalitis (encephal + itis) is inflammation of the brain."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is cerebral ischemia?",
+    "options": [
+      "Reduced blood flow to tissues, leading to lack of oxygen and potential cell damage",
+      "Autoimmune destruction of myelin sheaths",
+      "Degeneration of the substantia nigra",
+      "Sharp pain along a cranial nerve"
+    ],
+    "answer": 0,
+    "explanation_en": "Cerebral ischemia is reduced blood flow to the brain."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which two stroke types are contrasted on the stroke/CVA slide?",
+    "options": [
+      "Ischemic stroke and hemorrhagic stroke",
+      "Focal seizure and generalized seizure",
+      "Monoplegia and quadriplegia",
+      "Broca's aphasia and Wernicke's aphasia"
+    ],
+    "answer": 0,
+    "explanation_en": "The CVA slide contrasts ischemic stroke (clot obstruction) and hemorrhagic stroke (ruptured vessel)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "How does the lecture define cerebral hemorrhage?",
+    "options": [
+      "Bleeding inside the brain due to ruptured blood vessels",
+      "Recurrent seizures in a chronic disorder",
+      "Impaired ability to read or write",
+      "Weakness of one limb"
+    ],
+    "answer": 0,
+    "explanation_en": "Cerebral hemorrhage is bleeding inside the brain from ruptured blood vessels."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is a seizure according to the lecture?",
+    "options": [
+      "Abnormal electrical activity in the brain resulting in changes in movement, behavior, or consciousness",
+      "Gradual shrinkage of the brain with plaques and tangles",
+      "Inflammation of peripheral nerve roots",
+      "Reduced blood flow to the spinal cord"
+    ],
+    "answer": 0,
+    "explanation_en": "A seizure is abnormal brain electrical activity altering movement, behavior, or consciousness."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How is epilepsy defined in the lecture?",
+    "options": [
+      "A chronic neurological disorder characterized by recurrent seizures",
+      "A sudden ruptured aneurysm in the neck",
+      "A viral infection of the arachnoid villi",
+      "A loss of sensation in one foot"
+    ],
+    "answer": 0,
+    "explanation_en": "Epilepsy is a chronic neurological disorder with recurrent seizures."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which features are associated with Parkinson's disease in the lecture?",
+    "options": [
+      "Degenerative disorder causing tremors, stiffness, and slow movement, linked to diminished substantia nigra/dopamine",
+      "Autoimmune myelin loss in the CNS",
+      "Viral inflammation of the meninges",
+      "Impaired comprehension of spoken language"
+    ],
+    "answer": 0,
+    "explanation_en": "The Parkinson's slide highlights tremors, stiffness, slow movement, diminished substantia nigra, and dopamine."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "How does the lecture describe Multiple Sclerosis (MS)?",
+    "options": [
+      "An autoimmune disorder that destroys myelin, affecting nerve transmission",
+      "A blood clot obstructing a cerebral artery",
+      "A progressive brain disorder with plaques and tangles",
+      "Sharp pain along the trigeminal nerve"
+    ],
+    "answer": 0,
+    "explanation_en": "MS is an autoimmune disorder that destroys myelin."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "Which features are shown on the Alzheimer's disease slide?",
+    "options": [
+      "Progressive brain disorder causing memory loss and cognitive decline, with shrunken brain, plaques, and tangles",
+      "Diminished substantia nigra and resting tremor",
+      "Ruptured blood vessel in the subarachnoid space",
+      "Bacterial spores on surgical instruments"
+    ],
+    "answer": 0,
+    "explanation_en": "The Alzheimer's slide depicts memory loss, cognitive decline, brain shrinkage, plaques, and tangles."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is neuralgia?",
+    "options": [
+      "Severe, sharp pain along the path of a nerve",
+      "Loss of voluntary muscle movement",
+      "Lack of coordination and balance",
+      "Abnormal mental state"
+    ],
+    "answer": 0,
+    "explanation_en": "Neuralgia (neur + algia) is severe, sharp pain along a nerve path."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which type of paralysis affects one side of the body, including an arm and a leg?",
+    "options": [
+      "Hemiplegia",
+      "Monoplegia",
+      "Paraplegia",
+      "Quadriplegia"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemiplegia affects one side of the body (arm and leg)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which type of paralysis involves all four limbs (potentially plus trunk and organs)?",
+    "options": [
+      "Quadriplegia",
+      "Diplegia",
+      "Monoplegia",
+      "Hemiplegia"
+    ],
+    "answer": 0,
+    "explanation_en": "Quadriplegia involves all four limbs."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is aphasia according to the lecture?",
+    "options": [
+      "Impaired ability to speak, understand, read, or write due to brain damage",
+      "Loss of coordination due to cerebellar dysfunction",
+      "Inflammation of spinal cord roots",
+      "Excessive sweating during fever"
+    ],
+    "answer": 0,
+    "explanation_en": "Aphasia is impaired ability to understand or use language."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is ataxia?",
+    "options": [
+      "Loss of coordination and balance, often due to cerebellar dysfunction",
+      "Recurrent generalized seizures",
+      "Destruction of peripheral nerve tissue",
+      "Elevated intracranial pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Ataxia is loss of coordination and balance, often linked to cerebellar dysfunction."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What does the prefix 'dys-' mean, and which example is given in Table 1?",
+    "options": [
+      "Abnormal, difficult; dysphasia",
+      "Half; hemiparesis",
+      "Four; quadriplegia",
+      "Without; anesthesia"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 1 defines dys- as abnormal/difficult (example: dysphasia)."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What does the prefix 'poly-' mean, and which example is given in Table 1?",
+    "options": [
+      "Many; polyneuropathy",
+      "Beside, abnormal; paraneural",
+      "Nerve; neurogenic",
+      "Half; hemiparesis"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 1 defines poly- as many (example: polyneuropathy)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What does the root 'myel(o)' mean in Table 2?",
+    "options": [
+      "Spinal cord",
+      "Meninges",
+      "Mind",
+      "Brain"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 2 defines myel(o) as spinal cord (example: myelopathy)."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What does the root 'psych(o)' mean in Table 2?",
+    "options": [
+      "Mind",
+      "Nerve",
+      "Brain",
+      "Meninges"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 2 defines psych(o) as mind (example: psychosis)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What does the suffix '-paresis' mean in Table 3?",
+    "options": [
+      "Weakness",
+      "Paralysis",
+      "Imaging/writing",
+      "Destruction"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 3 defines -paresis as weakness (example: monoparesis)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What does the suffix '-lysis' mean in Table 3?",
+    "options": [
+      "Destruction",
+      "Sensation",
+      "Produced by",
+      "Pain"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 3 defines -lysis as destruction (example: neurolysis)."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What does the suffix '-esthesia' mean, and which example is given in Table 3?",
+    "options": [
+      "Sensation; anesthesia",
+      "Imaging; neurography",
+      "Pain; neuralgia",
+      "Inflammation; neuritis"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 3 defines -esthesia as sensation (example: anesthesia = loss of sensation)."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does the abbreviation TIA stand for on the abbreviations slide?",
+    "options": [
+      "Transient Ischemic Attack",
+      "Total Intracranial Aneurysm",
+      "Thoracic Intercostal Artery",
+      "Transitional Ionic Activity"
+    ],
+    "answer": 0,
+    "explanation_en": "TIA stands for Transient Ischemic Attack."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What does the abbreviation GCS stand for on the abbreviations slide?",
+    "options": [
+      "Glasgow Coma Scale",
+      "Generalized Cerebral Seizure",
+      "Glial Cell System",
+      "Ganglionic Cord Syndrome"
+    ],
+    "answer": 0,
+    "explanation_en": "GCS stands for Glasgow Coma Scale."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What does the abbreviation ICP stand for on the abbreviations slide?",
+    "options": [
+      "Intracranial Pressure",
+      "Internal Carotid Pulse",
+      "Intermittent Cortical Pain",
+      "Isolated Cranial Palsy"
+    ],
+    "answer": 0,
+    "explanation_en": "ICP stands for Intracranial Pressure."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does the abbreviation EEG stand for on the abbreviations slide?",
+    "options": [
+      "Electroencephalogram",
+      "External Epidural Graft",
+      "Endogenous Enzyme Guide",
+      "Electrolyte Excretion Gauge"
+    ],
+    "answer": 0,
+    "explanation_en": "EEG stands for Electroencephalogram."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The Central Nervous System includes cranial and peripheral nerves.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Cranial and peripheral nerves belong to the PNS; the CNS consists of the brain and spinal cord."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "A neuron is the basic functional unit of the nervous system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines a neuron as the basic functional unit of the nervous system."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Meningitis is inflammation of the meninges caused by infection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the meningitis slide."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Multiple sclerosis is an autoimmune disorder that destroys myelin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the MS slide and summary."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Monoplegia affects all four limbs plus the trunk.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Monoplegia affects one limb alone; quadriplegia involves all four limbs."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The prefix 'hemi-' means half.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 1 defines hemi- as half."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The root 'mening(o)' refers to the spinal cord.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Mening(o) refers to the meninges; myel(o) refers to the spinal cord."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The suffix '-graphy' means imaging or writing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 3 defines -graphy as imaging/writing."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "CVA stands for Cerebrovascular Accident.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The abbreviations slide lists CVA as Cerebrovascular Accident."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "LOC stands for Level of Consciousness.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The abbreviations slide lists LOC as Level of Consciousness."
+  }
+]

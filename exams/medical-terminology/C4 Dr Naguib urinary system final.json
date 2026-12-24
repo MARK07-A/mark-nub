@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which combining forms refer to the kidneys?",
+    "options": [
+      "nephr/o, ren/o",
+      "pyel/o",
+      "cyst/o",
+      "ureter/o"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists nephr/o and ren/o as the combining forms for the kidneys."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which combining form refers to the renal pelvis?",
+    "options": [
+      "pyel/o",
+      "urethr/o",
+      "prostat/o",
+      "ur/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Pyel/o refers to the renal pelvis, which collects urine produced by the kidneys."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which combining form refers to the urinary bladder?",
+    "options": [
+      "cyst/o",
+      "ren/o",
+      "glomerul/o",
+      "glyc/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyst/o refers to the urinary bladder, which stores urine until excretion."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is the primary function of the ureters?",
+    "options": [
+      "Transport urine from the kidneys to the bladder",
+      "Store urine until excretion",
+      "Filter blood to form urine",
+      "Produce male reproductive fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "Ureters transport urine from the kidneys to the urinary bladder."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the primary function of the urethra?",
+    "options": [
+      "Transport urine from the bladder through the urethral meatus for excretion",
+      "Collect urine inside the renal cortex",
+      "Filter electrolytes from arterial blood",
+      "Maintain acid-base balance in the medulla"
+    ],
+    "answer": 0,
+    "explanation_en": "The urethra carries urine from the bladder out through the urethral meatus."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Urea is described in the lecture as the major waste product of:",
+    "options": [
+      "Protein metabolism",
+      "Muscle metabolism",
+      "Lipid digestion",
+      "Bone remodeling"
+    ],
+    "answer": 0,
+    "explanation_en": "Urea is the major waste product of protein metabolism; creatinine is a waste product of muscle metabolism."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Creatinine is described in the lecture as a waste product of:",
+    "options": [
+      "Muscle metabolism",
+      "Protein metabolism",
+      "Carbohydrate absorption",
+      "Bile synthesis"
+    ],
+    "answer": 0,
+    "explanation_en": "Creatinine is a waste product of muscle metabolism."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which root refers to the glomerulus?",
+    "options": [
+      "glomerul/o",
+      "pyel/o",
+      "hem/o",
+      "glyc/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Glomerul/o refers to the glomerulus (e.g., glomerulonephritis)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which root refers to sugar?",
+    "options": [
+      "glyc/o",
+      "ur/o",
+      "ren/o",
+      "cyst/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Glyc/o refers to sugar (e.g., glycosuria)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which root refers to blood in urinary terminology?",
+    "options": [
+      "hem/o",
+      "pyel/o",
+      "ureter/o",
+      "urethr/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Hem/o refers to blood (e.g., hematuria)."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What does the suffix '-pathy' mean?",
+    "options": [
+      "Disease",
+      "Inflammation",
+      "Surgical removal",
+      "Visual examination"
+    ],
+    "answer": 0,
+    "explanation_en": "-pathy means disease (e.g., nephropathy)."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What does the suffix '-ectomy' mean?",
+    "options": [
+      "Surgical removal",
+      "Incision",
+      "Urine condition",
+      "Study of"
+    ],
+    "answer": 0,
+    "explanation_en": "-ectomy means surgical removal (e.g., nephrectomy)."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What does the suffix '-otomy' mean?",
+    "options": [
+      "Incision",
+      "Surgical removal",
+      "Visual examination",
+      "Disease"
+    ],
+    "answer": 0,
+    "explanation_en": "-otomy means surgical incision (e.g., cystotomy)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What does the prefix 'olig-/oligo-' mean?",
+    "options": [
+      "Little or scanty",
+      "Night",
+      "Above",
+      "Within"
+    ],
+    "answer": 0,
+    "explanation_en": "Olig-/oligo- means little or scanty (e.g., oliguria)."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does the prefix 'noct-' mean?",
+    "options": [
+      "Night",
+      "Without",
+      "Around",
+      "Under"
+    ],
+    "answer": 0,
+    "explanation_en": "Noct- means night (e.g., nocturia)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What does the prefix 'supra-' mean?",
+    "options": [
+      "Above",
+      "Under or below",
+      "Within",
+      "Little or scanty"
+    ],
+    "answer": 0,
+    "explanation_en": "Supra- means above (e.g., suprarenal)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What does the prefix 'sub-' mean in urinary terminology?",
+    "options": [
+      "Under or below",
+      "Above",
+      "Night",
+      "Many or much"
+    ],
+    "answer": 0,
+    "explanation_en": "Sub- means under or below (e.g., subrenal)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What does the prefix 'peri-' mean?",
+    "options": [
+      "Around",
+      "Within",
+      "Without",
+      "Above"
+    ],
+    "answer": 0,
+    "explanation_en": "Peri- means around (e.g., perirenal)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "Which bacteria are most often cited as causing urinary tract infections (UTIs)?",
+    "options": [
+      "E. coli",
+      "Mycobacterium tuberculosis",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that UTIs are most often caused by bacteria such as E. coli entering through the urethra."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "How is anuria defined in the lecture?",
+    "options": [
+      "Kidneys stop producing urine; urine output <100 mL/day",
+      "Urine output <500 mL/day",
+      "Urine output >3 L/day",
+      "Painful urination at night"
+    ],
+    "answer": 0,
+    "explanation_en": "Anuria is defined as urine output <100 mL/day."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How is oliguria defined in the lecture?",
+    "options": [
+      "Severe reduction of urine production; <500 mL/day or <0.5 mL/kg/hr",
+      "Complete absence of urine output <100 mL/day",
+      "Excessive urine >3 L/day",
+      "Inability to control voiding"
+    ],
+    "answer": 0,
+    "explanation_en": "Oliguria is urine output <500 mL/day or <0.5 mL/kg/hr."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "How is polyuria defined in the lecture?",
+    "options": [
+      "Excessive or abnormally large production of urine, typically >3 L/day",
+      "Urine output <100 mL/day",
+      "Frequent nighttime urination",
+      "Blood in the urine"
+    ],
+    "answer": 0,
+    "explanation_en": "Polyuria is excessive urine production, typically >3 L/day."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is nocturia?",
+    "options": [
+      "Frequent and excessive urination during the night",
+      "Painful or difficult urination",
+      "Sugar in the urine",
+      "Surgical repair of a ureter"
+    ],
+    "answer": 0,
+    "explanation_en": "Nocturia is frequent and excessive urination during the night."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is urinary incontinence?",
+    "options": [
+      "Inability to control the voiding of urine",
+      "Absence of urine output",
+      "Inflammation of the renal pelvis",
+      "Visual examination of the bladder"
+    ],
+    "answer": 0,
+    "explanation_en": "Urinary incontinence is the inability to control the voiding of urine."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is dysuria?",
+    "options": [
+      "Painful or difficult urination",
+      "Excessive nighttime urination",
+      "Large urine volume >3 L/day",
+      "Fluid exchange in the abdomen"
+    ],
+    "answer": 0,
+    "explanation_en": "Dysuria refers to painful or difficult urination."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is urinalysis (UA)?",
+    "options": [
+      "Examination of urine to determine abnormal elements or substances",
+      "Sound-wave imaging of the bladder",
+      "Insertion of a tube into the peritoneum",
+      "Surgical removal of a kidney"
+    ],
+    "answer": 0,
+    "explanation_en": "Urinalysis examines urine to detect abnormal elements or substances."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What does a bladder ultrasound use to create images?",
+    "options": [
+      "Sound waves",
+      "Ionizing X-rays only",
+      "Radioactive contrast",
+      "Magnetic resonance alone"
+    ],
+    "answer": 0,
+    "explanation_en": "A bladder ultrasound uses sound waves to visualize bladder size, wall thickness, and emptying."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed as a use of urinary catheterization in the lecture?",
+    "options": [
+      "Filtering blood outside the body in a dialyzer",
+      "Procuring a sterile specimen for diagnostic purposes",
+      "Draining urine when unable to urinate",
+      "Placing medication into the bladder"
+    ],
+    "answer": 0,
+    "explanation_en": "Filtering blood outside the body is hemodialysis, not urinary catheterization."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is cystoscopy?",
+    "options": [
+      "Visual examination of the urinary bladder using a cystoscope",
+      "Surgical incision of the kidney",
+      "Measurement of 24-hour urine output",
+      "Culture of bacteria from urine"
+    ],
+    "answer": 0,
+    "explanation_en": "Cystoscopy is visual examination of the bladder with a specialized endoscope (cystoscope)."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What do the word parts of 'dialysis' mean?",
+    "options": [
+      "dia- = complete/through; -lysis = separation",
+      "dia- = before; -lysis = fusion",
+      "dia- = around; -lysis = incision",
+      "dia- = within; -lysis = enlargement"
+    ],
+    "answer": 0,
+    "explanation_en": "Dialysis combines dia- (complete or through) and -lysis (separation)."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "How does peritoneal dialysis remove waste products?",
+    "options": [
+      "Through a fluid exchange in the peritoneal cavity",
+      "By passing blood through a machine outside the body",
+      "By inserting a stent into the ureter",
+      "By removing the prostate gland"
+    ],
+    "answer": 0,
+    "explanation_en": "Peritoneal dialysis removes waste through a fluid exchange in the peritoneal cavity."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "How does hemodialysis remove waste products?",
+    "options": [
+      "Waste is filtered from the patient's blood in a unit and filtered blood is returned",
+      "By instilling antibiotics into the bladder",
+      "By ultrasonic lithotripsy of the urethra",
+      "By draining the renal pelvis via a nephrostomy"
+    ],
+    "answer": 0,
+    "explanation_en": "In hemodialysis, waste is filtered from blood and the filtered blood is returned to the body."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the definition of 'urethroplasty' as stated on the lecture slide?",
+    "options": [
+      "Surgical repair of a ureter (ureter/o + -plasty)",
+      "Removal of the bladder",
+      "Examination of the urethra",
+      "Measurement of urine specific gravity"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture slide explicitly defines urethroplasty as surgical repair of a ureter (ureter/o + -plasty)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which pathology term means inflammation of the glomeruli of the kidney?",
+    "options": [
+      "Glomerulonephritis",
+      "Cystitis",
+      "Urethritis",
+      "Pyelitis"
+    ],
+    "answer": 0,
+    "explanation_en": "Glomerulonephritis refers to inflammation of the kidney glomeruli."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which term means blood in the urine?",
+    "options": [
+      "Hematuria",
+      "Glycosuria",
+      "Anuria",
+      "Polyuria"
+    ],
+    "answer": 0,
+    "explanation_en": "Hematuria means blood in the urine; glycosuria means sugar in the urine."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What does the abbreviation 'UC' stand for in the lecture?",
+    "options": [
+      "Urine Culture",
+      "Ureteral Catheter",
+      "Urinary Cystitis",
+      "Urethral Control"
+    ],
+    "answer": 0,
+    "explanation_en": "UC stands for Urine Culture."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does the abbreviation 'UO' stand for?",
+    "options": [
+      "Urine Output",
+      "Urethral Obstruction",
+      "Urinary Osmolality",
+      "Ureteral Orifice"
+    ],
+    "answer": 0,
+    "explanation_en": "UO stands for Urine Output."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What does 'I&O' stand for?",
+    "options": [
+      "Intake and Output",
+      "Infection and Obstruction",
+      "Infusion and Osmosis",
+      "Incontinence and Oliguria"
+    ],
+    "answer": 0,
+    "explanation_en": "I&O stands for Intake and Output."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What does 'ESRD' stand for?",
+    "options": [
+      "End-Stage Renal Disease",
+      "External Sphincter Renal Disorder",
+      "Electrolyte Sodium Retention Disease",
+      "Endoscopic Renal Drainage"
+    ],
+    "answer": 0,
+    "explanation_en": "ESRD stands for End-Stage Renal Disease (also equated with renal failure in the lecture)."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does 'HD' stand for in the abbreviations table?",
+    "options": [
+      "Hemodialysis",
+      "Hydronephrosis Disease",
+      "Hepatic Dysfunction",
+      "Hematuria Diagnosis"
+    ],
+    "answer": 0,
+    "explanation_en": "HD stands for Hemodialysis."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The kidneys filter blood to remove waste products, maintain electrolyte concentrations, and regulate fluid volume.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This is the primary function of the kidneys listed in the lecture."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The prostate gland is part of the urinary system rather than the male reproductive system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture identifies the prostate as a gland of the male reproductive system."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Pyelitis refers to inflammation of the renal pelvis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Pyel/o means renal pelvis and -itis means inflammation."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Nephrectomy means surgical removal of a kidney.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Nephr/o means kidney and -ectomy means surgical removal."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Glycosuria refers to the presence of sugar in the urine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Glyc/o means sugar and -uria means urine condition."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "UTI stands for Urinary Tract Infection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "UTI is the standard abbreviation for Urinary Tract Infection in the lecture."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "UA stands for Urinalysis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "UA stands for Urinalysis."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Intrarenal describes a location within the kidney.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Intra- means within and ren/o means kidney."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Suprarenal glands are located below the kidneys.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Supra- means above; suprarenal glands are located above the kidneys."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Hemodialysis and peritoneal dialysis are the two common types of dialysis mentioned in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that hemodialysis and peritoneal dialysis are the two types in common use."
+  }
+]

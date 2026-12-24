@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How is medical terminology described in the lecture introduction?",
+    "options": [
+      "The language of health care, more concise than normal English for medical descriptions",
+      "A dialect used exclusively by pharmacists",
+      "An obsolete Latin grammar system",
+      "A billing coding standard only"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that medical terminology is the language of health care and is much more concise than normal English."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which four parts of a medical word are referred to as ELEMENTS in the lecture?",
+    "options": [
+      "Word root, combining form, suffix, and prefix",
+      "Noun, verb, adjective, and adverb",
+      "Syllable, vowel, consonant, and accent",
+      "Origin, synonym, antonym, and acronym"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists word root, combining form, suffix, and prefix as the four word elements."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is the role of the word root in a medical term?",
+    "options": [
+      "The main part or foundation of a word, usually referring to a body part",
+      "A syllable placed only at the end to change tense",
+      "A vowel used solely to separate two prefixes",
+      "An abbreviation for a hospital department"
+    ],
+    "answer": 0,
+    "explanation_en": "Every word has at least one word root, which serves as its foundation and usually refers to a body part."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is a combining form?",
+    "options": [
+      "A word root combined with a combining vowel (usually 'o') to ease pronunciation",
+      "Two prefixes joined together",
+      "A suffix attached directly to a diagnosis",
+      "A plural form of a Latin noun"
+    ],
+    "answer": 0,
+    "explanation_en": "A combining form consists of a word root plus a combining vowel, usually 'o' (e.g., gastr/o)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Where is a prefix placed in relation to a word root?",
+    "options": [
+      "Before a word or word root",
+      "After a suffix",
+      "Inside the combining vowel",
+      "At the end of a sentence"
+    ],
+    "answer": 0,
+    "explanation_en": "A prefix is placed before a word or word root to alter its meaning or create a new word."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What does the prefix 'hyper-' mean in the lecture?",
+    "options": [
+      "Above, excessive, or high",
+      "Under or low",
+      "Around",
+      "Without or absence"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyper- means above, excessive, or high (e.g., hyperglycemia, hypertension)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What does the prefix 'hypo-' mean?",
+    "options": [
+      "Under or low",
+      "Excessive or high",
+      "Same",
+      "Half"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypo- means under or low (e.g., hypoglycemia, hypotension, hypoinsulinemia)."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'pre-' and 'post-' indicate in the lecture examples?",
+    "options": [
+      "Pre- means before; post- means after",
+      "Pre- means after; post- means before",
+      "Pre- means same; post- means different",
+      "Pre- means outside; post- means inside"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture illustrates pre- (before, as in prenatal) and post- (after, as in postnatal)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is the meaning of the roots 'homo-' and 'hetero-'?",
+    "options": [
+      "Homo- means same; hetero- means different",
+      "Homo- means different; hetero- means same",
+      "Homo- means under; hetero- means above",
+      "Homo- means gland; hetero- means joint"
+    ],
+    "answer": 0,
+    "explanation_en": "Homo- means same (e.g., homogeneous) and hetero- means different (e.g., heterogeneous)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What does the root 'aden' mean?",
+    "options": [
+      "Gland",
+      "Joint",
+      "Liver",
+      "Kidney"
+    ],
+    "answer": 0,
+    "explanation_en": "Aden refers to a gland (e.g., adenoma, adenitis)."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which root refers to a joint?",
+    "options": [
+      "Arthr / arthro",
+      "Cardi / cardio",
+      "Cephal",
+      "Chrom"
+    ],
+    "answer": 0,
+    "explanation_en": "Arthr/arthro means joint (e.g., arthritis, arthroscopy)."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which root means hearing or sound?",
+    "options": [
+      "Audi",
+      "Bio",
+      "Col",
+      "Dent"
+    ],
+    "answer": 0,
+    "explanation_en": "Audi refers to hearing or sound (e.g., audiology, audible)."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What does the root 'carcin' mean?",
+    "options": [
+      "Cancer",
+      "Water",
+      "Color",
+      "Cell"
+    ],
+    "answer": 0,
+    "explanation_en": "Carcin means cancer (e.g., carcinoma, carcinogenic)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which root refers to the head?",
+    "options": [
+      "Cephal",
+      "Derm",
+      "Nephr",
+      "Duo"
+    ],
+    "answer": 0,
+    "explanation_en": "Cephal means head (e.g., cephalic, hydrocephalus)."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does the root 'chrom' mean?",
+    "options": [
+      "Color",
+      "Heart",
+      "Colon",
+      "Cord"
+    ],
+    "answer": 0,
+    "explanation_en": "Chrom means color (e.g., chromatic, monochrome)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which roots refer to the skin?",
+    "options": [
+      "Derm / dermato",
+      "Encephal",
+      "Electr",
+      "Hepat"
+    ],
+    "answer": 0,
+    "explanation_en": "Derm/dermato means skin (e.g., dermatitis, dermatology)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What does the root 'nephr' mean?",
+    "options": [
+      "Kidney",
+      "Brain",
+      "Stomach",
+      "Pancreas"
+    ],
+    "answer": 0,
+    "explanation_en": "Nephr means kidney (e.g., nephritis, nephrology)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Which root refers to the brain?",
+    "options": [
+      "Encephal",
+      "Arteri",
+      "Cyt",
+      "Gastr"
+    ],
+    "answer": 0,
+    "explanation_en": "Encephal means brain (e.g., encephalitis, electroencephalogram)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What does the root 'cyt / cyto' mean?",
+    "options": [
+      "Cell",
+      "Tooth",
+      "Life",
+      "Two"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyt/cyto means cell (e.g., cytology, cytoplasm)."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'a-' and 'an-' mean?",
+    "options": [
+      "Without or absence",
+      "Toward",
+      "Around",
+      "Half"
+    ],
+    "answer": 0,
+    "explanation_en": "A-/an- means without or absence (e.g., anesthesia, anuria)."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which prefix means away from?",
+    "options": [
+      "Ab-",
+      "Ad-",
+      "Endo-",
+      "Epi-"
+    ],
+    "answer": 0,
+    "explanation_en": "Ab- means away from (e.g., abnormal, abduction), whereas ad- means toward."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What does the prefix 'ad-' mean?",
+    "options": [
+      "Toward",
+      "Away from",
+      "Without",
+      "Opposite"
+    ],
+    "answer": 0,
+    "explanation_en": "Ad- means toward (e.g., adduction, adhesion)."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "Which prefix means against?",
+    "options": [
+      "Anti-",
+      "Auto-",
+      "Circum-",
+      "Hemi-"
+    ],
+    "answer": 0,
+    "explanation_en": "Anti- means against (e.g., antibiotic, antiseptic)."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What does the prefix 'auto-' mean?",
+    "options": [
+      "Self",
+      "Around",
+      "Half",
+      "Inside"
+    ],
+    "answer": 0,
+    "explanation_en": "Auto- means self (e.g., autoimmune, autograft)."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "Which prefix means around?",
+    "options": [
+      "Circum-",
+      "Contra-",
+      "Dys-",
+      "Ex-"
+    ],
+    "answer": 0,
+    "explanation_en": "Circum- means around (e.g., circumoral, circumduction)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What does the prefix 'dys-' mean?",
+    "options": [
+      "Difficult or bad",
+      "Inside",
+      "Above",
+      "Two"
+    ],
+    "answer": 0,
+    "explanation_en": "Dys- means difficult or bad (e.g., dyspnea, dysphagia)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which prefix means outside?",
+    "options": [
+      "Ecto-",
+      "Endo-",
+      "Ad-",
+      "Sub-"
+    ],
+    "answer": 0,
+    "explanation_en": "Ecto- means outside (e.g., ectopic, ectoderm), whereas endo- means inside."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What does the prefix 'epi-' mean?",
+    "options": [
+      "Above or upon",
+      "Without",
+      "Against",
+      "Out of"
+    ],
+    "answer": 0,
+    "explanation_en": "Epi- means above or upon (e.g., epidermis, epidural)."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What does the prefix 'hemi-' mean?",
+    "options": [
+      "Half",
+      "Self",
+      "All",
+      "Slow"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemi- means half (e.g., hemisphere, hemiplegia)."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What does the suffix '-ectomy' mean?",
+    "options": [
+      "Surgical removal",
+      "Pain",
+      "Inflammation",
+      "Blood condition"
+    ],
+    "answer": 0,
+    "explanation_en": "-ectomy means surgical removal (e.g., appendectomy, mastectomy)."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What does the suffix '-algia' mean?",
+    "options": [
+      "Pain",
+      "Killing",
+      "Specialist",
+      "Record"
+    ],
+    "answer": 0,
+    "explanation_en": "-algia means pain (e.g., arthralgia, neuralgia)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What does the suffix '-emia' mean?",
+    "options": [
+      "Blood condition",
+      "Surgical incision",
+      "Instrument for viewing",
+      "Producing or causing"
+    ],
+    "answer": 0,
+    "explanation_en": "-emia refers to a blood condition (e.g., anemia, leukemia)."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What does the suffix '-itis' mean?",
+    "options": [
+      "Inflammation",
+      "Study of",
+      "Specialist",
+      "Record"
+    ],
+    "answer": 0,
+    "explanation_en": "-itis means inflammation (e.g., bronchitis, gastritis)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What does the suffix '-logy' mean?",
+    "options": [
+      "Study of or science of",
+      "Occurring after",
+      "Within",
+      "Surgical creation of an opening"
+    ],
+    "answer": 0,
+    "explanation_en": "-logy means study of or science of (e.g., biology, cardiology)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is the meaning of the suffix '-ostomy'?",
+    "options": [
+      "Surgical creation of an opening",
+      "Surgical incision",
+      "Recording instrument",
+      "Killing"
+    ],
+    "answer": 0,
+    "explanation_en": "-ostomy means surgical creation of an opening (e.g., colostomy, tracheostomy)."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the meaning of the suffix '-otomy'?",
+    "options": [
+      "Surgical incision",
+      "Inflammation",
+      "Specialist",
+      "Blood condition"
+    ],
+    "answer": 0,
+    "explanation_en": "-otomy means surgical incision (e.g., craniotomy, laparotomy)."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does the suffix '-scope' mean?",
+    "options": [
+      "Instrument for viewing",
+      "Process of recording",
+      "Pain",
+      "Producing"
+    ],
+    "answer": 0,
+    "explanation_en": "-scope means an instrument for viewing (e.g., endoscope, microscope)."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What does the suffix '-gram' mean?",
+    "options": [
+      "Record",
+      "Specialist",
+      "Inflammation",
+      "Killing"
+    ],
+    "answer": 0,
+    "explanation_en": "-gram means record (e.g., electrocardiogram, mammogram)."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What does the suffix '-graphy' mean?",
+    "options": [
+      "Process of recording",
+      "Surgical removal",
+      "Pain",
+      "Without"
+    ],
+    "answer": 0,
+    "explanation_en": "-graphy means process of recording (e.g., electrocardiography, angiography)."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does the prefix 'tachy-' mean in the lecture quiz?",
+    "options": [
+      "Fast",
+      "Above",
+      "Outside",
+      "Higher"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture quiz identifies 'tachy-' as meaning fast."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Every medical word has at least one word root.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that all words have at least one word root."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The combining vowel in a combining form is usually 'o'.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Combining vowels are usually 'o', though others may be used."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "A prefix is placed at the end of a word root to modify its tense.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "A prefix is placed BEFORE a word or word root; a suffix is added to the END."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "The root 'cardi' refers to the heart.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardi/cardio refers to the heart (e.g., cardiology, cardiomyopathy)."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The suffix '-cide' means killing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "-cide means killing (e.g., bactericide, suicide)."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The suffix '-ician' refers to a specialist.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "-ician means specialist (e.g., technician, dietician)."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The prefix 'contra-' means same or identical.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Contra- means against or opposite (e.g., contralateral, contraindication)."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The root 'hepat' refers to the liver.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Hepat refers to the liver."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The suffix '-genic' means producing or causing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "-genic means producing or causing (e.g., pathogenic, carcinogenic)."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The prefixes 'il-', 'im-', and 'in-' can express negation ('not').",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists il-, im-, and in- as prefixes meaning 'not' (with in- also meaning 'into')."
+  }
+]

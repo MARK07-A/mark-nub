@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is pharmacology?",
+    "options": [
+      "The branch of science that studies drugs, how they work, how they are used, and their effects",
+      "The study of adverse chemical effects on living organisms",
+      "The process of adjusting medication doses over time",
+      "The legal trademarking of brand-name medicines"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmacology studies drugs, their mechanisms, uses, and effects."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is toxicology?",
+    "options": [
+      "The study of the adverse effects of chemicals on living organisms",
+      "The movement of drugs through absorption and excretion",
+      "The official approval of off-label drug indications",
+      "The patient's adherence to a prescribed regimen"
+    ],
+    "answer": 0,
+    "explanation_en": "Toxicology focuses on poisons and adverse/toxic effects of chemicals on living organisms."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which four processes are included in pharmacokinetics according to the lecture diagram?",
+    "options": [
+      "Absorption, distribution, biotransformation (metabolism), and excretion",
+      "Titration, compliance, efficacy, and off-label use",
+      "Receptors, agonism, antagonism, and toxicity",
+      "Trademarking, formulation, packaging, and dispensing"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmacokinetics covers how drugs move through the body: absorption, distribution, biotransformation/metabolism, and excretion."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What is pharmacodynamics?",
+    "options": [
+      "The study of the effects of drugs and their mechanisms of action",
+      "The study of how genetics alter drug metabolism",
+      "The removal of free and conjugated drugs via kidneys",
+      "The brand-name marketing of a pharmaceutical"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmacodynamics studies drug effects and mechanisms of action (including receptors)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "How does the lecture define adverse effects?",
+    "options": [
+      "Unintended and undesirable effects caused by a drug",
+      "Substances with no therapeutic effect used as controls",
+      "Reasons to withhold a medication from a patient",
+      "Adjustments made to achieve a desired response"
+    ],
+    "answer": 0,
+    "explanation_en": "Adverse effects are unintended and undesirable effects of a drug."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What are contraindications?",
+    "options": [
+      "Conditions or factors that serve as reasons to withhold a drug",
+      "Situations where food alters drug absorption",
+      "Unapproved clinical uses of a licensed medication",
+      "Genetic variations in drug response"
+    ],
+    "answer": 0,
+    "explanation_en": "Contraindications are conditions or factors that require withholding a drug."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is a drug interaction?",
+    "options": [
+      "A situation in which a substance affects the activity of a drug",
+      "The breakdown of a blood clot by enzymes",
+      "The surgical removal of an endocrine gland",
+      "The standard non-trademarked name of a drug"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows drugs, beverages, and food as substances that can interact with and affect a drug's activity."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is a generic name?",
+    "options": [
+      "The standard name of a drug, not protected by trademark",
+      "The proprietary brand name used for marketing",
+      "An experimental control with no active ingredient",
+      "A dose-titration schedule for chronic disease"
+    ],
+    "answer": 0,
+    "explanation_en": "A generic name is the standard, non-trademarked drug name (e.g., paracetamol)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is a trade name?",
+    "options": [
+      "The brand name under which a drug is sold",
+      "The chemical formula of an active ingredient",
+      "The rate of renal elimination of a drug",
+      "A genetic test for drug sensitivity"
+    ],
+    "answer": 0,
+    "explanation_en": "A trade name is the brand name (e.g., Panadol Advance, Abimol, Paramol)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is a placebo?",
+    "options": [
+      "A substance with no therapeutic effect used as a control in testing new drugs",
+      "A medication that rapidly diminishes receptor response",
+      "A drug used strictly for off-label indications",
+      "A compound derived from sugar that kills bacteria"
+    ],
+    "answer": 0,
+    "explanation_en": "Placebos have no therapeutic effect and serve as controls in drug testing."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is titration in pharmacology?",
+    "options": [
+      "The process of adjusting the dose of a drug to achieve the desired effect",
+      "The filtration of drugs through the hepatic portal vein",
+      "The classification of bacteria as bactericidal",
+      "The documentation of patient allergies"
+    ],
+    "answer": 0,
+    "explanation_en": "Titration adjusts a drug's dose to reach the intended therapeutic effect."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is efficacy?",
+    "options": [
+      "The ability of a drug to produce the desired effect",
+      "The degree to which a patient follows medical advice",
+      "The toxicity of a chemical in living tissue",
+      "The removal of conjugated drugs in bile"
+    ],
+    "answer": 0,
+    "explanation_en": "Efficacy is the ability of a drug or product to provide a beneficial/desired effect."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is excretion?",
+    "options": [
+      "The process of removing a drug from the body",
+      "The binding of a drug to cellular receptors",
+      "The trademark registration of a generic drug",
+      "The increase of a dose during titration"
+    ],
+    "answer": 0,
+    "explanation_en": "Excretion removes a drug from the body (e.g., via renal elimination or biliary/intestinal pathways)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is off-label use?",
+    "options": [
+      "The use of a drug for a purpose not officially approved",
+      "Dispensing a generic drug without a prescription",
+      "Administering a drug past its expiration date",
+      "Withholding a drug due to an allergy"
+    ],
+    "answer": 0,
+    "explanation_en": "Off-label use refers to using a drug for an unapproved purpose."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What is pharmacogenomics?",
+    "options": [
+      "The study of how an individual's genetic makeup affects their response to drugs",
+      "The study of adverse effects of environmental poisons",
+      "The marketing of brand-name analgesics",
+      "The surgical repair of blood vessels"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmacogenomics examines how genetics influence drug response."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is compliance in medication therapy?",
+    "options": [
+      "The degree to which a patient correctly follows medical advice regarding drug therapy",
+      "The ability of a drug to widen blood vessels",
+      "The speed of absorption across the small intestine",
+      "The presence of glucose in the urine"
+    ],
+    "answer": 0,
+    "explanation_en": "Compliance reflects how accurately a patient follows prescribed drug therapy."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "In Table 1, what does the prefix 'anti-' mean, and what example is given?",
+    "options": [
+      "Against or opposing; antihypertensive (lowers blood pressure)",
+      "Slow; bradycardia (slow heart rate)",
+      "Outside; exogenous (external origin)",
+      "Without; analgesic (relieves pain)"
+    ],
+    "answer": 0,
+    "explanation_en": "Anti- means against/opposing (e.g., antihypertensive)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What does the prefix 'brady-' mean in Table 1?",
+    "options": [
+      "Slow",
+      "Fast or rapid",
+      "High or excessive",
+      "Within or inside"
+    ],
+    "answer": 0,
+    "explanation_en": "Brady- means slow (e.g., bradycardia)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is tachyphylaxis according to Table 1?",
+    "options": [
+      "Rapidly diminishing response to a drug",
+      "Abnormally slow heart rate",
+      "A drug that stops bleeding",
+      "High blood lipid levels"
+    ],
+    "answer": 0,
+    "explanation_en": "Tachy- means fast/rapid; tachyphylaxis is a rapidly diminishing response to a drug."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'endo-' and 'exo-' mean in Table 1?",
+    "options": [
+      "Endo- = within/inside; exo- = outside/external",
+      "Endo- = outside/external; exo- = within/inside",
+      "Both mean against/opposing",
+      "Both mean slow/diminished"
+    ],
+    "answer": 0,
+    "explanation_en": "Endogenous is produced inside the body; exogenous is introduced from outside."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "Which prefix refers to nerves, and which refers to blood in Table 1?",
+    "options": [
+      "neuro- (nerve) and hemo-/hemat- (blood)",
+      "hemo-/hemat- (nerve) and neuro- (blood)",
+      "brady- (nerve) and tachy- (blood)",
+      "hypo- (nerve) and hyper- (blood)"
+    ],
+    "answer": 0,
+    "explanation_en": "Neuro- means nerve (e.g., neuroleptic); hemo-/hemat- means blood (e.g., hemostatic)."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What does the prefix 'a-/an-' mean in Table 1?",
+    "options": [
+      "Without or lack of",
+      "High or excessive",
+      "Fast or rapid",
+      "Against or opposing"
+    ],
+    "answer": 0,
+    "explanation_en": "A-/an- means without or lack of (e.g., analgesic)."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "In Table 2, what does the root 'toxico-' mean?",
+    "options": [
+      "Poison",
+      "Drug or medicine",
+      "Sugar",
+      "Cortex"
+    ],
+    "answer": 0,
+    "explanation_en": "Toxico- means poison (e.g., toxicology)."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What does 'dysphagia' mean in Table 2?",
+    "options": [
+      "Difficulty swallowing",
+      "Low blood sugar",
+      "Widening of blood vessels",
+      "Cancer drug treatment"
+    ],
+    "answer": 0,
+    "explanation_en": "Dys- means difficult/abnormal; dysphagia is difficulty swallowing."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What does the root 'narc(o)-' mean in Table 2?",
+    "options": [
+      "Numbness or sleep",
+      "Fat",
+      "Vessel",
+      "Treatment"
+    ],
+    "answer": 0,
+    "explanation_en": "Narc(o)- means numbness or sleep (e.g., narcotic)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What does the root 'therap-' mean in Table 2?",
+    "options": [
+      "Treatment",
+      "Sugar",
+      "Poison",
+      "Cortex"
+    ],
+    "answer": 0,
+    "explanation_en": "Therap- means treatment (e.g., chemotherapy)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is a glycoside according to Table 2?",
+    "options": [
+      "A compound derived from sugar",
+      "A hormone affecting inflammation",
+      "A drug that stops bleeding",
+      "A slow heart rate"
+    ],
+    "answer": 0,
+    "explanation_en": "Glyco- means sugar; glycoside is a compound derived from sugar."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which roots in Table 2 mean fat, vessel, and cortex respectively?",
+    "options": [
+      "lipid(o)-, vaso-, cortic-",
+      "vaso-, cortic-, lipid(o)-",
+      "cortic-, lipid(o)-, vaso-",
+      "pharmaco-, toxico-, therap-"
+    ],
+    "answer": 0,
+    "explanation_en": "Lipid(o)- = fat, vaso- = vessel, cortic- = cortex."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What does a vasodilator do according to Table 2?",
+    "options": [
+      "Widens blood vessels",
+      "Kills bacteria",
+      "Lowers blood lipids",
+      "Induces sleep"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 2 defines a vasodilator as a drug that widens blood vessels."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the difference between '-cide' and '-static' in Table 3?",
+    "options": [
+      "-cide means killing/destroying; -static means stopping/inhibiting",
+      "-cide means stopping/inhibiting; -static means killing/destroying",
+      "Both mean breaking down clots",
+      "Both mean producing cancer"
+    ],
+    "answer": 0,
+    "explanation_en": "Bactericide kills bacteria; bacteriostatic inhibits bacterial growth."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What does the suffix '-lysis' mean in Table 3?",
+    "options": [
+      "Breakdown or destruction",
+      "Causing or producing",
+      "Influencing or affecting",
+      "Blood condition"
+    ],
+    "answer": 0,
+    "explanation_en": "-lysis means breakdown or destruction (e.g., thrombolysis)."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What does 'carcinogenic' mean in Table 3?",
+    "options": [
+      "Cancer-causing",
+      "Heart-affecting",
+      "Clot-dissolving",
+      "Pain-relieving"
+    ],
+    "answer": 0,
+    "explanation_en": "-genic means producing or causing; carcinogenic means cancer-causing."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What does the suffix '-tropic' mean in Table 3?",
+    "options": [
+      "Influencing or affecting",
+      "Killing or destroying",
+      "Stopping or inhibiting",
+      "Disease or disorder"
+    ],
+    "answer": 0,
+    "explanation_en": "-tropic means influencing or affecting (e.g., cardiotropic)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What does the suffix '-emia' mean in Table 3?",
+    "options": [
+      "Blood condition",
+      "Nerve disease",
+      "Breakdown",
+      "Cancer-causing"
+    ],
+    "answer": 0,
+    "explanation_en": "-emia means blood condition (e.g., hypoglycemia)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is neuropathy according to Table 3?",
+    "options": [
+      "Nerve damage or disease",
+      "Low blood sugar",
+      "Breaking down blood clots",
+      "Killing bacteria"
+    ],
+    "answer": 0,
+    "explanation_en": "-pathy means disease or disorder; neuropathy is nerve damage/disease."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which example on the generic/trade name slides is listed as an analgesic and antipyretic?",
+    "options": [
+      "Paracetamol",
+      "Thrombolysis",
+      "Carcinogen",
+      "Hemostatic"
+    ],
+    "answer": 0,
+    "explanation_en": "The slides show paracetamol (generic) and trade names such as Panadol Advance, Abimol, and Paramol as analgesics and antipyretics."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which drug class example in Table 1 stops bleeding?",
+    "options": [
+      "Hemostatic",
+      "Antihypertensive",
+      "Neuroleptic",
+      "Hypoglycemic"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemo-/hemat- refers to blood; a hemostatic drug stops bleeding."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which drug class example in Table 1 lowers blood pressure?",
+    "options": [
+      "Antihypertensive",
+      "Hemostatic",
+      "Analgesic",
+      "Bacteriostatic"
+    ],
+    "answer": 0,
+    "explanation_en": "An antihypertensive lowers blood pressure."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which root in Table 2 refers to drugs or medicine?",
+    "options": [
+      "pharmaco-",
+      "cortic-",
+      "vaso-",
+      "lipid(o)-"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmaco- means drug or medicine."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is a corticosteroid according to Table 2?",
+    "options": [
+      "A hormone affecting inflammation and immune response",
+      "A compound derived from sugar",
+      "A drug that inhibits bacterial growth",
+      "A generic name for paracetamol"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 2 lists corticosteroid as a hormone affecting inflammation/immune response."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Pharmacokinetics describes how drugs move through the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Pharmacokinetics includes absorption, distribution, biotransformation/metabolism, and excretion."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "A generic name is protected by a manufacturer's trademark.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Generic names are standard, non-trademarked names; trade names are brand names."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Titration is the process of adjusting a drug's dose to achieve the desired effect.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines titration as adjusting the dose of a drug to achieve the desired effect."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Off-label use means using a drug for a purpose that is not officially approved.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines off-label use as using a drug for an unapproved purpose."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Pharmacogenomics studies how a patient's genetic makeup affects drug response.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This is the exact definition given in the lecture."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The prefix 'hyper-' means below or low.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Hyper- means high or excessive; hypo- means below or low."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Bacteriostatic drugs kill bacteria rather than inhibiting their growth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "-static means stopping or inhibiting growth; -cide means killing or destroying."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Thrombolysis refers to breaking down blood clots.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Table 3 lists thrombolysis as breaking down blood clots."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Exogenous substances are introduced from outside the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Exo- means outside/external; exogenous means introduced from outside the body."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Compliance measures how accurately a patient follows medical advice regarding drug therapy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines compliance as the degree to which a patient follows medical advice for drug therapy."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which root word means blood vessel?",
+    "options": [
+      "Angi",
+      "Cyan",
+      "Sten",
+      "Coron"
+    ],
+    "answer": 0,
+    "explanation_en": "Angi (and vas/vascul) refers to a blood vessel."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What does the root word 'cyan' mean?",
+    "options": [
+      "Blue",
+      "Narrow",
+      "Hard",
+      "Pulse"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyan means blue (e.g., cyanosis)."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which root word means narrow?",
+    "options": [
+      "Sten",
+      "Aort",
+      "Phleb",
+      "Isch"
+    ],
+    "answer": 0,
+    "explanation_en": "Sten means narrow (e.g., stenosis, angiostenosis)."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What does the root 'scler' mean?",
+    "options": [
+      "Thick or hard",
+      "Dilated vein",
+      "Crown or circle",
+      "Clot"
+    ],
+    "answer": 0,
+    "explanation_en": "Scler means thick, hard, or hardening (e.g., arteriosclerosis)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which root word means hold back?",
+    "options": [
+      "Isch",
+      "Tens",
+      "Varic",
+      "Embol"
+    ],
+    "answer": 0,
+    "explanation_en": "Isch means hold back (e.g., ischemia)."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which root word refers to a vein?",
+    "options": [
+      "Phleb",
+      "Arter",
+      "Coron",
+      "Atri"
+    ],
+    "answer": 0,
+    "explanation_en": "Phleb refers to a vein (e.g., phlebitis, phlebectomy)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What does the root 'varic' mean?",
+    "options": [
+      "Dilated vein",
+      "Muscle",
+      "Clot",
+      "Atrium"
+    ],
+    "answer": 0,
+    "explanation_en": "Varic refers to a dilated vein (e.g., varicosis, varicose veins)."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What does the root 'sphygm' refer to?",
+    "options": [
+      "Heartbeat or pulse",
+      "Aorta",
+      "Blue",
+      "Narrow"
+    ],
+    "answer": 0,
+    "explanation_en": "Sphygm refers to heartbeat or pulse (e.g., sphygmomanometer)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What do the roots 'thromb' and 'embol' refer to?",
+    "options": [
+      "Clot; embolus/vascular blockage",
+      "Atrium; ventricle",
+      "Muscle; nerve",
+      "Pressure; blue"
+    ],
+    "answer": 0,
+    "explanation_en": "Thromb refers to a clot; embol refers to an embolus or vascular blockage."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which roots refer to the atrium, ventricle, and muscle?",
+    "options": [
+      "Atri, ventricul, and myo",
+      "Angi, phleb, and scler",
+      "Cyan, sten, and isch",
+      "Tens, varic, and coron"
+    ],
+    "answer": 0,
+    "explanation_en": "Atri means atrium, ventricul means ventricle, and myo means muscle."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which prefix means around?",
+    "options": [
+      "Peri-",
+      "Endo-",
+      "Sub-",
+      "Trans-"
+    ],
+    "answer": 0,
+    "explanation_en": "Peri- means around (e.g., pericardium, pericarditis)."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What does the prefix 'endo-' mean?",
+    "options": [
+      "Within or inside",
+      "Around",
+      "Between",
+      "Across"
+    ],
+    "answer": 0,
+    "explanation_en": "Endo- means within or inside (e.g., endocardium, endocarditis)."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'inter-' and 'intra-' mean?",
+    "options": [
+      "Inter- means between; intra- means within",
+      "Inter- means within; intra- means between",
+      "Both mean across",
+      "Both mean under"
+    ],
+    "answer": 0,
+    "explanation_en": "Inter- means between (e.g., interatrial septum); intra- means within (e.g., intravenous)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'micro-' and 'macro-' mean?",
+    "options": [
+      "Micro- means small; macro- means large",
+      "Micro- means large; macro- means small",
+      "Both mean many",
+      "Both mean one"
+    ],
+    "answer": 0,
+    "explanation_en": "Micro- means small (e.g., microcirculation); macro- means large (e.g., macrovascular)."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What do the prefixes 'poly-', 'mono-', and 'bi-' mean?",
+    "options": [
+      "Many, one, and two",
+      "One, two, and many",
+      "Slow, fast, and normal",
+      "Across, under, and again"
+    ],
+    "answer": 0,
+    "explanation_en": "Poly- means many, mono- means one, and bi- means two."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What does the prefix 're-' mean in cardiovascular terms like reperfusion?",
+    "options": [
+      "Again",
+      "Without",
+      "Against",
+      "Within"
+    ],
+    "answer": 0,
+    "explanation_en": "Re- means again (e.g., reperfusion, revascularization)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which suffix means sudden involuntary muscle contraction?",
+    "options": [
+      "-spasm",
+      "-megaly",
+      "-rrhage",
+      "-scopy"
+    ],
+    "answer": 0,
+    "explanation_en": "-spasm means sudden involuntary muscle contraction (e.g., angiospasm)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What does the suffix '-megaly' mean?",
+    "options": [
+      "Enlargement",
+      "Tumor",
+      "Disease",
+      "Suturing"
+    ],
+    "answer": 0,
+    "explanation_en": "-megaly means enlargement (e.g., cardiomegaly)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What do '-rrhage' and '-rrhaphy' mean?",
+    "options": [
+      "-rrhage is excessive bleeding; -rrhaphy is surgical suturing",
+      "-rrhage is surgical suturing; -rrhaphy is excessive bleeding",
+      "Both mean rhythm disorder",
+      "Both mean visual examination"
+    ],
+    "answer": 0,
+    "explanation_en": "-rrhage means excessive bleeding (hemorrhage); -rrhaphy means surgical suturing (cardiorrhaphy)."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What does '-rrhythmia' mean?",
+    "options": [
+      "Rhythm disorder",
+      "Hardening",
+      "Narrowing",
+      "Pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "-rrhythmia means rhythm disorder (e.g., arrhythmia, dysrhythmia)."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What does '-scopy' mean?",
+    "options": [
+      "Visual examination",
+      "Recording instrument",
+      "Tumor",
+      "Inflammation"
+    ],
+    "answer": 0,
+    "explanation_en": "-scopy means visual examination (e.g., cardioscopy, angioscopy)."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which three layers of an artery wall are shown in the lecture diagram?",
+    "options": [
+      "Tunica intima, tunica media, and tunica adventitia",
+      "Endocardium, myocardium, and epicardium",
+      "Visceral pleura, parietal pleura, and mediastinum",
+      "Epidermis, dermis, and subcutis"
+    ],
+    "answer": 0,
+    "explanation_en": "The artery diagram labels tunica intima (endothelium), tunica media (smooth muscle and elastic fibers), and tunica adventitia (collagen fibers)."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is angiospasm?",
+    "options": [
+      "Abnormal muscular contractions of smooth muscles in blood vessel walls",
+      "Bulging of an arterial wall",
+      "Inflammation of a vein",
+      "Persistent low blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Angiospasm is abnormal contraction of the smooth muscles forming blood vessel walls."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is angiostenosis?",
+    "options": [
+      "Narrowing of a blood vessel reducing blood flow",
+      "Tumor of a blood vessel",
+      "Surgical suturing of a vein",
+      "Measurement of blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Angiostenosis is narrowing of a blood vessel, reducing blood flow."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is cyanosis?",
+    "options": [
+      "Blue tinge of the skin and mucous membranes, usually from oxygen deficiency",
+      "Persistent high blood pressure",
+      "Dilated leg veins",
+      "Clot blocking the aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyanosis is a blue tinge of skin and mucous membranes usually caused by tissue oxygen deficiency."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How is an aneurysm described in the lecture?",
+    "options": [
+      "A non-constructed word for an abnormal bulging of an arterial wall",
+      "Inflammation of the aorta",
+      "Surgical removal of a vein",
+      "Rapid heart rate"
+    ],
+    "answer": 0,
+    "explanation_en": "An aneurysm is a non-constructed word meaning an abnormal bulging of an arterial wall (saccular or fusiform)."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is angiocarditis?",
+    "options": [
+      "Inflammation of the heart and blood vessels, often from widespread bacterial infection",
+      "Fatty plaque inside an artery",
+      "Absence of blood flow to the toes",
+      "Procedure to measure blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Angiocarditis (angi/o/card/itis) is inflammation of the heart and blood vessels."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is an angioma?",
+    "options": [
+      "A tumor arising from a blood vessel forming a benign mass or skin coloring",
+      "A blood clot in a coronary artery",
+      "A prosthetic heart valve",
+      "A low arterial blood gas reading"
+    ],
+    "answer": 0,
+    "explanation_en": "Angioma is a tumor arising from a blood vessel."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is aortitis?",
+    "options": [
+      "Inflammation of the aorta, often caused by bacterial infection",
+      "Hardening of the coronary arteries",
+      "Dilated valves in the heart",
+      "Low blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Aortitis is inflammation of the aorta."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What is the difference between arteriosclerosis and atherosclerosis?",
+    "options": [
+      "Arteriosclerosis is hardening/thickening of arteries; atherosclerosis is a specific type with fatty plaque on inner walls",
+      "Arteriosclerosis is fatty plaque; atherosclerosis is vein inflammation",
+      "Both refer only to varicose veins",
+      "Neither affects blood flow"
+    ],
+    "answer": 0,
+    "explanation_en": "Atherosclerosis is a specific type of arteriosclerosis characterized by fatty plaque forming on arterial inner walls."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What is ischemia?",
+    "options": [
+      "Abnormally low flow of blood to tissues (congenital or from occlusion)",
+      "Persistently high blood pressure",
+      "Blue coloration of the lips",
+      "Surgical removal of a stent"
+    ],
+    "answer": 0,
+    "explanation_en": "Ischemia is abnormally low blood flow to tissues."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What is phlebitis?",
+    "options": [
+      "Inflammation of a vein",
+      "Inflammation of the aorta",
+      "Bulging of an artery",
+      "Drawing arterial blood"
+    ],
+    "answer": 0,
+    "explanation_en": "Phlebitis is inflammation of a vein."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "How does varicosis develop according to the lecture?",
+    "options": [
+      "Damaged valves allow reverse blood flow and pooling, resulting in an abnormally dilated vein",
+      "Fatty plaque blocks the coronary arteries",
+      "Bacterial infection destroys the pericardium",
+      "Smooth muscle spasms narrow the aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "When valves malfunction, blood pools and dilates the vein (varicosis/varicose veins)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What is angiography?",
+    "options": [
+      "Diagnostic imaging using contrast medium to produce angiograms via X-ray, MRI, or CAT scan",
+      "Surgical removal of a varicose vein",
+      "Manual chest compressions",
+      "Inflammation of heart valves"
+    ],
+    "answer": 0,
+    "explanation_en": "Angiography introduces contrast medium into the bloodstream to capture angiograms."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is balloon angioplasty?",
+    "options": [
+      "Surgical repair of a blood vessel by inserting and inflating a balloon to unblock it",
+      "Puncturing a vein for blood donation",
+      "Measuring arterial blood pressure",
+      "Grafting a leg vein onto the aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "Balloon angioplasty inflates a balloon inside a narrowed vessel to restore flow."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is phlebectomy and what is phlebotomy?",
+    "options": [
+      "Phlebectomy is surgical removal of a vein; phlebotomy is puncturing a vein to draw/donate blood",
+      "Phlebectomy is drawing blood; phlebotomy is inflating a stent",
+      "Both mean suturing the heart",
+      "Both mean measuring blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Phlebectomy removes a vein (-ectomy); phlebotomy incises/punctures a vein (-tomy, venipuncture)."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What is the purpose of a coronary stent?",
+    "options": [
+      "An artificial spacer/form used to hold open a vessel or prevent closure after angioplasty",
+      "A device that records ECG waveforms",
+      "A blood-thinning medication",
+      "A valve replacement for the tricuspid valve"
+    ],
+    "answer": 0,
+    "explanation_en": "A coronary stent keeps an artery open after angioplasty."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is sphygmomanometry?",
+    "options": [
+      "Measuring arterial blood pressure using a sphygmomanometer",
+      "Imaging coronary arteries with contrast",
+      "Removing a blocked artery segment",
+      "Delivering rescue breaths"
+    ],
+    "answer": 0,
+    "explanation_en": "Sphygmomanometry is the measurement of arterial blood pressure."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What does CPR stand for in the lecture?",
+    "options": [
+      "Cardiopulmonary Resuscitation (chest compressions and artificial ventilation)",
+      "Coronary Perfusion Repair",
+      "Central Pulmonary Radiography",
+      "Cardiac Pulse Recording"
+    ],
+    "answer": 0,
+    "explanation_en": "CPR uses chest compressions to maintain circulation and artificial ventilation to restore breathing."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does CABG stand for?",
+    "options": [
+      "Coronary Artery Bypass Graft",
+      "Cardio-Aortic Balloon Guide",
+      "Central Arterial Blood Gas",
+      "Circulatory Angiogram Bypass Group"
+    ],
+    "answer": 0,
+    "explanation_en": "CABG removes a blood vessel from one area and grafts it around a blocked coronary artery."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The root 'cardi' refers to the heart.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardi refers to the heart."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Hypertension means persistently low blood pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Hypertension is persistently high blood pressure; hypotension is persistently low blood pressure."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Arteriopathy is a general term referring to any disease of the arteries.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Arteriopathy refers to any arterial disease."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "A healthcare professional who performs phlebotomy is called a phlebotomist.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that the professional performing phlebotomy/venipuncture is a phlebotomist."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The prefix 'anti-' means against.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Anti- means against (e.g., anticoagulant, antihypertensive)."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The suffix '-oma' means inflammation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "-oma means tumor; -itis means inflammation."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "The suffix '-tension' means pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "-tension means pressure (e.g., hypertension, hypotension)."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "The prefix 'sub-' means under.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Sub- means under (e.g., subclavian artery, subendocardial)."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "The suffix '-graphy' means the process of recording.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "-graphy refers to the recording process (e.g., angiography, electrocardiography)."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "In CABG, a vessel such as a vein from the leg or internal mammary artery can bypass a coronary narrowing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The CABG diagram shows both a vein graft from the leg and the left internal mammary artery."
+  }
+]

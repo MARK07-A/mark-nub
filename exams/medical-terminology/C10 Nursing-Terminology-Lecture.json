@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which lecturer and course are credited on the title slide of C10 Nursing-Terminology-Lecture.pdf?",
+    "options": [
+      "Dr. Fady Magdy; Medical Terminology",
+      "Dr. Naguib Nagy Naguib; Anatomy",
+      "Dr. Ahmed Hassan; Pharmacology",
+      "Dr. Sara Mansour; Pathophysiology"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide lists Dr. Fady Magdy teaching Medical Terminology for first-year nursing students."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "How many themes, terms, and minutes are listed on the lecture overview?",
+    "options": [
+      "6 themes, 30 terms, 90-minute lecture",
+      "5 themes, 25 terms, 60-minute lecture",
+      "6 themes, 50 terms, 120-minute lecture",
+      "4 themes, 20 terms, 45-minute lecture"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide states 30 terms, 6 themes, and a 90-minute lecture."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which 5 terms belong to Theme 1 (The Care Process)?",
+    "options": [
+      "Nursing, Patient, Admission, Discharge, Assessment",
+      "Diagnosis, Treatment, Care Plan, Nursing Intervention, Documentation",
+      "Vital Signs, SpO2, Patient Safety, Edema, Cyanosis",
+      "Sterilization, Disinfection, Aseptic Technique, Hygiene, Specimen"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 1 covers Nursing, Patient, Admission, Discharge, and Assessment."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "How does the lecture define nursing?",
+    "options": [
+      "The profession concerned with promoting health, preventing illness, caring for sick individuals, and supporting recovery",
+      "The surgical removal of damaged tissue from a wound",
+      "The laboratory examination of blood and urine samples",
+      "The insertion of a catheter into a body cavity"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 01 defines nursing as promoting health, preventing illness, caring for the sick, and supporting recovery."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is a patient according to Term 02?",
+    "options": [
+      "An individual who receives medical or nursing care",
+      "A clinician who writes medical diagnoses",
+      "A laboratory technician who processes specimens",
+      "A family member who signs discharge papers"
+    ],
+    "answer": 0,
+    "explanation_en": "A patient is an individual receiving medical or nursing care."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What is admission in the care process?",
+    "options": [
+      "Accepting a patient into a healthcare facility for examination, treatment, or care",
+      "Releasing a patient after treatment is complete",
+      "Recording nursing outcomes in the chart",
+      "Applying a sterile dressing to an incision"
+    ],
+    "answer": 0,
+    "explanation_en": "Admission is the process of accepting a patient into a healthcare facility."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What is discharge according to Term 04?",
+    "options": [
+      "Formally releasing a patient after completing required treatment or when hospital care is no longer necessary",
+      "Measuring oxygen saturation with a pulse oximeter",
+      "Administering fluids directly into a vein",
+      "Eliminating bacterial spores with steam"
+    ],
+    "answer": 0,
+    "explanation_en": "Discharge is the formal release of a patient from a healthcare facility."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which methods are included in assessment according to Term 05?",
+    "options": [
+      "Observation, interviewing, physical examination, and reviewing medical records",
+      "Autoclaving, spraying, scrubbing, and masking",
+      "Cannulation, infusion, aspiration, and suturing",
+      "Radiography, biopsy, endoscopy, and lavage"
+    ],
+    "answer": 0,
+    "explanation_en": "Assessment systematically collects and evaluates health information via observation, interviewing, physical exam, and record review."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which 5 terms belong to Theme 2 (Clinical Reasoning)?",
+    "options": [
+      "Diagnosis, Treatment, Care Plan, Nursing Intervention, Documentation",
+      "Nursing, Patient, Admission, Discharge, Assessment",
+      "Dehydration, Injection, IV Therapy, Catheterization, Wound Dressing",
+      "Sterilization, Disinfection, Aseptic Technique, Hygiene, Specimen"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 2 covers Diagnosis, Treatment, Care Plan, Nursing Intervention, and Documentation."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is diagnosis according to Term 06?",
+    "options": [
+      "Identification of a disease, health condition, or patient problem based on clinical findings",
+      "A written schedule of visiting hours",
+      "Abnormal fluid buildup in interstitial tissue",
+      "Cleaning inanimate surfaces with chemicals"
+    ],
+    "answer": 0,
+    "explanation_en": "Diagnosis identifies a disease, condition, or problem from clinical findings."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "How does the lecture define treatment?",
+    "options": [
+      "Medical or nursing interventions used to manage disease, relieve symptoms, or improve health",
+      "Formal paperwork for ending a hospital stay",
+      "A sample of body material for lab testing",
+      "Bluish discoloration of the skin"
+    ],
+    "answer": 0,
+    "explanation_en": "Treatment encompasses medical or nursing interventions to manage disease or relieve symptoms."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What does a care plan outline according to Term 08?",
+    "options": [
+      "Nursing problems, expected outcomes, interventions, and evaluation methods for an individual patient",
+      "Hospital budget allocations and staffing ratios",
+      "Manufacturer instructions for pulse oximeters",
+      "Contaminated waste disposal schedules"
+    ],
+    "answer": 0,
+    "explanation_en": "A care plan is a written document outlining problems, expected outcomes, interventions, and evaluation."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is a nursing intervention?",
+    "options": [
+      "Any action performed by a nurse to improve or maintain a patient's health",
+      "A physician's billing code",
+      "A deficit of body water",
+      "A laboratory reference range"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 09 defines a nursing intervention as any nurse action to improve or maintain health."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is documentation according to Term 10?",
+    "options": [
+      "Accurate and organized recording of patient information, assessments, interventions, and outcomes",
+      "Verbal handoff without written records",
+      "Sterilizing surgical forceps",
+      "Checking arterial pulse oximetry"
+    ],
+    "answer": 0,
+    "explanation_en": "Documentation is the accurate, organized recording of care data and outcomes."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which four commonly measured vital signs are listed in Term 11?",
+    "options": [
+      "Temperature, pulse, respiratory rate, and blood pressure",
+      "SpO2, blood glucose, pain score, and weight",
+      "Heart rate, capillary refill, urine output, and pupils",
+      "Temperature, hemoglobin, sodium, and creatinine"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 11 lists temperature, pulse, respiratory rate, and blood pressure."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "How does Term 12 define oxygen saturation (SpO2)?",
+    "options": [
+      "Percentage of hemoglobin binding sites occupied by oxygen in arterial blood, estimated by pulse oximetry",
+      "Total volume of fluid infused intravenously per hour",
+      "Number of breaths per minute at rest",
+      "Pressure exerted by blood on arterial walls"
+    ],
+    "answer": 0,
+    "explanation_en": "SpO2 is arterial hemoglobin oxygen saturation estimated via pulse oximetry."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which elements are included under patient safety in Term 13?",
+    "options": [
+      "Correct patient ID, medication safety, infection prevention, fall prevention, communication, and documentation",
+      "Only surgical sterilization and specimen labeling",
+      "Only dietary counseling and discharge planning",
+      "Only vital sign monitoring and IV therapy"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient safety prevents avoidable harm through ID, medication/infection/fall prevention, communication, and documentation."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is edema according to Term 14?",
+    "options": [
+      "Abnormal accumulation of fluid in the interstitial spaces of body tissues",
+      "Loss of more water than taken in",
+      "Absence of microbial life on instruments",
+      "A surgical cut made to drain a wound"
+    ],
+    "answer": 0,
+    "explanation_en": "Edema is abnormal interstitial fluid accumulation."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is cyanosis associated with in Term 15?",
+    "options": [
+      "Bluish or purplish skin/mucous membrane discoloration associated with increased deoxygenated hemoglobin",
+      "Yellowish discoloration from excess bile",
+      "Redness from localized friction",
+      "Dryness from decreased sebum"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyanosis is bluish/purplish discoloration linked to increased deoxygenated hemoglobin."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which 5 terms belong to Theme 4 (Fluids and Procedures)?",
+    "options": [
+      "Dehydration, Injection, IV Therapy, Catheterization, Wound Dressing",
+      "Vital Signs, SpO2, Patient Safety, Edema, Cyanosis",
+      "Diagnosis, Treatment, Care Plan, Nursing Intervention, Documentation",
+      "Sterilization, Disinfection, Aseptic Technique, Hygiene, Specimen"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 4 covers Dehydration, Injection, IV Therapy, Catheterization, and Wound Dressing."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "How does Term 16 define dehydration?",
+    "options": [
+      "A condition in which the body loses more water than it takes in, causing a water deficit",
+      "Excessive fluid retention in the ankles",
+      "Infusion of dextrose into a vein",
+      "Contamination of a sterile field"
+    ],
+    "answer": 0,
+    "explanation_en": "Dehydration results from losing more water than taken in."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is an injection according to Term 17?",
+    "options": [
+      "Administering a medication or prescribed substance using a needle and syringe or appropriate device",
+      "Draining urine from the bladder via gravity bag",
+      "Applying gauze over a superficial scrape",
+      "Wiping a countertop with disinfectant"
+    ],
+    "answer": 0,
+    "explanation_en": "Injection delivers medication or a prescribed substance via needle/syringe or similar device."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is intravenous (IV) therapy?",
+    "options": [
+      "Administering fluids, medications, or prescribed solutions directly into a vein",
+      "Inserting a tube into the stomach for feeding",
+      "Collecting sputum in a sterile cup",
+      "Measuring body temperature orally"
+    ],
+    "answer": 0,
+    "explanation_en": "IV therapy delivers fluids or medications directly into a vein."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is catheterization according to Term 19?",
+    "options": [
+      "Inserting a catheter into a body cavity or passage to drain or administer fluids",
+      "Recording nursing outcomes in a chart",
+      "Eliminating spores using pressurized steam",
+      "Assessing a patient at admission"
+    ],
+    "answer": 0,
+    "explanation_en": "Catheterization inserts a catheter into a cavity/passage to drain or administer fluids."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is the purpose of wound dressing in Term 20?",
+    "options": [
+      "Applying an appropriate material to a wound to protect it and support healing",
+      "Identifying a patient's wrist band",
+      "Calculating arterial oxygen saturation",
+      "Reducing deoxygenated hemoglobin"
+    ],
+    "answer": 0,
+    "explanation_en": "Wound dressing protects a wound and supports healing."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "Which 5 terms belong to Theme 5 (Infection Control and Hygiene)?",
+    "options": [
+      "Sterilization, Disinfection, Aseptic Technique, Hygiene, Specimen",
+      "Nursing, Patient, Admission, Discharge, Assessment",
+      "Dehydration, Injection, IV Therapy, Catheterization, Wound Dressing",
+      "Vital Signs, SpO2, Patient Safety, Edema, Cyanosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 5 covers Sterilization, Disinfection, Aseptic Technique, Hygiene, and Specimen."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What distinguishes sterilization from disinfection in the lecture?",
+    "options": [
+      "Sterilization eliminates all microbial life including spores; disinfection may not reliably destroy bacterial spores",
+      "Disinfection eliminates all spores; sterilization only cleans countertops",
+      "Sterilization is only for skin; disinfection is only for blood",
+      "They are identical processes"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 21 states sterilization eliminates all microbial life including bacterial spores, whereas Term 22 notes disinfection may not reliably destroy spores."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Where does disinfection act according to Term 22?",
+    "options": [
+      "On inanimate objects",
+      "Inside arterial hemoglobin",
+      "In the interstitial space",
+      "On the patient's wrist ID"
+    ],
+    "answer": 0,
+    "explanation_en": "Disinfection eliminates many or all pathogenic microorganisms on inanimate objects."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What is aseptic technique?",
+    "options": [
+      "Practices used to prevent contamination by microorganisms during clinical procedures",
+      "A written nursing care plan",
+      "A deficit of body water",
+      "A formal hospital discharge"
+    ],
+    "answer": 0,
+    "explanation_en": "Aseptic technique prevents microbial contamination during clinical procedures."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "How does Term 24 define hygiene?",
+    "options": [
+      "Practices that maintain cleanliness and promote health",
+      "Surgical insertion of a venous line",
+      "Diagnostic labeling of a disease",
+      "Pulse oximetry monitoring"
+    ],
+    "answer": 0,
+    "explanation_en": "Hygiene refers to practices that maintain cleanliness and promote health."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which common specimens are listed in Term 25?",
+    "options": [
+      "Blood, urine, stool, and sputum",
+      "Saliva, sweat, tears, and sebum",
+      "Bone, cartilage, fascia, and synovium",
+      "Air, oxygen, carbon dioxide, and nitrogen"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 25 lists blood, urine, stool, and sputum as common specimens."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which nursing responsibilities are listed for specimens in Term 25?",
+    "options": [
+      "Proper collection, labeling, handling, and transportation",
+      "Prescription, compounding, dispensing, and billing",
+      "Autoclaving, packaging, indexing, and archiving",
+      "Intubation, ventilation, extubation, and suctioning"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses ensure proper collection, labeling, handling, and transportation of specimens."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "Which theme is listed as Theme 06 on the agenda?",
+    "options": [
+      "Mobility and Safety (5 terms)",
+      "The Care Process (5 terms)",
+      "Fluids and Procedures (5 terms)",
+      "Infection Control and Hygiene (5 terms)"
+    ],
+    "answer": 0,
+    "explanation_en": "The agenda lists Theme 06 as Mobility and Safety with 5 terms."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What is the subtitle of Theme 1 (The Care Process)?",
+    "options": [
+      "How a patient moves through care, and who is involved",
+      "Turning findings into a plan, an action and a record",
+      "Reading the body's signals and keeping the patient safe",
+      "Breaking the chain of infection at every step"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 1's subtitle is 'How a patient moves through care, and who is involved'."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is the subtitle of Theme 2 (Clinical Reasoning)?",
+    "options": [
+      "Turning findings into a plan, an action and a record",
+      "Fluid balance and the common bedside procedures",
+      "Breaking the chain of infection at every step",
+      "How a patient moves through care, and who is involved"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 2's subtitle is 'Turning findings into a plan, an action and a record'."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is the subtitle of Theme 3 (Monitoring the Patient)?",
+    "options": [
+      "Reading the body's signals and keeping the patient safe",
+      "Fluid balance and the common bedside procedures",
+      "Breaking the chain of infection at every step",
+      "Turning findings into a plan, an action and a record"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 3's subtitle is 'Reading the body's signals and keeping the patient safe'."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What is the subtitle of Theme 4 (Fluids and Procedures)?",
+    "options": [
+      "Fluid balance and the common bedside procedures",
+      "Breaking the chain of infection at every step",
+      "How a patient moves through care, and who is involved",
+      "Reading the body's signals and keeping the patient safe"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 4's subtitle is 'Fluid balance and the common bedside procedures'."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the subtitle of Theme 5 (Infection Control and Hygiene)?",
+    "options": [
+      "Breaking the chain of infection at every step",
+      "Fluid balance and the common bedside procedures",
+      "Turning findings into a plan, an action and a record",
+      "How a patient moves through care, and who is involved"
+    ],
+    "answer": 0,
+    "explanation_en": "Theme 5's subtitle is 'Breaking the chain of infection at every step'."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which illustration is shown alongside Term 21 (Sterilization)?",
+    "options": [
+      "An autoclave/steam sterilizer holding instruments",
+      "A finger pulse oximeter",
+      "A urine collection cup and blood tubes",
+      "A nurse pouring water for a wilted plant"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 21 depicts a steam sterilizer containing surgical instruments."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which illustration is shown alongside Term 16 (Dehydration)?",
+    "options": [
+      "A nurse offering water to a wilted plant in cracked soil",
+      "A nurse holding a stethoscope clipboard at admission",
+      "A blue-tipped hand showing cyanosis",
+      "A gloved hand applying gauze to a forearm"
+    ],
+    "answer": 0,
+    "explanation_en": "Term 16 uses a nurse and a wilted plant in dry soil to illustrate dehydration."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Admission is the formal process of releasing a patient after completing treatment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Admission is accepting a patient into a facility; discharge is releasing them."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Assessment involves observation, interviewing, physical examination, and reviewing medical records.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 05."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "A care plan outlines nursing problems, expected outcomes, interventions, and evaluation methods.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 08."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Oxygen saturation (SpO2) is estimated by pulse oximetry.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 12."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Edema is a deficit of body water caused by losing more water than taken in.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Edema is abnormal interstitial fluid accumulation; dehydration is a water deficit."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Intravenous (IV) therapy administers fluids or medications directly into a vein.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 18."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Sterilization is a validated process that eliminates all forms of microbial life, including bacterial spores.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 21."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Disinfection reliably destroys all bacterial spores on inanimate objects.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Term 22 states disinfection may not reliably destroy bacterial spores."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Aseptic technique refers to practices used to prevent contamination by microorganisms during clinical procedures.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 23."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Blood, urine, stool, and sputum are listed as common specimens in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches Term 25."
+  }
+]

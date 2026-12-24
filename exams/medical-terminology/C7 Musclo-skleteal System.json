@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which causes are explicitly listed under the lecture's definition of orthopedics?",
+    "options": [
+      "Infections, tumor, endocrine disease, and inherited disorders",
+      "Viral hepatitis, gallstones, and ulcers",
+      "Autoimmune demyelination and arrhythmias",
+      "Dehydration, anemia, and hypertension"
+    ],
+    "answer": 0,
+    "explanation_en": "The orthopedic slide defines it as the branch of medicine focusing on skeletal and muscular diseases caused by infections, tumor, endocrine disease, and inherited disorders."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is arthralgia according to the lecture?",
+    "options": [
+      "Joint pain, commonly following joint injury",
+      "Inflammation of the red bone marrow",
+      "Lateral curvature of the spine",
+      "Surgical removal of bone tissue"
+    ],
+    "answer": 0,
+    "explanation_en": "Arthralgia is defined as joint pain, often reported after a joint injury."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "What is achondroplasia?",
+    "options": [
+      "A genetic disease causing dwarfism with abnormally short limbs and stature",
+      "A bacterial infection of the first metatarsophalangeal joint",
+      "Age-related bone density loss in postmenopausal women",
+      "A deliberate bone break to correct a defect"
+    ],
+    "answer": 0,
+    "explanation_en": "Achondroplasia is a genetic condition causing dwarfism ('little person') with short limbs and stature."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What causes a bunion according to the lecture?",
+    "options": [
+      "Abnormal enlargement of the joint at the base of the big toe due to bursa inflammation",
+      "Lack of calcium or Vitamin D in childhood",
+      "Trauma to the vertebral column",
+      "Twisting force along the femoral shaft"
+    ],
+    "answer": 0,
+    "explanation_en": "A bunion is an abnormal enlargement at the base of the big toe caused by inflammation of a bursa."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the effect of a displaced or compound fracture mentioned in the lecture?",
+    "options": [
+      "Abnormal alignment of bone pieces",
+      "Complete absence of pain",
+      "Hardening of the articular cartilage",
+      "Fusion of the vertebral disks"
+    ],
+    "answer": 0,
+    "explanation_en": "The fracture slide notes that a displaced or compound fracture causes abnormal alignment of bone pieces."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "How does the lecture define a greenstick fracture?",
+    "options": [
+      "A slight fissure in the bone, not a complete break",
+      "A break caused by twisting force",
+      "A surgical replacement of the hip socket",
+      "Removal of the femoral head"
+    ],
+    "answer": 0,
+    "explanation_en": "A greenstick fracture is an incomplete break (a slight fissure in the bone)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What causes a spiral fracture, and what clinical concern is noted when it is found in the arm?",
+    "options": [
+      "Twisting; when in the arm, it may be investigated as a symptom of abuse",
+      "Vitamin D deficiency; investigated as rickets",
+      "Bursa inflammation; investigated as a bunion",
+      "Postmenopausal aging; investigated as osteoporosis"
+    ],
+    "answer": 0,
+    "explanation_en": "A spiral fracture results from twisting, and an arm spiral fracture may be investigated for abuse."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "What is scoliosis?",
+    "options": [
+      "A lateral curvature of the spine",
+      "An anterior curve in the lumbar region",
+      "A posterior humpback curve in the upper thoracic spine",
+      "Inflammation of the red bone marrow"
+    ],
+    "answer": 0,
+    "explanation_en": "Scoliosis is a lateral curvature of the spine."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Where does lordosis occur according to the lecture?",
+    "options": [
+      "Anterior curve of the spine in the lumbar region",
+      "Lateral curve of the cervical spine",
+      "Posterior curve of the sacrum",
+      "Joint at the base of the big toe"
+    ],
+    "answer": 0,
+    "explanation_en": "Lordosis is an anterior curve of the spine in the lumbar region."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "What is kyphosis commonly described as in the lecture?",
+    "options": [
+      "Upper thoracic curve of the spine bending posteriorly (humpback)",
+      "Lateral S-shaped curvature of the spine",
+      "Loss of bone density in the hip",
+      "Artificial limb fitting"
+    ],
+    "answer": 0,
+    "explanation_en": "Kyphosis is a posterior curvature of the upper thoracic spine, often called humpback."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is osteoporosis, and in whom is it noted as a common result of aging?",
+    "options": [
+      "Abnormal loss of bone density; common in postmenopausal women",
+      "Bacterial infection of the marrow; common in infants",
+      "Twisting fracture of the humerus; common in athletes",
+      "Inflammation of the bursa; common in runners"
+    ],
+    "answer": 0,
+    "explanation_en": "Osteoporosis is abnormal bone density loss, commonly seen in postmenopausal women."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which dietary deficiencies cause rickets according to the lecture?",
+    "options": [
+      "Lack of adequate calcium and/or Vitamin D",
+      "Lack of Vitamin B12 and iron",
+      "Excess sodium and potassium",
+      "Lack of Vitamin A and zinc"
+    ],
+    "answer": 0,
+    "explanation_en": "Rickets results from inadequate calcium and/or Vitamin D, softening bones and causing bowed legs/growth retardation in children."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which manifestations of rickets in a child are mentioned?",
+    "options": [
+      "Bowed legs and growth retardation",
+      "Humpback thoracic curve and jaundice",
+      "Enlarged big-toe joint and fever",
+      "Paralysis below the neck"
+    ],
+    "answer": 0,
+    "explanation_en": "The rickets slide notes bowed legs and growth retardation in children."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is osteomyelitis?",
+    "options": [
+      "Inflammation of the red bone marrow, often from bacterial infection",
+      "Surgical fitting of arch supports",
+      "Anterior curvature of the lumbar spine",
+      "Replacement of the knee joint"
+    ],
+    "answer": 0,
+    "explanation_en": "Osteomyelitis is painful inflammation of red bone marrow, often bacterial."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does chiropractic therapy focus on?",
+    "options": [
+      "Manipulation of bones and joints, especially the spinal column, for pain relief",
+      "Antibiotic infusion into red bone marrow",
+      "Implantation of metallic knee condyles",
+      "Genetic screening for dwarfism"
+    ],
+    "answer": 0,
+    "explanation_en": "Chiropractic manipulates bones and joints—especially the spine—to relieve pain."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the medical term for an artificial limb on the orthotics slide?",
+    "options": [
+      "Prosthesis",
+      "Osteoclasis",
+      "Ostectomy",
+      "Arthralgia"
+    ],
+    "answer": 0,
+    "explanation_en": "The orthotics slide gives 'prosthesis' as the medical term for an artificial limb."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "Which components are labeled on the traditional orthotics diagram?",
+    "options": [
+      "Heel cup and arch support",
+      "Femoral stem and acetabular cup",
+      "Vertebral disk and spinal cord",
+      "Tibial plateau and patellar button"
+    ],
+    "answer": 0,
+    "explanation_en": "Traditional orthotics in the diagram include a heel cup and arch support."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is an ostectomy?",
+    "options": [
+      "Surgical removal of bone tissue to remove unwanted bony formations",
+      "Deliberately breaking a bone to correct malunion",
+      "Manipulating the spinal column by hand",
+      "Fitting a shoe lift"
+    ],
+    "answer": 0,
+    "explanation_en": "Ostectomy is surgical excision of bone tissue."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What does the FHO postoperative image show?",
+    "options": [
+      "Removal of the femoral head",
+      "Lateral curvature of the lumbar spine",
+      "Greenstick fissure of the clavicle",
+      "Total knee implant placement"
+    ],
+    "answer": 0,
+    "explanation_en": "The FHO postoperative image notes that the femoral head has been removed."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is osteoclasis?",
+    "options": [
+      "Deliberately breaking a bone to correct a defect or improperly healed fracture",
+      "Inflammation of the red bone marrow",
+      "A lateral curve of the spine",
+      "A soft-tissue foot lift"
+    ],
+    "answer": 0,
+    "explanation_en": "Osteoclasis is intentional bone fracturing to correct a defect or malunion."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What does SCI stand for, and what may it cause?",
+    "options": [
+      "Spinal Cord Injury; may cause paralysis below the vertebral level of injury",
+      "Skeletal Cartilage Inflammation; may cause bunions",
+      "Subchondral Cyst Infection; may cause rickets",
+      "Spinal Column Instability; may cause dwarfism"
+    ],
+    "answer": 0,
+    "explanation_en": "SCI is Spinal Cord Injury, trauma to the vertebral column that can paralyze areas below the injury level."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which structures are labeled on the SCI diagram?",
+    "options": [
+      "Spinal cord, bone, and vertebral disk",
+      "Femoral head, acetabulum, and labrum",
+      "Calcaneus, talus, and metatarsals",
+      "Patella, meniscus, and collateral ligaments"
+    ],
+    "answer": 0,
+    "explanation_en": "The SCI diagram labels the spinal cord, bone, and vertebral disk."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What does THR stand for?",
+    "options": [
+      "Total Hip Replacement",
+      "Thoracic Herniation Repair",
+      "Tibial Hemiarthroplasty Revision",
+      "Tendon Harvest Reconstruction"
+    ],
+    "answer": 0,
+    "explanation_en": "THR stands for Total Hip Replacement."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How does the lecture describe THR?",
+    "options": [
+      "Replacing the worn or damaged ball or ball-and-socket feature of the hip with an implant",
+      "Breaking the femur to lengthen the leg",
+      "Removing the lumbar vertebral disks",
+      "Applying an arch support insert"
+    ],
+    "answer": 0,
+    "explanation_en": "THR replaces the damaged ball or ball-and-socket hip structure with an implant."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What does TKA stand for?",
+    "options": [
+      "Total Knee Arthroplasty",
+      "Transverse Knee Alignment",
+      "Tibial Keyed Arthrodesis",
+      "Thoracic Kyphosis Assessment"
+    ],
+    "answer": 0,
+    "explanation_en": "TKA stands for Total Knee Arthroplasty."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is TKA?",
+    "options": [
+      "Surgical repair and implants in a worn or damaged knee",
+      "Manual manipulation of the cervical spine",
+      "Lab test for bone marrow bacteria",
+      "Genetic dwarfism"
+    ],
+    "answer": 0,
+    "explanation_en": "TKA is surgical repair using implants for a worn or damaged knee."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which pair of spinal conditions represents opposite sagittal directions in the lecture?",
+    "options": [
+      "Lordosis (anterior lumbar curve) and kyphosis (posterior upper thoracic curve)",
+      "Osteoporosis and osteomyelitis",
+      "THR and TKA",
+      "Ostectomy and osteoclasis"
+    ],
+    "answer": 0,
+    "explanation_en": "Lordosis curves anteriorly in the lumbar region; kyphosis curves posteriorly in the upper thoracic region."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "Which fracture example is labeled on the hip fracture slide?",
+    "options": [
+      "Displaced femoral neck fracture",
+      "Greenstick clavicular fracture",
+      "Colles wrist fracture",
+      "Compression thoracic fracture"
+    ],
+    "answer": 0,
+    "explanation_en": "The hip fracture slide specifically labels a displaced femoral neck fracture."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "In the twin brothers photo for achondroplasia, which twin has the condition?",
+    "options": [
+      "The twin on the right",
+      "The twin on the left",
+      "Both twins equally",
+      "Neither twin"
+    ],
+    "answer": 0,
+    "explanation_en": "The caption states that the twin brother on the right has achondroplasia."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which orthopedic appliance examples are listed under orthotics?",
+    "options": [
+      "Lifts, artificial limbs, and retraction devices",
+      "Cast saws, screws, and plates",
+      "MRI coils and goniometers",
+      "Oral bisphosphonates"
+    ],
+    "answer": 0,
+    "explanation_en": "Orthotics involves lifts, artificial limbs (prostheses), and retraction devices."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which condition is illustrated with a 'Normal bone matrix' comparison?",
+    "options": [
+      "Osteoporosis",
+      "Scoliosis",
+      "Bunion",
+      "Chiropractic"
+    ],
+    "answer": 0,
+    "explanation_en": "The osteoporosis slide compares normal bone matrix with osteoporotic bone."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which condition is characterized by 'Degeneration of the spinal joints' in its diagram?",
+    "options": [
+      "Scoliosis",
+      "Rickets",
+      "Osteoclasis",
+      "THR"
+    ],
+    "answer": 0,
+    "explanation_en": "The scoliosis diagram labels degeneration of the spinal joints alongside lateral spinal curvature."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the primary goal of chiropractic manipulation stated in the lecture?",
+    "options": [
+      "To give pain relief",
+      "To replace the femoral head",
+      "To supplement Vitamin D",
+      "To excise tumors"
+    ],
+    "answer": 0,
+    "explanation_en": "The chiropractic slide states it focuses on manipulation to give pain relief."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which term describes a broken bone in general?",
+    "options": [
+      "Fracture",
+      "Lordosis",
+      "Ostectomy",
+      "Orthotics"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines a fracture as a broken bone."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which procedure removes unwanted bony formations?",
+    "options": [
+      "Ostectomy",
+      "SCI",
+      "Kyphosis",
+      "Arthralgia"
+    ],
+    "answer": 0,
+    "explanation_en": "Ostectomy is surgical removal of bone tissue to eliminate unwanted bony formations."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which condition is described as 'Bone infection' in the osteomyelitis diagram?",
+    "options": [
+      "Osteomyelitis",
+      "Achondroplasia",
+      "Lordosis",
+      "TKA"
+    ],
+    "answer": 0,
+    "explanation_en": "Osteomyelitis is labeled as bone infection/inflammation of red bone marrow."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which anatomical region is affected by a bunion?",
+    "options": [
+      "Joint at the base of the big toe",
+      "Upper thoracic vertebrae",
+      "Red marrow of the humerus",
+      "Lumbar vertebral disks"
+    ],
+    "answer": 0,
+    "explanation_en": "A bunion enlarges the joint at the base of the big toe."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What is the main difference between ostectomy and osteoclasis in the lecture?",
+    "options": [
+      "Ostectomy removes bone tissue; osteoclasis deliberately breaks a bone to correct a defect/malunion",
+      "Ostectomy is nonsurgical; osteoclasis is an imaging test",
+      "Ostectomy treats dwarfism; osteoclasis treats osteoporosis",
+      "They are identical terms"
+    ],
+    "answer": 0,
+    "explanation_en": "Ostectomy excises bone, whereas osteoclasis intentionally fractures bone for correction."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which procedure is shown with 'Before' and 'After' joint-surface implants for the knee?",
+    "options": [
+      "TKA",
+      "SCI",
+      "Kyphosis",
+      "Osteomyelitis"
+    ],
+    "answer": 0,
+    "explanation_en": "Total Knee Arthroplasty (TKA) shows before/after surgical repair and implants in the knee."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which lecture author is credited on the title slide of C7 Musclo-skleteal System_2.pdf?",
+    "options": [
+      "Dr. Fady Magdy",
+      "Dr. Ahmed Hassan",
+      "Dr. Sara Mansour",
+      "Dr. Omar Khaled"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide lists Dr. Fady Magdy as the presenter."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Arthralgia refers to joint pain.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Arthralgia is defined as joint pain."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Achondroplasia is an acquired dietary deficiency of Vitamin D.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Achondroplasia is a genetic disease causing dwarfism; rickets is linked to calcium/Vitamin D deficiency."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "A greenstick fracture is a complete fracture with total separation of bone ends.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "A greenstick fracture is a slight fissure and not a complete break."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Scoliosis is a lateral curvature of the spine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's definition of scoliosis."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Osteoporosis is an abnormal loss of bone density.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's definition of osteoporosis."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Rickets can cause bowed legs and growth retardation in children.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The rickets slide explicitly states this."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Osteomyelitis is inflammation of the red bone marrow.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's definition of osteomyelitis."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Prosthesis is the medical term for an artificial limb.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The orthotics slide defines prosthesis as an artificial limb."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Spinal Cord Injury (SCI) can result in paralysis below the vertebral level of injury.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's SCI slide."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "THR stands for Total Knee Arthroplasty.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "THR stands for Total Hip Replacement; TKA stands for Total Knee Arthroplasty."
+  }
+]

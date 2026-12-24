@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "How does the lecture define constipation?",
+    "options": [
+      "Infrequent or incomplete bowel movement, often with hard fecal matter",
+      "Frequent, watery bowel movement with severe inflammation",
+      "Recurring backflow of stomach contents into the esophagus",
+      "Inflammation of the gums caused by bacteria"
+    ],
+    "answer": 0,
+    "explanation_en": "Constipation is an infrequent or incomplete bowel movement where stool is often hard."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "What is dysentery according to the lecture?",
+    "options": [
+      "An acute inflammation of the GI tract with severe diarrhea",
+      "Bad breath caused by bacteria on the tongue",
+      "Twisting of the small intestine causing obstruction",
+      "A lab test for hidden blood in stool"
+    ],
+    "answer": 0,
+    "explanation_en": "Dysentery is defined as acute GI tract inflammation accompanied by severe diarrhea."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "On the Bristol Stool Chart, which type is described as separate hard lumps, like nuts (hard to pass)?",
+    "options": [
+      "Type 1",
+      "Type 3",
+      "Type 5",
+      "Type 7"
+    ],
+    "answer": 0,
+    "explanation_en": "Bristol Stool Chart Type 1 consists of separate hard lumps, like nuts."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "On the Bristol Stool Chart, what is Type 4?",
+    "options": [
+      "Like a sausage or snake, smooth and soft",
+      "Watery, no solid pieces, entirely liquid",
+      "Fluffy pieces with ragged edges, mushy stool",
+      "Sausage-shaped but lumpy"
+    ],
+    "answer": 0,
+    "explanation_en": "Bristol Stool Chart Type 4 is described as smooth and soft, like a sausage or snake."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "On the Bristol Stool Chart, what is Type 7?",
+    "options": [
+      "Watery, no solid pieces; entirely liquid",
+      "Soft blobs with clear-cut edges",
+      "Like a sausage with cracks on its surface",
+      "Separate hard lumps"
+    ],
+    "answer": 0,
+    "explanation_en": "Type 7 is entirely liquid watery stool with no solid pieces."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What is dyspepsia commonly called?",
+    "options": [
+      "Indigestion",
+      "Constipation",
+      "Cirrhosis",
+      "Polyposis"
+    ],
+    "answer": 0,
+    "explanation_en": "Dyspepsia is commonly called indigestion, involving stomach or esophageal pain/discomfort."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "How does the lecture distinguish flatus from flatulence?",
+    "options": [
+      "Flatus is gas/air in the GI tract; flatulence is expelling that gas through the anus",
+      "Flatus is vomiting; flatulence is swallowing air",
+      "Flatus is biliary stone; flatulence is liver fibrosis",
+      "They mean identical surgical procedures"
+    ],
+    "answer": 0,
+    "explanation_en": "Flatus describes gas or air in the GI tract, and flatulence is expulsion of gas through the anus."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which two terms are listed as synonyms for a stomach ache?",
+    "options": [
+      "Gastrodynia and gastralgia",
+      "Cheilitis and gingivitis",
+      "Gavage and lavage",
+      "Anorexia and bulimia"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture equates gastrodynia and gastralgia as a stomach ache."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What is halitosis?",
+    "options": [
+      "Bad breath",
+      "Inflamed, cracked lips",
+      "Gastric ulceration",
+      "Colonic polyps"
+    ],
+    "answer": 0,
+    "explanation_en": "Halitosis means bad breath, linked in the diagram to bacteria on the tongue surface."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "How does the lecture contrast anorexia and bulimia?",
+    "options": [
+      "Anorexia is refusal to eat; bulimia is a binge-and-purge pattern (overeating followed by vomiting)",
+      "Anorexia is overeating; bulimia is refusal to drink water",
+      "Both are bacterial infections of the gums",
+      "Both are forms of gallstones"
+    ],
+    "answer": 0,
+    "explanation_en": "Anorexia is refusal to eat, while bulimia involves overeating followed by vomiting."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What is cheilitis, and which vitamin deficiency may it indicate?",
+    "options": [
+      "Inflammation/splitting of the lips or mouth corners; may indicate Vitamin B deficiency",
+      "Inflammation of the peritoneum; indicates Vitamin K deficiency",
+      "Erosion of the duodenum; indicates Vitamin C deficiency",
+      "Twisting of the colon; indicates Vitamin D deficiency"
+    ],
+    "answer": 0,
+    "explanation_en": "Cheilitis is lip inflammation/splitting and may indicate a Vitamin B deficiency."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "What is cholelithiasis?",
+    "options": [
+      "The condition of gallstones in the gallbladder",
+      "Chronic scarring of the liver",
+      "Inflammation of the gums",
+      "Surgical opening into the ileum"
+    ],
+    "answer": 0,
+    "explanation_en": "Cholelithiasis refers to stones (gallstones) in the gallbladder."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "According to the hepatitis slide, how is Hepatitis A transmitted?",
+    "options": [
+      "Via contaminated food",
+      "Via blood only",
+      "Via airborne droplets",
+      "Via insect bites"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states Hepatitis A is transmitted via contaminated food (and Hepatitis E via contaminated water)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "According to the hepatitis slide, how are Hepatitis B and D transmitted?",
+    "options": [
+      "Via bodily fluids",
+      "Via contaminated water",
+      "Via unpasteurized milk",
+      "Via soil contact"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists bodily fluids as the transmission route for Hepatitis B and D, and blood for Hepatitis C."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What happens to liver cells in cirrhosis according to the lecture?",
+    "options": [
+      "They are lost and gradually replaced by fat cells and connective tissue",
+      "They regenerate into functional gallbladder stones",
+      "They harden into calcified polyps",
+      "They enlarge into gastric ulcers"
+    ],
+    "answer": 0,
+    "explanation_en": "Cirrhosis is a chronic, progressive liver disease with loss of liver cells replaced by fat and connective tissue."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "Which common causes of cirrhosis are mentioned in the lecture?",
+    "options": [
+      "Alcoholism and viral infections such as Hepatitis B and C",
+      "Gingivitis and halitosis",
+      "Constipation and flatulence",
+      "Appendicitis and diverticulosis"
+    ],
+    "answer": 0,
+    "explanation_en": "The cirrhosis slide notes alcoholism and viral infections (Hepatitis B and C) as common causes."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is colitis, and what symptoms may occur?",
+    "options": [
+      "Inflammation of the colon; excessive peristaltic contractions, mucus production, and cramps",
+      "Inflammation of the lips; splitting at the corners of the mouth",
+      "Stones in the common bile duct; jaundice only",
+      "Backflow of acid into the esophagus; chest burning"
+    ],
+    "answer": 0,
+    "explanation_en": "Colitis is inflammation of the colon with cramps, mucus production, and excessive peristalsis."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "Where does a duodenal ulcer form compared with a gastric ulcer?",
+    "options": [
+      "In the duodenum of the small intestine; gastric ulcers are in the stomach",
+      "In the rectum; gastric ulcers are in the esophagus",
+      "In the gallbladder; gastric ulcers are in the colon",
+      "In the pharynx; gastric ulcers are in the ileum"
+    ],
+    "answer": 0,
+    "explanation_en": "An ulcer is an erosion/sore; duodenal ulcers occur in the duodenum and gastric ulcers in the stomach."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is gingivitis?",
+    "options": [
+      "Inflammation of the gums (gingiva), usually caused by bacteria",
+      "Twisting of the small intestine",
+      "Removal of the colon",
+      "Cleansing of the stomach"
+    ],
+    "answer": 0,
+    "explanation_en": "Gingivitis is bacterial inflammation of the gums at the tooth-gum junction."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is the peritoneum, and why can peritonitis be dangerous?",
+    "options": [
+      "The membrane lining the abdominopelvic cavity and most organs; inflammation is usually bacterial and can be life-threatening",
+      "A tube used for enteral feeding; can cause bad breath",
+      "A stool chart scale; can cause constipation",
+      "A benign lip fissure; can cause anemia"
+    ],
+    "answer": 0,
+    "explanation_en": "Peritonitis is inflammation of the peritoneum, typically bacterial and potentially life-threatening."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What are polyps in polyposis?",
+    "options": [
+      "Abnormal small masses of tissue growing inward from the wall of a hollow organ",
+      "Calcified stones inside the gallbladder",
+      "Spasms of the esophageal sphincter",
+      "Bacterial plaques on the gums"
+    ],
+    "answer": 0,
+    "explanation_en": "Polyposis involves polyps growing inward and may increase cancer risk."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is volvulus?",
+    "options": [
+      "Twisting of the small intestine forming an obstruction",
+      "Chronic inflammation of the gums",
+      "Stones in the gallbladder",
+      "A lab test for occult blood"
+    ],
+    "answer": 0,
+    "explanation_en": "Volvulus occurs when the small intestine twists and obstructs, risking severe complications."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What does the Fecal Occult Blood Test (FOBT) detect, and what conditions may it indicate?",
+    "options": [
+      "Blood in a fecal sample; may indicate hemorrhoids, polyposis, or colorectal cancer",
+      "Hepatitis A antibodies in saliva; indicates gallstones",
+      "Stomach acid levels; indicates bulimia",
+      "Bacterial counts on the tongue; indicates halitosis"
+    ],
+    "answer": 0,
+    "explanation_en": "FOBT detects hidden blood in stool, associated with hemorrhoids, polyposis, or colorectal cancer."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "How does the lecture distinguish gastric lavage, colonic irrigation, and enema?",
+    "options": [
+      "Gastric lavage cleanses the stomach; colonic irrigation cleanses the colon; enema removes fecal blockage from colon/rectum",
+      "All three are surgical incisions through the abdominal wall",
+      "All three are visual camera examinations of the esophagus",
+      "Enema feeds the patient; gavage removes stones"
+    ],
+    "answer": 0,
+    "explanation_en": "Each procedure has a distinct cleansing/evacuation target described on the gastric lavage slide."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is gavage?",
+    "options": [
+      "Feeding a patient through a tube inserted into the nose, down the esophagus, into the stomach",
+      "Visualizing the colon with a fiber-optic scope",
+      "Making a midline abdominal incision",
+      "Testing stool for hidden blood"
+    ],
+    "answer": 0,
+    "explanation_en": "Gavage is enteral tube feeding into the stomach."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What instruments are used in GI endoscopy?",
+    "options": [
+      "A long, flexible tube with fiber optics, a camera, and surgical tools",
+      "A weighted heel cup and arch support",
+      "A metric ruler and specimen card",
+      "An external spinal brace"
+    ],
+    "answer": 0,
+    "explanation_en": "GI endoscopy uses a flexible fiber-optic endoscope with a camera and surgical tools."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is an ileostomy?",
+    "options": [
+      "A surgical opening through the abdominal wall into the ileum (stoma) when the colon is removed",
+      "A cleansing wash of the stomach",
+      "A test for blood in feces",
+      "A viral liver infection"
+    ],
+    "answer": 0,
+    "explanation_en": "An ileostomy creates a stoma from the ileum through the abdominal wall as an alternative anus."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What is a laparotomy?",
+    "options": [
+      "A surgical incision through the abdominal wall, often from base of sternum to pubic bone",
+      "A visual scan of the gallbladder stones",
+      "An oral medication for indigestion",
+      "A stool-consistency chart"
+    ],
+    "answer": 0,
+    "explanation_en": "Laparotomy is an abdominal wall incision; the diagram shows midline and quadrant incisions."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What causes the burning sensation in GERD according to the lecture?",
+    "options": [
+      "Recurring backflow (reflux) of stomach contents into the esophagus, likely due to a weak sphincter",
+      "Bacteria on the gingival junction",
+      "Twisting of the ileum",
+      "Low dietary Vitamin B"
+    ],
+    "answer": 0,
+    "explanation_en": "GERD (Gastroesophageal Reflux Disease) involves reflux of stomach contents into the esophagus."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "How does the lecture define vomiting under N & V?",
+    "options": [
+      "Regurgitation of stomach contents due to involuntary muscle spasms",
+      "Infrequent passage of hard stool",
+      "Inflammation of the peritoneum",
+      "Removal of the femoral head"
+    ],
+    "answer": 0,
+    "explanation_en": "Nausea is queasiness/dizziness with an urge to vomit; vomiting is involuntary regurgitation of stomach contents."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which illnesses are listed as examples associated with N & V?",
+    "options": [
+      "Seasickness, food poisoning, or stomach flu",
+      "Rickets, scoliosis, and bunion",
+      "Osteoporosis and achondroplasia",
+      "Asthma and bronchitis"
+    ],
+    "answer": 0,
+    "explanation_en": "The N & V slide cites seasickness, food poisoning, and stomach flu."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which incision types are labeled on the laparotomy diagram?",
+    "options": [
+      "Midline, right/left upper quadrant, and right/left lower quadrant incisions",
+      "Cervical, thoracic, and lumbar incisions",
+      "Radial, ulnar, and femoral incisions",
+      "Aural, nasal, and ocular incisions"
+    ],
+    "answer": 0,
+    "explanation_en": "The laparotomy diagram displays midline and upper/lower quadrant abdominal incisions."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is the alternative opening created during an ileostomy called?",
+    "options": [
+      "Stoma",
+      "Bursa",
+      "Sphincter",
+      "Gingiva"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture calls the surgical opening a stoma."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "Which organs are labeled on the flatus diagram?",
+    "options": [
+      "Large intestine (colon), small intestine, and rectum",
+      "Liver, gallbladder, and pancreas",
+      "Esophagus, pharynx, and trachea",
+      "Kidneys, ureters, and bladder"
+    ],
+    "answer": 0,
+    "explanation_en": "The flatus diagram labels the large intestine (colon), small intestine, and rectum."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "Which ulcer sites are shown on the ulcer diagram?",
+    "options": [
+      "Esophageal ulcer, gastric ulcer, and duodenal ulcer",
+      "Oral ulcer, rectal ulcer, and cecal ulcer",
+      "Hepatic ulcer, splenic ulcer, and renal ulcer",
+      "Lingual ulcer, labial ulcer, and tonsillar ulcer"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram identifies esophageal, gastric, and duodenal ulcers."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "Which condition causes a yellow-orange discoloration of the skin in the cirrhosis slide?",
+    "options": [
+      "Cirrhosis",
+      "Gingivitis",
+      "Cheilitis",
+      "Constipation"
+    ],
+    "answer": 0,
+    "explanation_en": "The cirrhosis slide notes that it causes a yellow-orange discoloration of the skin."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Where is gas produced in the lower digestive tract according to the flatus slide?",
+    "options": [
+      "By the action of bacteria on food",
+      "By hydrochloric acid in the gallbladder",
+      "By bile salts in the esophagus",
+      "By salivary amylase on the lips"
+    ],
+    "answer": 0,
+    "explanation_en": "The slide states gas is produced by bacterial action on food in the lower digestive tract."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which structure is shown containing gallstones in the cholelithiasis diagram?",
+    "options": [
+      "Gallbladder",
+      "Appendix",
+      "Sigmoid colon",
+      "Esophagus"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows gallstones inside the gallbladder near the common bile duct."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which type on the Bristol Stool Chart is described as 'Soft blobs with clear-cut edges (passed easily)'?",
+    "options": [
+      "Type 5",
+      "Type 1",
+      "Type 2",
+      "Type 6"
+    ],
+    "answer": 0,
+    "explanation_en": "Bristol Stool Chart Type 5 consists of soft blobs with clear-cut edges."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What does the abbreviation GERD stand for?",
+    "options": [
+      "Gastroesophageal Reflux Disease",
+      "Gastric Enteric Resection Disorder",
+      "Gallbladder Emptying Retention Disease",
+      "Generalized Esophageal Rupture Diagnosis"
+    ],
+    "answer": 0,
+    "explanation_en": "GERD stands for Gastroesophageal Reflux Disease."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Diarrhea is defined as frequent, watery bowel movements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines diarrhea as frequent, watery bowel movements."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Bristol Stool Chart Type 2 is described as watery with no solid pieces.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Type 2 is sausage-shaped but lumpy; Type 7 is watery with no solid pieces."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Halitosis refers to bad breath.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Halitosis is defined as bad breath."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Bulimia is characterized by the refusal to eat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Anorexia is refusal to eat; bulimia is a binge-and-purge eating pattern."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Cholelithiasis refers to gallstones in the gallbladder.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Cholelithiasis is the general condition of gallstones."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Hepatitis E is transmitted via contaminated water according to the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The hepatitis slide lists contaminated water as the transmission route for Hepatitis E."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Peritonitis is inflammation of the peritoneum and is usually bacterial.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's definition of peritonitis."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Volvulus occurs when the small intestine twists and forms an obstruction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's definition of volvulus."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Gavage is a laboratory test performed on stool to detect hidden blood.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Gavage is tube feeding into the stomach; FOBT is the fecal occult blood test."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "GERD involves recurring backflow of stomach contents into the esophagus.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "GERD is recurring reflux of stomach contents into the esophagus."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which structures are listed as main components of the integumentary system in the lecture?",
+    "options": [
+      "Skin, hair, nails, sweat glands, and sebaceous glands",
+      "Skin, bones, cartilage, ligaments, and tendons",
+      "Epidermis, periosteum, fascia, and synovium",
+      "Hair follicles, lymph nodes, arteries, and veins"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists skin, hair, nails, sweat glands, and sebaceous glands as the main components."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which main functions of the integumentary system are listed on the functions slide?",
+    "options": [
+      "Protection, temperature regulation, sensation, excretion, and prevention of fluid loss",
+      "Digestion, absorption, filtration, coagulation, and respiration",
+      "Hemopoiesis, mineral storage, hormone synthesis, and locomotion",
+      "Conduction, contraction, oxygenation, and immunity"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists protection, temperature regulation, sensation, excretion, and prevention of fluid loss."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which layer of the skin is described as the outer protective layer?",
+    "options": [
+      "Epidermis",
+      "Dermis",
+      "Hypodermis",
+      "Subcutaneous tissue"
+    ],
+    "answer": 0,
+    "explanation_en": "The epidermis is the outer protective layer of the skin."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which skin layer contains blood vessels, nerves, hair follicles, and sweat and oil glands?",
+    "options": [
+      "Dermis",
+      "Epidermis",
+      "Stratum corneum",
+      "Nail bed"
+    ],
+    "answer": 0,
+    "explanation_en": "The dermis contains blood vessels, nerves, hair follicles, and sweat/oil glands."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What is the primary role of the hypodermis (subcutaneous layer) according to the lecture?",
+    "options": [
+      "Subcutaneous fat layer for cushioning and insulation",
+      "Keratinization of the nail plate",
+      "Secretion of sweat onto the epidermis",
+      "Pigmentation of the hair shaft"
+    ],
+    "answer": 0,
+    "explanation_en": "The hypodermis is the subcutaneous fat layer providing cushioning and insulation."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "Which epidermal layers are labeled on the cross-section diagram?",
+    "options": [
+      "Stratum corneum, stratum spinosum, and stratum basale",
+      "Papillary dermis, reticular dermis, and endodermis",
+      "Perichondrium, periosteum, and endosteum",
+      "Lunula, cuticle, and matrix"
+    ],
+    "answer": 0,
+    "explanation_en": "The cross-section labels stratum corneum, stratum spinosum, and stratum basale under the epidermis."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which sensory receptors are labeled in the skin cross-section diagram?",
+    "options": [
+      "Meissner's corpuscle and Pacinian corpuscle",
+      "Rods and cones",
+      "Baroreceptors and chemoreceptors",
+      "Golgi tendon organs and muscle spindles"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels Meissner's corpuscle (touch receptor) and Pacinian corpuscle."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which muscle is attached to the hair follicle in the cross-section diagram?",
+    "options": [
+      "Arrector pili muscle",
+      "Sartorius muscle",
+      "Masseter muscle",
+      "Deltoid muscle"
+    ],
+    "answer": 0,
+    "explanation_en": "The cross-section labels the arrector pili muscle beside the sebaceous gland and hair follicle."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "In acne vulgaris, what does 'vulgaris' mean according to the lecture?",
+    "options": [
+      "Common",
+      "Inflamed",
+      "Dry",
+      "Deep"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes: acne = skin condition, vulgaris = common."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which features characterize eczema according to the lecture?",
+    "options": [
+      "Itching, redness, inflammation, and dry skin",
+      "Friction scraping with no inflammation",
+      "Bluish discoloration from hypoxia",
+      "Loss of scalp hair only"
+    ],
+    "answer": 0,
+    "explanation_en": "Eczema is characterized by itching, redness, inflammation, and dry skin."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "How does the lecture define an abrasion?",
+    "options": [
+      "Superficial damage caused by friction",
+      "A surgical cut in the skin",
+      "An open sore from tissue loss",
+      "A tumor of melanocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "An abrasion is superficial skin damage caused by friction."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "How does the lecture define a laceration?",
+    "options": [
+      "A cut or tear in the skin",
+      "Excessive sweating",
+      "Abnormal paleness of the skin",
+      "Hard structure covering fingertips"
+    ],
+    "answer": 0,
+    "explanation_en": "A laceration is defined as a cut or tear in the skin."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What is an incision according to the lecture?",
+    "options": [
+      "A surgical cut in the skin",
+      "Superficial friction damage",
+      "Inflammation of oil glands",
+      "Bluish skin discoloration"
+    ],
+    "answer": 0,
+    "explanation_en": "An incision is a surgical cut in the skin."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What is an ulcer according to the lecture?",
+    "options": [
+      "An open sore caused by loss of skin or tissue",
+      "A smooth, elevated touch receptor",
+      "Excessive sebum discharge",
+      "Normal subcutaneous fat"
+    ],
+    "answer": 0,
+    "explanation_en": "An ulcer is an open sore caused by loss of skin or tissue."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "Which causes of a burn are listed in the lecture?",
+    "options": [
+      "Heat, chemicals, electricity, radiation, or friction",
+      "Viruses, bacteria, fungi, or parasites",
+      "Vitamin deficiencies or dehydration",
+      "Autoimmune antibodies or allergens"
+    ],
+    "answer": 0,
+    "explanation_en": "The burn slide lists heat, chemicals, electricity, radiation, or friction."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is pruritus?",
+    "options": [
+      "Itching of the skin",
+      "Redness of the skin",
+      "Excessive sweating",
+      "Hair loss"
+    ],
+    "answer": 0,
+    "explanation_en": "Pruritus is defined as itching of the skin."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What is erythema?",
+    "options": [
+      "Redness of the skin",
+      "Unusual paleness",
+      "Hair loss",
+      "Itching"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythema refers to redness of the skin."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is diaphoresis?",
+    "options": [
+      "Excessive sweating",
+      "Reduced oxygenation",
+      "Loss of hair",
+      "Open sore"
+    ],
+    "answer": 0,
+    "explanation_en": "Diaphoresis is defined as excessive sweating."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is alopecia?",
+    "options": [
+      "Partial or complete loss of hair",
+      "Inflammation of the dermis",
+      "Excessive sebum flow",
+      "Surgical cut"
+    ],
+    "answer": 0,
+    "explanation_en": "Alopecia is partial or complete loss of hair."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What causes cyanosis according to the lecture?",
+    "options": [
+      "Bluish discoloration of the skin due to reduced oxygenation",
+      "Excessive secretion of sebum",
+      "Friction against the epidermis",
+      "Tumor of melanocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyanosis is bluish discoloration of the skin caused by reduced oxygenation."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is pallor?",
+    "options": [
+      "Unusual paleness of the skin",
+      "Redness of the skin",
+      "Itching of the skin",
+      "Friction burn"
+    ],
+    "answer": 0,
+    "explanation_en": "Pallor is defined as unusual paleness of the skin."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What does the prefix 'hyper-' mean, and which example is given?",
+    "options": [
+      "Excessive / above normal; hyperhidrosis",
+      "Below normal; hypohidrosis",
+      "Under; subcutaneous",
+      "Within; intradermal"
+    ],
+    "answer": 0,
+    "explanation_en": "The prefix table gives hyper- = excessive/above normal (example: hyperhidrosis)."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What does the prefix 'hypo-' mean, and which example is given?",
+    "options": [
+      "Below normal; hypohidrosis",
+      "Upon / above; epidermis",
+      "Within; intradermal",
+      "Excessive; hyperhidrosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypo- means below normal, exemplified by hypohidrosis."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What does the prefix 'intra-' mean, and which example is given?",
+    "options": [
+      "Within; intradermal",
+      "Under; subcutaneous",
+      "Above; epidermis",
+      "Excessive; hyperhidrosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Intra- means within, exemplified by intradermal."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What does the prefix 'epi-' mean, and which example is given?",
+    "options": [
+      "Upon / above; epidermis",
+      "Under; subcutaneous",
+      "Within; intradermal",
+      "Below normal; hypohidrosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Epi- means upon or above, exemplified by epidermis."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What does the prefix 'sub-' mean, and which example is given?",
+    "options": [
+      "Under; subcutaneous",
+      "Above; epidermis",
+      "Within; intradermal",
+      "Excessive; hyperhidrosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Sub- means under, exemplified by subcutaneous."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which root words in the lecture mean 'skin'?",
+    "options": [
+      "dermat/o, derm/o, and cutane/o",
+      "seb/o, kerat/o, and melan/o",
+      "erythr/o, cyan/o, and pall/o",
+      "epi-, hypo-, and intra-"
+    ],
+    "answer": 0,
+    "explanation_en": "The root-word table lists dermat/o, derm/o, and cutane/o as meanings for skin."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What does the root 'seb/o' mean, and which example is given?",
+    "options": [
+      "Sebum; seborrhea",
+      "Hard tissue / keratin; keratosis",
+      "Black / pigment; melanoma",
+      "Red; erythroderma"
+    ],
+    "answer": 0,
+    "explanation_en": "Seb/o means sebum, exemplified by seborrhea."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What does the root 'kerat/o' mean, and which example is given?",
+    "options": [
+      "Hard tissue / keratin; keratosis",
+      "Sebum; seborrhea",
+      "Skin; dermatitis",
+      "Red; erythroderma"
+    ],
+    "answer": 0,
+    "explanation_en": "Kerat/o means hard tissue or keratin, exemplified by keratosis."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "What does the root 'melan/o' mean, and which example is given?",
+    "options": [
+      "Black / pigment; melanoma",
+      "Red; erythroderma",
+      "Sebum; seborrhea",
+      "Skin; dermatosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Melan/o means black or pigment, exemplified by melanoma."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "What does the root 'erythr/o' mean, and which example is given?",
+    "options": [
+      "Red; erythroderma",
+      "Black / pigment; melanoma",
+      "Sebum; seborrhea",
+      "Hard tissue; keratosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Erythr/o means red, exemplified by erythroderma."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What does the suffix '-itis' mean, and which integumentary example is given?",
+    "options": [
+      "Inflammation; dermatitis",
+      "Abnormal condition; dermatosis",
+      "Tumor/mass; melanoma",
+      "Study of; dermatology"
+    ],
+    "answer": 0,
+    "explanation_en": "-itis means inflammation, exemplified by dermatitis (inflammation of the skin)."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What does the suffix '-osis' mean, and which example is given?",
+    "options": [
+      "Abnormal condition; dermatosis",
+      "Disease/disorder; dermatopathy",
+      "Flow/discharge; seborrhea",
+      "Specialist; dermatologist"
+    ],
+    "answer": 0,
+    "explanation_en": "-osis means abnormal condition, exemplified by dermatosis."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What does the suffix '-oma' mean, and which example is given?",
+    "options": [
+      "Tumor/mass; melanoma",
+      "Inflammation; dermatitis",
+      "Study of; dermatology",
+      "Flow/discharge; seborrhea"
+    ],
+    "answer": 0,
+    "explanation_en": "-oma means tumor or mass, exemplified by melanoma (tumor of melanocytes)."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What does the suffix '-logy' mean, and which example is given?",
+    "options": [
+      "Study of; dermatology",
+      "Specialist; dermatologist",
+      "Disease/disorder; dermatopathy",
+      "Inflammation; dermatitis"
+    ],
+    "answer": 0,
+    "explanation_en": "-logy means study of, exemplified by dermatology."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What does the suffix '-logist' mean, and which example is given?",
+    "options": [
+      "Specialist; dermatologist",
+      "Study of; dermatology",
+      "Abnormal condition; dermatosis",
+      "Tumor/mass; melanoma"
+    ],
+    "answer": 0,
+    "explanation_en": "-logist means specialist, exemplified by dermatologist."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does the suffix '-pathy' mean, and which example is given?",
+    "options": [
+      "Disease / disorder; dermatopathy",
+      "Flow/discharge; seborrhea",
+      "Inflammation; dermatitis",
+      "Abnormal condition; dermatosis"
+    ],
+    "answer": 0,
+    "explanation_en": "-pathy means disease or disorder, exemplified by dermatopathy."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What does the suffix '-rrhea' mean, and which example is given?",
+    "options": [
+      "Flow/discharge; seborrhea",
+      "Tumor/mass; melanoma",
+      "Specialist; dermatologist",
+      "Study of; dermatology"
+    ],
+    "answer": 0,
+    "explanation_en": "-rrhea means flow or discharge, exemplified by seborrhea (excessive secretion of sebum)."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which gland produces sebum according to the lecture table?",
+    "options": [
+      "Sebaceous gland",
+      "Eccrine sweat gland",
+      "Salivary gland",
+      "Lacrimals gland"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture table states that the sebaceous gland produces sebum."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Who is credited on the lecture title slide of C9 integumentary system.pdf?",
+    "options": [
+      "Dr. Naguib Nagy Naguib",
+      "Dr. Fady Magdy",
+      "Dr. Ahmed Hassan",
+      "Dr. Sara Mansour"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide credits Dr. Naguib Nagy Naguib."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Acne involves hair follicles and sebaceous glands.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines acne as a common skin disorder involving hair follicles and sebaceous glands."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "An incision is defined as superficial damage caused by friction.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "An incision is a surgical cut; an abrasion is superficial damage caused by friction."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Pruritus refers to itching of the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the lecture's medical terminology table."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Cyanosis is unusual paleness of the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Cyanosis is bluish discoloration due to reduced oxygenation; pallor is unusual paleness."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "The prefix 'sub-' means under.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The prefix table defines sub- as under (example: subcutaneous)."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "The root 'cutane/o' refers to skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The root-word table lists cutane/o as skin."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Dermatitis means inflammation of the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The suffix table defines dermatitis as inflammation of the skin."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Melanoma is defined in the lecture as a tumor of melanocytes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the suffix table example for -oma."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Seborrhea refers to excessive secretion of sebum.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "This matches the suffix table example for -rrhea."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The dermis is the outer protective layer of the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The epidermis is the outer protective layer; the dermis lies beneath it."
+  }
+]

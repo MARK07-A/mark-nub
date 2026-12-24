@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "Which root word means airway?",
+    "options": [
+      "Bronch / Bronchi",
+      "Thorac",
+      "Rhin",
+      "Pleur"
+    ],
+    "answer": 0,
+    "explanation_en": "Bronch/bronchi refers to the airway or bronchus."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which root word refers to the nose?",
+    "options": [
+      "Rhin",
+      "Pulmon",
+      "Trache",
+      "Laryng"
+    ],
+    "answer": 0,
+    "explanation_en": "Rhin (and nas) refers to the nose."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which root word refers to the voice box or larynx?",
+    "options": [
+      "Laryng",
+      "Ox",
+      "Spir",
+      "Tubercul"
+    ],
+    "answer": 0,
+    "explanation_en": "Laryng refers to the voice box (larynx)."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "What does the root word 'pleur' mean?",
+    "options": [
+      "Pleura or rib",
+      "Oxygen",
+      "Blood",
+      "Airway"
+    ],
+    "answer": 0,
+    "explanation_en": "Pleur refers to the pleura or rib."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "Which root words refer to lung or air?",
+    "options": [
+      "Pneum / Pneumon",
+      "Rhin / Nas",
+      "Laryng",
+      "Tubercul"
+    ],
+    "answer": 0,
+    "explanation_en": "Pneum and pneumon refer to lung or air."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What does the root 'tubercul' mean in respiratory terminology?",
+    "options": [
+      "Little swelling",
+      "Windpipe",
+      "Chest",
+      "Ventilation"
+    ],
+    "answer": 0,
+    "explanation_en": "Tubercul refers to a little swelling (e.g., tuberculosis)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "What does the root 'atélect' / 'atelect' refer to in the lecture tables?",
+    "options": [
+      "Incomplete expansion",
+      "Carbon dioxide",
+      "Pharynx",
+      "Alveolus"
+    ],
+    "answer": 0,
+    "explanation_en": "Atelect refers to incomplete expansion (e.g., atelectasis)."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which prefix means slow?",
+    "options": [
+      "Brady-",
+      "Tachy-",
+      "Eu-",
+      "Epi-"
+    ],
+    "answer": 0,
+    "explanation_en": "Brady- means slow, whereas tachy- means rapid or fast."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "What does the prefix 'eu-' mean?",
+    "options": [
+      "Normal or good",
+      "Without or absence of",
+      "Slow",
+      "Excessive"
+    ],
+    "answer": 0,
+    "explanation_en": "Eu- means normal or good (e.g., eupnea)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which prefix means upon, over, above, or on top?",
+    "options": [
+      "Epi-",
+      "Hypo-",
+      "Dys-",
+      "A-"
+    ],
+    "answer": 0,
+    "explanation_en": "Epi- means upon, over, above, or on top."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "What does the suffix '-capnia' mean?",
+    "options": [
+      "Condition of carbon dioxide",
+      "Condition of oxygen",
+      "Surgical puncture",
+      "Dripping"
+    ],
+    "answer": 0,
+    "explanation_en": "-capnia means condition of carbon dioxide (e.g., hypercapnia)."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which suffix means surgical puncture?",
+    "options": [
+      "-centesis",
+      "-plasty",
+      "-staxis",
+      "-ptysis"
+    ],
+    "answer": 0,
+    "explanation_en": "-centesis means surgical puncture."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "What does the suffix '-oxia' mean?",
+    "options": [
+      "Condition of oxygen",
+      "Measurement",
+      "Measuring device",
+      "Breath"
+    ],
+    "answer": 0,
+    "explanation_en": "-oxia means condition of oxygen (e.g., hypoxia)."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "Which suffix means to cough up?",
+    "options": [
+      "-ptysis",
+      "-staxis",
+      "-pnea",
+      "-tomy"
+    ],
+    "answer": 0,
+    "explanation_en": "-ptysis means to cough up (e.g., hemoptysis)."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does the suffix '-staxis' mean?",
+    "options": [
+      "Dripping",
+      "Surgical repair",
+      "Surgical excision",
+      "Incision"
+    ],
+    "answer": 0,
+    "explanation_en": "-staxis means dripping (e.g., epistaxis)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What is the difference between '-meter' and '-metry'?",
+    "options": [
+      "-meter is a measuring device; -metry is measurement",
+      "-meter is measurement; -metry is a measuring device",
+      "Both mean surgical repair",
+      "Both mean breathing"
+    ],
+    "answer": 0,
+    "explanation_en": "-meter denotes a measuring device and -metry denotes measurement (e.g., oximetry)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "How is apnea defined in the lecture?",
+    "options": [
+      "The inability to breathe or exhale (absence of respiratory ventilation)",
+      "Normal breathing rhythm",
+      "Coughing up blood",
+      "Inflammation of the bronchi"
+    ],
+    "answer": 0,
+    "explanation_en": "Apnea is the inability to breathe or exhale / absence of respiratory ventilation."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What is dyspnea?",
+    "options": [
+      "Difficult breathing, usually caused by respiratory disease or cardiac disorder",
+      "Nosebleed",
+      "Air inside the pleural cavity",
+      "Slow heart rate"
+    ],
+    "answer": 0,
+    "explanation_en": "Dyspnea is difficult breathing, often linked to respiratory or cardiac disorders."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is the normal breathing rhythm called?",
+    "options": [
+      "Eupnea",
+      "Apnea",
+      "Dyspnea",
+      "Hypoapnea"
+    ],
+    "answer": 0,
+    "explanation_en": "A normal breathing rhythm is called eupnea."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "Which synonym is given for epistaxis?",
+    "options": [
+      "Rhinorrhagia",
+      "Hemoptysis",
+      "Atelectasis",
+      "Hypercapnia"
+    ],
+    "answer": 0,
+    "explanation_en": "Epistaxis (nosebleed) is also called rhinorrhagia."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is hemoptysis?",
+    "options": [
+      "Coughing up and spitting out blood",
+      "Blood pooling in the pleural cavity",
+      "Nosebleed",
+      "Shallow breathing"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemoptysis is coughing up and spitting out blood."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "What is hemothorax?",
+    "options": [
+      "Blood pooling within the pleural cavity surrounding the lungs",
+      "Air inside the bronchioles",
+      "Inflammation of the larynx",
+      "Accumulation of mucus in the nose"
+    ],
+    "answer": 0,
+    "explanation_en": "Hemothorax occurs when blood pools within the pleural cavity."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is hyperapnea commonly called, and what is its opposite?",
+    "options": [
+      "Hyperventilation; opposite is hypoapnea (shallow breathing)",
+      "Eupnea; opposite is apnea",
+      "Bradypnea; opposite is tachypnea",
+      "Hypoxemia; opposite is hemoptysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyperapnea (abnormally rapid breathing) is commonly called hyperventilation; shallow breathing is hypoapnea."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is hypoxemia?",
+    "options": [
+      "Abnormally low levels of oxygen in the blood",
+      "Excess carbon dioxide in the alveoli",
+      "Absence of ventilation",
+      "Surgical repair of the nose"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxemia is abnormally low oxygen in the blood; when throughout the body, it may be termed hypoxia."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is sputum?",
+    "options": [
+      "Expectorant coughed up from the lungs that may contain mucus, particles, pus, or blood",
+      "Sterile fluid inside the pleural sac",
+      "Arterial blood drawn for gas analysis",
+      "Mist produced by a ventilator"
+    ],
+    "answer": 0,
+    "explanation_en": "Sputum is expectorant coughed up from the lungs and examined in the laboratory."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "How is asphyxia defined in the lecture?",
+    "options": [
+      "Absence of respiratory ventilation (suffocation)",
+      "Inflammation of the pleura",
+      "Allergic narrowing of bronchioles",
+      "Collapsed alveoli from lack of surfactant"
+    ],
+    "answer": 0,
+    "explanation_en": "Asphyxia is the absence of respiratory ventilation, or suffocation."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "Which condition is characterized by narrowing of the bronchioles and mucus plugs in response to an allergen?",
+    "options": [
+      "Asthma",
+      "Pleuritis",
+      "Pneumothorax",
+      "Tuberculosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Asthma is an inflammatory allergic response characterized by narrowed bronchioles and mucus plugs."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What causes acute bronchitis most commonly according to the lecture?",
+    "options": [
+      "An infection such as a cold or flu",
+      "A blood clot in the pulmonary artery",
+      "A penetrating chest wound",
+      "Lack of cortisol in the fetus"
+    ],
+    "answer": 0,
+    "explanation_en": "Acute bronchitis is inflammation of the bronchi usually resulting from an infection such as a cold or flu."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "Which viral infection obstructs the larynx in infants/young children and produces a coarse barking cough with a steeple sign?",
+    "options": [
+      "Croup",
+      "Emphysema",
+      "Hemothorax",
+      "COPD"
+    ],
+    "answer": 0,
+    "explanation_en": "Croup is a viral infection obstructing the larynx in infants and young children, showing a steeple sign."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which infection affects the larynx, trachea, and bronchi in all ages and is commonly called whooping cough?",
+    "options": [
+      "Pertussis",
+      "Pleuritis",
+      "Rhinitis",
+      "Aspiration"
+    ],
+    "answer": 0,
+    "explanation_en": "Pertussis (whooping cough) affects the larynx, trachea, and bronchi across all ages."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which disorder involves deterioration of alveolar walls and loss of elasticity, often due to smoking?",
+    "options": [
+      "Emphysema",
+      "Croup",
+      "Pertussis",
+      "URI"
+    ],
+    "answer": 0,
+    "explanation_en": "Emphysema involves deterioration of alveolar walls and loss of elasticity, often from smoking."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "What is pleuritis (also called pleurisy)?",
+    "options": [
+      "Inflammation of the pleural membranes",
+      "Fluid inside the alveoli",
+      "Surgical incision of the trachea",
+      "Blocked pulmonary circulation"
+    ],
+    "answer": 0,
+    "explanation_en": "Pleuritis (pleurisy) is inflammation of the visceral and parietal pleural membranes."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What is pneumonia?",
+    "options": [
+      "Inflammation of soft lung tissue causing fluid in the alveoli that interferes with gas exchange",
+      "Nosebleed from trauma",
+      "Measurement of oxygen via infrared light",
+      "Chronic narrowing of the nasal cavity"
+    ],
+    "answer": 0,
+    "explanation_en": "Pneumonia is inflammation of soft lung tissue with fluid in the alveoli impairing gas exchange."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What is pneumothorax, and how is it treated in the lecture diagram?",
+    "options": [
+      "Abnormal air/gas in the pleural cavity; treated with a chest tube to re-expand the lung",
+      "Blood in the sputum; treated with a nebulizer",
+      "Slow breathing; treated with rhinoplasty",
+      "Allergic bronchitis; treated with ABG"
+    ],
+    "answer": 0,
+    "explanation_en": "Pneumothorax is air/gas in the pleural cavity that can collapse alveoli; a chest tube helps re-expand the lung."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What is a nebulizer?",
+    "options": [
+      "A device converting liquid medication into a mist for inhalation",
+      "A device drawing arterial blood",
+      "A surgical instrument for tracheotomy",
+      "A blood clot in the lungs"
+    ],
+    "answer": 0,
+    "explanation_en": "A nebulizer converts liquid medication into a mist inhaled into the lungs."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What is a ventilator?",
+    "options": [
+      "A device providing breathing assistance by pushing air into the patient's airway",
+      "A sensor using red and infrared light",
+      "A chest tube drainage bottle",
+      "A nasal cosmetic graft"
+    ],
+    "answer": 0,
+    "explanation_en": "A ventilator assists breathing by pushing air into the airway."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "What does ABG stand for, and what does it measure?",
+    "options": [
+      "Arterial Blood Gases; measures oxygen and carbon dioxide in arterial blood",
+      "Alveolar Bronchial Gas; measures lung volume",
+      "Acute Blood Glucose; measures sugar",
+      "Airway Breathing Guide; measures flow"
+    ],
+    "answer": 0,
+    "explanation_en": "ABG stands for Arterial Blood Gases, testing arterial oxygen and carbon dioxide levels."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "What does RDS refer to in the lecture?",
+    "options": [
+      "Respiratory Distress Syndrome, characterized by atelectasis (collapse of alveoli)",
+      "Rapid Diaphragmatic Spasm",
+      "Right Ductal Stenosis",
+      "Recurrent Sinus Drainage"
+    ],
+    "answer": 0,
+    "explanation_en": "RDS (Respiratory Distress Syndrome) is characterized by atelectasis/alveolar collapse."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "What is a pulmonary embolism (PE)?",
+    "options": [
+      "A blood clot that blocks pulmonary circulation",
+      "Fluid inside the alveoli from bacteria",
+      "Inflammation of the nasal mucosa",
+      "Surgical repair of the nose"
+    ],
+    "answer": 0,
+    "explanation_en": "PE (pulmonary embolism) is a blood clot blocking pulmonary circulation."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "What is SARS and what is URI?",
+    "options": [
+      "SARS is severe rapid-onset viral lung infection; URI is any upper respiratory tract infection",
+      "SARS is a nosebleed; URI is a chest tube",
+      "SARS is asthma; URI is emphysema",
+      "SARS is anemia; URI is hypoxia"
+    ],
+    "answer": 0,
+    "explanation_en": "SARS is Severe Acute Respiratory Syndrome; URI is Upper Respiratory Infection (nasal cavity, pharynx, larynx)."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "The root word 'bronch' means airway.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Bronch/bronchi means airway or bronchus."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "The prefix 'brady-' means rapid or fast.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Brady- means slow; tachy- means rapid or fast."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Epistaxis is also known as rhinorrhagia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that epistaxis (nosebleed) is also called rhinorrhagia."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "Hemoptysis refers to blood pooling inside the pleural cavity.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Hemoptysis is coughing up blood; blood in the pleural cavity is hemothorax."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "COPD is a general term for pulmonary diseases that obstruct airflow to and from the lungs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "COPD (Chronic Obstructive Pulmonary Disease) encompasses conditions obstructing airflow."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "A pulse oximeter uses infrared and red light with photodetectors to measure blood oxygen levels.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture diagram shows red and infrared light with photodetectors in pulse oximetry."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Rhinoplasty is the surgical repair of the nose.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Rhinoplasty is surgical repair of the nose."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Tracheotomy is an incision made into the trachea so a breathing tube can be inserted.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines tracheotomy as an incision into the trachea during the tracheostomy procedure."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Pulmonary tuberculosis is a bacterial lung infection that can be contracted by inhaling infected droplets.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Tuberculosis is a bacterial lung infection transmitted via infected droplets."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "Aspiration is the use of suction to remove fluid, air, or foreign bodies.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines aspiration as using suction to remove fluid, air, or foreign bodies."
+  }
+]

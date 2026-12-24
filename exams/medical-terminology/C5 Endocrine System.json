@@ -1,0 +1,632 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "question_en": "What is endocrinology?",
+    "options": [
+      "The branch of medicine concerned with diagnosing and treating hormone imbalances and endocrine gland diseases",
+      "The surgical removal of the thyroid gland",
+      "The study of kidney filtration and urine output",
+      "The measurement of arterial blood pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines endocrinology as the branch of medicine concerned with diagnosis and treatment of hormone imbalances and endocrine gland diseases."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "question_en": "Which root means endocrine?",
+    "options": [
+      "endocrin/o",
+      "thyroid/o",
+      "pancreat/o",
+      "adren/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Endocrin/o refers to the endocrine system or glands."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "question_en": "Which root refers to the pituitary gland?",
+    "options": [
+      "pituitar/o",
+      "calc/i",
+      "gluc/o",
+      "hormon/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Pituitar/o refers to the pituitary gland (e.g., pituitary adenoma)."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "question_en": "Which root refers to calcium?",
+    "options": [
+      "calc/i",
+      "glyc/o",
+      "adren/o",
+      "thyroid/o"
+    ],
+    "answer": 0,
+    "explanation_en": "Calc/i refers to calcium (e.g., hypercalcemia)."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "question_en": "What does the root 'gluc/o' mean?",
+    "options": [
+      "Glucose",
+      "Hormone",
+      "Thyroid gland",
+      "Pancreas"
+    ],
+    "answer": 0,
+    "explanation_en": "Gluc/o means glucose (e.g., glucosuria)."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "question_en": "What does the root 'hormon/o' mean?",
+    "options": [
+      "Hormone",
+      "Sugar",
+      "Calcium",
+      "Pituitary"
+    ],
+    "answer": 0,
+    "explanation_en": "Hormon/o means hormone (e.g., hormonal therapy)."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "question_en": "Which hormone is secreted by the pituitary gland to stimulate growth?",
+    "options": [
+      "Growth Hormone (GH)",
+      "Insulin",
+      "Aldosterone",
+      "Testosterone"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture table lists Growth Hormone (GH) from the pituitary as stimulating growth."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "question_en": "Which hormone is listed for the thyroid gland to regulate metabolism?",
+    "options": [
+      "Thyroxine (T4)",
+      "Glucagon",
+      "Cortisol",
+      "Estrogen"
+    ],
+    "answer": 0,
+    "explanation_en": "Thyroxine (T4) from the thyroid regulates metabolism."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "question_en": "Which pancreatic hormone lowers blood glucose levels?",
+    "options": [
+      "Insulin",
+      "Glucagon",
+      "Cortisol",
+      "Aldosterone"
+    ],
+    "answer": 0,
+    "explanation_en": "Insulin lowers blood glucose; glucagon raises blood glucose."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "question_en": "Which pancreatic hormone raises blood glucose levels?",
+    "options": [
+      "Glucagon",
+      "Insulin",
+      "Thyroxine (T4)",
+      "GH"
+    ],
+    "answer": 0,
+    "explanation_en": "Glucagon raises blood glucose levels."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "question_en": "Which adrenal hormone is associated with the stress response?",
+    "options": [
+      "Cortisol",
+      "Insulin",
+      "GH",
+      "Estrogen"
+    ],
+    "answer": 0,
+    "explanation_en": "Cortisol is listed as the stress hormone from the adrenal gland."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "question_en": "Which adrenal hormone regulates sodium and water balance in the body?",
+    "options": [
+      "Aldosterone",
+      "Glucagon",
+      "Testosterone",
+      "ADH"
+    ],
+    "answer": 0,
+    "explanation_en": "Aldosterone regulates sodium and water balance."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "question_en": "Which hormones correspond to the ovaries and testes in the lecture?",
+    "options": [
+      "Estrogen (ovaries) and testosterone (testes)",
+      "Cortisol (ovaries) and insulin (testes)",
+      "GH (ovaries) and T4 (testes)",
+      "Aldosterone (ovaries) and glucagon (testes)"
+    ],
+    "answer": 0,
+    "explanation_en": "The ovaries produce estrogen and the testes produce testosterone."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "question_en": "What does the prefix 'auto-' mean in endocrine terminology?",
+    "options": [
+      "Self",
+      "Many",
+      "Abnormal",
+      "Below normal"
+    ],
+    "answer": 0,
+    "explanation_en": "Auto- means self (e.g., autoimmune)."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "question_en": "What does the prefix 'dys-' mean in the lecture?",
+    "options": [
+      "Abnormal",
+      "Excessive",
+      "Many",
+      "Self"
+    ],
+    "answer": 0,
+    "explanation_en": "Dys- means abnormal (e.g., dysfunction)."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "question_en": "What does the suffix '-megaly' mean?",
+    "options": [
+      "Enlargement",
+      "Tumor",
+      "Inflammation",
+      "Specialist"
+    ],
+    "answer": 0,
+    "explanation_en": "-megaly means enlargement (e.g., acromegaly)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "question_en": "What does the suffix '-oma' mean?",
+    "options": [
+      "Tumor",
+      "Disease",
+      "Blood",
+      "Study of"
+    ],
+    "answer": 0,
+    "explanation_en": "-oma means tumor (e.g., adenoma, a benign glandular tumor)."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "question_en": "What does the suffix '-ologist' mean?",
+    "options": [
+      "Specialist",
+      "Surgical removal",
+      "Inflammation",
+      "Enlargement"
+    ],
+    "answer": 0,
+    "explanation_en": "-ologist denotes a specialist (e.g., endocrinologist)."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "question_en": "What is hypersecretion?",
+    "options": [
+      "Excessive secretion of a hormone by a gland",
+      "Deficient secretion of a hormone",
+      "Surgical removal of a gland",
+      "Normal blood glucose level"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypersecretion is excessive hormone secretion; hyposecretion is deficient secretion."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "question_en": "What is hyposecretion?",
+    "options": [
+      "Deficient or below-normal secretion of a hormone",
+      "Excessive secretion of a hormone",
+      "Enlargement of the thyroid gland",
+      "Presence of glucose in urine"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyposecretion is deficient or below-normal secretion of a hormone."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "question_en": "What is Diabetes Mellitus (DM)?",
+    "options": [
+      "A metabolic disorder characterized by chronic hyperglycemia due to insulin deficiency or resistance",
+      "An enlarged thyroid gland caused by iodine deficiency",
+      "A benign tumor of the pituitary gland",
+      "Low blood calcium due to parathyroid removal"
+    ],
+    "answer": 0,
+    "explanation_en": "DM is a metabolic disorder marked by chronic hyperglycemia from insulin deficiency or resistance."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "question_en": "Which of the following is one of the '3 Ps' of Diabetes listed in the lecture?",
+    "options": [
+      "Polydipsia (excessive thirst)",
+      "Bradycardia",
+      "Cyanosis",
+      "Hemoptysis"
+    ],
+    "answer": 0,
+    "explanation_en": "The 3 Ps of Diabetes are polyuria, polydipsia, and polyphagia."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "question_en": "What is polyphagia?",
+    "options": [
+      "Excessive hunger or eating",
+      "Excessive thirst",
+      "Frequent urination",
+      "Low blood sugar"
+    ],
+    "answer": 0,
+    "explanation_en": "Polyphagia means excessive hunger or eating."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "question_en": "What is acromegaly?",
+    "options": [
+      "Hypersecretion of Growth Hormone (GH) in adulthood causing enlargement of facial bones, hands, and feet",
+      "Hypofunction of the adrenal cortex",
+      "Underactivity of the thyroid gland",
+      "Low blood glucose levels"
+    ],
+    "answer": 0,
+    "explanation_en": "Acromegaly results from excess GH in adults, enlarging facial bones, hands, and feet."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "question_en": "What is Cushing's Syndrome?",
+    "options": [
+      "Hypersecretion (excess) of cortisol",
+      "Deficient cortisol from adrenal cortex hypofunction",
+      "Overactive thyroid gland",
+      "Excessive insulin production"
+    ],
+    "answer": 0,
+    "explanation_en": "Cushing's syndrome is caused by hypersecretion/excess of cortisol."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "question_en": "What is Addison's Disease?",
+    "options": [
+      "Hypofunction of the adrenal cortex (deficient cortisol)",
+      "Excess GH in adulthood",
+      "Enlarged thyroid gland",
+      "High blood sugar"
+    ],
+    "answer": 0,
+    "explanation_en": "Addison's disease is hypofunction of the adrenal cortex / deficient cortisol."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "question_en": "What is a goiter?",
+    "options": [
+      "Enlarged thyroid gland",
+      "Surgical removal of the pancreas",
+      "Low blood pressure",
+      "Tumor of the adrenal medulla"
+    ],
+    "answer": 0,
+    "explanation_en": "Goiter refers to an enlarged thyroid gland."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "question_en": "What does 'thyroidectomy' mean?",
+    "options": [
+      "Surgical removal of the thyroid gland",
+      "Inflammation of the thyroid",
+      "Study of thyroid hormones",
+      "High thyroid hormone levels"
+    ],
+    "answer": 0,
+    "explanation_en": "Thyroidectomy is surgical removal of the thyroid gland."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "question_en": "What does the abbreviation 'ADH' stand for in the pituitary terminology table?",
+    "options": [
+      "Antidiuretic Hormone",
+      "Adrenal Hormone",
+      "Aldosterone Hormone",
+      "Anterior Ductal Hormone"
+    ],
+    "answer": 0,
+    "explanation_en": "ADH stands for Antidiuretic Hormone."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "question_en": "Which laboratory test is listed for assessing diabetes control?",
+    "options": [
+      "HbA1c",
+      "Calcium",
+      "Cortisol",
+      "Thyroxine"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture table lists blood glucose for diabetes diagnosis and HbA1c for diabetes control."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "question_en": "Which laboratory test is listed for assessing adrenal function?",
+    "options": [
+      "Cortisol",
+      "HbA1c",
+      "Calcium",
+      "Glucagon"
+    ],
+    "answer": 0,
+    "explanation_en": "Cortisol is listed for adrenal function assessment."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "question_en": "Which laboratory test is listed for parathyroid assessment?",
+    "options": [
+      "Calcium",
+      "Cortisol",
+      "HbA1c",
+      "GH"
+    ],
+    "answer": 0,
+    "explanation_en": "Calcium is listed for parathyroid assessment."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "question_en": "What does 'pancreatectomy' mean?",
+    "options": [
+      "Surgical removal of the pancreas",
+      "Inflammation of the pancreas",
+      "Tumor of the pancreas",
+      "Low blood sugar"
+    ],
+    "answer": 0,
+    "explanation_en": "Pancreatectomy combines pancreat/o (pancreas) and -ectomy (surgical removal)."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "question_en": "What does 'hypoparathyroidism' refer to?",
+    "options": [
+      "Underactivity/deficient function of the parathyroid glands",
+      "Overactivity of the thyroid gland",
+      "Removal of the adrenal glands",
+      "Excess growth hormone"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoparathyroidism indicates deficient/below-normal parathyroid gland function."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "question_en": "What does 'hyperglycemia' mean?",
+    "options": [
+      "High blood sugar",
+      "Low blood sugar",
+      "Glucose in the urine",
+      "High blood calcium"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyper- (excessive) + glyc/o (sugar) + -emia (blood) means high blood sugar."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "question_en": "What does 'hypoglycemia' mean?",
+    "options": [
+      "Low blood sugar",
+      "High blood sugar",
+      "Excessive thirst",
+      "Enlarged thyroid"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypo- (below normal) + glyc/o (sugar) + -emia (blood) means low blood sugar."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "question_en": "Which gland is listed with the combining form 'thym/o' in the endocrine diagram?",
+    "options": [
+      "Thymus gland",
+      "Pineal gland",
+      "Pituitary gland",
+      "Adrenal gland"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels the thymus gland with thym/o."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "question_en": "Which combining forms are shown for the ovaries in the endocrine diagram?",
+    "options": [
+      "ovari/o, oophor/o",
+      "orch/o, orchid/o",
+      "adren/o, adrenal/o",
+      "thyroid/o, parathyroid/o"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram lists ovari/o and oophor/o for the ovaries."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "question_en": "Which combining forms are shown for the testes in the endocrine diagram?",
+    "options": [
+      "orch/o, orchid/o",
+      "ovari/o, oophor/o",
+      "pancreat/o",
+      "pituitar/o"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram lists orch/o and orchid/o for the testes."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "question_en": "Which of the following is NOT listed among the 7 functions of the endocrine system on the overview slide?",
+    "options": [
+      "Filtration of urine in the bladder",
+      "Growth",
+      "Stress response",
+      "Calcium balance"
+    ],
+    "answer": 0,
+    "explanation_en": "The slide lists growth, metabolism, reproduction, stress response, blood glucose, calcium balance, and water/electrolyte balance."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "question_en": "Hormones travel through the bloodstream to regulate body functions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that hormones travel through the bloodstream."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "question_en": "Hypothyroidism refers to overactivity of the thyroid gland.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Hypothyroidism is underactivity of the thyroid gland; hyperthyroidism is overactivity."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "question_en": "Hypercalcemia means high blood calcium.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyper- (excessive) + calc/i (calcium) + -emia (blood) means high blood calcium."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "question_en": "An adenoma is a benign glandular tumor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The suffixes table defines adenoma as a benign glandular tumor."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "question_en": "Glucosuria refers to glucose in the urine.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The roots table defines glucosuria as glucose in urine."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "question_en": "Adrenal insufficiency means low adrenal function.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The adrenal terminology table defines adrenal insufficiency as low adrenal function."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "question_en": "Thyroiditis means surgical removal of the thyroid gland.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Thyroiditis is inflammation of the thyroid gland; removal is thyroidectomy."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "question_en": "Blood glucose is listed as a laboratory test for diabetes diagnosis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The laboratory tests table lists blood glucose for diabetes diagnosis."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "question_en": "Polyuria refers to frequent or excessive urination.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Polyuria is one of the 3 Ps of diabetes, meaning frequent or excessive urination."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "question_en": "The prefix 'hyper-' means below normal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Hyper- means excessive; hypo- means below normal."
+  }
+]
