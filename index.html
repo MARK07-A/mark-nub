@@ -293,7 +293,6 @@
       { id: "human-rights", label: "حقوق الإنسان", pdfDir: "human-rights/", sumDir: "summarize/human-rights-sm/", vidDir: "videos/human-rights/", examDir: "exams/human-rights/" }
     ];
 
-    // سجل المحاضرات الثابت لكل مادة (لو رفعت ملف بنفس الاسم يتوصل تلقائيًا، ولو ضفت رابط خارجي يشتغل فورًا)
     const LECTURE_REGISTRY = {
       anatomy: [
         { order: 1, title: "C1 Introduction to Anatomy", videoUrl: "" },
@@ -304,10 +303,10 @@
       ],
       fundamentals: [
         { order: 1, title: "C1 Introduction to Fundamentals", videoUrl: "" },
-        { order: 2, title: "C2 Body Temperature", videoUrl: "" },
+        { order: 2, title: "C2 Infection Control", videoUrl: "" },
         { order: 3, title: "C3 Vital Signs", videoUrl: "" },
-        { order: 4, title: "C4 Infection Control", videoUrl: "" },
-        { order: 5, title: "C5 Medication Administration", videoUrl: "" }
+        { order: 4, title: "C4 Medication Administration", videoUrl: "" },
+        { order: 5, title: "C5 Body Temperature", videoUrl: "https://drive.google.com/file/d/1oQSoWC8_T3N-BhelINBZyJq9zPfYc5yC/view?usp=sharing" }
       ],
       "medical-terminology": [
         { order: 1, title: "C1 Prefixes and Suffixes", videoUrl: "" },
@@ -426,7 +425,7 @@
         if (matched) used.add(matched.url);
 
         if (section === "videos") {
-          const url = matched?.url || reg.videoUrl || "";
+          const url = reg.videoUrl || matched?.url || "";
           return { subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
         }
         if (section === "exams") {
@@ -442,7 +441,6 @@
         return { subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
       });
 
-      // أي ملفات إضافية مرفوعة بره السجل الثابت تظهر بعدها مرتبة بالرقم
       const extra = rawList
         .filter((x) => x.subject === subjectId && !used.has(x.url))
         .sort((a, b) => extractLectureNumber(a.title) - extractLectureNumber(b.title))
@@ -462,7 +460,8 @@
     }
 
     function toEmbedVideoUrl(url) {
-      const yt = url.match(/(?:youtu\.be\/|v=)([\w-]{11})/);
+      if (!url) return null;
+      const yt = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/);
       if (yt) return `https://www.youtube.com/embed/${yt[1]}`;
       const gd = url.match(/drive\.google\.com\/file\/d\/([^/]+)/);
       if (gd) return `https://drive.google.com/file/d/${gd[1]}/preview`;
@@ -696,7 +695,7 @@
         dl.style.display = "none";
         const embed = toEmbedVideoUrl(item.url);
         document.getElementById("viewerBody").innerHTML = embed
-          ? `<iframe class="modal-frame" src="${embed}" allowfullscreen title="${item.title}"></iframe>`
+          ? `<iframe class="modal-frame" src="${embed}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="${item.title}"></iframe>`
           : `<video class="modal-video" src="${item.url}" controls autoplay playsinline></video>`;
       } else {
         dl.style.display = "inline-block";
