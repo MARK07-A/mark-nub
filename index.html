@@ -166,10 +166,6 @@
     .modal-frame, .modal-video {
       width: 100%; height: calc(100dvh - 190px); border: 1px solid var(--border); border-radius: 12px; background: #070b14;
     }
-    .pdf-fallback {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 24px; text-align: center; margin-top: 12px;
-    }
 
     .exam-meta {
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
@@ -278,6 +274,7 @@
     const REPO_NAME = "mark-nub";
     const BRANCH = "main";
     const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/`;
+    const PAGES_BASE = `https://${REPO_OWNER.toLowerCase()}.github.io/${REPO_NAME}/`;
 
     const WHATSAPP_PHONE = "639078069898";
     const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.")}`;
@@ -357,7 +354,12 @@
 
       for (const subj of SUBJECTS) {
         blobs.filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path))
-          .forEach((b) => pdfItems.push({ subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
+          .forEach((b) => pdfItems.push({
+            subject: subj.id,
+            title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""),
+            url: encodeURI(RAW_BASE + b.path),
+            pagesUrl: encodeURI(PAGES_BASE + b.path)
+          }));
 
         blobs.filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path))
           .forEach((b) => sumItems.push({ subject: subj.id, title: b.path.slice(subj.sumDir.length).replace(/\.(jpeg|jpg|png|webp)$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
@@ -587,55 +589,37 @@
       const tab = document.getElementById("viewerTabLink");
       document.getElementById("viewerTitle").textContent = item.title;
       tab.style.display = "inline-block";
-      tab.href = item.url;
+      tab.href = item.pagesUrl || item.url;
 
       if (type === "pdf") {
         dl.style.display = "inline-block";
         dl.href = item.url;
-        const gview = `https://docs.google.com/gview?embedded=1&url=${encodeURIComponent(item.url)}`;
+        const directUrl = item.pagesUrl || item.url;
+        const pdfJsUrl = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(item.url)}`;
+
         document.getElementById("viewerBody").innerHTML = `
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center;">
-            <button class="btn" id="pdfDirectBtn" type="button" style="flex:0 0 auto;">عرض مباشر</button>
-            <button class="btn btn--primary" id="pdfGviewBtn" type="button" style="flex:0 0 auto;">عارض Google</button>
-            <a class="btn" href="${item.url}" target="_blank" rel="noopener" style="flex:0 0 auto;">فتح PDF في تبويب جديد</a>
+            <button class="btn btn--primary" id="pdfPagesBtn" type="button" style="flex:0 0 auto;">عرض مباشر</button>
+            <button class="btn" id="pdfJsBtn" type="button" style="flex:0 0 auto;">عارض PDF.js</button>
+            <a class="btn" href="${directUrl}" target="_blank" rel="noopener" style="flex:0 0 auto;">فتح في تبويب جديد</a>
           </div>
-          <iframe id="pdfFrame" class="modal-frame" src="${gview}" title="${item.title}"></iframe>
-          <div id="pdfFallback" class="pdf-fallback" style="display:none;">
-            <p style="margin:0 0 12px;font-weight:800;">المتصفح أو عارض Google منع التضمين المباشر لهذا الملف.</p>
-            <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-              <a class="btn btn--primary" href="${item.url}" target="_blank" rel="noopener" style="flex:0 0 auto;">فتح الملف الآن</a>
-              <a class="btn" href="${item.url}" download style="flex:0 0 auto;">تحميل PDF</a>
-            </div>
-          </div>
+          <embed id="pdfFrame" class="modal-frame" src="${directUrl}#view=FitH" type="application/pdf" />
         `;
 
         const frame = document.getElementById("pdfFrame");
-        const directBtn = document.getElementById("pdfDirectBtn");
-        const gviewBtn = document.getElementById("pdfGviewBtn");
-        const fallback = document.getElementById("pdfFallback");
-        let switchedToDirect = false;
+        const pagesBtn = document.getElementById("pdfPagesBtn");
+        const jsBtn = document.getElementById("pdfJsBtn");
 
-        frame?.addEventListener("error", () => {
-          if (!switchedToDirect) {
-            switchedToDirect = true;
-            frame.src = `${item.url}#view=FitH`;
-          } else if (fallback) {
-            fallback.style.display = "block";
-          }
+        pagesBtn?.addEventListener("click", () => {
+          frame.src = `${directUrl}#view=FitH`;
+          pagesBtn.classList.add("btn--primary");
+          jsBtn.classList.remove("btn--primary");
         });
 
-        directBtn?.addEventListener("click", () => {
-          fallback.style.display = "none";
-          frame.src = `${item.url}#view=FitH`;
-          directBtn.classList.add("btn--primary");
-          gviewBtn.classList.remove("btn--primary");
-        });
-
-        gviewBtn?.addEventListener("click", () => {
-          fallback.style.display = "none";
-          frame.src = gview;
-          gviewBtn.classList.add("btn--primary");
-          directBtn.classList.remove("btn--primary");
+        jsBtn?.addEventListener("click", () => {
+          frame.src = pdfJsUrl;
+          jsBtn.classList.add("btn--primary");
+          pagesBtn.classList.remove("btn--primary");
         });
       } else if (type === "videos") {
         dl.style.display = "none";
