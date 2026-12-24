@@ -353,6 +353,25 @@
       return numMatch ? Number(numMatch[1]) : 9999;
     }
 
+    function cleanDisplayText(str) {
+      return String(str || "")
+        .replace(/^[\s,،؛:.·•\-–—]+/u, "")
+        .trim();
+    }
+
+    function shuffleOptions(opts, correctIdx) {
+      const items = opts.map((text, origIdx) => ({ text: cleanDisplayText(text), origIdx }));
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      const nextAns = items.findIndex((x) => x.origIdx === correctIdx);
+      return {
+        options: items.map((x) => x.text),
+        answer: nextAns >= 0 ? nextAns : 0
+      };
+    }
+
     (() => {
       const splash = document.getElementById("splash");
       const splashVid = document.getElementById("splashVideo");
@@ -496,23 +515,54 @@
       dlg.showModal();
       requestDialogFullscreen();
 
-      let questions = [];
+      let rawQuestions = [];
       try {
         const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
         const data = await res.json();
-        questions = Array.isArray(data) ? data : (data.questions || []);
+        rawQuestions = Array.isArray(data) ? data : (data.questions || []);
       } catch {
         body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>";
         return;
       }
 
-      if (!questions.length) {
+      if (!rawQuestions.length) {
         body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>";
         return;
       }
 
+      const preparedQuestions = rawQuestions.map((q) => {
+        const rawOpts = q.options || q.opts || [];
+        const rawAns = Number(q.answer ?? q.ans ?? 0);
+        const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
+        const qEn = cleanDisplayText(q.question_en || "");
+        const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
+        const expEn = cleanDisplayText(q.explanation_en || "");
+
+        if (q.type === "tf" || rawOpts.length === 2) {
+          return {
+            ...q,
+            question_ar: qAr,
+            question_en: qEn,
+            explanation_ar: expAr,
+            explanation_en: expEn,
+            options: rawOpts.map(cleanDisplayText),
+            answer: rawAns
+          };
+        }
+        const shuffled = shuffleOptions(rawOpts, rawAns);
+        return {
+          ...q,
+          question_ar: qAr,
+          question_en: qEn,
+          explanation_ar: expAr,
+          explanation_en: expEn,
+          options: shuffled.options,
+          answer: shuffled.answer
+        };
+      });
+
       const QUESTION_SECONDS = 120;
-      const state = questions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+      const state = preparedQuestions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
       let index = 0;
       let timerId = null;
       let autoNextId = null;
@@ -534,25 +584,21 @@
       function renderQuestion() {
         if (closed) return;
         stopTimers();
-        const q = questions[index];
+        const q = preparedQuestions[index];
         const st = state[index];
         const typeLabel = q.type === "tf" ? "صح / خطأ" : "اختيار من متعدد";
-        const opts = q.options || q.opts || [];
-        const correctIdx = Number(q.answer ?? q.ans ?? 0);
-        const qAr = q.question_ar || q.question || q.q || "";
-        const qEn = q.question_en || "";
-        const expAr = q.explanation_ar || q.explanation || "";
-        const expEn = q.explanation_en || "";
+        const opts = q.options || [];
+        const correctIdx = Number(q.answer ?? 0);
 
         body.innerHTML = `
           <div class="exam-meta">
-            <span class="exam-badge">سؤال ${index + 1} من ${questions.length} • ${typeLabel}</span>
+            <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${typeLabel}</span>
             <strong id="qTimer" class="exam-timer">⏱ ${formatTime(st.timeLeft)}</strong>
           </div>
 
           <div class="q-card">
-            <div class="q-text-ar">${qAr}</div>
-            ${qEn ? `<div class="q-text-en" dir="ltr">${qEn}</div>` : ""}
+            <div class="q-text-ar">${q.question_ar}</div>
+            ${q.question_en ? `<div class="q-text-en" dir="ltr">${q.question_en}</div>` : ""}
 
             <div id="optsWrap">
               ${opts.map((opt, oi) => {
@@ -567,15 +613,15 @@
 
             <div id="expBox" class="q-exp" style="display:${st.locked ? "block" : "none"};">
               ${st.timedOut && st.picked === null ? `<div style="color:var(--gold);margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
-              ${expAr ? `<div style="color:var(--cyan);margin-bottom:6px;">${expAr}</div>` : ""}
-              ${expEn ? `<div style="color:#e2e8f0;" dir="ltr">${expEn}</div>` : ""}
+              ${q.explanation_ar ? `<div style="color:var(--cyan);margin-bottom:6px;">${q.explanation_ar}</div>` : ""}
+              ${q.explanation_en ? `<div style="color:#e2e8f0;" dir="ltr">${q.explanation_en}</div>` : ""}
             </div>
           </div>
 
           <div class="exam-nav">
             <button class="btn" id="prevQBtn" type="button" ${index === 0 ? "disabled" : ""}>السؤال السابق</button>
             <button class="btn" id="finishExamBtn" type="button">إنهاء وعرض النتيجة</button>
-            <button class="btn btn--primary" id="nextQBtn" type="button">${index === questions.length - 1 ? "النتيجة" : "السؤال التالي"}</button>
+            <button class="btn btn--primary" id="nextQBtn" type="button">${index === preparedQuestions.length - 1 ? "النتيجة" : "السؤال التالي"}</button>
           </div>
         `;
 
@@ -591,7 +637,7 @@
               st.timedOut = true;
               renderQuestion();
               autoNextId = setTimeout(() => {
-                if (!closed && dlg.open && index < questions.length - 1) {
+                if (!closed && dlg.open && index < preparedQuestions.length - 1) {
                   index += 1;
                   renderQuestion();
                 }
@@ -614,7 +660,7 @@
           if (index > 0) { index -= 1; renderQuestion(); }
         });
         document.getElementById("nextQBtn")?.addEventListener("click", () => {
-          if (index < questions.length - 1) { index += 1; renderQuestion(); }
+          if (index < preparedQuestions.length - 1) { index += 1; renderQuestion(); }
           else renderSummary();
         });
         document.getElementById("finishExamBtn")?.addEventListener("click", renderSummary);
@@ -622,8 +668,8 @@
 
       function renderSummary() {
         stopTimers();
-        const correctCount = questions.reduce((acc, q, i) => {
-          const correctIdx = Number(q.answer ?? q.ans ?? 0);
+        const correctCount = preparedQuestions.reduce((acc, q, i) => {
+          const correctIdx = Number(q.answer ?? 0);
           return acc + (state[i].locked && state[i].picked === correctIdx ? 1 : 0);
         }, 0);
         const unanswered = state.filter((s) => s.picked === null).length;
@@ -631,7 +677,7 @@
         body.innerHTML = `
           <div class="q-card" style="text-align:center;">
             <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3>
-            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${questions.length}</p>
+            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p>
             <p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
           </div>
           <div class="exam-nav">
