@@ -137,7 +137,6 @@
       align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted);
     }
 
-    /* نافذة شاشة كاملة حقيقية للامتحانات والفيديوهات والملفات */
     dialog#viewerDialog[open] {
       position: fixed;
       inset: 0;
@@ -165,7 +164,7 @@
     .modal-actions { display: flex; gap: 8px; align-items: center; }
     .modal-img { width: 100%; height: calc(100dvh - 130px); object-fit: contain; border-radius: 12px; background: #070b14; }
     .modal-frame, .modal-video {
-      width: 100%; height: calc(100dvh - 130px); border: 1px solid var(--border); border-radius: 12px; background: #070b14;
+      width: 100%; height: calc(100dvh - 180px); border: 1px solid var(--border); border-radius: 12px; background: #070b14;
     }
 
     .exam-meta {
@@ -590,7 +589,30 @@
         dl.style.display = "inline-block";
         dl.href = item.url;
         const gview = `https://docs.google.com/gview?embedded=1&url=${encodeURIComponent(item.url)}`;
-        document.getElementById("viewerBody").innerHTML = `<iframe class="modal-frame" src="${gview}" title="${item.title}"></iframe>`;
+        document.getElementById("viewerBody").innerHTML = `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center;">
+            <button class="btn btn--primary" id="pdfDirectBtn" type="button" style="flex:0 0 auto;">عرض مباشر</button>
+            <button class="btn" id="pdfGviewBtn" type="button" style="flex:0 0 auto;">عارض Google</button>
+            <span style="color:var(--muted);font-size:13px;">لو العرض المباشر لم يفتح في متصفحك، اضغط «عارض Google» أو «فتح في تبويب».</span>
+          </div>
+          <iframe id="pdfFrame" class="modal-frame" src="${item.url}#view=FitH" title="${item.title}"></iframe>
+        `;
+
+        const frame = document.getElementById("pdfFrame");
+        const directBtn = document.getElementById("pdfDirectBtn");
+        const gviewBtn = document.getElementById("pdfGviewBtn");
+
+        directBtn?.addEventListener("click", () => {
+          frame.src = `${item.url}#view=FitH`;
+          directBtn.classList.add("btn--primary");
+          gviewBtn.classList.remove("btn--primary");
+        });
+
+        gviewBtn?.addEventListener("click", () => {
+          frame.src = gview;
+          gviewBtn.classList.add("btn--primary");
+          directBtn.classList.remove("btn--primary");
+        });
       } else if (type === "videos") {
         dl.style.display = "none";
         const embed = toEmbedVideoUrl(item.url);
