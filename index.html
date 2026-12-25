@@ -144,7 +144,7 @@
     }
     .auth-card {
       width: 100%; max-width: 430px;
-      background: rgba(19, 31, 54, 0.92);
+      background: rgba(19, 31, 54, 0.94);
       backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 18px; padding: 24px 20px;
@@ -159,10 +159,7 @@
       background: rgba(7, 11, 20, 0.85); color: var(--text);
       font-family: inherit; font-size: 14px;
     }
-    .auth-card input[readonly] {
-      opacity: 0.72;
-      cursor: not-allowed;
-    }
+    .auth-card input[readonly] { opacity: 0.72; cursor: not-allowed; }
     .auth-card textarea { min-height: 76px; resize: vertical; }
     .field-label { display: block; font-size: 12px; color: var(--muted); margin: 4px 0 3px; font-weight: 700; }
     .auth-msg { min-height: 22px; text-align: center; font-size: 13px; color: var(--gold); margin: 8px 0 4px; font-weight: 700; }
@@ -310,14 +307,14 @@
       </div>
 
       <div id="signupFields" style="display:none;">
-        <input id="signupEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" />
-        <input id="fullNameEn" type="text" dir="ltr" placeholder="Full Name (3 words in English)" />
-        <input id="usernameInput" type="text" dir="ltr" autocomplete="username" placeholder="Username (e.g. mark_nub07)" />
-        <input id="phoneInput" type="tel" dir="ltr" autocomplete="tel" placeholder="رقم الموبايل" />
-        <input id="studentCodeInput" type="text" dir="ltr" placeholder="الكود الجامعي" />
+        <input id="signupEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني *" />
+        <input id="fullNameEn" type="text" dir="ltr" placeholder="Full Name (3 words in English) *" />
+        <input id="usernameInput" type="text" dir="ltr" autocomplete="username" placeholder="Username (e.g. mark_nub07) *" />
+        <input id="phoneInput" type="tel" dir="ltr" autocomplete="tel" placeholder="رقم الموبايل *" />
+        <input id="studentCodeInput" type="text" dir="ltr" placeholder="الكود الجامعي *" />
       </div>
 
-      <input id="authPassword" type="password" autocomplete="current-password" placeholder="كلمة السر" />
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="كلمة السر *" />
       <button id="authSubmitBtn" class="btn btn--primary" style="width:100%;" type="button" onclick="handleAuth()">دخول</button>
       <div id="authMsg" class="auth-msg"></div>
       <div class="auth-links">
@@ -327,26 +324,28 @@
     </div>
   </div>
 
-  <!-- نافذة البروفايل الشخصي (عرض وتعديل كل البيانات في أي وقت) -->
+  <!-- نافذة البروفايل الشخصي (إجبارية لو البيانات ناقصة) -->
   <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
     <div class="auth-card" style="max-width:450px; max-height:92vh; overflow-y:auto;">
-      <h3>بروفايلي — MARK NUB</h3>
+      <h3 id="profileModalTitle">بروفايلي — MARK NUB</h3>
+      <p id="profileModalSub" class="auth-sub" style="display:none;">لازم تكمل كل بياناتك الأساسية عشان المنصة تفتح معاك.</p>
+
       <div class="profile-preview">
         <img id="profileAvatarPreview" src="logo.png" alt="صورة البروفايل" onerror="this.src='logo.png'" />
         <label class="file-label" for="avatarFileInput">تغيير صورة البروفايل</label>
         <input id="avatarFileInput" type="file" accept="image/*" style="display:none;" onchange="previewSelectedAvatar(this)" />
       </div>
 
-      <label class="field-label" for="profileFullNameInput">الاسم الثلاثي بالإنجليزي</label>
+      <label class="field-label" for="profileFullNameInput">الاسم الثلاثي بالإنجليزي *</label>
       <input id="profileFullNameInput" type="text" dir="ltr" placeholder="Full Name (3 words in English)" />
 
-      <label class="field-label" for="profileUsernameInput">اليوزرنيم</label>
+      <label class="field-label" for="profileUsernameInput">اليوزرنيم *</label>
       <input id="profileUsernameInput" type="text" dir="ltr" placeholder="e.g. mark_nub07" />
 
-      <label class="field-label" for="profileCodeInput">الكود الجامعي</label>
+      <label class="field-label" for="profileCodeInput">الكود الجامعي *</label>
       <input id="profileCodeInput" type="text" dir="ltr" placeholder="الكود الجامعي" />
 
-      <label class="field-label" for="profilePhoneInput">رقم الموبايل</label>
+      <label class="field-label" for="profilePhoneInput">رقم الموبايل *</label>
       <input id="profilePhoneInput" type="tel" dir="ltr" placeholder="رقم الموبايل" />
 
       <label class="field-label" for="profileEmailDisplay">البريد الإلكتروني (للعرض فقط)</label>
@@ -357,7 +356,8 @@
 
       <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ التعديلات</button>
       <div id="profileMsg" class="auth-msg"></div>
-      <button class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeProfileModal()">إغلاق</button>
+      <button id="closeProfileBtn" class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeProfileModal()">إغلاق</button>
+      <button id="forceLogoutBtn" class="btn btn--danger" style="width:100%; margin-top:8px; display:none;" type="button" onclick="handleLogout()">خروج من الحساب</button>
     </div>
   </div>
 
@@ -493,11 +493,39 @@
     let currentProfile = null;
     let selectedAvatarFile = null;
     let adminProfilesCache = [];
+    let profileRequiredMode = false;
+
+    function isProfileComplete(profile) {
+      const name = String(profile?.full_name_en || "").trim().replace(/\s+/g, " ");
+      const username = String(profile?.username || "").trim().toLowerCase().replace(/^@+/, "");
+      const code = String(profile?.student_code || "").trim();
+      const phone = String(profile?.phone || "").trim();
+      return (
+        /^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(name) &&
+        /^[a-z0-9._-]{3,24}$/.test(username) &&
+        code.length >= 2 &&
+        phone.length >= 6
+      );
+    }
 
     function setPlatformLocked(locked) {
       document.body.classList.toggle("is-locked", locked);
       document.getElementById("authOverlay").style.display = locked ? "flex" : "none";
-      document.getElementById("sessionBar").style.display = locked ? "none" : "flex";
+      document.getElementById("sessionBar").style.display = (locked || profileRequiredMode) ? "none" : "flex";
+    }
+
+    function setProfileRequiredLock(required) {
+      profileRequiredMode = required;
+      document.body.classList.toggle("is-locked", required);
+      document.getElementById("authOverlay").style.display = "none";
+      document.getElementById("sessionBar").style.display = required ? "none" : "flex";
+      document.getElementById("profileModalTitle").textContent = required
+        ? "إكمال البيانات مطلوب — MARK NUB"
+        : "بروفايلي — MARK NUB";
+      document.getElementById("profileModalSub").style.display = required ? "block" : "none";
+      document.getElementById("closeProfileBtn").style.display = required ? "none" : "block";
+      document.getElementById("forceLogoutBtn").style.display = required ? "block" : "none";
+      document.getElementById("profileModal").style.display = required ? "flex" : "none";
     }
 
     function normalizeKey(str) {
@@ -533,7 +561,7 @@
       isSignUpMode = !isSignUpMode;
       document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
       document.getElementById("authSub").textContent = isSignUpMode
-        ? "اكتب بياناتك كاملة مرة واحدة وتقدر تعدلها من البروفايل"
+        ? "لازم تملأ كل البيانات المطلوبة عشان الحساب يتفعل"
         : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
       document.getElementById("loginFields").style.display = isSignUpMode ? "none" : "block";
       document.getElementById("signupFields").style.display = isSignUpMode ? "block" : "none";
@@ -568,18 +596,21 @@
 
       const email = document.getElementById("signupEmail").value.trim().toLowerCase();
       const fullNameEn = document.getElementById("fullNameEn").value.trim().replace(/\s+/g, " ");
-      const username = document.getElementById("usernameInput").value.trim().toLowerCase();
+      const username = document.getElementById("usernameInput").value.trim().toLowerCase().replace(/^@+/, "");
       const phone = document.getElementById("phoneInput").value.trim();
       const studentCode = document.getElementById("studentCodeInput").value.trim();
 
       if (!email || !fullNameEn || !username || !phone || !studentCode || !password) {
-        msg.textContent = "برجاء ملء كل الحقول المطلوبة."; return;
+        msg.textContent = "ممنوع التسجيل قبل ملء كل البيانات المطلوبة."; return;
       }
       if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(fullNameEn)) {
         msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل)."; return;
       }
       if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
         msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف)."; return;
+      }
+      if (phone.length < 6 || studentCode.length < 2) {
+        msg.textContent = "تأكد من كتابة رقم الموبايل والكود الجامعي بشكل صحيح."; return;
       }
       if (password.length < 6) {
         msg.textContent = "كلمة السر لازم تكون 6 أحرف على الأقل."; return;
@@ -632,6 +663,8 @@
       lastSyncedDayKey = null;
       currentUser = null;
       currentProfile = null;
+      profileRequiredMode = false;
+      document.getElementById("profileModal").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
       document.getElementById("headerAvatarImg").src = "logo.png";
@@ -657,7 +690,6 @@
 
     async function onUserLoggedIn(user) {
       currentUser = user;
-      setPlatformLocked(false);
 
       const dbProfile = await fetchMyProfile(user.id);
       const pending = window.__pendingSignupProfile && window.__pendingSignupProfile.id === user.id
@@ -682,28 +714,37 @@
       const isAdmin = (user.email || "").toLowerCase() === ADMIN_EMAIL;
       document.getElementById("adminPanelBtn").style.display = isAdmin ? "inline-block" : "none";
 
-      if (!sb) return;
-      const dayKey = `${user.id}_${new Date().toISOString().slice(0, 10)}`;
-      if (lastSyncedDayKey !== dayKey || pending || !dbProfile) {
-        lastSyncedDayKey = dayKey;
-        const upsertRow = { id: user.id, email: user.email, last_seen: payload.last_seen };
-        if (payload.full_name_en) upsertRow.full_name_en = payload.full_name_en;
-        if (payload.username) upsertRow.username = payload.username;
-        if (payload.phone) upsertRow.phone = payload.phone;
-        if (payload.student_code) upsertRow.student_code = payload.student_code;
-        if (payload.avatar_url) upsertRow.avatar_url = payload.avatar_url;
-        if (payload.bio) upsertRow.bio = payload.bio;
-        await sb.from("profiles").upsert(upsertRow);
-        window.__pendingSignupProfile = null;
+      if (sb) {
+        const dayKey = `${user.id}_${new Date().toISOString().slice(0, 10)}`;
+        if (lastSyncedDayKey !== dayKey || pending || !dbProfile) {
+          lastSyncedDayKey = dayKey;
+          const upsertRow = { id: user.id, email: user.email, last_seen: payload.last_seen };
+          if (payload.full_name_en) upsertRow.full_name_en = payload.full_name_en;
+          if (payload.username) upsertRow.username = payload.username;
+          if (payload.phone) upsertRow.phone = payload.phone;
+          if (payload.student_code) upsertRow.student_code = payload.student_code;
+          if (payload.avatar_url) upsertRow.avatar_url = payload.avatar_url;
+          if (payload.bio) upsertRow.bio = payload.bio;
+          await sb.from("profiles").upsert(upsertRow);
+          window.__pendingSignupProfile = null;
+        }
       }
 
+      if (!isProfileComplete(currentProfile)) {
+        await openProfileModal(true);
+        return;
+      }
+
+      setProfileRequiredLock(false);
+      setPlatformLocked(false);
       if (activeSection === "exams") loadLeaderboard(activeSubject);
     }
 
-    async function openProfileModal() {
+    async function openProfileModal(forceRequired = false) {
       if (!currentUser) { setPlatformLocked(true); return; }
       selectedAvatarFile = null;
       document.getElementById("profileMsg").textContent = "جاري تحميل بياناتك...";
+      setProfileRequiredLock(forceRequired);
       document.getElementById("profileModal").style.display = "flex";
 
       const dbProfile = await fetchMyProfile(currentUser.id);
@@ -718,10 +759,18 @@
       document.getElementById("profilePhoneInput").value = p.phone || meta.phone || "";
       document.getElementById("profileEmailDisplay").value = currentUser.email || "";
       document.getElementById("profileBioInput").value = p.bio || meta.bio || "";
-      document.getElementById("profileMsg").textContent = "";
+      document.getElementById("profileMsg").textContent = forceRequired
+        ? "أكمل الاسم الثلاثي (3 مقاطع إنجليزي)، اليوزرنيم، الكود، ورقم الموبايل للدخول."
+        : "";
     }
 
-    function closeProfileModal() { document.getElementById("profileModal").style.display = "none"; }
+    function closeProfileModal() {
+      if (profileRequiredMode || !isProfileComplete(currentProfile)) {
+        document.getElementById("profileMsg").textContent = "لازم تكمل بياناتك الأساسية الأول.";
+        return;
+      }
+      document.getElementById("profileModal").style.display = "none";
+    }
 
     function previewSelectedAvatar(input) {
       const file = input?.files?.[0];
@@ -743,8 +792,16 @@
       const phone = document.getElementById("profilePhoneInput").value.trim();
       const bio = document.getElementById("profileBioInput").value.trim();
 
-      if (username && !/^[a-z0-9._-]{3,24}$/.test(username)) {
+      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(full_name_en)) {
+        msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل).";
+        return;
+      }
+      if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
         msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف).";
+        return;
+      }
+      if (student_code.length < 2 || phone.length < 6) {
+        msg.textContent = "اكتب الكود الجامعي ورقم الموبايل بشكل صحيح.";
         return;
       }
 
@@ -792,8 +849,10 @@
         applyHeaderProfileUI(currentProfile, currentUser);
         selectedAvatarFile = null;
         msg.textContent = "تم حفظ كل التعديلات بنجاح!";
+        setProfileRequiredLock(false);
+        setPlatformLocked(false);
         if (activeSection === "exams") loadLeaderboard(activeSubject);
-        setTimeout(closeProfileModal, 800);
+        setTimeout(() => { document.getElementById("profileModal").style.display = "none"; }, 700);
       } catch (err) {
         msg.textContent = err?.message || "حدث خطأ أثناء الحفظ.";
       } finally {
