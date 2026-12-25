@@ -33,6 +33,12 @@
       font-size: 16px;
     }
 
+    body.is-locked header,
+    body.is-locked main,
+    body.is-locked footer {
+      display: none !important;
+    }
+
     .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14; }
     .bg-layer__video {
       width: 100%; height: 100%; object-fit: cover;
@@ -40,29 +46,8 @@
     }
     .bg-layer__scrim {
       position: fixed; inset: 0; z-index: -1;
-      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.22), rgba(7, 11, 20, 0.72));
+      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.28), rgba(7, 11, 20, 0.8));
     }
-
-    .mark-splash {
-      position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center;
-      background: #070b14; overflow: hidden; transition: opacity 0.45s ease, visibility 0.45s ease;
-    }
-    .mark-splash__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.03); }
-    .mark-splash__scrim { position: absolute; inset: 0; background: radial-gradient(circle at center, rgba(7, 11, 20, 0.3), rgba(7, 11, 20, 0.86)); }
-    .mark-splash__content { position: relative; z-index: 1; text-align: center; padding: 24px; max-width: 560px; }
-    .mark-splash__logo { width: 92px; height: 92px; object-fit: contain; margin: 0 auto 12px; display: block; }
-    .mark-splash__title { margin: 0 0 8px; font-size: clamp(30px, 5vw, 46px); font-weight: 900; }
-    .mark-splash__meta { margin: 0 0 22px; color: #e2e8f0; font-size: 15px; font-weight: 700; }
-    .mark-splash__actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-    .mark-splash__btn {
-      padding: 13px 34px; border: 0; border-radius: 999px;
-      background: var(--cyan); color: #070b14; font-weight: 900; font-size: 16px; cursor: pointer;
-    }
-    .mark-splash__wa {
-      padding: 13px 22px; border-radius: 999px;
-      background: var(--whatsapp); color: #070b14; font-weight: 900; font-size: 15px; text-decoration: none;
-    }
-    .mark-splash.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
 
     header {
       position: sticky; top: 0; z-index: 20;
@@ -155,16 +140,17 @@
     .auth-overlay {
       position: fixed; inset: 0; z-index: 10050;
       display: flex; align-items: center; justify-content: center; padding: 16px;
-      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.18), rgba(7, 11, 20, 0.58));
+      background: rgba(7, 11, 20, 0.55);
     }
     .auth-card {
       width: 100%; max-width: 430px;
-      background: rgba(19, 31, 54, 0.86);
+      background: rgba(19, 31, 54, 0.92);
       backdrop-filter: blur(10px);
       border: 1px solid var(--border);
       border-radius: 18px; padding: 24px 20px;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
     }
+    .auth-logo { width: 84px; height: 84px; object-fit: contain; margin: 0 auto 10px; display: block; }
     .auth-card h2, .auth-card h3 { margin: 0 0 8px; text-align: center; font-weight: 900; }
     .auth-sub { margin: 0 0 16px; text-align: center; color: var(--muted); font-size: 13px; }
     .auth-card input, .auth-card textarea {
@@ -173,8 +159,17 @@
       background: rgba(7, 11, 20, 0.85); color: var(--text);
       font-family: inherit; font-size: 14px;
     }
-    .auth-card textarea { min-height: 72px; resize: vertical; }
+    .auth-card textarea { min-height: 76px; resize: vertical; }
     .field-label { display: block; font-size: 12px; color: var(--muted); margin: 4px 0 3px; font-weight: 700; }
+    .locked-info {
+      background: rgba(7, 11, 20, 0.78);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      line-height: 2;
+      font-size: 14px;
+    }
     .auth-msg { min-height: 22px; text-align: center; font-size: 13px; color: var(--gold); margin: 8px 0 4px; font-weight: 700; }
     .auth-links { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; font-size: 13px; }
     .auth-links a { color: var(--cyan); text-decoration: none; font-weight: 700; }
@@ -218,20 +213,9 @@
     .lb-score { text-align: left; font-weight: 900; color: var(--cyan); }
 
     dialog#viewerDialog[open] {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      max-width: 100vw;
-      height: 100dvh;
-      max-height: 100dvh;
-      margin: 0;
-      padding: 20px clamp(14px, 3vw, 40px);
-      background: #060b16;
-      color: var(--text);
-      border: 0;
-      border-radius: 0;
-      overflow-y: auto;
-      z-index: 10000;
+      position: fixed; inset: 0; width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh;
+      margin: 0; padding: 20px clamp(14px, 3vw, 40px); background: #060b16; color: var(--text);
+      border: 0; border-radius: 0; overflow-y: auto; z-index: 10000;
     }
     dialog#viewerDialog::backdrop { background: rgba(2, 6, 14, 0.98); }
 
@@ -269,28 +253,14 @@
     .exam-nav .btn { padding: 14px 20px; font-size: 16px; }
 
     @media (max-width: 780px) { .main-sections { grid-template-columns: repeat(2, 1fr); } }
-    @media (prefers-reduced-motion: reduce) { .bg-layer__video, .mark-splash__video { display: none; } }
+    @media (prefers-reduced-motion: reduce) { .bg-layer__video { display: none; } }
   </style>
 </head>
-<body>
+<body class="is-locked">
   <div class="bg-layer" aria-hidden="true">
     <video id="bgVideo" class="bg-layer__video" src="assets/splash-bg.mp4" poster="logo.png" autoplay muted loop playsinline preload="metadata"></video>
   </div>
   <div class="bg-layer__scrim" aria-hidden="true"></div>
-
-  <div id="splash" class="mark-splash is-done" role="dialog" aria-label="MARK NUB">
-    <video id="splashVideo" class="mark-splash__video" src="assets/splash-bg.mp4" poster="logo.png" muted loop playsinline preload="metadata"></video>
-    <div class="mark-splash__scrim"></div>
-    <div class="mark-splash__content">
-      <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
-      <h1 class="mark-splash__title">MARK NUB</h1>
-      <p class="mark-splash__meta">66 محاضرة • 66 ملخص • فيديوهات شرح • اختبارات تفاعلية</p>
-      <div class="mark-splash__actions">
-        <button id="enterPlatformBtn" type="button" class="mark-splash__btn">دخول المنصة</button>
-        <a id="splashWaLink" class="mark-splash__wa" target="_blank" rel="noopener">واتساب الدعم</a>
-      </div>
-    </div>
-  </div>
 
   <header>
     <div class="brand">
@@ -333,10 +303,10 @@
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
 
-  <!-- بوابة تسجيل الدخول / إنشاء حساب -->
+  <!-- بوابة تسجيل الدخول / إنشاء حساب (المحتوى مخفي تماماً خلفها) -->
   <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
     <div class="auth-card">
-      <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
+      <img src="logo.png" alt="MARK NUB" class="auth-logo" onerror="this.style.display='none'" />
       <h2 id="authTitle">تسجيل الدخول — MARK NUB</h2>
       <p id="authSub" class="auth-sub">سجّل بالبريد أو اليوزرنيم وكلمة السر</p>
 
@@ -362,35 +332,22 @@
     </div>
   </div>
 
-  <!-- نافذة البروفايل الشخصي للطالب (قابلة للتعديل بالكامل) -->
+  <!-- نافذة البروفايل الشخصي (البيانات الأساسية ثابتة، والتعديل على الصورة والنبذة فقط) -->
   <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
-    <div class="auth-card" style="max-width:460px; max-height:92vh; overflow-y:auto;">
+    <div class="auth-card" style="max-width:450px; max-height:92vh; overflow-y:auto;">
       <h3>بروفايلي — MARK NUB</h3>
       <div class="profile-preview">
         <img id="profileAvatarPreview" src="logo.png" alt="صورة البروفايل" onerror="this.src='logo.png'" />
-        <label class="file-label" for="avatarFileInput">اختيار صورة جديدة</label>
+        <label class="file-label" for="avatarFileInput">تغيير صورة البروفايل</label>
         <input id="avatarFileInput" type="file" accept="image/*" style="display:none;" onchange="previewSelectedAvatar(this)" />
       </div>
 
-      <label class="field-label">الاسم الثلاثي بالإنجليزي</label>
-      <input id="editFullNameEn" type="text" dir="ltr" placeholder="Full Name (3 words in English)" />
-
-      <label class="field-label">اليوزرنيم</label>
-      <input id="editUsername" type="text" dir="ltr" placeholder="username" />
-
-      <label class="field-label">الكود الجامعي</label>
-      <input id="editStudentCode" type="text" dir="ltr" placeholder="Student Code" />
-
-      <label class="field-label">رقم الموبايل</label>
-      <input id="editPhone" type="tel" dir="ltr" placeholder="Phone Number" />
-
-      <label class="field-label">البريد الإلكتروني</label>
-      <input id="editEmailDisplay" type="text" dir="ltr" disabled />
+      <div id="fixedProfileBox" class="locked-info"></div>
 
       <label class="field-label">نبذة / كلام عنك (Bio)</label>
       <textarea id="profileBioInput" maxlength="200" placeholder="اكتب جملة أو نبذة قصيرة عنك..."></textarea>
 
-      <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ التغييرات</button>
+      <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ الصورة والنبذة</button>
       <div id="profileMsg" class="auth-msg"></div>
       <button class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeProfileModal()">إغلاق</button>
     </div>
@@ -413,11 +370,16 @@
     <button class="btn pill-btn" type="button" onclick="handleLogout()">خروج</button>
   </div>
 
-  <!-- لوحة الأدمن -->
+  <!-- لوحة الأدمن + تصدير الليستة -->
   <div id="adminModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="لوحة الأدمن">
-    <div class="auth-card" style="max-width:640px; max-height:85vh; overflow-y:auto;">
+    <div class="auth-card" style="max-width:660px; max-height:85vh; overflow-y:auto;">
       <h3>إحصائيات وبيانات طلاب MARK NUB</h3>
       <div id="adminStats" class="stats-list">جاري التحميل...</div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin:10px 0;">
+        <button class="btn btn--primary" type="button" onclick="copyStudentsList()">نسخ الليستة</button>
+        <button class="btn btn--success" type="button" onclick="downloadStudentsCSV()">تحميل CSV</button>
+      </div>
+      <div id="adminMsg" class="auth-msg"></div>
       <div id="adminUsersList" class="stats-divider" style="font-size:13px;"></div>
       <button class="btn" style="width:100%; margin-top:14px;" type="button" onclick="closeAdminPanel()">إغلاق</button>
     </div>
@@ -453,7 +415,7 @@
     const WHATSAPP_PHONE = "639078069898";
     const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.")}`;
 
-    ["splashWaLink", "headerWaLink", "footerWaLink"].forEach((id) => {
+    ["headerWaLink", "footerWaLink"].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.href = WHATSAPP_URL;
     });
@@ -521,6 +483,13 @@
     let currentUser = null;
     let currentProfile = null;
     let selectedAvatarFile = null;
+    let adminProfilesCache = [];
+
+    function setPlatformLocked(locked) {
+      document.body.classList.toggle("is-locked", locked);
+      document.getElementById("authOverlay").style.display = locked ? "flex" : "none";
+      document.getElementById("sessionBar").style.display = locked ? "none" : "flex";
+    }
 
     function normalizeKey(str) {
       return String(str || "")
@@ -551,27 +520,11 @@
       return { options: items.map((x) => x.text), answer: nextAns >= 0 ? nextAns : 0 };
     }
 
-    (() => {
-      const splash = document.getElementById("splash");
-      const splashVid = document.getElementById("splashVideo");
-      const bgVid = document.getElementById("bgVideo");
-      const btn = document.getElementById("enterPlatformBtn");
-      bgVid?.play().catch(() => {});
-      btn?.addEventListener("click", () => {
-        bgVid?.play().catch(() => {});
-        splash?.classList.add("is-done");
-        setTimeout(() => {
-          if (splashVid) { splashVid.pause(); splashVid.removeAttribute("src"); splashVid.load(); }
-          splash?.remove();
-        }, 450);
-      });
-    })();
-
     function toggleAuthMode() {
       isSignUpMode = !isSignUpMode;
       document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
       document.getElementById("authSub").textContent = isSignUpMode
-        ? "اكتب بياناتك كاملة مرة واحدة ليتم اعتماد حسابك"
+        ? "اكتب بياناتك كاملة مرة واحدة ولن تتغير بعد التسجيل"
         : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
       document.getElementById("loginFields").style.display = isSignUpMode ? "none" : "block";
       document.getElementById("signupFields").style.display = isSignUpMode ? "block" : "none";
@@ -670,11 +623,10 @@
       lastSyncedDayKey = null;
       currentUser = null;
       currentProfile = null;
-      document.getElementById("sessionBar").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
       document.getElementById("headerAvatarImg").src = "logo.png";
-      document.getElementById("authOverlay").style.display = "flex";
+      setPlatformLocked(true);
     }
 
     function applyHeaderProfileUI(profile, user) {
@@ -696,8 +648,7 @@
 
     async function onUserLoggedIn(user) {
       currentUser = user;
-      document.getElementById("authOverlay").style.display = "none";
-      document.getElementById("sessionBar").style.display = "flex";
+      setPlatformLocked(false);
 
       const dbProfile = await fetchMyProfile(user.id);
       const pending = window.__pendingSignupProfile && window.__pendingSignupProfile.id === user.id
@@ -741,18 +692,20 @@
     }
 
     function openProfileModal() {
-      if (!currentUser) { document.getElementById("authOverlay").style.display = "flex"; return; }
+      if (!currentUser) { setPlatformLocked(true); return; }
       selectedAvatarFile = null;
       document.getElementById("profileMsg").textContent = "";
       const meta = currentUser.user_metadata || {};
       const p = currentProfile || {};
 
       document.getElementById("profileAvatarPreview").src = p.avatar_url || meta.avatar_url || "logo.png";
-      document.getElementById("editFullNameEn").value = p.full_name_en || meta.full_name_en || "";
-      document.getElementById("editUsername").value = p.username || meta.username || "";
-      document.getElementById("editStudentCode").value = p.student_code || meta.student_code || "";
-      document.getElementById("editPhone").value = p.phone || meta.phone || "";
-      document.getElementById("editEmailDisplay").value = currentUser.email || "";
+      document.getElementById("fixedProfileBox").innerHTML = `
+        <div><b>الاسم الثلاثي:</b> ${p.full_name_en || meta.full_name_en || "—"}</div>
+        <div><b>اليوزرنيم:</b> @${p.username || meta.username || "—"}</div>
+        <div><b>الكود الجامعي:</b> ${p.student_code || meta.student_code || "—"}</div>
+        <div><b>رقم الموبايل:</b> ${p.phone || meta.phone || "—"}</div>
+        <div><b>البريد الإلكتروني:</b> ${currentUser.email || "—"}</div>
+      `;
       document.getElementById("profileBioInput").value = p.bio || meta.bio || "";
       document.getElementById("profileModal").style.display = "flex";
     }
@@ -772,19 +725,10 @@
       if (!sb || !currentUser) return;
       const msg = document.getElementById("profileMsg");
       const btn = document.getElementById("saveProfileBtn");
-
-      const fullNameEn = document.getElementById("editFullNameEn").value.trim().replace(/\s+/g, " ");
-      const username = document.getElementById("editUsername").value.trim().toLowerCase();
-      const studentCode = document.getElementById("editStudentCode").value.trim();
-      const phone = document.getElementById("editPhone").value.trim();
       const bio = document.getElementById("profileBioInput").value.trim();
 
-      if (username && !/^[a-z0-9._-]{3,24}$/.test(username)) {
-        msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف)."; return;
-      }
-
       btn.disabled = true;
-      msg.textContent = "جاري حفظ التغييرات...";
+      msg.textContent = "جاري حفظ الصورة والنبذة...";
 
       try {
         let avatarUrl = currentProfile?.avatar_url || currentUser.user_metadata?.avatar_url || null;
@@ -800,10 +744,6 @@
         const updates = {
           id: currentUser.id,
           email: currentUser.email,
-          full_name_en: fullNameEn,
-          username,
-          student_code: studentCode,
-          phone,
           bio,
           last_seen: new Date().toISOString()
         };
@@ -812,16 +752,14 @@
         const { error: dbErr } = await sb.from("profiles").upsert(updates);
         if (dbErr) throw dbErr;
 
-        await sb.auth.updateUser({
-          data: { full_name_en: fullNameEn, username, student_code: studentCode, phone, bio, ...(avatarUrl ? { avatar_url: avatarUrl } : {}) }
-        });
+        await sb.auth.updateUser({ data: { bio, ...(avatarUrl ? { avatar_url: avatarUrl } : {}) } });
 
         currentProfile = { ...(currentProfile || {}), ...updates };
         applyHeaderProfileUI(currentProfile, currentUser);
         selectedAvatarFile = null;
-        msg.textContent = "تم حفظ البروفايل بنجاح!";
+        msg.textContent = "تم الحفظ بنجاح!";
         if (activeSection === "exams") loadLeaderboard(activeSubject);
-        setTimeout(closeProfileModal, 900);
+        setTimeout(closeProfileModal, 800);
       } catch (err) {
         msg.textContent = err?.message || "حدث خطأ أثناء الحفظ.";
       } finally {
@@ -883,11 +821,7 @@
       }
 
       const userIds = topRows.map((r) => r.user_id);
-      const { data: profs } = await sb
-        .from("profiles")
-        .select("id, full_name_en, username, avatar_url")
-        .in("id", userIds);
-
+      const { data: profs } = await sb.from("profiles").select("id, full_name_en, username, avatar_url").in("id", userIds);
       const profMap = new Map((profs || []).map((p) => [p.id, p]));
       const medals = ["🥇", "🥈", "🥉"];
 
@@ -920,9 +854,42 @@
 
     function closeAdminPanel() { document.getElementById("adminModal").style.display = "none"; }
 
+    function formatStudentsText(list) {
+      return list.map((p, i) => `${i + 1}) ${p.full_name_en || "—"} | كود: ${p.student_code || "—"} | رقم: ${p.phone || "—"} | يوزر: @${p.username || "—"} | إيميل: ${p.email || "—"}`).join("\n");
+    }
+
+    async function copyStudentsList() {
+      const msg = document.getElementById("adminMsg");
+      if (!adminProfilesCache.length) { msg.textContent = "مفيش طلاب لنسخهم."; return; }
+      try {
+        await navigator.clipboard.writeText(formatStudentsText(adminProfilesCache));
+        msg.textContent = "تم نسخ ليستة الطلاب بنجاح!";
+      } catch {
+        msg.textContent = "تعذر النسخ التلقائي.";
+      }
+    }
+
+    function downloadStudentsCSV() {
+      const msg = document.getElementById("adminMsg");
+      if (!adminProfilesCache.length) { msg.textContent = "مفيش طلاب لتحميلهم."; return; }
+      const headers = ["Name", "Student Code", "Phone", "Username", "Email", "Bio"];
+      const rows = adminProfilesCache.map((p) => [p.full_name_en, p.student_code, p.phone, p.username, p.email, p.bio]
+        .map((v) => `"${String(v || "").replace(/"/g, '""')}"`).join(","));
+      const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
+      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "mark-nub-students.csv";
+      a.click();
+      URL.revokeObjectURL(url);
+      msg.textContent = "تم تحميل ملف CSV.";
+    }
+
     async function openAdminPanel() {
       if (!sb) return;
       document.getElementById("adminModal").style.display = "flex";
+      document.getElementById("adminMsg").textContent = "";
       const statsEl = document.getElementById("adminStats");
       const listEl = document.getElementById("adminUsersList");
       statsEl.textContent = "جاري التحميل...";
@@ -944,6 +911,7 @@
       const dayMs = 24 * 60 * 60 * 1000;
       const todayStr = new Date().toISOString().slice(0, 10);
       const list = profiles || [];
+      adminProfilesCache = list;
 
       statsEl.innerHTML = `
         <div>👥 إجمالي المسجلين: <b>${list.length}</b></div>
@@ -972,13 +940,9 @@
       const blobs = (data.tree || []).filter((item) => item.type === "blob");
 
       const pdfItems = [], sumItems = [], videoItems = [], examItems = [];
-
       for (const subj of SUBJECTS) {
         blobs.filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path))
-          .forEach((b) => pdfItems.push({
-            subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""),
-            url: encodeURI(RAW_BASE + b.path), pagesUrl: encodeURI(PAGES_BASE + b.path)
-          }));
+          .forEach((b) => pdfItems.push({ subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""), url: encodeURI(RAW_BASE + b.path), pagesUrl: encodeURI(PAGES_BASE + b.path) }));
         blobs.filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path))
           .forEach((b) => sumItems.push({ subject: subj.id, title: b.path.slice(subj.sumDir.length).replace(/\.(jpeg|jpg|png|webp)$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
         blobs.filter((b) => b.path.startsWith(subj.vidDir) && /\.(mp4|webm|mov)$/i.test(b.path))
@@ -986,7 +950,6 @@
         blobs.filter((b) => b.path.startsWith(subj.examDir) && /\.json$/i.test(b.path))
           .forEach((b) => examItems.push({ subject: subj.id, title: b.path.slice(subj.examDir.length).replace(/\.json$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
       }
-
       repoFiles = { pdf: pdfItems, summaries: sumItems, videos: videoItems, exams: examItems };
       renderAll();
     }
@@ -1028,12 +991,8 @@
 
     function renderSubjects() {
       const box = document.getElementById("subjectsList");
-      box.innerHTML = SUBJECTS.map(
-        (s) => `<button class="subj-btn ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}" type="button">${s.label}</button>`
-      ).join("");
-      box.querySelectorAll(".subj-btn").forEach((btn) => {
-        btn.addEventListener("click", () => { activeSubject = btn.dataset.subj; renderAll(); });
-      });
+      box.innerHTML = SUBJECTS.map((s) => `<button class="subj-btn ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}" type="button">${s.label}</button>`).join("");
+      box.querySelectorAll(".subj-btn").forEach((btn) => btn.addEventListener("click", () => { activeSubject = btn.dataset.subj; renderAll(); }));
     }
 
     function toEmbedVideoUrl(url) {
@@ -1073,11 +1032,7 @@
         const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
         const data = await res.json();
         rawQuestions = Array.isArray(data) ? data : (data.questions || []);
-      } catch {
-        body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>";
-        return;
-      }
-
+      } catch { body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>"; return; }
       if (!rawQuestions.length) { body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>"; return; }
 
       const preparedQuestions = rawQuestions.map((q) => {
@@ -1087,9 +1042,7 @@
         const qEn = cleanDisplayText(q.question_en || "");
         const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
         const expEn = cleanDisplayText(q.explanation_en || "");
-        if (q.type === "tf" || rawOpts.length === 2) {
-          return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
-        }
+        if (q.type === "tf" || rawOpts.length === 2) return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
         const shuffled = shuffleOptions(rawOpts, rawAns);
         return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
       });
@@ -1097,11 +1050,7 @@
       const QUESTION_SECONDS = 120;
       const state = preparedQuestions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
       const examStartedAt = Date.now();
-      let scoreSubmitted = false;
-      let index = 0;
-      let timerId = null;
-      let autoNextId = null;
-      let closed = false;
+      let scoreSubmitted = false, index = 0, timerId = null, autoNextId = null, closed = false;
 
       function stopTimers() {
         if (timerId) { clearInterval(timerId); timerId = null; }
@@ -1110,19 +1059,15 @@
       activeExamCleanup = () => { closed = true; stopTimers(); };
 
       function formatTime(sec) {
-        const m = String(Math.floor(sec / 60)).padStart(2, "0");
-        const s = String(sec % 60).padStart(2, "0");
-        return `${m}:${s}`;
+        return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
       }
 
       function renderQuestion() {
         if (closed) return;
         stopTimers();
-        const q = preparedQuestions[index];
-        const st = state[index];
+        const q = preparedQuestions[index], st = state[index];
         const typeLabel = q.type === "tf" ? "صح / خطأ" : "اختيار من متعدد";
-        const opts = q.options || [];
-        const correctIdx = Number(q.answer ?? 0);
+        const opts = q.options || [], correctIdx = Number(q.answer ?? 0);
 
         body.innerHTML = `
           <div class="exam-meta">
@@ -1135,10 +1080,7 @@
             <div id="optsWrap">
               ${opts.map((opt, oi) => {
                 let cls = "q-opt";
-                if (st.locked) {
-                  if (oi === correctIdx) cls += " correct";
-                  else if (oi === st.picked) cls += " wrong";
-                }
+                if (st.locked) { if (oi === correctIdx) cls += " correct"; else if (oi === st.picked) cls += " wrong"; }
                 return `<button class="${cls}" data-oi="${oi}" type="button" ${st.locked ? "disabled" : ""}>${opt}</button>`;
               }).join("")}
             </div>
@@ -1163,19 +1105,15 @@
             if (tEl) tEl.textContent = `⏱ ${formatTime(Math.max(st.timeLeft, 0))}`;
             if (st.timeLeft <= 0) {
               stopTimers(); st.locked = true; st.timedOut = true; renderQuestion();
-              autoNextId = setTimeout(() => {
-                if (!closed && dlg.open && index < preparedQuestions.length - 1) { index += 1; renderQuestion(); }
-              }, 1800);
+              autoNextId = setTimeout(() => { if (!closed && dlg.open && index < preparedQuestions.length - 1) { index += 1; renderQuestion(); } }, 1800);
             }
           }, 1000);
         }
 
-        body.querySelectorAll("#optsWrap .q-opt").forEach((btn) => {
-          btn.addEventListener("click", () => {
-            if (st.locked) return;
-            stopTimers(); st.picked = Number(btn.dataset.oi); st.locked = true; renderQuestion();
-          });
-        });
+        body.querySelectorAll("#optsWrap .q-opt").forEach((btn) => btn.addEventListener("click", () => {
+          if (st.locked) return;
+          stopTimers(); st.picked = Number(btn.dataset.oi); st.locked = true; renderQuestion();
+        }));
         document.getElementById("prevQBtn")?.addEventListener("click", () => { if (index > 0) { index -= 1; renderQuestion(); } });
         document.getElementById("nextQBtn")?.addEventListener("click", () => { if (index < preparedQuestions.length - 1) { index += 1; renderQuestion(); } else renderSummary(); });
         document.getElementById("finishExamBtn")?.addEventListener("click", renderSummary);
@@ -1183,18 +1121,10 @@
 
       async function renderSummary() {
         stopTimers();
-        const correctCount = preparedQuestions.reduce((acc, q, i) => {
-          const correctIdx = Number(q.answer ?? 0);
-          return acc + (state[i].locked && state[i].picked === correctIdx ? 1 : 0);
-        }, 0);
+        const correctCount = preparedQuestions.reduce((acc, q, i) => acc + (state[i].locked && state[i].picked === Number(q.answer ?? 0) ? 1 : 0), 0);
         const unanswered = state.filter((s) => s.picked === null).length;
         const durationSec = Math.max(1, Math.round((Date.now() - examStartedAt) / 1000));
-
-        if (!scoreSubmitted) {
-          scoreSubmitted = true;
-          await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec);
-        }
-
+        if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec); }
         body.innerHTML = `
           <div class="q-card" style="text-align:center;">
             <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3>
@@ -1213,7 +1143,6 @@
           scoreSubmitted = false; index = 0; renderQuestion();
         });
       }
-
       renderQuestion();
     }
 
@@ -1269,13 +1198,9 @@
       if (activeSection === "exams") loadLeaderboard(activeSubject);
       else lbSec.style.display = "none";
 
-      const list = getMergedSectionList(activeSection, activeSubject).filter(
-        (x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase())
-      );
-
+      const list = getMergedSectionList(activeSection, activeSubject).filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
       const labels = { pdf: "PDF", summaries: "الملخصات", videos: "فيديوهات الشرح", exams: "الامتحانات" };
-      const availableCount = list.filter((x) => x.available).length;
-      stats.textContent = `${labels[activeSection]} • ${subjObj.label}: ${availableCount} متاح من ${list.length}`;
+      stats.textContent = `${labels[activeSection]} • ${subjObj.label}: ${list.filter((x) => x.available).length} متاح من ${list.length}`;
 
       if (!list.length) {
         grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${labels[activeSection]} — ${subjObj.label}</h3><p>لا توجد محاضرات مطابقة.</p></div>`;
@@ -1288,14 +1213,10 @@
             <span class="card__subj">${subjObj.label}</span>
             <h3 class="card__title">${item.title}</h3>
             <span class="card__status">${item.available ? "جاهز للبدء" : "قيد الرفع"}</span>
-            <div class="card__actions">
-              <button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button>
-            </div>
+            <div class="card__actions"><button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button></div>
           </article>
         `).join("");
-        grid.querySelectorAll("[data-exam]").forEach((btn) => {
-          btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)]));
-        });
+        grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)])));
         return;
       }
 
@@ -1311,20 +1232,15 @@
           </div>
         </article>
       `).join("");
-
-      grid.querySelectorAll("[data-open]").forEach((btn) => {
-        btn.addEventListener("click", () => openViewer(list[Number(btn.dataset.open)], activeSection));
-      });
+      grid.querySelectorAll("[data-open]").forEach((btn) => btn.addEventListener("click", () => openViewer(list[Number(btn.dataset.open)], activeSection)));
     }
 
-    document.querySelectorAll("#sectionTabs .section-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeSection = btn.dataset.section;
-        document.querySelectorAll("#sectionTabs .section-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        renderAll();
-      });
-    });
+    document.querySelectorAll("#sectionTabs .section-btn").forEach((btn) => btn.addEventListener("click", () => {
+      activeSection = btn.dataset.section;
+      document.querySelectorAll("#sectionTabs .section-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderAll();
+    }));
 
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
       if (typeof activeExamCleanup === "function") activeExamCleanup();
@@ -1333,22 +1249,17 @@
       document.getElementById("viewerDialog")?.close();
     });
 
-    document.getElementById("searchInput")?.addEventListener("input", (e) => {
-      searchQuery = e.target.value.trim();
-      renderAll();
-    });
+    document.getElementById("searchInput")?.addEventListener("input", (e) => { searchQuery = e.target.value.trim(); renderAll(); });
 
     renderAll();
     document.getElementById("bgVideo")?.play().catch(() => {});
-    loadRepoFiles().catch(() => {
-      document.getElementById("stats").textContent = "تعذر قراءة قائمة GitHub API حاليًا.";
-    });
+    loadRepoFiles().catch(() => { document.getElementById("stats").textContent = "تعذر قراءة قائمة GitHub API حاليًا."; });
 
     if (sb) {
       (async function initAuthSession() {
         const { data: { session } } = await sb.auth.getSession();
         if (session && session.user) await onUserLoggedIn(session.user);
-        else document.getElementById("userBadge").textContent = "غير مسجل";
+        else { document.getElementById("userBadge").textContent = "غير مسجل"; setPlatformLocked(true); }
       })();
 
       sb.auth.onAuthStateChange(async (event, session) => {
