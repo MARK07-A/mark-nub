@@ -7,6 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <style>
     :root {
       --bg: #070b14;
@@ -19,7 +20,7 @@
       --whatsapp: #22c55e;
       --border: rgba(255, 255, 255, 0.16);
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
       margin: 0;
       font-family: "Cairo", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
@@ -73,6 +74,11 @@
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 17px; }
     .brand img { width: 38px; height: 38px; object-fit: contain; }
     .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .user-pill {
+      background: rgba(7, 11, 20, 0.85); color: var(--cyan);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 7px 13px; font-size: 13px; font-weight: 800;
+    }
     input[type="search"] {
       background: rgba(7, 11, 20, 0.85); color: var(--text);
       border: 1px solid var(--border); border-radius: 10px; padding: 9px 14px; font-size: 14px; font-family: inherit;
@@ -125,6 +131,8 @@
       border: 1px solid var(--border); color: var(--text); background: rgba(15, 23, 42, 0.96); cursor: pointer;
     }
     .btn--primary { background: var(--cyan); color: #070b14; border-color: transparent; }
+    .btn--success { background: #10b981; color: #052016; border-color: transparent; }
+    .btn--danger { background: #ef4444; color: #fff; border-color: transparent; }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
     .empty-box {
@@ -137,6 +145,41 @@
       padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 10px;
       align-items: center; justify-content: space-between; font-size: 14px; color: var(--muted);
     }
+
+    .auth-overlay {
+      position: fixed; inset: 0; z-index: 10050;
+      display: flex; align-items: center; justify-content: center; padding: 16px;
+      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.88), rgba(4, 7, 15, 0.97));
+      backdrop-filter: blur(10px);
+    }
+    .auth-card {
+      width: 100%; max-width: 410px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 18px; padding: 26px 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+    .auth-card h2, .auth-card h3 { margin: 0 0 8px; text-align: center; font-weight: 900; }
+    .auth-sub { margin: 0 0 18px; text-align: center; color: var(--muted); font-size: 13px; }
+    .auth-card input {
+      width: 100%; padding: 11px 13px; margin-bottom: 10px;
+      border-radius: 10px; border: 1px solid var(--border);
+      background: rgba(7, 11, 20, 0.9); color: var(--text);
+      font-family: inherit; font-size: 14px;
+    }
+    .auth-msg { min-height: 22px; text-align: center; font-size: 13px; color: var(--gold); margin: 10px 0 4px; font-weight: 700; }
+    .auth-links { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; font-size: 13px; }
+    .auth-links a { color: var(--cyan); text-decoration: none; font-weight: 700; }
+
+    .session-bar {
+      position: fixed; bottom: 16px; left: 16px; z-index: 9500;
+      display: none; gap: 8px; align-items: center;
+    }
+    .pill-btn {
+      border-radius: 999px; padding: 10px 16px; font-size: 13px; font-weight: 900;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+    }
+    .stats-list { line-height: 2.1; font-size: 15px; }
+    .stats-divider { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px; }
 
     dialog#viewerDialog[open] {
       position: fixed;
@@ -229,6 +272,7 @@
       <span>MARK NUB — الفرقة الأولى تمريض</span>
     </div>
     <div class="controls">
+      <span id="userBadge" class="user-pill">جاري التحقق...</span>
       <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." />
       <a id="headerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب</a>
     </div>
@@ -255,6 +299,49 @@
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
 
+  <!-- بوابة تسجيل الدخول في البداية -->
+  <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
+    <div class="auth-card">
+      <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
+      <h2 id="authTitle">تسجيل الدخول — MARK NUB</h2>
+      <p class="auth-sub">سجّل مرة واحدة وسيتم حفظ جلستك تلقائياً</p>
+      <input id="authEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" />
+      <input id="authPassword" type="password" autocomplete="current-password" placeholder="كلمة السر" />
+      <button id="authSubmitBtn" class="btn btn--primary" style="width:100%;" type="button" onclick="handleAuth()">دخول</button>
+      <div id="authMsg" class="auth-msg"></div>
+      <div class="auth-links">
+        <a href="#" id="authToggleLink" onclick="toggleAuthMode(); return false;">إنشاء حساب جديد</a>
+        <a href="#" onclick="handleForgotPassword(); return false;">نسيت كلمة السر؟</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- شاشة تعيين كلمة سر جديدة بعد رابط البريد -->
+  <div id="resetOverlay" class="auth-overlay" style="display:none;" role="dialog" aria-label="تغيير كلمة السر">
+    <div class="auth-card">
+      <h3>تعيين كلمة سر جديدة</h3>
+      <p class="auth-sub">أدخل كلمة سر جديدة لا تقل عن 6 أحرف</p>
+      <input id="newPasswordInput" type="password" autocomplete="new-password" placeholder="كلمة السر الجديدة" />
+      <button class="btn btn--success" style="width:100%;" type="button" onclick="saveNewPassword()">حفظ كلمة السر</button>
+      <div id="resetMsg" class="auth-msg"></div>
+    </div>
+  </div>
+
+  <!-- أزرار الأدمن والخروج -->
+  <div id="sessionBar" class="session-bar">
+    <button id="adminPanelBtn" class="btn btn--danger pill-btn" style="display:none;" type="button" onclick="openAdminPanel()">📊 لوحة الأدمن</button>
+    <button class="btn pill-btn" type="button" onclick="handleLogout()">خروج</button>
+  </div>
+
+  <!-- لوحة الأدمن -->
+  <div id="adminModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="لوحة الأدمن">
+    <div class="auth-card">
+      <h3>إحصائيات MARK NUB</h3>
+      <div id="adminStats" class="stats-list">جاري التحميل...</div>
+      <button class="btn" style="width:100%; margin-top:14px;" type="button" onclick="closeAdminPanel()">إغلاق</button>
+    </div>
+  </div>
+
   <dialog id="viewerDialog">
     <div class="modal-shell">
       <div class="modal-head">
@@ -277,6 +364,11 @@
     const RAW_BASE = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRANCH}/`;
     const PAGES_BASE = `https://${REPO_OWNER.toLowerCase()}.github.io/${REPO_NAME}/`;
 
+    const SUPABASE_URL = "https://bnhnoebsfxgfiwdyibyr.supabase.co";
+    const SUPABASE_KEY = "sb_publishable_L0mtBq-doLTZcosqU3I0PA_TMeoLZQI";
+    const ADMIN_EMAIL = "s3idoon07@gmail.com";
+    const SITE_URL = PAGES_BASE;
+
     const WHATSAPP_PHONE = "639078069898";
     const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.")}`;
 
@@ -295,48 +387,60 @@
 
     const LECTURE_REGISTRY = {
       anatomy: [
-        { order: 1, title: "C1 Introduction to Anatomy", videoUrl: "" },
-        { order: 2, title: "C2 Skeletal System", videoUrl: "" },
-        { order: 3, title: "C3 Muscular System", videoUrl: "" },
-        { order: 4, title: "C4 Nervous System", videoUrl: "" },
-        { order: 5, title: "C5 Cardiovascular System", videoUrl: "" }
+        { order: 1, id: "C1_Anatomy", title: "C1 Introduction to Anatomy", videoUrl: "https://drive.google.com/file/d/1u-hIaxRRYoR8derUNGzckHd-NTcnrttt/preview" },
+        { order: 2, id: "C2_Anatomy", title: "C2 Skeletal System", videoUrl: "https://drive.google.com/file/d/1h7r8xq-ylcqp4UO57XxB8ObyCk8nEE8P/preview" },
+        { order: 3, id: "C3_Anatomy", title: "C3 Muscular System", videoUrl: "https://drive.google.com/file/d/11N2ZOTYMsaXqqQ7Gb8PflBw-AsH5VVG5/preview" },
+        { order: 4, id: "C4_Anatomy", title: "C4 Nervous System", videoUrl: "" },
+        { order: 5, id: "C5_Anatomy", title: "C5 Cardiovascular System", videoUrl: "" }
       ],
       fundamentals: [
-        { order: 1, title: "C1 Introduction to Fundamentals", videoUrl: "" },
-        { order: 2, title: "C2 Infection Control", videoUrl: "" },
-        { order: 3, title: "C3 Vital Signs", videoUrl: "" },
-        { order: 4, title: "C4 Medication Administration", videoUrl: "" },
-        { order: 5, title: "C5 Body Temperature", videoUrl: "https://drive.google.com/file/d/1oQSoWC8_T3N-BhelINBZyJq9zPfYc5yC/view?usp=sharing" }
+        { order: 1, id: "C1_Fundamentals", title: "C1 Introduction to Fundamentals", videoUrl: "" },
+        { order: 2, id: "C2_Fundamentals", title: "C2 Infection Control", videoUrl: "" },
+        { order: 3, id: "C3_Fundamentals", title: "C3 Vital Signs", videoUrl: "" },
+        { order: 4, id: "C4_Fundamentals", title: "C4 Medication Administration", videoUrl: "" },
+        { order: 5, id: "C5_Fundamentals", title: "C5 Body Temperature", videoUrl: "https://drive.google.com/file/d/1oQSoWC8_T3N-BhelINBZyJq9zPfYc5yC/view?usp=sharing" }
       ],
       "medical-terminology": [
-        { order: 1, title: "C1 Prefixes and Suffixes", videoUrl: "" },
-        { order: 2, title: "C2 Body Systems Terminology", videoUrl: "" },
-        { order: 3, title: "C3 Diagnostic Terms", videoUrl: "" }
+        { order: 1, id: "C1_MedTerm", title: "C1 Prefixes and Suffixes", videoUrl: "" },
+        { order: 2, id: "C2_MedTerm", title: "C2 Body Systems Terminology", videoUrl: "" },
+        { order: 3, id: "C3_MedTerm", title: "C3 Diagnostic Terms", videoUrl: "" }
       ],
       physiology: [
-        { order: 1, title: "C1 Cell Physiology", videoUrl: "" },
-        { order: 2, title: "C2 Homeostasis", videoUrl: "" },
-        { order: 3, title: "C3 Neurophysiology", videoUrl: "" }
+        { order: 1, id: "C1_Physiology", title: "C1 Cell Physiology", videoUrl: "" },
+        { order: 2, id: "C2_Physiology", title: "C2 Homeostasis", videoUrl: "" },
+        { order: 3, id: "C3_Physiology", title: "C3 Neurophysiology", videoUrl: "" }
       ],
       "human-rights": [
-        { order: 1, title: "C1 المحاضرة الأولى", videoUrl: "" },
-        { order: 2, title: "C2 المحاضرة الثانية", videoUrl: "" },
-        { order: 3, title: "C3 المحاضرة الثالثة", videoUrl: "" },
-        { order: 4, title: "C4 المحاضرة الرابعة", videoUrl: "" },
-        { order: 5, title: "C5 المحاضرة الخامسة", videoUrl: "" },
-        { order: 6, title: "C6 المحاضرة السادسة", videoUrl: "" },
-        { order: 7, title: "C7 المحاضرة السابعة", videoUrl: "" },
-        { order: 8, title: "C8 المحاضرة الثامنة", videoUrl: "" },
-        { order: 9, title: "C9 المحاضرة التاسعة", videoUrl: "" },
-        { order: 10, title: "C10 المحاضرة العاشرة", videoUrl: "" }
+        { order: 1, id: "C1_HR", title: "C1 المحاضرة الأولى", videoUrl: "" },
+        { order: 2, id: "C2_HR", title: "C2 المحاضرة الثانية", videoUrl: "" },
+        { order: 3, id: "C3_HR", title: "C3 المحاضرة الثالثة", videoUrl: "" },
+        { order: 4, id: "C4_HR", title: "C4 المحاضرة الرابعة", videoUrl: "" },
+        { order: 5, id: "C5_HR", title: "C5 المحاضرة الخامسة", videoUrl: "" },
+        { order: 6, id: "C6_HR", title: "C6 المحاضرة السادسة", videoUrl: "" },
+        { order: 7, id: "C7_HR", title: "C7 المحاضرة السابعة", videoUrl: "" },
+        { order: 8, id: "C8_HR", title: "C8 المحاضرة الثامنة", videoUrl: "" },
+        { order: 9, id: "C9_HR", title: "C9 المحاضرة التاسعة", videoUrl: "" },
+        { order: 10, id: "C10_HR", title: "C10 المحاضرة العاشرة", videoUrl: "" }
       ]
     };
+
+    const sb = window.supabase
+      ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
+          auth: {
+            persistSession: true,
+            autoRefreshToken: true,
+            detectSessionInUrl: true
+          }
+        })
+      : null;
 
     let activeSection = "pdf";
     let activeSubject = SUBJECTS[0].id;
     let searchQuery = "";
     let repoFiles = { pdf: [], summaries: [], videos: [], exams: [] };
     let activeExamCleanup = null;
+    let isSignUpMode = false;
+    let lastSyncedDayKey = null;
 
     function normalizeKey(str) {
       return String(str || "")
@@ -386,6 +490,158 @@
         }, 450);
       });
     })();
+
+    function toggleAuthMode() {
+      isSignUpMode = !isSignUpMode;
+      document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
+      document.getElementById("authSubmitBtn").textContent = isSignUpMode ? "إنشاء الحساب" : "دخول";
+      document.getElementById("authPassword").autocomplete = isSignUpMode ? "new-password" : "current-password";
+      document.getElementById("authToggleLink").textContent = isSignUpMode ? "لدي حساب بالفعل" : "إنشاء حساب جديد";
+      document.getElementById("authMsg").textContent = "";
+    }
+
+    async function handleAuth() {
+      if (!sb) return;
+      const email = document.getElementById("authEmail").value.trim().toLowerCase();
+      const password = document.getElementById("authPassword").value;
+      const msg = document.getElementById("authMsg");
+      if (!email || !password) {
+        msg.textContent = "اكتب البريد الإلكتروني وكلمة السر.";
+        return;
+      }
+      msg.textContent = "جاري التنفيذ...";
+
+      const { data, error } = isSignUpMode
+        ? await sb.auth.signUp({ email, password })
+        : await sb.auth.signInWithPassword({ email, password });
+
+      if (error) {
+        msg.textContent = error.message;
+        return;
+      }
+      if (isSignUpMode && !data.session) {
+        msg.textContent = "تم إنشاء الحساب! فعّله من بريدك الإلكتروني ثم سجل دخول.";
+        return;
+      }
+      if (data.user) {
+        await onUserLoggedIn(data.user);
+      }
+    }
+
+    async function handleForgotPassword() {
+      if (!sb) return;
+      const email = document.getElementById("authEmail").value.trim().toLowerCase();
+      const msg = document.getElementById("authMsg");
+      if (!email) {
+        msg.textContent = "اكتب بريدك الإلكتروني أولاً ثم اضغط نسيت كلمة السر.";
+        return;
+      }
+      const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: SITE_URL });
+      msg.textContent = error ? error.message : "تم إرسال رابط تغيير كلمة السر إلى بريدك.";
+    }
+
+    async function saveNewPassword() {
+      if (!sb) return;
+      const password = document.getElementById("newPasswordInput").value;
+      const msg = document.getElementById("resetMsg");
+      if (!password || password.length < 6) {
+        msg.textContent = "كلمة السر يجب أن تكون 6 أحرف على الأقل.";
+        return;
+      }
+      const { error } = await sb.auth.updateUser({ password });
+      if (error) {
+        msg.textContent = error.message;
+        return;
+      }
+      msg.textContent = "تم تحديث كلمة السر بنجاح!";
+      setTimeout(() => {
+        document.getElementById("resetOverlay").style.display = "none";
+      }, 1100);
+    }
+
+    async function handleLogout() {
+      if (!sb) return;
+      await sb.auth.signOut();
+      lastSyncedDayKey = null;
+      document.getElementById("sessionBar").style.display = "none";
+      document.getElementById("adminPanelBtn").style.display = "none";
+      document.getElementById("userBadge").textContent = "غير مسجل";
+      document.getElementById("authOverlay").style.display = "flex";
+    }
+
+    async function onUserLoggedIn(user) {
+      document.getElementById("authOverlay").style.display = "none";
+      document.getElementById("sessionBar").style.display = "flex";
+      document.getElementById("userBadge").textContent = user.email;
+
+      const isAdmin = (user.email || "").toLowerCase() === ADMIN_EMAIL;
+      document.getElementById("adminPanelBtn").style.display = isAdmin ? "inline-block" : "none";
+
+      if (!sb) return;
+      const dayKey = `${user.id}_${new Date().toISOString().slice(0, 10)}`;
+      if (lastSyncedDayKey !== dayKey) {
+        lastSyncedDayKey = dayKey;
+        await sb.from("profiles").upsert({
+          id: user.id,
+          email: user.email,
+          last_seen: new Date().toISOString()
+        });
+      }
+    }
+
+    async function logLectureView(lectureId) {
+      if (!sb || !lectureId) return;
+      const { data: { user } } = await sb.auth.getUser();
+      if (!user) return;
+      await sb.from("lecture_views").insert({ user_id: user.id, lecture_id: lectureId });
+    }
+
+    function closeAdminPanel() {
+      document.getElementById("adminModal").style.display = "none";
+    }
+
+    async function openAdminPanel() {
+      if (!sb) return;
+      document.getElementById("adminModal").style.display = "flex";
+      const statsEl = document.getElementById("adminStats");
+      statsEl.textContent = "جاري التحميل...";
+
+      const { data: profiles, error: pErr } = await sb.from("profiles").select("id, email, last_seen");
+      const { data: views, error: vErr } = await sb.from("lecture_views").select("user_id, lecture_id, viewed_at");
+
+      if (pErr || vErr) {
+        statsEl.textContent = "تعذر قراءة الإحصائيات. تأكد من سياسات RLS في Supabase.";
+        return;
+      }
+
+      const now = Date.now();
+      const dayMs = 24 * 60 * 60 * 1000;
+      const todayStr = new Date().toISOString().slice(0, 10);
+
+      const totalUsers = (profiles || []).length;
+      const activeToday = (profiles || []).filter((p) => p.last_seen && p.last_seen.startsWith(todayStr)).length;
+      const active7d = (profiles || []).filter((p) => p.last_seen && (now - new Date(p.last_seen).getTime()) <= 7 * dayMs).length;
+      const uniqueViewers = new Set((views || []).map((v) => v.user_id)).size;
+      const totalViews = (views || []).length;
+
+      const byLecture = {};
+      (views || []).forEach((v) => {
+        byLecture[v.lecture_id] = (byLecture[v.lecture_id] || 0) + 1;
+      });
+
+      const breakdownHtml = Object.keys(byLecture).length
+        ? Object.entries(byLecture).map(([id, c]) => `<div>• ${id}: <b>${c}</b></div>`).join("")
+        : "<div>لا توجد مشاهدات مسجلة بعد</div>";
+
+      statsEl.innerHTML = `
+        <div>👥 إجمالي المسجلين: <b>${totalUsers}</b></div>
+        <div>🟢 دخلوا اليوم: <b>${activeToday}</b></div>
+        <div>⚡ نشطين آخر 7 أيام: <b>${active7d}</b></div>
+        <div>👀 شافوا الشرح (طالب فريد): <b>${uniqueViewers}</b></div>
+        <div>▶️ إجمالي المشاهدات: <b>${totalViews}</b></div>
+        <div class="stats-divider">${breakdownHtml}</div>
+      `;
+    }
 
     async function loadRepoFiles() {
       const apiUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${BRANCH}?recursive=1&_=${Date.now()}`;
@@ -442,28 +698,29 @@
       const merged = registry.map((reg) => {
         const matched = matchRepoItem(rawList, reg, subjectId);
         if (matched) used.add(matched.url);
+        const lectureId = reg.id || `${subjectId}_C${reg.order}`;
 
         if (section === "videos") {
           const url = reg.videoUrl || matched?.url || "";
-          return { subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
+          return { id: lectureId, subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
         }
         if (section === "exams") {
           const url = matched?.url || reg.examUrl || "";
-          return { subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
+          return { id: lectureId, subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
         }
         if (section === "pdf") {
           const url = matched?.url || reg.pdfUrl || "";
           const pagesUrl = matched?.pagesUrl || "";
-          return { subject: subjectId, title: reg.title, url, pagesUrl, available: Boolean(url), order: reg.order };
+          return { id: lectureId, subject: subjectId, title: reg.title, url, pagesUrl, available: Boolean(url), order: reg.order };
         }
         const url = matched?.url || reg.sumUrl || "";
-        return { subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
+        return { id: lectureId, subject: subjectId, title: reg.title, url, available: Boolean(url), order: reg.order };
       });
 
       const extra = rawList
         .filter((x) => x.subject === subjectId && !used.has(x.url))
         .sort((a, b) => extractLectureNumber(a.title) - extractLectureNumber(b.title))
-        .map((x) => ({ ...x, available: true, order: 900 + extractLectureNumber(x.title) }));
+        .map((x) => ({ ...x, id: `${subjectId}_${normalizeKey(x.title)}`, available: true, order: 900 + extractLectureNumber(x.title) }));
 
       return [...merged, ...extra];
     }
@@ -739,6 +996,7 @@
         });
       } else if (type === "videos") {
         dl.style.display = "none";
+        logLectureView(item.id);
         const embed = toEmbedVideoUrl(item.url);
         document.getElementById("viewerBody").innerHTML = embed
           ? `<iframe class="modal-frame" src="${embed}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="${item.title}"></iframe>`
@@ -831,6 +1089,25 @@
     loadRepoFiles().catch(() => {
       document.getElementById("stats").textContent = "تعذر قراءة قائمة GitHub API حاليًا.";
     });
+
+    if (sb) {
+      (async function initAuthSession() {
+        const { data: { session } } = await sb.auth.getSession();
+        if (session && session.user) {
+          await onUserLoggedIn(session.user);
+        } else {
+          document.getElementById("userBadge").textContent = "غير مسجل";
+        }
+      })();
+
+      sb.auth.onAuthStateChange(async (event, session) => {
+        if (event === "PASSWORD_RECOVERY") {
+          document.getElementById("resetOverlay").style.display = "flex";
+        } else if (session && session.user) {
+          await onUserLoggedIn(session.user);
+        }
+      });
+    }
   </script>
 </body>
 </html>
