@@ -159,17 +159,12 @@
       background: rgba(7, 11, 20, 0.85); color: var(--text);
       font-family: inherit; font-size: 14px;
     }
+    .auth-card input[readonly] {
+      opacity: 0.72;
+      cursor: not-allowed;
+    }
     .auth-card textarea { min-height: 76px; resize: vertical; }
     .field-label { display: block; font-size: 12px; color: var(--muted); margin: 4px 0 3px; font-weight: 700; }
-    .locked-info {
-      background: rgba(7, 11, 20, 0.78);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 12px 14px;
-      margin-bottom: 12px;
-      line-height: 2;
-      font-size: 14px;
-    }
     .auth-msg { min-height: 22px; text-align: center; font-size: 13px; color: var(--gold); margin: 8px 0 4px; font-weight: 700; }
     .auth-links { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; font-size: 13px; }
     .auth-links a { color: var(--cyan); text-decoration: none; font-weight: 700; }
@@ -303,7 +298,7 @@
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
 
-  <!-- بوابة تسجيل الدخول / إنشاء حساب (المحتوى مخفي تماماً خلفها) -->
+  <!-- بوابة تسجيل الدخول / إنشاء حساب -->
   <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
     <div class="auth-card">
       <img src="logo.png" alt="MARK NUB" class="auth-logo" onerror="this.style.display='none'" />
@@ -332,7 +327,7 @@
     </div>
   </div>
 
-  <!-- نافذة البروفايل الشخصي (البيانات الأساسية ثابتة، والتعديل على الصورة والنبذة فقط) -->
+  <!-- نافذة البروفايل الشخصي (عرض وتعديل كل البيانات في أي وقت) -->
   <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
     <div class="auth-card" style="max-width:450px; max-height:92vh; overflow-y:auto;">
       <h3>بروفايلي — MARK NUB</h3>
@@ -342,12 +337,25 @@
         <input id="avatarFileInput" type="file" accept="image/*" style="display:none;" onchange="previewSelectedAvatar(this)" />
       </div>
 
-      <div id="fixedProfileBox" class="locked-info"></div>
+      <label class="field-label" for="profileFullNameInput">الاسم الثلاثي بالإنجليزي</label>
+      <input id="profileFullNameInput" type="text" dir="ltr" placeholder="Full Name (3 words in English)" />
 
-      <label class="field-label">نبذة / كلام عنك (Bio)</label>
+      <label class="field-label" for="profileUsernameInput">اليوزرنيم</label>
+      <input id="profileUsernameInput" type="text" dir="ltr" placeholder="e.g. mark_nub07" />
+
+      <label class="field-label" for="profileCodeInput">الكود الجامعي</label>
+      <input id="profileCodeInput" type="text" dir="ltr" placeholder="الكود الجامعي" />
+
+      <label class="field-label" for="profilePhoneInput">رقم الموبايل</label>
+      <input id="profilePhoneInput" type="tel" dir="ltr" placeholder="رقم الموبايل" />
+
+      <label class="field-label" for="profileEmailDisplay">البريد الإلكتروني (للعرض فقط)</label>
+      <input id="profileEmailDisplay" type="email" dir="ltr" readonly />
+
+      <label class="field-label" for="profileBioInput">نبذة / كلام عنك (Bio)</label>
       <textarea id="profileBioInput" maxlength="200" placeholder="اكتب جملة أو نبذة قصيرة عنك..."></textarea>
 
-      <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ الصورة والنبذة</button>
+      <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ التعديلات</button>
       <div id="profileMsg" class="auth-msg"></div>
       <button class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeProfileModal()">إغلاق</button>
     </div>
@@ -463,7 +471,8 @@
         { order: 7, id: "C7_HR", title: "C7 المحاضرة السابعة", videoUrl: "" },
         { order: 8, id: "C8_HR", title: "C8 المحاضرة الثامنة", videoUrl: "" },
         { order: 9, id: "C9_HR", title: "C9 المحاضرة التاسعة", videoUrl: "" },
-        { order: 10, id: "C10_HR", title: "C10 المحاضرة العاشرة", videoUrl: "" }
+        { order: 10, id: "C10_HR", title: "C10 المحاضرة العاشرة", videoUrl: "" },
+        { order: 11, id: "C11_HR", title: "C11 مراجعة حقوق الإنسان", videoUrl: "" }
       ]
     };
 
@@ -524,7 +533,7 @@
       isSignUpMode = !isSignUpMode;
       document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
       document.getElementById("authSub").textContent = isSignUpMode
-        ? "اكتب بياناتك كاملة مرة واحدة ولن تتغير بعد التسجيل"
+        ? "اكتب بياناتك كاملة مرة واحدة وتقدر تعدلها من البروفايل"
         : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
       document.getElementById("loginFields").style.display = isSignUpMode ? "none" : "block";
       document.getElementById("signupFields").style.display = isSignUpMode ? "block" : "none";
@@ -691,23 +700,25 @@
       if (activeSection === "exams") loadLeaderboard(activeSubject);
     }
 
-    function openProfileModal() {
+    async function openProfileModal() {
       if (!currentUser) { setPlatformLocked(true); return; }
       selectedAvatarFile = null;
-      document.getElementById("profileMsg").textContent = "";
+      document.getElementById("profileMsg").textContent = "جاري تحميل بياناتك...";
+      document.getElementById("profileModal").style.display = "flex";
+
+      const dbProfile = await fetchMyProfile(currentUser.id);
+      if (dbProfile) currentProfile = { ...(currentProfile || {}), ...dbProfile };
       const meta = currentUser.user_metadata || {};
       const p = currentProfile || {};
 
       document.getElementById("profileAvatarPreview").src = p.avatar_url || meta.avatar_url || "logo.png";
-      document.getElementById("fixedProfileBox").innerHTML = `
-        <div><b>الاسم الثلاثي:</b> ${p.full_name_en || meta.full_name_en || "—"}</div>
-        <div><b>اليوزرنيم:</b> @${p.username || meta.username || "—"}</div>
-        <div><b>الكود الجامعي:</b> ${p.student_code || meta.student_code || "—"}</div>
-        <div><b>رقم الموبايل:</b> ${p.phone || meta.phone || "—"}</div>
-        <div><b>البريد الإلكتروني:</b> ${currentUser.email || "—"}</div>
-      `;
+      document.getElementById("profileFullNameInput").value = p.full_name_en || meta.full_name_en || "";
+      document.getElementById("profileUsernameInput").value = p.username || meta.username || "";
+      document.getElementById("profileCodeInput").value = p.student_code || meta.student_code || "";
+      document.getElementById("profilePhoneInput").value = p.phone || meta.phone || "";
+      document.getElementById("profileEmailDisplay").value = currentUser.email || "";
       document.getElementById("profileBioInput").value = p.bio || meta.bio || "";
-      document.getElementById("profileModal").style.display = "flex";
+      document.getElementById("profileMsg").textContent = "";
     }
 
     function closeProfileModal() { document.getElementById("profileModal").style.display = "none"; }
@@ -725,10 +736,20 @@
       if (!sb || !currentUser) return;
       const msg = document.getElementById("profileMsg");
       const btn = document.getElementById("saveProfileBtn");
+
+      const full_name_en = document.getElementById("profileFullNameInput").value.trim().replace(/\s+/g, " ");
+      const username = document.getElementById("profileUsernameInput").value.trim().toLowerCase().replace(/^@+/, "");
+      const student_code = document.getElementById("profileCodeInput").value.trim();
+      const phone = document.getElementById("profilePhoneInput").value.trim();
       const bio = document.getElementById("profileBioInput").value.trim();
 
+      if (username && !/^[a-z0-9._-]{3,24}$/.test(username)) {
+        msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف).";
+        return;
+      }
+
       btn.disabled = true;
-      msg.textContent = "جاري حفظ الصورة والنبذة...";
+      msg.textContent = "جاري حفظ التعديلات...";
 
       try {
         let avatarUrl = currentProfile?.avatar_url || currentUser.user_metadata?.avatar_url || null;
@@ -744,6 +765,10 @@
         const updates = {
           id: currentUser.id,
           email: currentUser.email,
+          full_name_en,
+          username,
+          student_code,
+          phone,
           bio,
           last_seen: new Date().toISOString()
         };
@@ -752,12 +777,21 @@
         const { error: dbErr } = await sb.from("profiles").upsert(updates);
         if (dbErr) throw dbErr;
 
-        await sb.auth.updateUser({ data: { bio, ...(avatarUrl ? { avatar_url: avatarUrl } : {}) } });
+        await sb.auth.updateUser({
+          data: {
+            full_name_en,
+            username,
+            student_code,
+            phone,
+            bio,
+            ...(avatarUrl ? { avatar_url: avatarUrl } : {})
+          }
+        });
 
         currentProfile = { ...(currentProfile || {}), ...updates };
         applyHeaderProfileUI(currentProfile, currentUser);
         selectedAvatarFile = null;
-        msg.textContent = "تم الحفظ بنجاح!";
+        msg.textContent = "تم حفظ كل التعديلات بنجاح!";
         if (activeSection === "exams") loadLeaderboard(activeSubject);
         setTimeout(closeProfileModal, 800);
       } catch (err) {
