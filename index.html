@@ -36,11 +36,11 @@
     .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14; }
     .bg-layer__video {
       width: 100%; height: 100%; object-fit: cover;
-      transform: scale(1.03); filter: brightness(0.42) contrast(1.08);
+      transform: scale(1.03); filter: brightness(0.62) contrast(1.08);
     }
     .bg-layer__scrim {
       position: fixed; inset: 0; z-index: -1;
-      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.45), rgba(7, 11, 20, 0.9));
+      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.22), rgba(7, 11, 20, 0.72));
     }
 
     .mark-splash {
@@ -74,10 +74,16 @@
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 900; font-size: 17px; }
     .brand img { width: 38px; height: 38px; object-fit: contain; }
     .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-    .user-pill {
+    .profile-chip {
+      display: inline-flex; align-items: center; gap: 8px;
       background: rgba(7, 11, 20, 0.85); color: var(--cyan);
       border: 1px solid var(--border); border-radius: 999px;
-      padding: 7px 13px; font-size: 13px; font-weight: 800;
+      padding: 4px 12px 4px 6px; font-size: 13px; font-weight: 800;
+      cursor: pointer; font-family: inherit;
+    }
+    .profile-chip img {
+      width: 28px; height: 28px; border-radius: 50%; object-fit: cover;
+      border: 1px solid var(--cyan); background: #0f172a;
     }
     input[type="search"] {
       background: rgba(7, 11, 20, 0.85); color: var(--text);
@@ -149,26 +155,46 @@
     .auth-overlay {
       position: fixed; inset: 0; z-index: 10050;
       display: flex; align-items: center; justify-content: center; padding: 16px;
-      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.88), rgba(4, 7, 15, 0.97));
-      backdrop-filter: blur(10px);
+      background: radial-gradient(circle at center, rgba(7, 11, 20, 0.18), rgba(7, 11, 20, 0.58));
     }
     .auth-card {
-      width: 100%; max-width: 410px;
-      background: var(--card); border: 1px solid var(--border);
+      width: 100%; max-width: 420px;
+      background: rgba(19, 31, 54, 0.82);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
       border-radius: 18px; padding: 26px 22px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
     }
     .auth-card h2, .auth-card h3 { margin: 0 0 8px; text-align: center; font-weight: 900; }
     .auth-sub { margin: 0 0 18px; text-align: center; color: var(--muted); font-size: 13px; }
-    .auth-card input {
+    .auth-card input, .auth-card textarea {
       width: 100%; padding: 11px 13px; margin-bottom: 10px;
       border-radius: 10px; border: 1px solid var(--border);
-      background: rgba(7, 11, 20, 0.9); color: var(--text);
+      background: rgba(7, 11, 20, 0.85); color: var(--text);
       font-family: inherit; font-size: 14px;
     }
+    .auth-card textarea { min-height: 82px; resize: vertical; }
     .auth-msg { min-height: 22px; text-align: center; font-size: 13px; color: var(--gold); margin: 10px 0 4px; font-weight: 700; }
     .auth-links { display: flex; justify-content: space-between; gap: 10px; margin-top: 12px; font-size: 13px; }
     .auth-links a { color: var(--cyan); text-decoration: none; font-weight: 700; }
+
+    .profile-preview {
+      display: flex; flex-direction: column; align-items: center; gap: 10px; margin-bottom: 14px;
+    }
+    .profile-preview img {
+      width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+      border: 2px solid var(--cyan); background: #0f172a;
+    }
+    .profile-info-grid {
+      background: rgba(7, 11, 20, 0.72); border: 1px solid var(--border);
+      border-radius: 12px; padding: 10px 12px; margin-bottom: 12px;
+      font-size: 13px; line-height: 1.9;
+    }
+    .file-label {
+      display: inline-block; padding: 7px 14px; border-radius: 999px;
+      background: rgba(0, 212, 255, 0.16); border: 1px solid var(--cyan);
+      color: var(--cyan); font-size: 13px; font-weight: 800; cursor: pointer;
+    }
 
     .session-bar {
       position: fixed; bottom: 16px; left: 16px; z-index: 9500;
@@ -248,12 +274,12 @@
 </head>
 <body>
   <div class="bg-layer" aria-hidden="true">
-    <video id="bgVideo" class="bg-layer__video" src="assets/splash-bg.mp4" poster="logo.png" muted loop playsinline preload="metadata"></video>
+    <video id="bgVideo" class="bg-layer__video" src="assets/splash-bg.mp4" poster="logo.png" autoplay muted loop playsinline preload="metadata"></video>
   </div>
   <div class="bg-layer__scrim" aria-hidden="true"></div>
 
-  <div id="splash" class="mark-splash" role="dialog" aria-label="MARK NUB">
-    <video id="splashVideo" class="mark-splash__video" src="assets/splash-bg.mp4" poster="logo.png" autoplay muted loop playsinline preload="metadata"></video>
+  <div id="splash" class="mark-splash is-done" role="dialog" aria-label="MARK NUB">
+    <video id="splashVideo" class="mark-splash__video" src="assets/splash-bg.mp4" poster="logo.png" muted loop playsinline preload="metadata"></video>
     <div class="mark-splash__scrim"></div>
     <div class="mark-splash__content">
       <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
@@ -272,7 +298,10 @@
       <span>MARK NUB — الفرقة الأولى تمريض</span>
     </div>
     <div class="controls">
-      <span id="userBadge" class="user-pill">جاري التحقق...</span>
+      <button id="profileOpenBtn" class="profile-chip" type="button" onclick="openProfileModal()">
+        <img id="headerAvatarImg" src="logo.png" alt="avatar" onerror="this.src='logo.png'" />
+        <span id="userBadge">جاري التحقق...</span>
+      </button>
       <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." />
       <a id="headerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب</a>
     </div>
@@ -299,13 +328,25 @@
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
 
-  <!-- بوابة تسجيل الدخول في البداية -->
+  <!-- بوابة تسجيل الدخول / إنشاء حساب -->
   <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
     <div class="auth-card">
       <img src="logo.png" alt="MARK NUB" class="mark-splash__logo" onerror="this.style.display='none'" />
       <h2 id="authTitle">تسجيل الدخول — MARK NUB</h2>
-      <p class="auth-sub">سجّل مرة واحدة وسيتم حفظ جلستك تلقائياً</p>
-      <input id="authEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" />
+      <p id="authSub" class="auth-sub">سجّل بالبريد أو اليوزرنيم وكلمة السر</p>
+
+      <div id="loginFields">
+        <input id="authIdentifier" type="text" autocomplete="username" placeholder="البريد الإلكتروني أو اليوزرنيم" />
+      </div>
+
+      <div id="signupFields" style="display:none;">
+        <input id="signupEmail" type="email" autocomplete="email" placeholder="البريد الإلكتروني" />
+        <input id="fullNameEn" type="text" dir="ltr" placeholder="Full Name (3 words in English)" />
+        <input id="usernameInput" type="text" dir="ltr" autocomplete="username" placeholder="Username (e.g. mark_nub07)" />
+        <input id="phoneInput" type="tel" dir="ltr" autocomplete="tel" placeholder="رقم الموبايل" />
+        <input id="studentCodeInput" type="text" dir="ltr" placeholder="الكود الجامعي" />
+      </div>
+
       <input id="authPassword" type="password" autocomplete="current-password" placeholder="كلمة السر" />
       <button id="authSubmitBtn" class="btn btn--primary" style="width:100%;" type="button" onclick="handleAuth()">دخول</button>
       <div id="authMsg" class="auth-msg"></div>
@@ -313,6 +354,27 @@
         <a href="#" id="authToggleLink" onclick="toggleAuthMode(); return false;">إنشاء حساب جديد</a>
         <a href="#" onclick="handleForgotPassword(); return false;">نسيت كلمة السر؟</a>
       </div>
+    </div>
+  </div>
+
+  <!-- نافذة البروفايل الشخصي للطالب -->
+  <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
+    <div class="auth-card" style="max-width:440px;">
+      <h3>بروفايلي — MARK NUB</h3>
+      <div class="profile-preview">
+        <img id="profileAvatarPreview" src="logo.png" alt="صورة البروفايل" onerror="this.src='logo.png'" />
+        <label class="file-label" for="avatarFileInput">اختيار صورة جديدة</label>
+        <input id="avatarFileInput" type="file" accept="image/*" style="display:none;" onchange="previewSelectedAvatar(this)" />
+      </div>
+
+      <div id="profileInfoBox" class="profile-info-grid"></div>
+
+      <label style="display:block;font-size:13px;color:var(--muted);margin-bottom:4px;">نبذة / كلام عنك (Bio):</label>
+      <textarea id="profileBioInput" maxlength="200" placeholder="اكتب جملة أو نبذة قصيرة عنك..."></textarea>
+
+      <button id="saveProfileBtn" class="btn btn--success" style="width:100%;" type="button" onclick="saveProfileChanges()">حفظ التغييرات</button>
+      <div id="profileMsg" class="auth-msg"></div>
+      <button class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeProfileModal()">إغلاق</button>
     </div>
   </div>
 
@@ -335,9 +397,10 @@
 
   <!-- لوحة الأدمن -->
   <div id="adminModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="لوحة الأدمن">
-    <div class="auth-card">
-      <h3>إحصائيات MARK NUB</h3>
+    <div class="auth-card" style="max-width:640px; max-height:85vh; overflow-y:auto;">
+      <h3>إحصائيات وبيانات طلاب MARK NUB</h3>
       <div id="adminStats" class="stats-list">جاري التحميل...</div>
+      <div id="adminUsersList" class="stats-divider" style="font-size:13px;"></div>
       <button class="btn" style="width:100%; margin-top:14px;" type="button" onclick="closeAdminPanel()">إغلاق</button>
     </div>
   </div>
@@ -441,6 +504,9 @@
     let activeExamCleanup = null;
     let isSignUpMode = false;
     let lastSyncedDayKey = null;
+    let currentUser = null;
+    let currentProfile = null;
+    let selectedAvatarFile = null;
 
     function normalizeKey(str) {
       return String(str || "")
@@ -481,6 +547,7 @@
       const splashVid = document.getElementById("splashVideo");
       const bgVid = document.getElementById("bgVideo");
       const btn = document.getElementById("enterPlatformBtn");
+      bgVid?.play().catch(() => {});
       btn?.addEventListener("click", () => {
         bgVid?.play().catch(() => {});
         splash?.classList.add("is-done");
@@ -494,6 +561,11 @@
     function toggleAuthMode() {
       isSignUpMode = !isSignUpMode;
       document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
+      document.getElementById("authSub").textContent = isSignUpMode
+        ? "اكتب بياناتك كاملة مرة واحدة ليتم اعتماد حسابك"
+        : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
+      document.getElementById("loginFields").style.display = isSignUpMode ? "none" : "block";
+      document.getElementById("signupFields").style.display = isSignUpMode ? "block" : "none";
       document.getElementById("authSubmitBtn").textContent = isSignUpMode ? "إنشاء الحساب" : "دخول";
       document.getElementById("authPassword").autocomplete = isSignUpMode ? "new-password" : "current-password";
       document.getElementById("authToggleLink").textContent = isSignUpMode ? "لدي حساب بالفعل" : "إنشاء حساب جديد";
@@ -502,39 +574,91 @@
 
     async function handleAuth() {
       if (!sb) return;
-      const email = document.getElementById("authEmail").value.trim().toLowerCase();
       const password = document.getElementById("authPassword").value;
       const msg = document.getElementById("authMsg");
-      if (!email || !password) {
-        msg.textContent = "اكتب البريد الإلكتروني وكلمة السر.";
-        return;
-      }
-      msg.textContent = "جاري التنفيذ...";
 
-      const { data, error } = isSignUpMode
-        ? await sb.auth.signUp({ email, password })
-        : await sb.auth.signInWithPassword({ email, password });
+      if (!isSignUpMode) {
+        const identifier = document.getElementById("authIdentifier").value.trim();
+        if (!identifier || !password) {
+          msg.textContent = "اكتب البريد أو اليوزرنيم وكلمة السر.";
+          return;
+        }
+        msg.textContent = "جاري تسجيل الدخول...";
 
-      if (error) {
-        msg.textContent = error.message;
+        let email = identifier.toLowerCase();
+        if (!email.includes("@")) {
+          const { data: resolvedEmail, error: rpcErr } = await sb.rpc("get_email_by_username", { p_username: email });
+          if (rpcErr || !resolvedEmail) {
+            msg.textContent = "اليوزرنيم ده مش موجود.";
+            return;
+          }
+          email = resolvedEmail.toLowerCase();
+        }
+
+        const { data, error } = await sb.auth.signInWithPassword({ email, password });
+        if (error) { msg.textContent = error.message; return; }
+        if (data.user) await onUserLoggedIn(data.user);
         return;
       }
-      if (isSignUpMode && !data.session) {
-        msg.textContent = "تم إنشاء الحساب! فعّله من بريدك الإلكتروني ثم سجل دخول.";
+
+      const email = document.getElementById("signupEmail").value.trim().toLowerCase();
+      const fullNameEn = document.getElementById("fullNameEn").value.trim().replace(/\s+/g, " ");
+      const username = document.getElementById("usernameInput").value.trim().toLowerCase();
+      const phone = document.getElementById("phoneInput").value.trim();
+      const studentCode = document.getElementById("studentCodeInput").value.trim();
+
+      if (!email || !fullNameEn || !username || !phone || !studentCode || !password) {
+        msg.textContent = "برجاء ملء كل الحقول المطلوبة.";
         return;
       }
-      if (data.user) {
-        await onUserLoggedIn(data.user);
+      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(fullNameEn)) {
+        msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل).";
+        return;
       }
+      if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
+        msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف).";
+        return;
+      }
+      if (password.length < 6) {
+        msg.textContent = "كلمة السر لازم تكون 6 أحرف على الأقل.";
+        return;
+      }
+
+      msg.textContent = "جاري إنشاء الحساب...";
+      const meta = { full_name_en: fullNameEn, username, phone, student_code: studentCode };
+      const { data, error } = await sb.auth.signUp({
+        email,
+        password,
+        options: { data: meta }
+      });
+
+      if (error) { msg.textContent = error.message; return; }
+
+      window.__pendingSignupProfile = { id: data.user?.id, email, ...meta };
+
+      if (!data.session) {
+        msg.textContent = "تم إنشاء الحساب! فعّله من الإيميل ثم سجل دخول.";
+        return;
+      }
+      if (data.user) await onUserLoggedIn(data.user);
     }
 
     async function handleForgotPassword() {
       if (!sb) return;
-      const email = document.getElementById("authEmail").value.trim().toLowerCase();
+      const identifier = (document.getElementById("authIdentifier").value || document.getElementById("signupEmail").value || "").trim().toLowerCase();
       const msg = document.getElementById("authMsg");
-      if (!email) {
+      if (!identifier) {
         msg.textContent = "اكتب بريدك الإلكتروني أولاً ثم اضغط نسيت كلمة السر.";
         return;
+      }
+      let email = identifier;
+      if (!email.includes("@")) {
+        const { data: resolvedEmail } = await sb.rpc("get_email_by_username", { p_username: email });
+        if (!resolvedEmail) {
+          msg.textContent = "اكتب البريد الإلكتروني المرتبط بالحساب.";
+          return;
+        }
+        email = resolvedEmail.toLowerCase();
       }
       const { error } = await sb.auth.resetPasswordForEmail(email, { redirectTo: SITE_URL });
       msg.textContent = error ? error.message : "تم إرسال رابط تغيير كلمة السر إلى بريدك.";
@@ -563,29 +687,145 @@
       if (!sb) return;
       await sb.auth.signOut();
       lastSyncedDayKey = null;
+      currentUser = null;
+      currentProfile = null;
       document.getElementById("sessionBar").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
+      document.getElementById("headerAvatarImg").src = "logo.png";
       document.getElementById("authOverlay").style.display = "flex";
     }
 
+    function applyHeaderProfileUI(profile, user) {
+      const display = profile?.username || user?.user_metadata?.username || user?.email || "حسابي";
+      document.getElementById("userBadge").textContent = display;
+      const avatar = profile?.avatar_url || user?.user_metadata?.avatar_url || "logo.png";
+      document.getElementById("headerAvatarImg").src = avatar;
+    }
+
     async function onUserLoggedIn(user) {
+      currentUser = user;
       document.getElementById("authOverlay").style.display = "none";
       document.getElementById("sessionBar").style.display = "flex";
-      document.getElementById("userBadge").textContent = user.email;
+
+      const pending = window.__pendingSignupProfile && window.__pendingSignupProfile.id === user.id
+        ? window.__pendingSignupProfile
+        : null;
+      const meta = user.user_metadata || {};
+
+      const payload = {
+        id: user.id,
+        email: user.email,
+        last_seen: new Date().toISOString()
+      };
+      if (pending?.full_name_en || meta.full_name_en) payload.full_name_en = pending?.full_name_en || meta.full_name_en;
+      if (pending?.username || meta.username) payload.username = pending?.username || meta.username;
+      if (pending?.phone || meta.phone) payload.phone = pending?.phone || meta.phone;
+      if (pending?.student_code || meta.student_code) payload.student_code = pending?.student_code || meta.student_code;
+      if (meta.avatar_url) payload.avatar_url = meta.avatar_url;
+      if (meta.bio) payload.bio = meta.bio;
+
+      currentProfile = { ...(currentProfile || {}), ...payload };
+      applyHeaderProfileUI(currentProfile, user);
 
       const isAdmin = (user.email || "").toLowerCase() === ADMIN_EMAIL;
       document.getElementById("adminPanelBtn").style.display = isAdmin ? "inline-block" : "none";
 
       if (!sb) return;
       const dayKey = `${user.id}_${new Date().toISOString().slice(0, 10)}`;
-      if (lastSyncedDayKey !== dayKey) {
+      if (lastSyncedDayKey !== dayKey || pending) {
         lastSyncedDayKey = dayKey;
-        await sb.from("profiles").upsert({
-          id: user.id,
-          email: user.email,
+        await sb.from("profiles").upsert(payload);
+        window.__pendingSignupProfile = null;
+      }
+    }
+
+    function openProfileModal() {
+      if (!currentUser) {
+        document.getElementById("authOverlay").style.display = "flex";
+        return;
+      }
+      selectedAvatarFile = null;
+      document.getElementById("profileMsg").textContent = "";
+      const meta = currentUser.user_metadata || {};
+      const p = currentProfile || {};
+
+      const avatar = p.avatar_url || meta.avatar_url || "logo.png";
+      document.getElementById("profileAvatarPreview").src = avatar;
+      document.getElementById("profileBioInput").value = p.bio || meta.bio || "";
+
+      document.getElementById("profileInfoBox").innerHTML = `
+        <div><b>الاسم:</b> ${p.full_name_en || meta.full_name_en || "—"}</div>
+        <div><b>اليوزرنيم:</b> @${p.username || meta.username || "—"}</div>
+        <div><b>الكود الجامعي:</b> ${p.student_code || meta.student_code || "—"}</div>
+        <div><b>الموبايل:</b> ${p.phone || meta.phone || "—"}</div>
+        <div><b>البريد:</b> ${currentUser.email || "—"}</div>
+      `;
+
+      document.getElementById("profileModal").style.display = "flex";
+    }
+
+    function closeProfileModal() {
+      document.getElementById("profileModal").style.display = "none";
+    }
+
+    function previewSelectedAvatar(input) {
+      const file = input?.files?.[0];
+      if (!file) return;
+      selectedAvatarFile = file;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        document.getElementById("profileAvatarPreview").src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function saveProfileChanges() {
+      if (!sb || !currentUser) return;
+      const msg = document.getElementById("profileMsg");
+      const btn = document.getElementById("saveProfileBtn");
+      const bio = document.getElementById("profileBioInput").value.trim();
+
+      btn.disabled = true;
+      msg.textContent = "جاري حفظ التغييرات...";
+
+      try {
+        let avatarUrl = currentProfile?.avatar_url || currentUser.user_metadata?.avatar_url || null;
+
+        if (selectedAvatarFile) {
+          const ext = (selectedAvatarFile.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
+          const filePath = `${currentUser.id}/avatar.${ext}`;
+          const { error: uploadErr } = await sb.storage
+            .from("avatars")
+            .upload(filePath, selectedAvatarFile, { upsert: true });
+          if (uploadErr) throw uploadErr;
+
+          const { data: pubData } = sb.storage.from("avatars").getPublicUrl(filePath);
+          avatarUrl = `${pubData.publicUrl}?t=${Date.now()}`;
+        }
+
+        const updates = {
+          id: currentUser.id,
+          email: currentUser.email,
+          bio,
           last_seen: new Date().toISOString()
-        });
+        };
+        if (avatarUrl) updates.avatar_url = avatarUrl;
+
+        const { error: dbErr } = await sb.from("profiles").upsert(updates);
+        if (dbErr) throw dbErr;
+
+        await sb.auth.updateUser({ data: { bio, ...(avatarUrl ? { avatar_url: avatarUrl } : {}) } });
+
+        currentProfile = { ...(currentProfile || {}), ...updates };
+        applyHeaderProfileUI(currentProfile, currentUser);
+        selectedAvatarFile = null;
+        msg.textContent = "تم حفظ البروفايل بنجاح!";
+        setTimeout(closeProfileModal, 900);
+      } catch (err) {
+        msg.textContent = err?.message || "حدث خطأ أثناء الحفظ.";
+      } finally {
+        btn.disabled = false;
       }
     }
 
@@ -604,43 +844,50 @@
       if (!sb) return;
       document.getElementById("adminModal").style.display = "flex";
       const statsEl = document.getElementById("adminStats");
+      const listEl = document.getElementById("adminUsersList");
       statsEl.textContent = "جاري التحميل...";
+      listEl.innerHTML = "";
 
-      const { data: profiles, error: pErr } = await sb.from("profiles").select("id, email, last_seen");
-      const { data: views, error: vErr } = await sb.from("lecture_views").select("user_id, lecture_id, viewed_at");
+      const { data: profiles, error: pErr } = await sb
+        .from("profiles")
+        .select("id, email, full_name_en, username, phone, student_code, avatar_url, bio, last_seen");
+      const { data: views, error: vErr } = await sb
+        .from("lecture_views")
+        .select("user_id, lecture_id, viewed_at");
 
       if (pErr || vErr) {
-        statsEl.textContent = "تعذر قراءة الإحصائيات. تأكد من سياسات RLS في Supabase.";
+        statsEl.textContent = "تعذر قراءة البيانات. تأكد من تشغيل SQL وتحديث سياسات RLS.";
         return;
       }
 
       const now = Date.now();
       const dayMs = 24 * 60 * 60 * 1000;
       const todayStr = new Date().toISOString().slice(0, 10);
+      const list = profiles || [];
 
-      const totalUsers = (profiles || []).length;
-      const activeToday = (profiles || []).filter((p) => p.last_seen && p.last_seen.startsWith(todayStr)).length;
-      const active7d = (profiles || []).filter((p) => p.last_seen && (now - new Date(p.last_seen).getTime()) <= 7 * dayMs).length;
+      const totalUsers = list.length;
+      const activeToday = list.filter((p) => p.last_seen && p.last_seen.startsWith(todayStr)).length;
+      const active7d = list.filter((p) => p.last_seen && (now - new Date(p.last_seen).getTime()) <= 7 * dayMs).length;
       const uniqueViewers = new Set((views || []).map((v) => v.user_id)).size;
       const totalViews = (views || []).length;
-
-      const byLecture = {};
-      (views || []).forEach((v) => {
-        byLecture[v.lecture_id] = (byLecture[v.lecture_id] || 0) + 1;
-      });
-
-      const breakdownHtml = Object.keys(byLecture).length
-        ? Object.entries(byLecture).map(([id, c]) => `<div>• ${id}: <b>${c}</b></div>`).join("")
-        : "<div>لا توجد مشاهدات مسجلة بعد</div>";
 
       statsEl.innerHTML = `
         <div>👥 إجمالي المسجلين: <b>${totalUsers}</b></div>
         <div>🟢 دخلوا اليوم: <b>${activeToday}</b></div>
         <div>⚡ نشطين آخر 7 أيام: <b>${active7d}</b></div>
-        <div>👀 شافوا الشرح (طالب فريد): <b>${uniqueViewers}</b></div>
-        <div>▶️ إجمالي المشاهدات: <b>${totalViews}</b></div>
-        <div class="stats-divider">${breakdownHtml}</div>
+        <div>👀 شافوا الشرح: <b>${uniqueViewers}</b> • ▶️ إجمالي المشاهدات: <b>${totalViews}</b></div>
       `;
+
+      listEl.innerHTML = list.map((p) => `
+        <div style="display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.1);">
+          <img src="${p.avatar_url || "logo.png"}" onerror="this.src='logo.png'" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #00d4ff;flex-shrink:0;" alt="avatar" />
+          <div>
+            <div><b>${p.full_name_en || "—"}</b> | كود: <b>${p.student_code || "—"}</b></div>
+            <div style="color:#94a3b8;">@${p.username || "—"} • ${p.phone || "—"} • ${p.email || ""}</div>
+            ${p.bio ? `<div style="color:#facc15;margin-top:2px;">"${p.bio}"</div>` : ""}
+          </div>
+        </div>
+      `).join("") || "لا يوجد طلاب بعد.";
     }
 
     async function loadRepoFiles() {
@@ -1086,6 +1333,7 @@
     });
 
     renderAll();
+    document.getElementById("bgVideo")?.play().catch(() => {});
     loadRepoFiles().catch(() => {
       document.getElementById("stats").textContent = "تعذر قراءة قائمة GitHub API حاليًا.";
     });
