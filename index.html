@@ -626,7 +626,12 @@
       msg.textContent = "جاري إنشاء الحساب...";
       const meta = { full_name_en: fullNameEn, username, phone, student_code: studentCode };
       const { data, error } = await sb.auth.signUp({ email, password, options: { data: meta } });
-      if (error) { msg.textContent = error.message; return; }
+      if (error) {
+        msg.textContent = error.message.toLowerCase().includes("rate limit")
+          ? "تم الوصول للحد المؤقت لإرسال الإيميلات، جرّب بعد قليل أو راجع الدعم."
+          : error.message;
+        return;
+      }
 
       window.__pendingSignupProfile = { id: data.user?.id, email, ...meta };
       if (!data.session) { msg.textContent = "تم إنشاء الحساب! فعّله من الإيميل ثم سجل دخول."; return; }
