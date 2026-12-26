@@ -539,7 +539,6 @@
         })
       : null;
 
-    // 'sections' -> 'subjects' -> 'content'
     let currentView = "sections";
     let activeSection = null;
     let activeSubject = null;
@@ -904,11 +903,13 @@
         let avatarUrl = currentProfile?.avatar_url || "";
         if (selectedAvatarFile) {
           const ext = (selectedAvatarFile.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
-          const filePath = `${currentUser.id}/avatar.${ext}`;
+          const filePath = `${currentUser.id}/avatar_${Date.now()}.${ext}`;
           const { error: uploadErr } = await sb.storage.from("avatars").upload(filePath, selectedAvatarFile, { upsert: true });
-          if (uploadErr) throw uploadErr;
+          if (uploadErr) {
+            throw new Error(`فشل رفع الصورة: ${uploadErr.message} (تأكد من إعدادات Storage في Supabase)`);
+          }
           const { data: pubData } = sb.storage.from("avatars").getPublicUrl(filePath);
-          avatarUrl = `${pubData.publicUrl}?t=${Date.now()}`;
+          avatarUrl = pubData.publicUrl;
         }
 
         const updates = {
@@ -1469,8 +1470,20 @@
       })();
 
       sb.auth.onAuthStateChange(async (event, session) => {
-        if (event === "PASSWORD_RECOVERY") document.getElementById("resetOverlay").style.display = "flex";
-        else if (session && session.user) await onUserLoggedIn(session.user);
+        if (event === "PASSWORD_RECOVERY") {
+          document.getElementById("resetOverlay").style.display = "flex";
+          return;
+        }
+        if (event === "TOKEN_REFRESHED" || event === "USER_UPDATED") return;
+        if (event === "SIGNED_OUT") {
+          handleLogout();
+          return;
+        }
+        const profileModalOpen = document.getElementById("profileModal")?.style.display === "flex";
+        if (session && session.user) {
+          if (currentUser && currentUser.id === session.user.id && profileModalOpen) return;
+          await onUserLoggedIn(session.user);
+        }
       });
     }
   </script>
