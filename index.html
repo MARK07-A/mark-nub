@@ -79,28 +79,49 @@
       background: var(--whatsapp); color: #070b14; font-weight: 900; font-size: 14px; white-space: nowrap;
     }
 
-    main { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 20px; }
+    main { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: 22px 20px; }
 
-    .main-sections {
-      display: grid; grid-template-columns: repeat(4, minmax(140px, 1fr));
-      gap: 10px; margin-bottom: 16px;
+    .nav-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 18px;
     }
-    .section-btn {
-      padding: 14px; border-radius: 14px; border: 1px solid var(--border);
-      background: var(--panel); color: var(--text); font-size: 15px; font-weight: 900; cursor: pointer; font-family: inherit;
+    .breadcrumb { font-size: 14px; color: var(--muted); font-weight: 800; }
+    .breadcrumb span { color: var(--cyan); }
+    .back-btn {
+      padding: 9px 16px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--panel); color: var(--text); font-size: 14px; font-weight: 800;
+      cursor: pointer; font-family: inherit;
     }
-    .section-btn.active { background: var(--cyan); color: #070b14; border-color: transparent; }
+    .back-btn:hover { border-color: var(--cyan); color: var(--cyan); }
 
-    .subjects-bar {
-      display: flex; flex-wrap: wrap; gap: 8px;
-      align-items: center; justify-content: space-between; margin-bottom: 18px;
+    .sections-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(220px, 1fr));
+      gap: 16px;
     }
-    .subjects-list { display: flex; flex-wrap: wrap; gap: 8px; }
-    .subj-btn {
-      padding: 9px 15px; border-radius: 10px; border: 1px solid var(--border);
-      background: var(--panel); color: var(--text); font-size: 14px; font-weight: 800; cursor: pointer; font-family: inherit;
+    .menu-tile {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 22px; text-align: right; cursor: pointer; font-family: inherit;
+      color: var(--text); display: flex; flex-direction: column; gap: 8px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
     }
-    .subj-btn.active { background: var(--gold); color: #070b14; border-color: transparent; }
+    .menu-tile:hover { transform: translateY(-2px); border-color: var(--cyan); }
+    .menu-tile__icon { font-size: 32px; }
+    .menu-tile__title { font-size: 22px; font-weight: 900; color: var(--cyan); }
+    .menu-tile__sub { font-size: 14px; color: var(--muted); font-weight: 700; }
+
+    .subjects-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .subject-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 22px 18px; text-align: right; cursor: pointer; font-family: inherit;
+      color: var(--text); display: flex; flex-direction: column; gap: 6px;
+    }
+    .subject-card:hover { border-color: var(--gold); }
+    .subject-card__name { font-size: 19px; font-weight: 900; color: var(--gold); }
+    .subject-card__hint { font-size: 13px; color: var(--muted); }
+
     .stats { color: var(--muted); font-size: 14px; font-weight: 700; }
 
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
@@ -189,7 +210,7 @@
     .stats-divider { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px; }
 
     .lb-box {
-      margin-top: 18px; background: var(--card); border: 1px solid var(--border);
+      margin-top: 20px; background: var(--card); border: 1px solid var(--border);
       border-radius: 16px; padding: 18px;
     }
     .lb-title { margin: 0 0 12px; font-size: 20px; font-weight: 900; color: var(--gold); }
@@ -201,7 +222,7 @@
     .lb-row.me { border-color: var(--cyan); box-shadow: 0 0 0 1px rgba(0, 212, 255, 0.35); }
     .lb-left { display: flex; align-items: center; gap: 10px; }
     .lb-rank { width: 32px; text-align: center; font-weight: 900; color: var(--gold); font-size: 16px; }
-    .lb-avatar { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 1px solid var(--cyan); }
+    .lb-avatar { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; border: 1px solid var(--cyan); background: #0f172a; }
     .lb-score { text-align: left; font-weight: 900; color: var(--cyan); }
 
     dialog#viewerDialog[open] {
@@ -244,7 +265,7 @@
     .exam-nav { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; margin-top: auto; }
     .exam-nav .btn { padding: 14px 20px; font-size: 16px; }
 
-    @media (max-width: 780px) { .main-sections { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 720px) { .sections-grid { grid-template-columns: 1fr; } }
     @media (prefers-reduced-motion: reduce) { .bg-layer__video { display: none; } }
   </style>
 </head>
@@ -261,32 +282,57 @@
     </div>
     <div class="controls">
       <button id="profileOpenBtn" class="profile-chip" type="button" onclick="openProfileModal()">
-        <img id="headerAvatarImg" src="logo.png" alt="avatar" onerror="this.src='logo.png'" />
+        <img id="headerAvatarImg" alt="avatar" />
         <span id="userBadge">جاري التحقق...</span>
       </button>
-      <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." />
+      <input id="searchInput" type="search" placeholder="ابحث باسم المحاضرة..." style="display:none;" />
       <a id="headerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب</a>
     </div>
   </header>
 
   <main>
-    <nav class="main-sections" id="sectionTabs" aria-label="الأقسام الرئيسية">
-      <button class="section-btn active" data-section="pdf" type="button">PDF</button>
-      <button class="section-btn" data-section="summaries" type="button">ملخصات</button>
-      <button class="section-btn" data-section="videos" type="button">فيديوهات الشرح</button>
-      <button class="section-btn" data-section="exams" type="button">امتحانات</button>
-    </nav>
-
-    <div class="subjects-bar">
-      <div class="subjects-list" id="subjectsList"></div>
-      <div class="stats" id="stats">جاري تحميل الملفات...</div>
+    <div class="nav-bar" id="navBar">
+      <div class="breadcrumb" id="breadcrumb">القائمة الرئيسية</div>
+      <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+        <span class="stats" id="stats"></span>
+        <button id="backBtn" class="back-btn" type="button" style="display:none;" onclick="goBack()">← رجوع</button>
+      </div>
     </div>
 
-    <div class="grid" id="contentGrid"></div>
+    <!-- خطوة 1: 4 قوائم رئيسية -->
+    <section id="sectionsView" class="sections-grid" aria-label="الأقسام الرئيسية">
+      <button class="menu-tile" type="button" onclick="chooseSection('pdf')">
+        <span class="menu-tile__icon">📄</span>
+        <span class="menu-tile__title">PDF</span>
+        <span class="menu-tile__sub">محاضرات وملفات PDF لكل مادة</span>
+      </button>
+      <button class="menu-tile" type="button" onclick="chooseSection('summaries')">
+        <span class="menu-tile__icon">📝</span>
+        <span class="menu-tile__title">تلخيصات</span>
+        <span class="menu-tile__sub">ملخصات سريعة وإنفوجرافيك</span>
+      </button>
+      <button class="menu-tile" type="button" onclick="chooseSection('videos')">
+        <span class="menu-tile__icon">🎬</span>
+        <span class="menu-tile__title">شرح</span>
+        <span class="menu-tile__sub">فيديوهات شرح ومراجعات المحاضرات</span>
+      </button>
+      <button class="menu-tile" type="button" onclick="chooseSection('exams')">
+        <span class="menu-tile__icon">🧠</span>
+        <span class="menu-tile__title">امتحانات</span>
+        <span class="menu-tile__sub">اختبارات تفاعلية وترتيب الطلاب</span>
+      </button>
+    </section>
 
-    <section id="leaderboardSection" class="lb-box" style="display:none;">
-      <h3 id="leaderboardTitle" class="lb-title">🏆 لوحة ترتيب الطلاب</h3>
-      <div id="leaderboardList">جاري تحميل الترتيب...</div>
+    <!-- خطوة 2: أسماء المواد -->
+    <section id="subjectsView" class="subjects-grid" style="display:none;" aria-label="المواد الدراسية"></section>
+
+    <!-- خطوة 3: محتوى المادة -->
+    <section id="contentView" style="display:none;">
+      <div class="grid" id="contentGrid"></div>
+      <section id="leaderboardSection" class="lb-box" style="display:none;">
+        <h3 id="leaderboardTitle" class="lb-title">🏆 لوحة ترتيب الطلاب</h3>
+        <div id="leaderboardList">جاري تحميل الترتيب...</div>
+      </section>
     </section>
   </main>
 
@@ -324,14 +370,14 @@
     </div>
   </div>
 
-  <!-- نافذة البروفايل الشخصي (إجبارية لو البيانات ناقصة) -->
+  <!-- نافذة البروفايل الشخصي -->
   <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
     <div class="auth-card" style="max-width:450px; max-height:92vh; overflow-y:auto;">
       <h3 id="profileModalTitle">بروفايلي — MARK NUB</h3>
       <p id="profileModalSub" class="auth-sub" style="display:none;">لازم تكمل كل بياناتك الأساسية عشان المنصة تفتح معاك.</p>
 
       <div class="profile-preview">
-        <img id="profileAvatarPreview" src="logo.png" alt="صورة البروفايل" onerror="this.src='logo.png'" />
+        <img id="profileAvatarPreview" alt="صورة البروفايل" />
         <label class="file-label" for="avatarFileInput">تغيير صورة البروفايل</label>
         <input id="avatarFileInput" type="file" accept="image/*" style="display:none;" onchange="previewSelectedAvatar(this)" />
       </div>
@@ -420,6 +466,10 @@
     const ADMIN_EMAIL = "s3idoon07@gmail.com";
     const SITE_URL = PAGES_BASE;
 
+    const DEFAULT_AVATAR_SVG = "data:image/svg+xml," + encodeURIComponent(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#0f172a"/><circle cx="50" cy="38" r="18" fill="#475569"/><path d="M18 88c2-18 16-28 32-28s30 10 32 28" fill="#475569"/></svg>'
+    );
+
     const WHATSAPP_PHONE = "639078069898";
     const WHATSAPP_URL = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent("أهلاً بك، أواجه مشكلة أو استفسار في منصة MARK NUB.")}`;
 
@@ -427,6 +477,13 @@
       const el = document.getElementById(id);
       if (el) el.href = WHATSAPP_URL;
     });
+
+    const SECTION_LABELS = {
+      pdf: "PDF",
+      summaries: "تلخيصات",
+      videos: "شرح",
+      exams: "امتحانات"
+    };
 
     const SUBJECTS = [
       { id: "anatomy", label: "التشريح", pdfDir: "anatomy/", sumDir: "summarize/anatomy-sm/", vidDir: "videos/anatomy/", examDir: "exams/anatomy/" },
@@ -482,8 +539,10 @@
         })
       : null;
 
-    let activeSection = "pdf";
-    let activeSubject = SUBJECTS[0].id;
+    // 'sections' -> 'subjects' -> 'content'
+    let currentView = "sections";
+    let activeSection = null;
+    let activeSubject = null;
     let searchQuery = "";
     let repoFiles = { pdf: [], summaries: [], videos: [], exams: [] };
     let activeExamCleanup = null;
@@ -494,6 +553,38 @@
     let selectedAvatarFile = null;
     let adminProfilesCache = [];
     let profileRequiredMode = false;
+
+    function bindAvatarImg(imgEl, url) {
+      if (!imgEl) return;
+      imgEl.onerror = () => { imgEl.onerror = null; imgEl.src = DEFAULT_AVATAR_SVG; };
+      imgEl.src = url && String(url).trim() ? url : DEFAULT_AVATAR_SVG;
+    }
+
+    function chooseSection(section) {
+      activeSection = section;
+      activeSubject = null;
+      currentView = "subjects";
+      renderView();
+    }
+
+    function chooseSubject(subjectId) {
+      activeSubject = subjectId;
+      currentView = "content";
+      renderView();
+    }
+
+    function goBack() {
+      searchQuery = "";
+      document.getElementById("searchInput").value = "";
+      if (currentView === "content") {
+        activeSubject = null;
+        currentView = "subjects";
+      } else if (currentView === "subjects") {
+        activeSection = null;
+        currentView = "sections";
+      }
+      renderView();
+    }
 
     function isProfileComplete(profile) {
       const name = String(profile?.full_name_en || "").trim().replace(/\s+/g, " ");
@@ -664,18 +755,20 @@
       currentUser = null;
       currentProfile = null;
       profileRequiredMode = false;
+      currentView = "sections";
+      activeSection = null;
+      activeSubject = null;
       document.getElementById("profileModal").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
-      document.getElementById("headerAvatarImg").src = "logo.png";
+      bindAvatarImg(document.getElementById("headerAvatarImg"), "");
       setPlatformLocked(true);
     }
 
     function applyHeaderProfileUI(profile, user) {
       const display = profile?.username || user?.user_metadata?.username || user?.email || "حسابي";
       document.getElementById("userBadge").textContent = display;
-      const avatar = profile?.avatar_url || user?.user_metadata?.avatar_url || "logo.png";
-      document.getElementById("headerAvatarImg").src = avatar;
+      bindAvatarImg(document.getElementById("headerAvatarImg"), profile?.avatar_url || "");
     }
 
     async function fetchMyProfile(userId) {
@@ -703,7 +796,7 @@
         username: dbProfile?.username || pending?.username || meta.username || "",
         phone: dbProfile?.phone || pending?.phone || meta.phone || "",
         student_code: dbProfile?.student_code || pending?.student_code || meta.student_code || "",
-        avatar_url: dbProfile?.avatar_url || meta.avatar_url || "",
+        avatar_url: dbProfile?.avatar_url || "",
         bio: dbProfile?.bio || meta.bio || "",
         last_seen: new Date().toISOString()
       };
@@ -723,7 +816,6 @@
           if (payload.username) upsertRow.username = payload.username;
           if (payload.phone) upsertRow.phone = payload.phone;
           if (payload.student_code) upsertRow.student_code = payload.student_code;
-          if (payload.avatar_url) upsertRow.avatar_url = payload.avatar_url;
           if (payload.bio) upsertRow.bio = payload.bio;
           await sb.from("profiles").upsert(upsertRow);
           window.__pendingSignupProfile = null;
@@ -737,7 +829,7 @@
 
       setProfileRequiredLock(false);
       setPlatformLocked(false);
-      if (activeSection === "exams") loadLeaderboard(activeSubject);
+      renderView();
     }
 
     async function openProfileModal(forceRequired = false) {
@@ -752,7 +844,7 @@
       const meta = currentUser.user_metadata || {};
       const p = currentProfile || {};
 
-      document.getElementById("profileAvatarPreview").src = p.avatar_url || meta.avatar_url || "logo.png";
+      bindAvatarImg(document.getElementById("profileAvatarPreview"), p.avatar_url || "");
       document.getElementById("profileFullNameInput").value = p.full_name_en || meta.full_name_en || "";
       document.getElementById("profileUsernameInput").value = p.username || meta.username || "";
       document.getElementById("profileCodeInput").value = p.student_code || meta.student_code || "";
@@ -809,7 +901,7 @@
       msg.textContent = "جاري حفظ التعديلات...";
 
       try {
-        let avatarUrl = currentProfile?.avatar_url || currentUser.user_metadata?.avatar_url || null;
+        let avatarUrl = currentProfile?.avatar_url || "";
         if (selectedAvatarFile) {
           const ext = (selectedAvatarFile.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
           const filePath = `${currentUser.id}/avatar.${ext}`;
@@ -835,14 +927,7 @@
         if (dbErr) throw dbErr;
 
         await sb.auth.updateUser({
-          data: {
-            full_name_en,
-            username,
-            student_code,
-            phone,
-            bio,
-            ...(avatarUrl ? { avatar_url: avatarUrl } : {})
-          }
+          data: { full_name_en, username, student_code, phone, bio }
         });
 
         currentProfile = { ...(currentProfile || {}), ...updates };
@@ -851,7 +936,7 @@
         msg.textContent = "تم حفظ كل التعديلات بنجاح!";
         setProfileRequiredLock(false);
         setPlatformLocked(false);
-        if (activeSection === "exams") loadLeaderboard(activeSubject);
+        renderView();
         setTimeout(() => { document.getElementById("profileModal").style.display = "none"; }, 700);
       } catch (err) {
         msg.textContent = err?.message || "حدث خطأ أثناء الحفظ.";
@@ -881,7 +966,7 @@
       const subjObj = SUBJECTS.find((s) => s.id === subjectId);
       document.getElementById("leaderboardTitle").textContent = `🏆 ترتيب الطلاب — ${subjObj?.label || ""}`;
       box.style.display = "block";
-      if (!sb) { listEl.textContent = "غير متاح"; return; }
+      if (!sb || !subjectId) { listEl.textContent = "غير متاح"; return; }
 
       const { data: scores, error } = await sb
         .from("exam_scores")
@@ -889,10 +974,10 @@
         .eq("subject_id", subjectId)
         .order("percent", { ascending: false })
         .order("duration_sec", { ascending: true })
-        .limit(30);
+        .limit(50);
 
       if (error) {
-        listEl.innerHTML = "<div style='color:#94a3b8;'>شغّل SQL بتاع جدول exam_scores في Supabase لتفعيل الترتيب.</div>";
+        listEl.innerHTML = "<div style='color:#94a3b8;'>تعذر قراءة الترتيب (تأكد من تفعيل سياسة SELECT لجدول exam_scores في Supabase).</div>";
         return;
       }
 
@@ -906,7 +991,7 @@
 
       const topRows = [...bestByUser.values()]
         .sort((a, b) => b.percent - a.percent || a.duration_sec - b.duration_sec)
-        .slice(0, 10);
+        .slice(0, 15);
 
       if (!topRows.length) {
         listEl.innerHTML = "<div style='color:#94a3b8;'>لا توجد درجات مسجلة في هذه المادة بعد. كن الأول!</div>";
@@ -922,11 +1007,12 @@
         const p = profMap.get(r.user_id) || {};
         const name = p.full_name_en || p.username || "طالب";
         const isMe = currentUser && r.user_id === currentUser.id;
+        const avatar = p.avatar_url || DEFAULT_AVATAR_SVG;
         return `
           <div class="lb-row ${isMe ? "me" : ""}">
             <div class="lb-left">
               <div class="lb-rank">${medals[idx] || `#${idx + 1}`}</div>
-              <img class="lb-avatar" src="${p.avatar_url || "logo.png"}" onerror="this.src='logo.png'" alt="avatar" />
+              <img class="lb-avatar" src="${avatar}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" alt="avatar" />
               <div>
                 <div><b>${name}</b> ${isMe ? "<span style='color:#00d4ff;font-size:12px;'>(أنت)</span>" : ""}</div>
                 <div style="color:#94a3b8;font-size:12px;">${r.exam_title} • ${r.duration_sec || 0}ث</div>
@@ -1015,7 +1101,7 @@
 
       listEl.innerHTML = list.map((p) => `
         <div style="display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.1);">
-          <img src="${p.avatar_url || "logo.png"}" onerror="this.src='logo.png'" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #00d4ff;flex-shrink:0;" alt="avatar" />
+          <img src="${p.avatar_url || DEFAULT_AVATAR_SVG}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #00d4ff;flex-shrink:0;" alt="avatar" />
           <div>
             <div><b>${p.full_name_en || "—"}</b> | كود: <b>${p.student_code || "—"}</b></div>
             <div style="color:#94a3b8;">@${p.username || "—"} • ${p.phone || "—"} • ${p.email || ""}</div>
@@ -1044,7 +1130,7 @@
           .forEach((b) => examItems.push({ subject: subj.id, title: b.path.slice(subj.examDir.length).replace(/\.json$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
       }
       repoFiles = { pdf: pdfItems, summaries: sumItems, videos: videoItems, exams: examItems };
-      renderAll();
+      renderView();
     }
 
     function matchRepoItem(list, regItem, subjectId) {
@@ -1080,12 +1166,6 @@
         .map((x) => ({ ...x, id: `${subjectId}_${normalizeKey(x.title)}`, available: true, order: 900 + extractLectureNumber(x.title) }));
 
       return [...merged, ...extra];
-    }
-
-    function renderSubjects() {
-      const box = document.getElementById("subjectsList");
-      box.innerHTML = SUBJECTS.map((s) => `<button class="subj-btn ${activeSubject === s.id ? "active" : ""}" data-subj="${s.id}" type="button">${s.label}</button>`).join("");
-      box.querySelectorAll(".subj-btn").forEach((btn) => btn.addEventListener("click", () => { activeSubject = btn.dataset.subj; renderAll(); }));
     }
 
     function toEmbedVideoUrl(url) {
@@ -1281,22 +1361,60 @@
       if (type === "videos") requestDialogFullscreen();
     }
 
-    function renderAll() {
-      renderSubjects();
-      const subjObj = SUBJECTS.find((s) => s.id === activeSubject);
-      const grid = document.getElementById("contentGrid");
+    function renderView() {
+      const sectionsView = document.getElementById("sectionsView");
+      const subjectsView = document.getElementById("subjectsView");
+      const contentView = document.getElementById("contentView");
+      const backBtn = document.getElementById("backBtn");
+      const breadcrumb = document.getElementById("breadcrumb");
+      const searchInput = document.getElementById("searchInput");
       const stats = document.getElementById("stats");
+
+      sectionsView.style.display = currentView === "sections" ? "grid" : "none";
+      subjectsView.style.display = currentView === "subjects" ? "grid" : "none";
+      contentView.style.display = currentView === "content" ? "block" : "none";
+      backBtn.style.display = currentView === "sections" ? "none" : "inline-block";
+      searchInput.style.display = currentView === "content" ? "inline-block" : "none";
+
+      if (currentView === "sections") {
+        breadcrumb.innerHTML = "<span>القائمة الرئيسية</span> — اختر القسم";
+        stats.textContent = "";
+        return;
+      }
+
+      const secLabel = SECTION_LABELS[activeSection] || "";
+
+      if (currentView === "subjects") {
+        breadcrumb.innerHTML = `${secLabel} ← <span>اختر المادة</span>`;
+        stats.textContent = `${SUBJECTS.length} مواد`;
+        subjectsView.innerHTML = SUBJECTS.map((s) => {
+          const items = getMergedSectionList(activeSection, s.id);
+          const avail = items.filter((x) => x.available).length;
+          return `
+            <button class="subject-card" type="button" onclick="chooseSubject('${s.id}')">
+              <span class="subject-card__name">${s.label}</span>
+              <span class="subject-card__hint">${avail} متاح من ${items.length}</span>
+            </button>
+          `;
+        }).join("");
+        return;
+      }
+
+      const subjObj = SUBJECTS.find((s) => s.id === activeSubject);
+      breadcrumb.innerHTML = `${secLabel} ← ${subjObj?.label || ""} ← <span>المحتوى</span>`;
+
+      const list = getMergedSectionList(activeSection, activeSubject)
+        .filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
+      stats.textContent = `${list.filter((x) => x.available).length} متاح من ${list.length}`;
+
+      const grid = document.getElementById("contentGrid");
       const lbSec = document.getElementById("leaderboardSection");
 
       if (activeSection === "exams") loadLeaderboard(activeSubject);
       else lbSec.style.display = "none";
 
-      const list = getMergedSectionList(activeSection, activeSubject).filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
-      const labels = { pdf: "PDF", summaries: "الملخصات", videos: "فيديوهات الشرح", exams: "الامتحانات" };
-      stats.textContent = `${labels[activeSection]} • ${subjObj.label}: ${list.filter((x) => x.available).length} متاح من ${list.length}`;
-
       if (!list.length) {
-        grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${labels[activeSection]} — ${subjObj.label}</h3><p>لا توجد محاضرات مطابقة.</p></div>`;
+        grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${secLabel} — ${subjObj?.label || ""}</h3><p>لا توجد محاضرات مطابقة.</p></div>`;
         return;
       }
 
@@ -1328,13 +1446,6 @@
       grid.querySelectorAll("[data-open]").forEach((btn) => btn.addEventListener("click", () => openViewer(list[Number(btn.dataset.open)], activeSection)));
     }
 
-    document.querySelectorAll("#sectionTabs .section-btn").forEach((btn) => btn.addEventListener("click", () => {
-      activeSection = btn.dataset.section;
-      document.querySelectorAll("#sectionTabs .section-btn").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      renderAll();
-    }));
-
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
       if (typeof activeExamCleanup === "function") activeExamCleanup();
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
@@ -1342,9 +1453,11 @@
       document.getElementById("viewerDialog")?.close();
     });
 
-    document.getElementById("searchInput")?.addEventListener("input", (e) => { searchQuery = e.target.value.trim(); renderAll(); });
+    document.getElementById("searchInput")?.addEventListener("input", (e) => { searchQuery = e.target.value.trim(); renderView(); });
 
-    renderAll();
+    bindAvatarImg(document.getElementById("headerAvatarImg"), "");
+    bindAvatarImg(document.getElementById("profileAvatarPreview"), "");
+    renderView();
     document.getElementById("bgVideo")?.play().catch(() => {});
     loadRepoFiles().catch(() => { document.getElementById("stats").textContent = "تعذر قراءة قائمة GitHub API حاليًا."; });
 
