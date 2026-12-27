@@ -1,0 +1,818 @@
+[
+  {
+    "id": 1,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which organization defined nursing as the protection, promotion, and optimization of health and abilities in 2003?",
+    "options": [
+      "American Nurses Association",
+      "World Health Organization",
+      "International Council of Nurses",
+      "Oncology Nursing Society"
+    ],
+    "answer": 0,
+    "explanation_en": "The American Nurses Association (ANA) published this definition of nursing in 2003."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who is recognized as the founder of modern nursing?",
+    "options": [
+      "Clara Barton",
+      "Mary Mahoney",
+      "Florence Nightingale",
+      "Mary Adelaide Nutting"
+    ],
+    "answer": 2,
+    "explanation_en": "Florence Nightingale established the first nursing philosophy based on health maintenance and restoration and is the founder of modern nursing."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "In which year did Florence Nightingale establish the Nightingale Training School for nurses at St. Thomas' Hospital in London?",
+    "options": [
+      "1850",
+      "1860",
+      "1865",
+      "1907"
+    ],
+    "answer": 1,
+    "explanation_en": "Florence Nightingale developed the first organized program for training nurses at St. Thomas' Hospital in London in 1860."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who was the founder of the American Red Cross?",
+    "options": [
+      "Mary Mahoney",
+      "Clara Barton",
+      "Florence Nightingale",
+      "Rufaidah bent Sa'ad"
+    ],
+    "answer": 1,
+    "explanation_en": "Clara Barton founded the American Red Cross and tended soldiers on the battlefields during the Civil War."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who was the first African-American professional nurse?",
+    "options": [
+      "Mary Adelaide Nutting",
+      "Clara Barton",
+      "Mary Mahoney",
+      "Florence Nightingale"
+    ],
+    "answer": 2,
+    "explanation_en": "Mary Mahoney, RN, was the first African-American professional nurse and promoted cultural diversity and respect."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who became the first professor of nursing at Columbia University Teachers College in 1907?",
+    "options": [
+      "Mary Mahoney",
+      "Florence Nightingale",
+      "Clara Barton",
+      "Mary Adelaide Nutting"
+    ],
+    "answer": 3,
+    "explanation_en": "Mary Adelaide Nutting became the first professor of nursing at Columbia University Teachers College in 1907."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who is recognized as the first Muslim nurse?",
+    "options": [
+      "Rufaidah bent Sa'ad",
+      "Aisha bint Abi Bakr",
+      "Fatimah bint Muhammad",
+      "Nusaybah bint Ka'ab"
+    ],
+    "answer": 0,
+    "explanation_en": "Rufaidah bent Sa'ad is recognized as the first Muslim nurse; she was born in Yathrib before the migration of the Prophet Muhammad."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "In which year did the American Nurses Association establish the Center for Ethics and Human Rights?",
+    "options": [
+      "1950",
+      "1960",
+      "1990",
+      "2003"
+    ],
+    "answer": 2,
+    "explanation_en": "The American Nurses Association established the Center for Ethics and Human Rights in 1990."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which historical period stimulated the growth of nursing in the United States from 1860 to 1865?",
+    "options": [
+      "The Industrial Revolution",
+      "The Civil War",
+      "World War I",
+      "World War II"
+    ],
+    "answer": 1,
+    "explanation_en": "The Civil War (1860 to 1865) stimulated the growth of nursing in the United States."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which characteristic of a profession refers to being reasonably independent and self-governing in decision making and practice?",
+    "options": [
+      "Accountability",
+      "Advocacy",
+      "Autonomy",
+      "Empathy"
+    ],
+    "answer": 2,
+    "explanation_en": "Autonomy means that a person is reasonably independent and self-governing in decision making and practice."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term means being professionally and legally responsible for the type and quality of nursing care provided?",
+    "options": [
+      "Autonomy",
+      "Accountability",
+      "Leadership",
+      "Rehabilitation"
+    ],
+    "answer": 1,
+    "explanation_en": "Accountability means that the nurse is responsible, professionally and legally, for the type and quality of nursing care provided."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves helping the client regain health through the healing process while addressing holistic needs?",
+    "options": [
+      "Caregiver",
+      "Researcher",
+      "Administrator",
+      "Consultant"
+    ],
+    "answer": 0,
+    "explanation_en": "As a caregiver, the nurse helps the client regain health through healing and addresses physical, emotional, spiritual, and social needs."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves protecting the client's human and legal rights?",
+    "options": [
+      "Educator",
+      "Advocate",
+      "Manager",
+      "Leader"
+    ],
+    "answer": 1,
+    "explanation_en": "In the role of client advocate, the nurse protects the client's human and legal rights and helps assert them."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role focuses on investigating problems to improve nursing care and expand the scope of practice?",
+    "options": [
+      "Counselor",
+      "Communicator",
+      "Researcher",
+      "Change agent"
+    ],
+    "answer": 2,
+    "explanation_en": "A nurse researcher investigates problems to improve nursing care and to define and expand the scope of nursing practice."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves influencing others to work together to accomplish a specific goal?",
+    "options": [
+      "Leader",
+      "Caregiver",
+      "Counselor",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "A leader influences others to work together to accomplish a specific goal at various levels."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Nursing administration typically begins with which position?",
+    "options": [
+      "Nurse researcher",
+      "Charge nurse",
+      "Nurse educator",
+      "Client advocate"
+    ],
+    "answer": 1,
+    "explanation_en": "Nursing administration begins with positions such as the charge nurse or assistant nurse manager."
+  },
+  {
+    "id": 17,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Florence Nightingale was the first practicing nurse epidemiologist.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Florence Nightingale was the first practicing nurse epidemiologist who reduced mortality through hygiene and sanitation reforms."
+  },
+  {
+    "id": 18,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A profession requires an extended education of its members as well as a basic liberal foundation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Extended education and a basic liberal foundation are core characteristics of a profession."
+  },
+  {
+    "id": 19,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Rufaidah bent Sa'ad learned medical care by working as an assistant to her father, who was a physician.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Rufaidah's father was a physician, and she learned medical care by assisting him."
+  },
+  {
+    "id": 20,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Nursing is defined strictly as a collection of specific tasks performed only under direct medical orders.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Nursing is a profession with autonomy and a theoretical body of knowledge, not merely a collection of specific tasks."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How did Florence Nightingale primarily reduce mortality rates during her nursing career?",
+    "options": [
+      "By developing surgical anesthesia",
+      "By implementing hygiene reforms",
+      "By discovering early antibiotics",
+      "By founding university hospitals"
+    ],
+    "answer": 1,
+    "explanation_en": "Nightingale studied and implemented major reforms in hygiene, sanitation, and nursing practice, which reduced mortality rates."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing leader is most closely associated with advancing awareness of cultural diversity and respect regardless of race or religion?",
+    "options": [
+      "Clara Barton",
+      "Mary Mahoney",
+      "Mary Adelaide Nutting",
+      "Florence Nightingale"
+    ],
+    "answer": 1,
+    "explanation_en": "Mary Mahoney brought forth an awareness of cultural diversity and respect for the individual regardless of background, race, color, or religion."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What major contribution did Mary Adelaide Nutting make to the financing of nursing education?",
+    "options": [
+      "She funded hospital diploma schools",
+      "She stopped university nursing grants",
+      "She urged funding university schools",
+      "She created private nursing trusts"
+    ],
+    "answer": 2,
+    "explanation_en": "Nutting concluded that nursing education needed increased financial support and suggested that the money be given to university schools of nursing."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "During which decades were specialty organizations like the Oncology Nursing Society and the Association of Operating Room Nurses formed?",
+    "options": [
+      "Late 1920s and early 1930s",
+      "Late 1940s and early 1950s",
+      "Late 1960s and early 1970s",
+      "Late 1980s and early 1990s"
+    ],
+    "answer": 1,
+    "explanation_en": "Specialty nursing organizations such as AORN, AACN, and ONS were formed in the late 1940s and early 1950s."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why are nurse educators in the twenty-first century revising school curricula?",
+    "options": [
+      "To eliminate clinical practice hours",
+      "To address emerging health threats",
+      "To reduce academic degree options",
+      "To limit technological integration"
+    ],
+    "answer": 1,
+    "explanation_en": "Curricula are being revised to meet ever-changing needs of society, including bioterrorism, emerging infections, and disaster management."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Besides her clinical work, which additional roles did Rufaidah bent Sa'ad fulfill in the community?",
+    "options": [
+      "Physician and pharmacist",
+      "Public health nurse and social worker",
+      "Hospital director and surgeon",
+      "Legal advisor and educator"
+    ],
+    "answer": 1,
+    "explanation_en": "Rufaidah went into the community to solve social problems causing disease, acting as both a public health nurse and a social worker."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is NOT listed as one of the five main areas nursing deals with in the lecture?",
+    "options": [
+      "Promotion of health",
+      "Prevention of illness",
+      "Rehabilitation of disabling",
+      "Diagnosis of medical pathology"
+    ],
+    "answer": 3,
+    "explanation_en": "Nursing deals with promotion of health, prevention of illness, curative of disease, restoration of health, and rehabilitation of disabling."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement is NOT one of the five characteristics of a profession listed in the lecture?",
+    "options": [
+      "It requires extended education",
+      "It provides a specific service",
+      "It guarantees equal high salaries",
+      "It has a code of ethics"
+    ],
+    "answer": 2,
+    "explanation_en": "The five characteristics are extended education, a theoretical body of knowledge, a specific service, autonomy, and a code of ethics."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How do nurses primarily attain increased autonomy in professional practice?",
+    "options": [
+      "Through higher level of education",
+      "Through longer hospital shifts",
+      "Through administrative paperwork",
+      "Through strictly following orders"
+    ],
+    "answer": 0,
+    "explanation_en": "Nurses attain increased autonomy through a higher level of education, which brings greater responsibility and accountability."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the caregiver role define 'healing' compared to simply curing a disease?",
+    "options": [
+      "Healing focuses only on medication",
+      "Healing excludes physical treatments",
+      "Healing addresses holistic well-being",
+      "Healing replaces medical diagnosis"
+    ],
+    "answer": 2,
+    "explanation_en": "Healing is more than curing a specific disease; it includes measures to restore emotional, spiritual, and social well-being."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary distinction between the nurse's role as a Manager and as an Administrator?",
+    "options": [
+      "Managers teach; administrators research",
+      "Managers coordinate teams; administrators manage agencies",
+      "Managers defend rights; administrators counsel clients",
+      "Managers cure disease; administrators rehabilitate"
+    ],
+    "answer": 1,
+    "explanation_en": "A manager coordinates health care team activities for a group of clients, while an administrator manages client care and service delivery within an agency."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor is highlighted as a critical component in meeting the needs of individuals, families, and communities?",
+    "options": [
+      "The speed of billing",
+      "The quality of communication",
+      "The size of the hospital",
+      "The cost of equipment"
+    ],
+    "answer": 1,
+    "explanation_en": "The quality of communication is a critical factor in meeting the needs of individuals, families, and communities."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In the role of Educator, what must a nurse do after demonstrating a self-care procedure to a client?",
+    "options": [
+      "Immediately discharge the client",
+      "Transfer care to a therapist",
+      "Verify understanding and evaluate progress",
+      "Report the client to administration"
+    ],
+    "answer": 2,
+    "explanation_en": "As an educator, the nurse determines that the client fully understands, reinforces learning, and evaluates the client's progress."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the role of Counselor differ from the role of Educator?",
+    "options": [
+      "Counselors address psychological coping; educators teach facts",
+      "Counselors manage budgets; educators coordinate nutritionists",
+      "Counselors defend legal rights; educators research disease",
+      "Counselors administer drugs; educators delegate tasks"
+    ],
+    "answer": 0,
+    "explanation_en": "Counseling helps clients cope with stressful psychological or social problems, whereas educating explains health concepts and demonstrates procedures."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "When acting as a Change Agent, what two targets can a nurse help modify?",
+    "options": [
+      "Hospital architecture and parking lots",
+      "Client behavior and care systems",
+      "Physician salaries and shift lengths",
+      "Drug formulas and insurance laws"
+    ],
+    "answer": 1,
+    "explanation_en": "A nurse acts as a change agent by assisting clients to modify their behavior and making changes in clinical care systems."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skill does a nurse primarily use throughout the nursing process when acting as a clinical Decision Maker?",
+    "options": [
+      "Financial accounting skills",
+      "Critical thinking skills",
+      "Surgical suturing skills",
+      "Computer programming skills"
+    ],
+    "answer": 1,
+    "explanation_en": "As a clinical decision maker, the nurse uses critical thinking skills throughout the nursing process to provide effective care."
+  },
+  {
+    "id": 37,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In the past, the principal role of nurses placed greater emphasis on health promotion and illness prevention than on providing direct comfort.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. In the past, the principal role was providing care and comfort; expanded emphasis on health promotion and prevention came with changes in nursing."
+  },
+  {
+    "id": 38,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "There are independent nursing measures that a professional nurse can initiate without medical orders.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Autonomy allows nurses to initiate independent nursing measures without medical orders."
+  },
+  {
+    "id": 39,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Early discharge from health care institutions and rising client acuity have reduced the need for nurses to maintain a current knowledge base.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Advances in technology, rising acuity, and early discharge require nurses to maintain a strong and current knowledge base."
+  },
+  {
+    "id": 40,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A nurse acting as an advocate must consider the client's religion and culture when protecting their rights.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The nurse advocates for the client while keeping the client's religion and culture in mind."
+  },
+  {
+    "id": 41,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse speaks out against a new hospital policy that restricts family visitation in a way that conflicts with patients' cultural and legal rights. Which role is the nurse demonstrating?",
+    "options": [
+      "Nurse researcher",
+      "Client advocate",
+      "Nurse administrator",
+      "Case manager"
+    ],
+    "answer": 1,
+    "explanation_en": "Defending clients' rights by speaking out against policies that endanger their well-being or conflict with their rights is part of the advocate role."
+  },
+  {
+    "id": 42,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse coordinates care among a nutritionist, physical therapist, and respiratory therapist for a group of hospitalized stroke patients. Which role is the nurse primarily performing?",
+    "options": [
+      "Counselor",
+      "Manager",
+      "Researcher",
+      "Advocate"
+    ],
+    "answer": 1,
+    "explanation_en": "Coordinating the activities of other health care team members, such as nutritionists and physical therapists, defines the manager role."
+  },
+  {
+    "id": 43,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse helps a newly diagnosed cancer patient recognize emotional distress, cope with family tension, and build stronger interpersonal relationships. Which role is being applied?",
+    "options": [
+      "Counselor",
+      "Administrator",
+      "Educator",
+      "Decision maker"
+    ],
+    "answer": 0,
+    "explanation_en": "Counseling helps clients recognize and cope with stressful psychological or social problems and develop improved interpersonal relationships."
+  },
+  {
+    "id": 44,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse works closely with a client to help them adopt healthier daily habits and also proposes updates to an ineffective clinical care protocol on the unit. Which role best describes these actions?",
+    "options": [
+      "Client advocate",
+      "Change agent",
+      "Care provider",
+      "Nurse counselor"
+    ],
+    "answer": 1,
+    "explanation_en": "A change agent assists clients in modifying their behavior and works to change clinical care systems that fail to help clients return to health."
+  },
+  {
+    "id": 45,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse teaches a patient recovery exercises after a stroke to help the client regain optimal functional ability. Which role is the nurse fulfilling?",
+    "options": [
+      "Rehabilitator",
+      "Administrator",
+      "Researcher",
+      "Advocate"
+    ],
+    "answer": 0,
+    "explanation_en": "Rehabilitating clients to their optimal functional level after illness or injury, such as teaching post-stroke recovery exercises, reflects the rehabilitator role."
+  },
+  {
+    "id": 46,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Before administering a nursing intervention, a nurse assesses the patient's status, evaluates possible approaches, and selects the best plan of action using critical thinking. Which role is highlighted?",
+    "options": [
+      "Communicator",
+      "Decision maker",
+      "Counselor",
+      "Leader"
+    ],
+    "answer": 1,
+    "explanation_en": "Using critical thinking throughout the nursing process to plan and select the best approach before acting defines the clinical decision maker role."
+  },
+  {
+    "id": 47,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse initiates an independent nursing intervention without a physician's order and accepts full legal and professional responsibility for the outcome. Which pair of concepts does this illustrate?",
+    "options": [
+      "Advocacy and empathy",
+      "Autonomy and accountability",
+      "Education and counseling",
+      "Leadership and research"
+    ],
+    "answer": 1,
+    "explanation_en": "Initiating independent nursing measures reflects autonomy, while accepting legal and professional responsibility reflects accountability."
+  },
+  {
+    "id": 48,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse motivates colleagues on a surgical ward to collaborate toward reducing post-operative infections within three months. Which role is the nurse demonstrating?",
+    "options": [
+      "Leader",
+      "Counselor",
+      "Caregiver",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "A leader influences others—including colleagues—to work together to accomplish a specific goal."
+  },
+  {
+    "id": 49,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A charge nurse oversees staffing schedules, resource allocation, and the delivery of nursing services across an entire hospital unit. Which role does this represent?",
+    "options": [
+      "Nurse researcher",
+      "Nurse administrator",
+      "Client advocate",
+      "Nurse counselor"
+    ],
+    "answer": 1,
+    "explanation_en": "A nurse administrator, starting with positions like charge nurse or assistant nurse manager, manages care delivery within a health care agency."
+  },
+  {
+    "id": 50,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse designs a formal study to determine why hospital readmission rates remain high among heart failure patients and to expand nursing knowledge. Which role is being performed?",
+    "options": [
+      "Educator",
+      "Researcher",
+      "Manager",
+      "Caregiver"
+    ],
+    "answer": 1,
+    "explanation_en": "A nurse researcher investigates problems to improve nursing care and define or expand the scope of nursing practice."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse demonstrates proper insulin injection technique to a diabetic patient, asks the patient to return-demonstrate it, and reinforces correct steps. Which role is primarily shown?",
+    "options": [
+      "Counselor",
+      "Educator",
+      "Advocate",
+      "Change agent"
+    ],
+    "answer": 1,
+    "explanation_en": "Demonstrating self-care procedures, confirming understanding, reinforcing learning, and evaluating progress are core functions of the educator role."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario best distinguishes a nurse acting as a 'Change Agent' from acting as a 'Client Advocate'?",
+    "options": [
+      "Defending a patient's right to refuse treatment",
+      "Modifying an outdated clinical care system",
+      "Translating medical terms for a family",
+      "Coordinating physical therapy appointments"
+    ],
+    "answer": 1,
+    "explanation_en": "Defending a patient's rights is advocacy, whereas actively modifying a clinical care system or helping change behavior defines a change agent."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse provides physical wound care while also arranging spiritual support and reassuring a patient's family to restore overall well-being. Which role does this holistic approach reflect?",
+    "options": [
+      "Caregiver",
+      "Administrator",
+      "Researcher",
+      "Manager"
+    ],
+    "answer": 0,
+    "explanation_en": "As a caregiver, the nurse addresses holistic needs by restoring emotional, spiritual, and social well-being alongside physical healing."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse notices that a patient from a minority background feels alienated and ensures the care team respects the patient's beliefs and cultural values. This reflects the legacy of which nursing pioneer?",
+    "options": [
+      "Mary Mahoney",
+      "Clara Barton",
+      "Mary Adelaide Nutting",
+      "Florence Nightingale"
+    ],
+    "answer": 0,
+    "explanation_en": "Mary Mahoney championed cultural diversity and respect for the individual regardless of background, race, color, or religion."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which historical figure's work most directly combined battlefield nursing with community-level public health problem solving and training other nurses?",
+    "options": [
+      "Rufaidah bent Sa'ad",
+      "Mary Mahoney",
+      "Mary Adelaide Nutting",
+      "Clara Barton"
+    ],
+    "answer": 0,
+    "explanation_en": "Rufaidah bent Sa'ad trained other nurses, shared clinical skills, and went into the community to solve social problems leading to disease."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which element of the 2003 ANA definition of nursing specifically highlights the nurse's duty to protect patients' interests at the individual, family, and population levels?",
+    "options": [
+      "Diagnosis of human response",
+      "Advocacy in care",
+      "Alleviation of suffering",
+      "Prevention of injury"
+    ],
+    "answer": 1,
+    "explanation_en": "The ANA (2003) definition explicitly includes advocacy in the care of individuals, families, communities, and populations."
+  },
+  {
+    "id": 57,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Increased nursing autonomy reduces the nurse's level of professional responsibility and legal accountability.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. With increased autonomy come greater responsibility and accountability."
+  },
+  {
+    "id": 58,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The nurse's role as a leader is restricted strictly to supervising other nurses and cannot be applied to individual clients or families.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The leader role can be employed at different levels, including the individual client, family, groups of clients, colleagues, or the community."
+  },
+  {
+    "id": 59,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Helping a client cope with chemical addiction to regain their optimal functional level falls under the role of rehabilitation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Rehabilitation involves restoring clients to their optimal functional level following physical or mental illness, injury, or chemical addiction."
+  },
+  {
+    "id": 60,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In the role of caregiver, physical treatment skills alone are sufficient to achieve complete healing for a client.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Healing requires holistic care that restores emotional, spiritual, and social well-being in addition to physical healing."
+  }
+]
