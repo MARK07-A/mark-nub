@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "According to the student handout, how is bed making defined?",
+    "difficulty": "easy",
+    "question_en": "Which lecturer is listed on the C9 Bed Making handout cover?",
     "options": [
-      "A fundamental nursing procedure involving the preparation, arrangement, or changing of bed linens to provide a clean, comfortable, safe, and organized environment",
-      "An administrative task for assigning hospital room numbers",
-      "A sterile operating room procedure for surgical instruments",
-      "A physical therapy exercise performed out of bed"
+      "Dr. Fady Magdy Fathy",
+      "Amira Heyday",
+      "Dr. Mona Ali",
+      "Dr. Tariq Nabil"
     ],
     "answer": 0,
-    "explanation_en": "Bed making is defined as a fundamental nursing procedure involving the preparation, arrangement, or changing of bed linens to provide a clean, comfortable, safe, and organized environment for the patient."
+    "explanation_en": "Page 1 lists Dr. Fady Magdy Fathy."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which five elements are combined in the single everyday nursing procedure of bed making according to Potter et al. (2023) cited in the handout?",
+    "difficulty": "easy",
+    "question_en": "Which academic year is printed on the C9 handout?",
     "options": [
-      "Diagnosis, prescribing, surgery, billing, and discharge",
-      "Infection prevention, patient safety, comfort, body mechanics, and respect for dignity",
-      "Nutrition, hydration, medication administration, exercise, and sleep",
-      "Lab testing, imaging, vital signs, charting, and handoff"
+      "2026/2027",
+      "2024/2025",
+      "2025/2026",
+      "2027/2028"
     ],
-    "answer": 1,
-    "explanation_en": "The handout states that bed making combines infection prevention, patient safety, comfort, body mechanics, and respect for dignity."
+    "answer": 0,
+    "explanation_en": "Page 1 lists Academic Year 2026/2027."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which of the following is a stated purpose of bed making?",
+    "difficulty": "easy",
+    "question_en": "How many pages does the C9 Bed Making handout have?",
     "options": [
-      "To reduce skin irritation associated with damp or wrinkled linens",
-      "To replace the need for patient repositioning",
-      "To eliminate the need for hand hygiene during care",
-      "To keep the patient confined to bed permanently"
+      "15 pages",
+      "10 pages",
+      "12 pages",
+      "20 pages"
     ],
     "answer": 0,
-    "explanation_en": "Bed making reduces skin irritation associated with damp or wrinkled linens, promotes comfort, and maintains safety and dignity."
+    "explanation_en": "Page footers run from Page 2 of 15 to Page 15 of 15."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "Which statement about pressure injuries is correct according to the handout?",
+    "difficulty": "easy",
+    "question_en": "Which textbook edition is cited on page 3 and references?",
     "options": [
-      "Bed making alone completely prevents pressure injuries",
-      "Wrinkled sheets help prevent pressure injuries",
-      "Bed making alone does not prevent pressure injuries; repositioning, skin assessment, moisture management, nutrition, and pressure redistribution are also required",
-      "Bed making has no relation to patient comfort or skin irritation"
+      "Potter et al. 2023",
+      "Brunner 2018",
+      "Kozier 2016",
+      "Lewis 2020"
     ],
-    "answer": 2,
-    "explanation_en": "Bed making alone does not prevent pressure injuries; it must be combined with repositioning, skin assessment, moisture management, nutrition, and pressure redistribution."
+    "answer": 0,
+    "explanation_en": "Potter et al. (2023) Fundamentals of Nursing (11th ed.) is cited."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which type of hospital bed is prepared when the patient is NOT in the bed?",
+    "difficulty": "easy",
+    "question_en": "Which bed type is fully covered for a new patient?",
     "options": [
+      "Closed bed",
+      "Open bed",
       "Occupied bed",
-      "Unoccupied bed",
-      "Surgical recovery bed only",
-      "Intensive care bed"
+      "Postop bed"
     ],
-    "answer": 1,
-    "explanation_en": "An unoccupied bed is prepared when the patient is not in the bed, such as for a new admission, after discharge, or when the patient is safely out of bed."
+    "answer": 0,
+    "explanation_en": "A closed bed is completely made with upper linens covering it."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "How does a closed bed differ from an open bed?",
+    "difficulty": "easy",
+    "question_en": "Which bed type has upper linens folded back for access?",
     "options": [
-      "A closed bed has no mattress, while an open bed has one",
-      "A closed bed is completely made with upper linens covering the bed, whereas an open bed has upper linens folded back for easy access",
-      "An open bed is made while the patient remains in it",
-      "A closed bed is used only for postoperative transfers"
+      "Open bed",
+      "Closed bed",
+      "Occupied bed",
+      "Empty bed"
     ],
-    "answer": 1,
-    "explanation_en": "A closed bed is fully covered and prepared for a new patient, while an open bed has upper linens folded back to allow easy access."
+    "answer": 0,
+    "explanation_en": "An open bed has upper linens folded back for easy access."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which bed is commonly prepared for a new patient admission?",
+    "difficulty": "easy",
+    "question_en": "Which bed is made while the patient remains in it?",
     "options": [
       "Occupied bed",
       "Closed bed",
-      "Postoperative bed",
-      "Soiled bed"
+      "Open bed",
+      "Unoccupied"
     ],
-    "answer": 1,
-    "explanation_en": "A closed bed is completely made with the upper linens covering the bed and is commonly prepared for a new patient."
+    "answer": 0,
+    "explanation_en": "Key Terms defines an occupied bed as made while the patient remains in it."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "Which bed is made while the patient remains in bed because getting out of bed is not possible, appropriate, or safe?",
+    "difficulty": "easy",
+    "question_en": "Which bed is made while the patient is out of it?",
     "options": [
-      "Closed bed",
-      "Open bed",
-      "Unoccupied bed",
-      "Occupied bed"
+      "Unoccupied",
+      "Occupied",
+      "Postop bed",
+      "Fowler bed"
     ],
-    "answer": 3,
-    "explanation_en": "An occupied bed is made while the patient remains in bed due to limited mobility, weakness, fatigue, bed rest, or unsafe transfer risks."
+    "answer": 0,
+    "explanation_en": "Key Terms defines an unoccupied bed as made while the patient is out of it."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "What is the key focus when making a postoperative bed?",
+    "difficulty": "easy",
+    "question_en": "Which bed facilitates transfer of a patient returning from surgery?",
     "options": [
-      "Neat appearance for visitors only",
-      "Immediate access for the receiving team and safe positioning of a patient returning from surgery",
-      "Keeping the bed tightly closed and fully tucked",
-      "Saving clean sheets by reusing old linen"
+      "Postop bed",
+      "Closed bed",
+      "Open bed",
+      "Frame bed"
     ],
-    "answer": 1,
-    "explanation_en": "A postoperative bed facilitates the safe transfer of a patient returning from surgery or a procedure, providing access for the team and safe positioning."
+    "answer": 0,
+    "explanation_en": "Section 3.3 defines a postoperative bed for returning surgical patients."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "In Figure 2 (Layers of a made bed), which item is a routine layer placed directly over the mattress to provide a clean sleeping surface?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #1 (base support surface) in Figure 2?",
     "options": [
-      "Bedspread or cover",
-      "Blanket",
-      "Bottom or fitted sheet",
-      "Drawsheet"
+      "Mattress",
+      "Bottom sheet",
+      "Top sheet",
+      "Blanket"
     ],
-    "answer": 2,
-    "explanation_en": "The bottom or fitted sheet is a routine item that covers the mattress directly and provides a clean, smooth sleeping surface."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the mattress as layer 1."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "According to Figure 2, which of the following is considered a routine item (solid outline) rather than policy/need-dependent?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #2 in Figure 2 (dashed outline)?",
     "options": [
-      "Waterproof or absorbent pad",
+      "Waterproof pad",
+      "Bottom sheet",
       "Drawsheet",
-      "Top sheet",
-      "Blanket"
+      "Bedspread"
     ],
-    "answer": 2,
-    "explanation_en": "In Figure 2, the routine items (solid outline) are the bottom/fitted sheet, top sheet, and pillow + pillowcase."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the waterproof/absorbent pad as layer 2."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "What is the purpose of a drawsheet?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #3 in Figure 2 (solid routine outline)?",
     "options": [
-      "To support the patient's head",
-      "To facilitate positioning and protect the bed surface when indicated",
-      "To provide an orderly outer appearance to the bed",
-      "To collect contaminated laundry"
+      "Bottom sheet",
+      "Drawsheet",
+      "Top sheet",
+      "Blanket"
     ],
-    "answer": 1,
-    "explanation_en": "A drawsheet is used to facilitate patient positioning and protect the bed surface when indicated."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the bottom/fitted sheet as layer 3."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "Which item protects the mattress from moisture when needed?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #4 in Figure 2 (dashed outline)?",
     "options": [
+      "Drawsheet",
       "Top sheet",
-      "Bedspread",
-      "Waterproof or absorbent pad",
-      "Pillowcase"
+      "Blanket",
+      "Bedspread"
     ],
-    "answer": 2,
-    "explanation_en": "A waterproof or absorbent pad protects the mattress from moisture when needed."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the drawsheet as layer 4."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What is the purpose of a bedspread or bed cover?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #5 in Figure 2 (solid routine outline)?",
     "options": [
-      "To protect the nurse from body fluids",
-      "To provide an orderly bed appearance when used",
-      "To replace the bottom sheet",
-      "To prevent cross-contamination"
+      "Top sheet",
+      "Drawsheet",
+      "Blanket",
+      "Mattress"
     ],
-    "answer": 1,
-    "explanation_en": "A bedspread or cover provides an orderly bed appearance when used."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the top sheet as layer 5."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "What is the purpose of a linen hamper or designated laundry bag?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #6 in Figure 2 (dashed outline)?",
     "options": [
-      "To store clean folded sheets",
-      "To collect used linen safely",
-      "To support the patient's back during turning",
-      "To keep extra blankets warm"
+      "Blanket",
+      "Bedspread",
+      "Top sheet",
+      "Pillowcase"
     ],
-    "answer": 1,
-    "explanation_en": "A linen hamper or designated laundry bag collects used linen safely."
+    "answer": 0,
+    "explanation_en": "Figure 2 labels the blanket as layer 6."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "When should disposable gloves be used during bed making?",
+    "difficulty": "easy",
+    "question_en": "Which layer is #7 in Figure 2 (dashed outline)?",
     "options": [
-      "According to the anticipated exposure risk and standard precautions (e.g., blood, body fluids, or contaminated linen)",
-      "Only after finishing the bed",
-      "Never during unoccupied bed making",
-      "Only when opening a clean pillowcase"
+      "Bedspread",
+      "Blanket",
+      "Drawsheet",
+      "Mattress"
     ],
     "answer": 0,
-    "explanation_en": "Disposable gloves protect the nurse when contact with blood, body fluids, or contaminated linen is anticipated."
+    "explanation_en": "Figure 2 labels the bedspread/cover as layer 7."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "What determines which specific equipment is required for a bed-making procedure?",
+    "difficulty": "easy",
+    "question_en": "In Figure 2, what does a solid outline indicate?",
     "options": [
-      "The patient's needs, the type of bed, and the facility's policy",
-      "Only the time of day",
-      "The nurse's personal preference",
-      "The color of the room walls"
+      "Routine item",
+      "Policy only",
+      "Contaminated",
+      "Disposable"
     ],
     "answer": 0,
-    "explanation_en": "Equipment depends on the patient's needs, the type of bed, and facility policy; not every item is necessary every time."
+    "explanation_en": "Figure 2 states solid outline = routine item."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Which of the following is a correct infection-prevention practice for handling used linen?",
+    "difficulty": "easy",
+    "question_en": "In Figure 2, what does a dashed outline indicate?",
     "options": [
-      "Shake used linen gently to remove debris",
-      "Hold used linen away from the uniform and place it directly into the designated laundry container",
-      "Place used linen on the floor temporarily",
-      "Mix clean linen with used linen to save time"
+      "Need/policy",
+      "Routine item",
+      "Sterile item",
+      "Metal part"
     ],
-    "answer": 1,
-    "explanation_en": "Always hold used linen away from the uniform and place it directly into the designated laundry container."
+    "answer": 0,
+    "explanation_en": "Figure 2 states dashed = depends on patient need / policy."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "What is defined as the transfer of microorganisms between people, objects, or surfaces?",
+    "difficulty": "easy",
+    "question_en": "What is cross-contamination in Section 9 Key Terms?",
     "options": [
-      "Body mechanics",
-      "Mitered corner",
-      "Cross-contamination",
-      "Pressure redistribution"
+      "Microbe trf",
+      "Sheet fold",
+      "Bed height",
+      "Skin rash"
     ],
-    "answer": 2,
-    "explanation_en": "Cross-contamination is the transfer of microorganisms between people, objects, or surfaces."
+    "answer": 0,
+    "explanation_en": "Cross-contamination is transfer of microorganisms between people, objects, or surfaces."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "What is a breach of the safe linen-handling pathway shown in Figure 3?",
+    "difficulty": "easy",
+    "question_en": "What is body mechanics in Section 9 Key Terms?",
     "options": [
-      "Rolling used linen inward",
-      "Keeping clean linen separate and arranged in order of use",
-      "Shaking used linen or placing it on the floor",
-      "Performing hand hygiene before and after the procedure"
+      "Strain-reduc",
+      "Linen wash",
+      "Room lock",
+      "Pain scale"
     ],
-    "answer": 2,
-    "explanation_en": "Common breaches to avoid are shaking used linen, placing linen on the floor, reusing contaminated linen, and mixing clean with used linen."
+    "answer": 0,
+    "explanation_en": "Body mechanics are positioning and movement principles used to reduce physical strain."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which patient safety principle should be followed during an occupied bed change?",
+    "difficulty": "easy",
+    "question_en": "Which section is numbered 8 in the Contents table?",
     "options": [
-      "Leave the patient uncovered to speed up the process",
-      "Keep the patient covered and maintain privacy throughout the procedure",
-      "Pull or drag the patient across the bed alone",
-      "Skip explaining the procedure to the patient"
+      "Common errors",
+      "Key terms",
+      "Summary",
+      "References"
     ],
-    "answer": 1,
-    "explanation_en": "The nurse must explain the procedure, maintain privacy, keep the patient covered, and avoid pulling or dragging the patient."
+    "answer": 0,
+    "explanation_en": "Section 8 is Common Bed-Making Errors (page 11)."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "After bed making, the bed should usually be returned to:",
+    "difficulty": "easy",
+    "question_en": "Which section is numbered 9 in the Contents table?",
     "options": [
-      "Its highest position",
-      "Its lowest safe position, with the call bell accessible",
-      "Any random height",
-      "A tilted position without side rails"
+      "Key terms",
+      "Summary",
+      "References",
+      "Equipment"
     ],
-    "answer": 1,
-    "explanation_en": "Returning the bed to its lowest safe position when appropriate and keeping the call bell accessible promotes patient safety."
+    "answer": 0,
+    "explanation_en": "Section 9 is Key Terms (page 11)."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "Why should the bed be adjusted to a comfortable working height before starting care?",
+    "difficulty": "easy",
+    "question_en": "Which section is numbered 10 in the Contents table?",
     "options": [
-      "To reduce musculoskeletal strain on the nurse",
-      "To make the patient sit up straighter",
-      "To save clean linen",
-      "To avoid performing hand hygiene"
+      "Summary",
+      "References",
+      "Equipment",
+      "Purposes"
     ],
     "answer": 0,
-    "explanation_en": "Adjusting the bed to a comfortable working height is a key body-mechanics rule that reduces musculoskeletal strain."
+    "explanation_en": "Section 10 is Summary (page 12)."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Which of the following reflects proper spinal alignment during bed making?",
+    "difficulty": "easy",
+    "question_en": "Which agency is cited in the C9 References list?",
     "options": [
-      "Bending excessively at the waist",
-      "Keeping the back in a neutral position and bending the knees and hips",
-      "Twisting the trunk while lifting",
-      "Holding loads far away from the body"
+      "CDC/HICPAC",
+      "WHO/UNICEF",
+      "FDA/OSHA",
+      "AHA/ACC"
     ],
-    "answer": 1,
-    "explanation_en": "Proper body mechanics involve keeping the back neutral, bending at the knees and hips, keeping the load close, and avoiding twisting."
+    "answer": 0,
+    "explanation_en": "Sehulster & Chinn (2003) CDC/HICPAC guidelines are referenced."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "According to proper body mechanics, what should the nurse do instead of reaching excessively across the bed?",
+    "difficulty": "easy",
+    "question_en": "Which guideline is cited for pressure ulcers/injuries?",
     "options": [
-      "Lean over the patient's chest",
-      "Move around the bed",
-      "Twist the lower back",
-      "Ask the patient to pull the sheet"
+      "EPUAP/NPIAP",
+      "KDIGO 2020",
+      "GINA 2022",
+      "GOLD 2021"
     ],
-    "answer": 1,
-    "explanation_en": "Spatial movement principles state to move around the bed rather than reaching excessively across it."
+    "answer": 0,
+    "explanation_en": "Haesler (2019) EPUAP/NPIAP/PPPIA guideline is referenced."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "How should clean linen be organized before starting the bed-making procedure?",
+    "difficulty": "easy",
+    "question_en": "Which practice is listed under 'Avoid these common breaches' in Figure 3?",
     "options": [
-      "Arranged in the order in which it will be used",
-      "Placed randomly on the floor",
-      "Mixed with the used linen in the hamper",
-      "Left in a different ward"
+      "No shaking",
+      "Extra sheet",
+      "Warm water",
+      "Open rail"
     ],
     "answer": 0,
-    "explanation_en": "Organization requires gathering equipment before starting and arranging clean linen in the order it will be used."
+    "explanation_en": "Figure 3 lists never shaking, never floor, never reusing, never mixing clean/used."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "In Phase 1 (Before) of making an unoccupied bed, what should you inspect after removing used linen?",
+    "difficulty": "easy",
+    "question_en": "How should used linen be handled at the bedside in Figure 3?",
     "options": [
-      "The mattress for moisture, damage, or contamination (clean and dry per policy)",
-      "Only the ceiling lights",
-      "The patient's shoes",
-      "The hallway floor"
+      "Rolled in",
+      "Flapped out",
+      "Tossed up",
+      "Folded flat"
     ],
     "answer": 0,
-    "explanation_en": "After removing and disposing of used linen, inspect the mattress and clean and dry it according to facility policy if necessary."
+    "explanation_en": "Figure 3 states used linen is rolled inward, held away from uniform, never shaken."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "What is the first step in making BOTH an unoccupied and an occupied bed?",
+    "difficulty": "easy",
+    "question_en": "Where is used linen placed in Figure 3?",
     "options": [
-      "Loosen the bottom sheet",
-      "Perform hand hygiene",
-      "Apply the clean pillowcase",
-      "Lower the bed"
+      "Laundry bin",
+      "Bedside chair",
+      "Sink counter",
+      "Window sill"
     ],
-    "answer": 1,
-    "explanation_en": "Performing hand hygiene is Step 1 before both unoccupied and occupied bed-making procedures."
+    "answer": 0,
+    "explanation_en": "Figure 3 states placed directly into designated bag or hamper."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Before turning a patient during an occupied bed change, what must you assess?",
+    "difficulty": "easy",
+    "question_en": "What is the 4th stage of Figure 5 (Occupied bed sequence)?",
     "options": [
-      "The patient's condition, mobility, pain, and ability to assist",
-      "Only the room temperature",
-      "The color of the bedspread",
-      "The number of visitors expected"
+      "Complete",
+      "Prepare",
+      "Turn/roll",
+      "Clean turn"
     ],
     "answer": 0,
-    "explanation_en": "Before making an occupied bed, assess the patient's condition, mobility, pain, and ability to assist."
+    "explanation_en": "Figure 5 stages are 1 Prepare, 2 Turn & roll, 3 Turn to clean side, 4 Complete."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "What must be checked regarding tubes, drains, and catheters before repositioning a patient in an occupied bed?",
+    "difficulty": "easy",
+    "question_en": "What is the 1st stage of Figure 5 (Occupied bed sequence)?",
     "options": [
-      "That they are not pulled, compressed, or under tension",
-      "That they are completely removed",
-      "That they are tucked tightly under the pillow",
-      "That they are disconnected from all therapy"
+      "Prepare",
+      "Turn/roll",
+      "Clean turn",
+      "Complete"
     ],
     "answer": 0,
-    "explanation_en": "Checking tubes, drains, and catheters before and after repositioning prevents dislodgement or interruption of therapy."
+    "explanation_en": "Stage 1 loosens used linen, explains, provides privacy, and checks devices."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "In Phase 2 (During) of making an occupied bed, how is the used linen handled once the patient turns onto one side?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #1?",
     "options": [
-      "Shaken vigorously into the room",
-      "Rolled inward toward the patient's back without shaking it",
-      "Thrown immediately onto the floor",
-      "Left flat under the clean sheet"
+      "C (Occupied)",
+      "A (Closed)",
+      "B (Open)",
+      "D (Unocc)"
     ],
-    "answer": 1,
-    "explanation_en": "After assisting the patient to turn onto one side, roll the used linen inward toward the patient's back without shaking it."
+    "answer": 0,
+    "explanation_en": "Answer key on page 14 gives 1-C."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "Where is the clean bottom linen placed on the mattress during an occupied bed change?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #2?",
     "options": [
-      "On the exposed portion of the mattress, rolled or positioned toward the patient",
-      "Directly over the soiled bottom sheet",
-      "On the floor next to the hamper",
-      "Folded over the footboard"
+      "C (Bin/away)",
+      "A (Shake)",
+      "B (Floor)",
+      "D (Reuse)"
     ],
     "answer": 0,
-    "explanation_en": "Place clean linen on the exposed portion of the mattress and roll or position it toward the patient before turning them onto the clean side."
+    "explanation_en": "Answer key on page 14 gives 2-C."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "After the patient turns onto the clean side of the bed, what is the next step?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #3?",
     "options": [
-      "Remove the used linen and unfold the clean linen on the opposite side",
-      "Lower the bed and leave the room immediately",
-      "Replace the used linen back under the patient",
-      "Remove the mattress cover"
+      "A (Strain)",
+      "B (Sit up)",
+      "C (Save lin)",
+      "D (No wash)"
     ],
     "answer": 0,
-    "explanation_en": "Once the patient is turned safely onto the clean side, remove the used linen and unfold and secure the clean linen on the opposite side."
+    "explanation_en": "Answer key on page 14 gives 3-A."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "According to the safety note for occupied beds, what is required for patients who cannot be repositioned safely by one nurse?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #4?",
     "options": [
-      "Pull them alone quickly",
-      "Obtain appropriate assistance",
-      "Leave the soiled linen unchanged indefinitely",
-      "Ask the patient to jump to the other side"
+      "B (Covered)",
+      "A (Inside)",
+      "C (No pilw)",
+      "D (Postop)"
     ],
-    "answer": 1,
-    "explanation_en": "Patients who cannot be repositioned safely by one nurse require appropriate assistance to avoid injury to both patient and nurse."
+    "answer": 0,
+    "explanation_en": "Answer key on page 14 gives 4-B."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which of the following is the final step in Phase 3 (After) of making an occupied bed?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #5?",
     "options": [
-      "Dispose of used linen correctly and perform hand hygiene",
-      "Loosen the top sheet",
-      "Raise the bed to working height",
-      "Roll the patient onto the dirty side"
+      "B (Low/bell)",
+      "A (Highest)",
+      "C (Any pos)",
+      "D (Tilted)"
     ],
     "answer": 0,
-    "explanation_en": "After reassessing the patient, checking devices, lowering the bed, and placing the call bell, dispose of used linen correctly and perform hand hygiene."
+    "explanation_en": "Answer key on page 14 gives 5-B."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "What is the potential consequence of the error 'shaking used linen'?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #6?",
     "options": [
-      "Dispersal of contaminated particles",
-      "Musculoskeletal strain",
-      "Dislodgement of drains",
-      "Loss of patient warmth"
+      "C (No repl)",
+      "A (Alone)",
+      "B (No link)",
+      "D (Wrinkle)"
     ],
     "answer": 0,
-    "explanation_en": "Shaking used linen disperses contaminated particles into the air and environment."
+    "explanation_en": "Answer key on page 14 gives 6-C."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "What is the potential consequence of leaving damp or wrinkled sheets under a patient?",
+    "difficulty": "easy",
+    "question_en": "Which city is named on the C9 cover page?",
     "options": [
-      "Cross-contamination of the hamper",
-      "Skin irritation and increased pressure-related risk",
-      "Interruption of oxygen therapy",
-      "Reduced workload for the nurse"
+      "Beni Suef",
+      "Cairo",
+      "Alexandria",
+      "Mansoura"
     ],
-    "answer": 1,
-    "explanation_en": "Leaving damp or wrinkled sheets can cause skin irritation and increased pressure-related risk."
+    "answer": 0,
+    "explanation_en": "Cover page lists Nahda University, Faculty of Nursing, Beni Suef, Egypt."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "What is the potential consequence of leaving the bed high after care?",
+    "difficulty": "easy",
+    "question_en": "Which course title is listed on the C9 handout?",
     "options": [
-      "Increased risk of injury if the patient attempts to get out",
-      "Contamination of the mattress",
-      "Loss of privacy",
-      "Wrinkled pillowcases"
+      "Fund Nurs 1",
+      "Med-Surg 2",
+      "Pediatrics",
+      "Psychiatry"
     ],
     "answer": 0,
-    "explanation_en": "Leaving the bed high after care increases the risk of injury if the patient tries to get out of bed."
+    "explanation_en": "Course is Fundamentals of Nursing 1 (First Level, Year 1)."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "What is a mitered corner?",
+    "difficulty": "easy",
+    "question_en": "Which session type is listed on the C9 cover?",
     "options": [
-      "A folded sheet corner that secures the sheet neatly around the mattress",
-      "A type of waterproof mattress pad",
-      "A bag used for dirty laundry",
-      "A safety rule for lifting patients"
+      "Theoretical",
+      "Clinical",
+      "Simulation",
+      "Seminar"
     ],
     "answer": 0,
-    "explanation_en": "A mitered corner is a folded sheet corner that secures the sheet neatly around the mattress."
+    "explanation_en": "Session is Theoretical lecture - 60 minutes."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Which key term describes the principles of body positioning and movement used to reduce physical strain?",
+    "difficulty": "easy",
+    "question_en": "Which rule is in Section 5.1 Infection Prevention?",
     "options": [
-      "Cross-contamination",
-      "Body mechanics",
-      "Drawsheet",
-      "Open bed"
+      "No reuse",
+      "Floor drop",
+      "Mix linen",
+      "Shake out"
     ],
-    "answer": 1,
-    "explanation_en": "Body mechanics refers to the principles of body positioning and movement used to reduce physical strain."
+    "answer": 0,
+    "explanation_en": "Section 5.1 states do not reuse contaminated linen."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Bed making alone is sufficient to prevent pressure injuries.",
+    "difficulty": "easy",
+    "question_en": "Section 5 principles apply to both occupied and unoccupied beds.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Bed making does not replace repositioning, skin assessment, moisture management, nutrition, and pressure redistribution."
+    "answer": 0,
+    "explanation_en": "True. Page 6 states this."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "An open bed has its upper linens folded back to facilitate patient access.",
+    "difficulty": "easy",
+    "question_en": "Mixing clean linen with used linen is allowed if wrapped.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. A closed bed is fully covered, whereas an open bed has its upper linens folded back for easy access."
+    "answer": 1,
+    "explanation_en": "False. Figure 3 states never mix clean with used linen."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "A postoperative bed is arranged to facilitate the safe transfer of a patient returning from surgery.",
+    "difficulty": "easy",
+    "question_en": "A closed bed is completely made with upper linens covering it.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. It provides immediate access for the receiving team and allows safe positioning."
+    "explanation_en": "True. Section 3.1 confirms this."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Every item of bed-making equipment is necessary for every single procedure.",
+    "difficulty": "easy",
+    "question_en": "An open bed has upper linens folded back for easy access.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Equipment required depends on the patient's needs, the type of bed, and facility policy."
+    "answer": 0,
+    "explanation_en": "True. Section 3.1 confirms this."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "Used linen should be held away from the uniform and never placed on the floor.",
+    "difficulty": "easy",
+    "question_en": "Bed making alone prevents pressure injuries.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. These are core infection-prevention rules for safe linen handling."
+    "answer": 1,
+    "explanation_en": "False. Page 3 and page 14 confirm it does not replace repositioning/assessment."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "When using proper body mechanics, you should twist your trunk while lifting or repositioning.",
+    "difficulty": "easy",
+    "question_en": "Disposable gloves are used according to anticipated exposure risk.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Avoid twisting the trunk while lifting or repositioning to prevent musculoskeletal strain."
+    "answer": 0,
+    "explanation_en": "True. Section 4 and Section 5.1 confirm this."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "During an occupied bed change, the nurse should keep the patient covered to maintain privacy and warmth.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Leaving the patient uncovered leads to loss of privacy and warmth."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "question_en": "Reusing contaminated linen can lead to cross-contamination.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Contaminated linen must always be replaced with clean linen."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "Ignoring tubes or drains during bed making can cause dislodgement or interruption of therapy.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Always check device placement before and after repositioning."
-  },
-  {
-    "id": 50,
-    "type": "tf",
-    "question_en": "Hand hygiene is performed only before bed making and is not needed afterward.",
+    "difficulty": "easy",
+    "question_en": "Pulling or dragging the patient across the bed is recommended.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Hand hygiene must be performed both before and after the bed-making procedure."
+    "explanation_en": "False. Section 5.2 says avoid pulling or dragging."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Clean linen should be arranged in the order it will be used.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 5.4 lists this."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "The call bell should be accessible after completing bed making.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Sections 5.2, 6, and 7 confirm this."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A mitered corner secures the sheet neatly around the mattress.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 9 defines mitered corner this way."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which unoccupied-bed step is #3 in Phase 1 (Before)?",
+    "options": [
+      "Confirm out",
+      "Hand hyg",
+      "Bed height",
+      "Strip lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 Phase 1 step 3 confirms the patient can safely remain out of bed."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which unoccupied-bed step is #7 in Phase 1 (Before)?",
+    "options": [
+      "Inspect mat",
+      "Hand hyg",
+      "Gather eq",
+      "Remove lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 Phase 1 step 7 inspects, cleans, and dries the mattress per policy."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which unoccupied-bed step is #3 in Phase 2 (During)?",
+    "options": [
+      "Draw/pad",
+      "Bottom sh",
+      "Top sheet",
+      "Pillow"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 Phase 2 step 3 applies the drawsheet or protective pad if indicated."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which unoccupied-bed step is #6 in Phase 2 (During)?",
+    "options": [
+      "Pillowcase",
+      "Bottom sh",
+      "Top sheet",
+      "Blanket"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 Phase 2 step 6 applies a clean pillowcase and arranges pillow."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #5 in Phase 1 (Before)?",
+    "options": [
+      "Tube check",
+      "Hand hyg",
+      "Privacy",
+      "Bed height"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 1 step 5 ensures tubes, drains, and catheters are not pulled/compressed."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #4 in Phase 2 (During)?",
+    "options": [
+      "Roll used",
+      "Cover pt",
+      "Loosen",
+      "Turn side"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 2 step 4 rolls used linen inward toward the back without shaking."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #6 in Phase 2 (During)?",
+    "options": [
+      "Turn clean",
+      "Roll used",
+      "Loosen",
+      "Replace tp"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 2 step 6 assists the patient to turn onto the clean side when safe."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #9 in Phase 2 (During)?",
+    "options": [
+      "Top linen",
+      "Loosen",
+      "Turn side",
+      "Pillow"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 2 step 9 replaces top linen while keeping privacy and warmth."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #2 in Phase 3 (After)?",
+    "options": [
+      "Tube tens",
+      "Skin chg",
+      "Low bed",
+      "Call bell"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 3 step 2 ensures tubes/devices are positioned and not under tension."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which occupied-bed step is #5 in Phase 3 (After)?",
+    "options": [
+      "Bin/wash",
+      "Skin chg",
+      "Low bed",
+      "Call bell"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 3 step 5 disposes of used linen and performs hand hygiene."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence pairs with 'Working at an unsuitable bed height'?",
+    "options": [
+      "MSK strain",
+      "Floor drop",
+      "Tube pull",
+      "Cold room"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 links unsuitable bed height to musculoskeletal strain."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence pairs with 'Leaving the patient uncovered'?",
+    "options": [
+      "No privacy",
+      "MSK strain",
+      "Floor drop",
+      "Tube pull"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 links leaving the patient uncovered to loss of privacy and warmth."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence pairs with 'Pulling without assistance'?",
+    "options": [
+      "Injury rsk",
+      "No warm",
+      "Floor drop",
+      "Dispersal"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 links pulling without assistance to risk of injury to patient and nurse."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence pairs with 'Ignoring tubes or drains'?",
+    "options": [
+      "Dislodge",
+      "MSK strain",
+      "No warm",
+      "Floor drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 links ignoring tubes/drains to dislodgement or therapy interruption."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence pairs with 'Reusing contaminated linen'?",
+    "options": [
+      "Cross-inf",
+      "MSK strain",
+      "No warm",
+      "Fall risk"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 links reusing contaminated linen to cross-contamination."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics rule prevents trunk rotation?",
+    "options": [
+      "No twist",
+      "Bend waist",
+      "Reach far",
+      "High bed"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.3 specifies avoiding twisting the trunk while lifting or repositioning."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics rule addresses distance from the body?",
+    "options": [
+      "Keep close",
+      "Hold out",
+      "Step back",
+      "Lean fwd"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.3 specifies keeping the load close to the body."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics rule addresses hip/knee flexion?",
+    "options": [
+      "Bend knees",
+      "Bend waist",
+      "Lock legs",
+      "Arch back"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.3 specifies bending knees and hips rather than excessively at the waist."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics rule addresses reaching across the bed?",
+    "options": [
+      "Walk round",
+      "Stretch",
+      "Vault rail",
+      "Pull sheet"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.3 specifies moving around the bed rather than reaching excessively across it."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose directly addresses damp or wrinkled linens?",
+    "options": [
+      "Skin care",
+      "Orderly lk",
+      "Privacy",
+      "Transfer"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 2 lists reducing skin irritation associated with damp or wrinkled linens."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose directly addresses proper linen handling?",
+    "options": [
+      "Contamin",
+      "Warmth",
+      "Relax",
+      "Comfort"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 2 lists reducing cross-contamination through appropriate linen handling."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose directly addresses movement and positioning?",
+    "options": [
+      "Care ease",
+      "Dryness",
+      "Dignity",
+      "Storage"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 2 lists facilitating patient movement, positioning, and nursing care."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which table in Section 3.3 contrasts all three bed categories?",
+    "options": [
+      "3-col grid",
+      "2-col only",
+      "No table",
+      "Price list"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 5 compares Unoccupied, Occupied, and Postoperative beds across Patient, Use, and Focus."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which duplicate graphic appears on page 4 of the C9 handout?",
+    "options": [
+      "Typologies",
+      "Layers",
+      "Flowchart",
+      "Errors"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 4 embeds both the full-width 'Identifying the Three Primary Bed Typologies' image and a smaller inset."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which duplicate graphic appears on page 5 of the C9 handout?",
+    "options": [
+      "Layers",
+      "Typologies",
+      "Flowchart",
+      "Errors"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 5 repeats the 'Layers of a made bed' diagram text/figure."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which duplicate graphic appears on page 8 of the C9 handout?",
+    "options": [
+      "Posture",
+      "Flowchart",
+      "Typologies",
+      "Layers"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 8 embeds the 'Protecting the Practitioner Through Proper Body Mechanics' graphic."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which duplicate graphic appears on page 11 of the C9 handout?",
+    "options": [
+      "Sequence",
+      "Flowchart",
+      "Typologies",
+      "Layers"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 11 embeds Figure 5 occupied bed sequence."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which element is NOT in the 'No shake' list on page 6?",
+    "options": [
+      "Wear mask",
+      "Hand hyg",
+      "No floor",
+      "No reuse"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.1 does not list wearing a mask."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which element is in Figure 3's 'Clean linen' box?",
+    "options": [
+      "Order/sep",
+      "Rolled in",
+      "Gloves",
+      "Bin drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 states clean linen is kept separate and arranged in order of use."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which element is in Figure 3's 'At the bedside' box?",
+    "options": [
+      "Gloves/hyg",
+      "Order/sep",
+      "Rolled in",
+      "Bin drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 states gloves per exposure risk and hand hygiene before & after."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which element is in Figure 3's 'Laundry container' box?",
+    "options": [
+      "Bag/hamp",
+      "Order/sep",
+      "Gloves",
+      "Rolled in"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 states placed directly into designated bag or hamper."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which safety note item applies to attached devices?",
+    "options": [
+      "Adapt/chk",
+      "Clamp all",
+      "Remove IV",
+      "Tape shut"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 11 safety note adapts turning and linen replacement to attached devices."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which safety note item applies to mobility restrictions?",
+    "options": [
+      "Tailor/hlp",
+      "Force turn",
+      "Skip linen",
+      "Solo lift"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 11 safety note adapts to clinical condition, mobility restrictions, and spinal precautions."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'aids positioning / protects bed'?",
+    "options": [
+      "Drawsheet",
+      "Top sheet",
+      "Blanket",
+      "Bedspread"
+    ],
+    "answer": 0,
+    "explanation_en": "Drawsheet facilitates positioning and protects the bed surface when indicated."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'covers the mattress'?",
+    "options": [
+      "Bottom sh",
+      "Top sheet",
+      "Drawsheet",
+      "Blanket"
+    ],
+    "answer": 0,
+    "explanation_en": "Bottom or fitted sheet covers the mattress and provides a clean sleeping surface."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'covers the patient'?",
+    "options": [
+      "Top sheet",
+      "Bottom sh",
+      "Drawsheet",
+      "Bedspread"
+    ],
+    "answer": 0,
+    "explanation_en": "Top sheet covers the patient."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'orderly appearance'?",
+    "options": [
+      "Bedspread",
+      "Blanket",
+      "Drawsheet",
+      "Pad"
+    ],
+    "answer": 0,
+    "explanation_en": "Bedspread or cover provides an orderly bed appearance when used."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'warmth when appropriate'?",
+    "options": [
+      "Blanket",
+      "Bedspread",
+      "Drawsheet",
+      "Pad"
+    ],
+    "answer": 0,
+    "explanation_en": "Blanket provides warmth when appropriate."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'supports the head'?",
+    "options": [
+      "Pillow",
+      "Pad",
+      "Hamper",
+      "Gloves"
+    ],
+    "answer": 0,
+    "explanation_en": "Pillow and pillowcase support the head and promote comfort."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item in Section 4 is defined as 'collects used linen safely'?",
+    "options": [
+      "Hamper",
+      "Drawsheet",
+      "Pad",
+      "Blanket"
+    ],
+    "answer": 0,
+    "explanation_en": "Linen hamper or designated laundry bag collects used linen safely."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In Section 6, applying the top sheet occurs before applying the bottom sheet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Bottom sheet is applied first, then drawsheet/pad, then top sheet."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In Section 7, tubes and drains must be checked for tension after care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Phase 3 step 2 requires this."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Working at an unsuitable bed height increases musculoskeletal strain.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 8 confirms this."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Leaving a bed high after care lowers injury risk if the patient exits.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It increases injury risk."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In Figure 2, the drawsheet is shown as a routine solid-outline item.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It is dashed (depends on patient need / policy)."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In Figure 2, the bottom/fitted sheet is shown as a solid-outline routine item.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Figure 2 shows bottom sheet and top sheet as solid routine items."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Patients who cannot be repositioned safely by one nurse need assistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 11 safety note confirms this."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Moisture management is part of pressure-injury prevention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 3 lists moisture management."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "During an occupied bed change, used linen is rolled outward toward the floor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It is rolled inward toward the patient's back without shaking."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Check Your Understanding answer key is on page 14 of 15.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 14 of 15 contains the answer key."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has a sacral wound and incontinence. Which C9 pair is essential?",
+    "options": [
+      "Pad/assess",
+      "Cover/lock",
+      "Miter/fold",
+      "Open/swing"
+    ],
+    "answer": 0,
+    "explanation_en": "Waterproof pad protects mattress; pressure-injury prevention requires skin assessment and moisture control."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During occupied bed step 5-7, a nurse turns the patient onto the clean side. Next?",
+    "options": [
+      "Swap/unfld",
+      "Lower bed",
+      "Call bell",
+      "End wash"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 steps 7-8 remove used linen and unfold clean linen on the opposite side."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error in C9 is BOTH an infection breach and a handling error?",
+    "options": [
+      "Floor drop",
+      "Low bed",
+      "Soft pilw",
+      "Neat fold"
+    ],
+    "answer": 0,
+    "explanation_en": "Placing linen on the floor causes contamination; use the designated container."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which difference distinguishes C9's Section 3.3 table from C8's slide?",
+    "options": [
+      "3-col grid",
+      "No postop",
+      "No focus",
+      "No care"
+    ],
+    "answer": 0,
+    "explanation_en": "C9 page 5 presents a structured 3-column table comparing Unoccupied, Occupied, and Postoperative beds."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in unoccupied Phase 3 differs from occupied Phase 3?",
+    "options": [
+      "Chk clean",
+      "Chk skin",
+      "Chk tens",
+      "Turn side"
+    ],
+    "answer": 0,
+    "explanation_en": "Unoccupied Phase 3 checks bed cleanliness/smoothness; occupied Phase 3 reassesses comfort, alignment, skin, and device tension."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse notices a damp spot on the mattress after removing used linen. Priority?",
+    "options": [
+      "Clean/dry",
+      "Add sheet",
+      "Skip pad",
+      "Fold over"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 Phase 1 step 7 inspects, cleans, and dries the mattress per facility policy."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error violates BOTH Section 5.1 and Section 8 linen rules?",
+    "options": [
+      "Reuse dir",
+      "High rail",
+      "Soft bed",
+      "Warm cup"
+    ],
+    "answer": 0,
+    "explanation_en": "Reusing contaminated linen causes cross-contamination in both sections."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which posture mistake increases shear on the nurse's lumbar spine?",
+    "options": [
+      "Twist/bend",
+      "Squat/neut",
+      "Walk/step",
+      "Close/hold"
+    ],
+    "answer": 0,
+    "explanation_en": "Bending at the waist and twisting the trunk strain the back."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does Figure 2 classify drawsheet and pad as dashed lines?",
+    "options": [
+      "Indicated",
+      "Mandatory",
+      "Banned",
+      "Sterile"
+    ],
+    "answer": 0,
+    "explanation_en": "Dashed lines indicate items that depend on patient need or facility policy."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing action prevents catheter dislodgement during turning?",
+    "options": [
+      "Guard/slack",
+      "Pull tight",
+      "Coil under",
+      "Clamp off"
+    ],
+    "answer": 0,
+    "explanation_en": "Ensure tubes, drains, and catheters are not pulled, compressed, or under tension."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A new patient arrives in 15 min; a post-op patient is in PACU. Bed setup?",
+    "options": [
+      "Clsd/Post",
+      "Open/Occ",
+      "Occ/Open",
+      "Post/Open"
+    ],
+    "answer": 0,
+    "explanation_en": "Closed bed suits a new admission; postoperative bed suits a returning surgical patient."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Keep the bed surface dry and smooth'?",
+    "options": [
+      "Damp/wrnk",
+      "Floor bin",
+      "High bed",
+      "No glove"
+    ],
+    "answer": 0,
+    "explanation_en": "Leaving damp or wrinkled sheets causes skin irritation and pressure risk."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Adjust the bed before starting'?",
+    "options": [
+      "Bad height",
+      "Floor bin",
+      "Reuse lin",
+      "Uncover"
+    ],
+    "answer": 0,
+    "explanation_en": "Working at an unsuitable bed height causes musculoskeletal strain."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Maintain appropriate covering throughout'?",
+    "options": [
+      "Uncovered",
+      "Bad height",
+      "Floor bin",
+      "Reuse lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Leaving the patient uncovered causes loss of privacy and warmth."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Use safe repositioning techniques'?",
+    "options": [
+      "Solo pull",
+      "Bad height",
+      "Floor bin",
+      "Reuse lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulling the patient without assistance risks injury to patient and nurse."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Return to lowest safe position'?",
+    "options": [
+      "High bed",
+      "Bad height",
+      "Floor bin",
+      "Reuse lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Leaving the bed high after care increases injury risk if the patient exits."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error pairs with 'Check device placement before/after'?",
+    "options": [
+      "Ignore tub",
+      "Bad height",
+      "Floor bin",
+      "Reuse lin"
+    ],
+    "answer": 0,
+    "explanation_en": "Ignoring tubes or drains risks dislodgement or therapy interruption."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which sequence links Figure 5 step 2 to Section 7 step 4-5?",
+    "options": [
+      "Roll/place",
+      "Fold/lock",
+      "Dry/sweep",
+      "Call/exit"
+    ],
+    "answer": 0,
+    "explanation_en": "Used linen is rolled toward the back and clean linen is placed on exposed mattress."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which sequence links Figure 5 step 3 to Section 7 step 6-7?",
+    "options": [
+      "Clean turn",
+      "Loosen",
+      "Hand hyg",
+      "Pillow"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient turns onto clean side when safe so used linen can be removed."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which sequence links Figure 5 step 4 to Section 7 step 8-10?",
+    "options": [
+      "Smooth/top",
+      "Loosen",
+      "Turn side",
+      "Assess"
+    ],
+    "answer": 0,
+    "explanation_en": "Secure clean linen, smooth wrinkles, replace top linen and pillowcase."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which detail is true about C9's Section 6 'After' numbering?",
+    "options": [
+      "Dup 1-4",
+      "No steps",
+      "Roman I",
+      "Reversed"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 9 prints 1, 2, 3, 4 for Phase 3 (After) matching the 4 steps."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which detail is true about C9's Section 7 'After' numbering?",
+    "options": [
+      "1,2,3,4,5",
+      "1,2,3,4",
+      "No wash",
+      "No bell"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 10 lists 5 steps in Phase 3 (After), including disposal and hand hygiene."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which item appears in Section 8 'Errors' but NOT in Figure 3 breaches?",
+    "options": [
+      "High bed",
+      "No shake",
+      "No floor",
+      "No reuse"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 focuses on linen breaches; high bed is a safety/fall error in Section 8."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates 'Bottom sheet' from 'Linen' in Section 9?",
+    "options": [
+      "Base/all",
+      "All/base",
+      "Head/pad",
+      "Bin/fold"
+    ],
+    "answer": 0,
+    "explanation_en": "Bottom sheet covers the mattress; linen is the broad term for all bed coverings."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates 'Occupied' from 'Postoperative' in Section 3?",
+    "options": [
+      "In/trans",
+      "Out/in",
+      "Open/clsd",
+      "Dry/wet"
+    ],
+    "answer": 0,
+    "explanation_en": "Occupied stays in bed throughout; postoperative is arranged for transfer after surgery."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates 'Closed' from 'Open' in Section 3.1?",
+    "options": [
+      "Cov/fold",
+      "In/out",
+      "Wet/dry",
+      "Low/high"
+    ],
+    "answer": 0,
+    "explanation_en": "Closed is fully covered; open has upper linens folded back for access."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why should clean linen be arranged in order of use before starting?",
+    "options": [
+      "Efficiency",
+      "Coloring",
+      "Weight",
+      "Sterility"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.4 notes a systematic sequence avoids unnecessary movements."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which practice protects both nurse and patient during turning?",
+    "options": [
+      "Help/align",
+      "Solo jerk",
+      "No cover",
+      "High bed"
+    ],
+    "answer": 0,
+    "explanation_en": "Adapt turning to precautions, maintain alignment, and get help when needed."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best summarizes Section 10 'Remember'?",
+    "options": [
+      "Clean/safe",
+      "Fast/dry",
+      "Loose/hi",
+      "Solo/wet"
+    ],
+    "answer": 0,
+    "explanation_en": "Clean linen, dry smooth surface, safe positioning, and infection prevention."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which element is missing from Check Your Understanding #1-6?",
+    "options": [
+      "Body mech",
+      "Occupied",
+      "Linen bin",
+      "Closed/opn"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 13's 6 MCQs cover bed types, linen handling, height, closed/open, lowering, and pressure injuries."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C9 source addresses environmental infection control?",
+    "options": [
+      "CDC 2003",
+      "Potter 23",
+      "Haesler 19",
+      "NUB 2026"
+    ],
+    "answer": 0,
+    "explanation_en": "Sehulster & Chinn (2003) CDC/HICPAC guidelines cover environmental infection control."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C9 source addresses pressure injury guidelines?",
+    "options": [
+      "Haesler 19",
+      "CDC 2003",
+      "Potter 23",
+      "NUB 2026"
+    ],
+    "answer": 0,
+    "explanation_en": "Haesler (2019) EPUAP/NPIAP/PPPIA is the pressure ulcer/injury guideline."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C9 source is the general fundamentals textbook?",
+    "options": [
+      "Potter 23",
+      "CDC 2003",
+      "Haesler 19",
+      "NUB 2026"
+    ],
+    "answer": 0,
+    "explanation_en": "Potter et al. (2023) Fundamentals of Nursing (11th ed.)."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which action is required before removing used linen in an unoccupied bed?",
+    "options": [
+      "Confirm/ht",
+      "Turn pt",
+      "Swap pilw",
+      "Skin chg"
+    ],
+    "answer": 0,
+    "explanation_en": "Confirm patient can safely remain out of bed and adjust working height."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which action is required before turning an occupied patient?",
+    "options": [
+      "Loosen/cov",
+      "Strip bed",
+      "Lower bed",
+      "Exit room"
+    ],
+    "answer": 0,
+    "explanation_en": "Keep patient covered and loosen used linen carefully before turning."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which phrase describes 'unnecessary wrinkles' in C9?",
+    "options": [
+      "Irrit/pres",
+      "Neat/fold",
+      "Warm/dry",
+      "Safe/low"
+    ],
+    "answer": 0,
+    "explanation_en": "Wrinkled sheets cause skin irritation and increased pressure-related risk."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which phrase describes 'designated laundry container' in C9?",
+    "options": [
+      "Direct bin",
+      "Floor pile",
+      "Chair rail",
+      "Scrub bag"
+    ],
+    "answer": 0,
+    "explanation_en": "Place used linen directly into the designated bag or hamper."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which phrase describes 'lowest safe position' in C9?",
+    "options": [
+      "Post-care",
+      "Pre-strip",
+      "Mid-turn",
+      "Mid-wash"
+    ],
+    "answer": 0,
+    "explanation_en": "Return the bed to its lowest safe position after completing care."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which phrase describes 'reassess comfort, alignment, skin'?",
+    "options": [
+      "Occ after",
+      "Unocc pre",
+      "Equip",
+      "Ref"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 Phase 3 step 1 reassesses comfort, alignment, and skin condition."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which phrase describes 'inspect mattress and linen'?",
+    "options": [
+      "Org/pre",
+      "Post-bell",
+      "Ref",
+      "Key term"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 5.4 inspects mattress and linen for moisture, damage, or contamination."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In C9, Section 5.1 permits holding used linen against the uniform if gloved.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Always hold used linen away from the uniform."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In C9, a postoperative bed's focus includes providing access for the receiving team.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 5 table states access for team; safe positioning."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In C9, Check Your Understanding #1 answer is B (Open bed).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Answer key on page 14 gives 1-C (Occupied bed)."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In C9, Check Your Understanding #4 answer is B.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Answer key on page 14 gives 4-B."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In C9, Check Your Understanding #6 answer is C.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Answer key on page 14 gives 6-C."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Moving around the bed avoids excessive reaching across it.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 5.3 confirms this."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Pressure redistribution is listed as part of pressure-injury prevention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 3 lists pressure redistribution."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Spinal precautions require adapting turning and linen replacement.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 11 safety note confirms this."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A waterproof pad is always a solid-outline routine item in Figure 2.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Figure 2 shows it as a dashed (need/policy) item."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Hand hygiene is performed before and after bed making.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 5.1 confirms this."
   }
 ]
