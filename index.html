@@ -39,6 +39,27 @@
       display: none !important;
     }
 
+    body.capture-shielded main,
+    body.capture-shielded dialog#viewerDialog[open] .modal-shell {
+      filter: blur(18px) brightness(0.25);
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    body.anti-capture-active main,
+    body.anti-capture-active dialog#viewerDialog[open] {
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+    .capture-banner {
+      position: fixed; inset: 0; z-index: 10090;
+      display: none; align-items: center; justify-content: center;
+      background: rgba(2, 6, 14, 0.92); color: var(--gold);
+      font-size: 20px; font-weight: 900; text-align: center; padding: 24px;
+      pointer-events: none;
+    }
+    body.capture-shielded .capture-banner { display: flex; }
+
     .bg-layer { position: fixed; inset: 0; z-index: -2; overflow: hidden; background: #070b14; }
     .bg-layer__video {
       width: 100%; height: 100%; object-fit: cover;
@@ -136,7 +157,7 @@
       width: 100%; height: 170px; object-fit: cover; border-radius: 10px;
       background: #070b14; border: 1px solid var(--border);
     }
-    .card__actions { margin-top: auto; display: flex; gap: 8px; }
+    .card__actions { margin-top: auto; display: flex; gap: 8px; flex-wrap: wrap; }
     .btn {
       flex: 1; text-align: center; text-decoration: none; padding: 10px 12px;
       border-radius: 10px; font-size: 13px; font-weight: 800; font-family: inherit;
@@ -144,6 +165,7 @@
     }
     .btn--primary { background: var(--cyan); color: #070b14; border-color: transparent; }
     .btn--success { background: #10b981; color: #052016; border-color: transparent; }
+    .btn--warning { background: var(--gold); color: #070b14; border-color: transparent; }
     .btn--danger { background: #ef4444; color: #fff; border-color: transparent; }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
@@ -208,6 +230,9 @@
     }
     .stats-list { line-height: 2.1; font-size: 15px; }
     .stats-divider { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px; }
+    .admin-table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 8px; }
+    .admin-table th, .admin-table td { border-bottom: 1px solid rgba(255,255,255,0.12); padding: 7px 6px; text-align: right; }
+    .admin-table th { color: var(--cyan); }
 
     .lb-box {
       margin-top: 20px; background: var(--card); border: 1px solid var(--border);
@@ -238,10 +263,15 @@
       gap: 12px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
     }
     .modal-title { font-size: clamp(20px, 2.5vw, 28px); font-weight: 900; color: var(--gold); }
-    .modal-actions { display: flex; gap: 8px; align-items: center; }
+    .modal-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
     .modal-img { width: 100%; height: calc(100dvh - 130px); object-fit: contain; border-radius: 12px; background: #070b14; }
     .modal-frame, .modal-video {
       width: 100%; height: calc(100dvh - 190px); border: 1px solid var(--border); border-radius: 12px; background: #070b14;
+    }
+    .resume-hint {
+      margin-bottom: 10px; padding: 10px 14px; border-radius: 10px;
+      background: rgba(0, 212, 255, 0.12); border: 1px solid rgba(0, 212, 255, 0.35);
+      color: var(--cyan); font-size: 13px; font-weight: 800;
     }
 
     .exam-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 16px; }
@@ -270,6 +300,7 @@
   </style>
 </head>
 <body class="is-locked">
+  <div class="capture-banner" id="captureBanner">🔒 حماية المحتوى مفعّلة — يُمنع تصوير أو نسخ المحتوى بعد الدخول</div>
   <div class="bg-layer" aria-hidden="true">
     <video id="bgVideo" class="bg-layer__video" src="assets/splash-bg.mp4" poster="logo.png" autoplay muted loop playsinline preload="metadata"></video>
   </div>
@@ -299,7 +330,6 @@
       </div>
     </div>
 
-    <!-- خطوة 1: 4 قوائم رئيسية -->
     <section id="sectionsView" class="sections-grid" aria-label="الأقسام الرئيسية">
       <button class="menu-tile" type="button" onclick="chooseSection('pdf')">
         <span class="menu-tile__icon">📄</span>
@@ -323,10 +353,8 @@
       </button>
     </section>
 
-    <!-- خطوة 2: أسماء المواد -->
     <section id="subjectsView" class="subjects-grid" style="display:none;" aria-label="المواد الدراسية"></section>
 
-    <!-- خطوة 3: محتوى المادة -->
     <section id="contentView" style="display:none;">
       <div class="grid" id="contentGrid"></div>
       <section id="leaderboardSection" class="lb-box" style="display:none;">
@@ -341,7 +369,6 @@
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
 
-  <!-- بوابة تسجيل الدخول / إنشاء حساب -->
   <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
     <div class="auth-card">
       <img src="logo.png" alt="MARK NUB" class="auth-logo" onerror="this.style.display='none'" />
@@ -370,7 +397,6 @@
     </div>
   </div>
 
-  <!-- نافذة البروفايل الشخصي -->
   <div id="profileModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="بروفايلي">
     <div class="auth-card" style="max-width:450px; max-height:92vh; overflow-y:auto;">
       <h3 id="profileModalTitle">بروفايلي — MARK NUB</h3>
@@ -407,7 +433,6 @@
     </div>
   </div>
 
-  <!-- شاشة تعيين كلمة سر جديدة -->
   <div id="resetOverlay" class="auth-overlay" style="display:none;" role="dialog" aria-label="تغيير كلمة السر">
     <div class="auth-card">
       <h3>تعيين كلمة سر جديدة</h3>
@@ -418,22 +443,22 @@
     </div>
   </div>
 
-  <!-- أزرار الأدمن والخروج -->
   <div id="sessionBar" class="session-bar">
     <button id="adminPanelBtn" class="btn btn--danger pill-btn" style="display:none;" type="button" onclick="openAdminPanel()">📊 لوحة الأدمن</button>
     <button class="btn pill-btn" type="button" onclick="handleLogout()">خروج</button>
   </div>
 
-  <!-- لوحة الأدمن + تصدير الليستة -->
   <div id="adminModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="لوحة الأدمن">
-    <div class="auth-card" style="max-width:660px; max-height:85vh; overflow-y:auto;">
+    <div class="auth-card" style="max-width:740px; max-height:88vh; overflow-y:auto;">
       <h3>إحصائيات وبيانات طلاب MARK NUB</h3>
       <div id="adminStats" class="stats-list">جاري التحميل...</div>
       <div style="display:flex; gap:8px; flex-wrap:wrap; margin:10px 0;">
         <button class="btn btn--primary" type="button" onclick="copyStudentsList()">نسخ الليستة</button>
         <button class="btn btn--success" type="button" onclick="downloadStudentsCSV()">تحميل CSV</button>
+        <button class="btn" type="button" onclick="openAdminPanel()">تحديث الآن</button>
       </div>
       <div id="adminMsg" class="auth-msg"></div>
+      <div id="adminContentBreakdown" class="stats-divider" style="font-size:13px;"></div>
       <div id="adminUsersList" class="stats-divider" style="font-size:13px;"></div>
       <button class="btn" style="width:100%; margin-top:14px;" type="button" onclick="closeAdminPanel()">إغلاق</button>
     </div>
@@ -444,6 +469,7 @@
       <div class="modal-head">
         <strong id="viewerTitle" class="modal-title"></strong>
         <div class="modal-actions">
+          <button class="btn btn--warning" id="pauseExamBtn" type="button" style="display:none;">⏸ إيقاف وحفظ</button>
           <button class="btn" id="fullscreenBtn" type="button">ملء الشاشة</button>
           <a id="viewerDownloadLink" class="btn btn--primary" download>تحميل</a>
           <a id="viewerTabLink" class="btn" target="_blank" rel="noopener">فتح في تبويب</a>
@@ -478,12 +504,7 @@
       if (el) el.href = WHATSAPP_URL;
     });
 
-    const SECTION_LABELS = {
-      pdf: "PDF",
-      summaries: "تلخيصات",
-      videos: "شرح",
-      exams: "امتحانات"
-    };
+    const SECTION_LABELS = { pdf: "PDF", summaries: "تلخيصات", videos: "شرح", exams: "امتحانات" };
 
     const SUBJECTS = [
       { id: "anatomy", label: "التشريح", pdfDir: "anatomy/", sumDir: "summarize/anatomy-sm/", vidDir: "videos/anatomy/", examDir: "exams/anatomy/" },
@@ -502,11 +523,27 @@
         { order: 5, id: "C5_Anatomy", title: "C5 Cardiovascular System", videoUrl: "" }
       ],
       fundamentals: [
-        { order: 1, id: "C1_Fundamentals", title: "C1 Introduction to Fundamentals", videoUrl: "" },
-        { order: 2, id: "C2_Fundamentals", title: "C2 Infection Control", videoUrl: "" },
-        { order: 3, id: "C3_Fundamentals", title: "C3 Vital Signs", videoUrl: "" },
-        { order: 4, id: "C4_Fundamentals", title: "C4 Medication Administration", videoUrl: "" },
-        { order: 5, id: "C5_Fundamentals", title: "C5 Body Temperature", videoUrl: "https://drive.google.com/file/d/1oQSoWC8_T3N-BhelINBZyJq9zPfYc5yC/view?usp=sharing" }
+        { order: 1, id: "C1_Fundamentals", title: "C1 المحاضرة 1", videoUrl: "https://drive.google.com/file/d/1oQSoWC8_T3N-BhelINBZyJq9zPfYc5yC/preview" },
+        { order: 2, id: "C2_Fundamentals", title: "C2 المحاضرة 2", videoUrl: "https://drive.google.com/file/d/1xiGOMrVRsY99CCZoito7nUuGxGw9mqda/preview" },
+        { order: 3, id: "C3_Fundamentals", title: "C3 المحاضرة 3", videoUrl: "https://drive.google.com/file/d/1OcksO0RTYZ5rjoQOJ7JghCiTtkbaRsBq/preview" },
+        { order: 4, id: "C4_Fundamentals", title: "C4 المحاضرة 4", videoUrl: "https://drive.google.com/file/d/1ZMaUXtMH4V625885xXR6WKIIJZ7ZJ4L5/preview" },
+        { order: 5, id: "C5_Fundamentals", title: "C5 المحاضرة 5", videoUrl: "https://drive.google.com/file/d/1Nfwy_RhYIup-ZY5ByMu4GWt0e4FC6uEf/preview" },
+        { order: 6, id: "C6_Fundamentals", title: "C6 المحاضرة 6", videoUrl: "https://drive.google.com/file/d/1FEKAEwnJrM7rHhRNtvg8N4fhBrZMSPV3/preview" },
+        { order: 7, id: "C7_Fundamentals", title: "C7 المحاضرة 7", videoUrl: "https://drive.google.com/file/d/1C5F1I-BfEhF2dAXK8-TfSM6dXgFnva8q/preview" },
+        { order: 8, id: "C8_Fundamentals", title: "C8 المحاضرة 8", videoUrl: "https://drive.google.com/file/d/11iY-P47NMCau3Syf5ZaSvMLXIdVnFg9-/preview" },
+        { order: 9, id: "C9_Fundamentals", title: "C9 المحاضرة 9", videoUrl: "https://drive.google.com/file/d/1qgznWyEGnaNdwPBGrRsnHt7SmfI-36ui/preview" },
+        { order: 10, id: "C10_Fundamentals", title: "C10 المحاضرة 10", videoUrl: "https://drive.google.com/file/d/1n8rsGz3pUXsWm9cW8Uch3uZMUG-YqLgs/preview" },
+        { order: 11, id: "C11_Fundamentals", title: "C11 المحاضرة 11", videoUrl: "https://drive.google.com/file/d/1eH-DNPbvQe8BeJYQYLwc87RYhdagJV-C/preview" },
+        { order: 12, id: "C12_Fundamentals", title: "C12 المحاضرة 12", videoUrl: "https://drive.google.com/file/d/16vHS6KkkRv-xrwACjQHD1tzomcevbDdu/preview" },
+        { order: 13, id: "C13_Fundamentals", title: "C13 المحاضرة 13", videoUrl: "https://drive.google.com/file/d/1NZy27e08eVpg7NNfo1Hhuad_wThMCMx8/preview" },
+        { order: 14, id: "C14_Fundamentals", title: "C14 المحاضرة 14", videoUrl: "https://drive.google.com/file/d/12M239BfopiSlB85tv0UJufe3N5qI_ihH/preview" },
+        { order: 15, id: "C15_Fundamentals", title: "C15 المحاضرة 15", videoUrl: "https://drive.google.com/file/d/1oj58LobO8fVZvV15Y73IjwUnM85wDJ3u/preview" },
+        { order: 16, id: "C16_Fundamentals", title: "C16 المحاضرة 16", videoUrl: "https://drive.google.com/file/d/1h1jAqlbG2qHPFuvCl7J8Hm_geePhIC7G/preview" },
+        { order: 17, id: "C17_Fundamentals", title: "C17 المحاضرة 17", videoUrl: "https://drive.google.com/file/d/1YvMow9eI014x5ur_LkYYUUiNmgYpj40P/preview" },
+        { order: 18, id: "C18_Fundamentals", title: "C18 المحاضرة 18", videoUrl: "https://drive.google.com/file/d/1hLEqSj8HAmCRxPDq7MjGYwOn0zx_x_jK/preview" },
+        { order: 19, id: "C19_Fundamentals", title: "C19 المحاضرة 19", videoUrl: "https://drive.google.com/file/d/1tHxvJAA1eicC0pypQEKGRB4AG8qRCdkx/preview" },
+        { order: 20, id: "C20_Fundamentals", title: "C20 المحاضرة 20", videoUrl: "https://drive.google.com/file/d/1GLgJmlZgmDn5ZGGnZArHE_aW37zj_6QE/preview" },
+        { order: 21, id: "C21_Fundamentals", title: "C21 المحاضرة 21", videoUrl: "https://drive.google.com/file/d/1wCT7PsLg4hAUIj3j1RblcAhqiwlBWmnZ/preview" }
       ],
       "medical-terminology": [
         { order: 1, id: "C1_MedTerm", title: "C1 Prefixes and Suffixes", videoUrl: "" },
@@ -545,13 +582,71 @@
     let searchQuery = "";
     let repoFiles = { pdf: [], summaries: [], videos: [], exams: [] };
     let activeExamCleanup = null;
+    let activeExamPauseHandler = null;
+    let activeLectureCleanup = null;
     let isSignUpMode = false;
     let lastSyncedDayKey = null;
+    let presenceTimerId = null;
     let currentUser = null;
     let currentProfile = null;
     let selectedAvatarFile = null;
     let adminProfilesCache = [];
     let profileRequiredMode = false;
+
+    function isAdminUser() {
+      return (currentUser?.email || "").toLowerCase() === ADMIN_EMAIL;
+    }
+
+    function shouldShieldContent() {
+      return Boolean(currentUser) && !profileRequiredMode && !isAdminUser();
+    }
+
+    function triggerCaptureShield(ms = 2200) {
+      if (!shouldShieldContent()) return;
+      document.body.classList.add("capture-shielded");
+      clearTimeout(window.__captureShieldTimer);
+      window.__captureShieldTimer = setTimeout(() => {
+        if (document.hasFocus() && !document.hidden) {
+          document.body.classList.remove("capture-shielded");
+        }
+      }, ms);
+    }
+
+    function installAntiCaptureGuards() {
+      document.addEventListener("contextmenu", (e) => {
+        if (!shouldShieldContent()) return;
+        e.preventDefault();
+        triggerCaptureShield(1400);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (!shouldShieldContent()) return;
+        const key = (e.key || "").toLowerCase();
+        const blocked =
+          e.key === "PrintScreen" ||
+          (e.ctrlKey && e.shiftKey && ["i", "j", "c", "s"].includes(key)) ||
+          (e.metaKey && e.shiftKey && ["3", "4", "5", "s"].includes(key)) ||
+          ((e.ctrlKey || e.metaKey) && ["p", "s", "u"].includes(key));
+        if (blocked) {
+          e.preventDefault();
+          triggerCaptureShield(3000);
+        }
+      });
+      document.addEventListener("keyup", (e) => {
+        if (e.key === "PrintScreen" && shouldShieldContent()) triggerCaptureShield(3000);
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (!shouldShieldContent()) return;
+        if (document.hidden) document.body.classList.add("capture-shielded");
+        else triggerCaptureShield(900);
+      });
+      window.addEventListener("blur", () => {
+        if (shouldShieldContent()) document.body.classList.add("capture-shielded");
+      });
+      window.addEventListener("focus", () => {
+        if (shouldShieldContent()) triggerCaptureShield(700);
+      });
+    }
+    installAntiCaptureGuards();
 
     function bindAvatarImg(imgEl, url) {
       if (!imgEl) return;
@@ -575,13 +670,8 @@
     function goBack() {
       searchQuery = "";
       document.getElementById("searchInput").value = "";
-      if (currentView === "content") {
-        activeSubject = null;
-        currentView = "subjects";
-      } else if (currentView === "subjects") {
-        activeSection = null;
-        currentView = "sections";
-      }
+      if (currentView === "content") { activeSubject = null; currentView = "subjects"; }
+      else if (currentView === "subjects") { activeSection = null; currentView = "sections"; }
       renderView();
     }
 
@@ -590,16 +680,12 @@
       const username = String(profile?.username || "").trim().toLowerCase().replace(/^@+/, "");
       const code = String(profile?.student_code || "").trim();
       const phone = String(profile?.phone || "").trim();
-      return (
-        /^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(name) &&
-        /^[a-z0-9._-]{3,24}$/.test(username) &&
-        code.length >= 2 &&
-        phone.length >= 6
-      );
+      return /^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(name) && /^[a-z0-9._-]{3,24}$/.test(username) && code.length >= 2 && phone.length >= 6;
     }
 
     function setPlatformLocked(locked) {
       document.body.classList.toggle("is-locked", locked);
+      document.body.classList.toggle("anti-capture-active", !locked && shouldShieldContent());
       document.getElementById("authOverlay").style.display = locked ? "flex" : "none";
       document.getElementById("sessionBar").style.display = (locked || profileRequiredMode) ? "none" : "flex";
     }
@@ -607,11 +693,10 @@
     function setProfileRequiredLock(required) {
       profileRequiredMode = required;
       document.body.classList.toggle("is-locked", required);
+      document.body.classList.toggle("anti-capture-active", !required && shouldShieldContent());
       document.getElementById("authOverlay").style.display = "none";
       document.getElementById("sessionBar").style.display = required ? "none" : "flex";
-      document.getElementById("profileModalTitle").textContent = required
-        ? "إكمال البيانات مطلوب — MARK NUB"
-        : "بروفايلي — MARK NUB";
+      document.getElementById("profileModalTitle").textContent = required ? "إكمال البيانات مطلوب — MARK NUB" : "بروفايلي — MARK NUB";
       document.getElementById("profileModalSub").style.display = required ? "block" : "none";
       document.getElementById("closeProfileBtn").style.display = required ? "none" : "block";
       document.getElementById("forceLogoutBtn").style.display = required ? "block" : "none";
@@ -619,24 +704,15 @@
     }
 
     function normalizeKey(str) {
-      return String(str || "")
-        .toLowerCase()
-        .replace(/\.(pdf|json|mp4|webm|mov|jpeg|jpg|png|webp)$/i, "")
-        .replace(/[^\p{L}\p{N}]+/gu, " ")
-        .trim();
+      return String(str || "").toLowerCase().replace(/\.(pdf|json|mp4|webm|mov|jpeg|jpg|png|webp)$/i, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
     }
-
     function extractLectureNumber(title) {
       const cMatch = String(title || "").match(/c\s*(\d+)/i);
       if (cMatch) return Number(cMatch[1]);
       const numMatch = String(title || "").match(/(\d+)/);
       return numMatch ? Number(numMatch[1]) : 9999;
     }
-
-    function cleanDisplayText(str) {
-      return String(str || "").replace(/^[\s,،؛:.·•\-–—]+/u, "").trim();
-    }
-
+    function cleanDisplayText(str) { return String(str || "").replace(/^[\s,،؛:.·•\-–—]+/u, "").trim(); }
     function shuffleOptions(opts, correctIdx) {
       const items = opts.map((text, origIdx) => ({ text: cleanDisplayText(text), origIdx }));
       for (let i = items.length - 1; i > 0; i--) {
@@ -647,12 +723,58 @@
       return { options: items.map((x) => x.text), answer: nextAns >= 0 ? nextAns : 0 };
     }
 
+    function getUserStorageKey(prefix, id) {
+      return `mark_nub_${prefix}_${currentUser?.id || "guest"}_${encodeURIComponent(id)}`;
+    }
+
+    function readLocalEvents() {
+      try { return JSON.parse(localStorage.getItem("mark_nub_local_events") || "[]"); } catch { return []; }
+    }
+
+    async function trackEvent(eventType, item = {}) {
+      const entry = {
+        user_id: currentUser?.id || "guest",
+        event_type: eventType,
+        subject_id: item.subject || activeSubject || "",
+        item_id: item.id || "",
+        item_title: item.title || "",
+        created_at: new Date().toISOString()
+      };
+      const localList = readLocalEvents();
+      localList.push(entry);
+      if (localList.length > 2000) localList.splice(0, localList.length - 2000);
+      localStorage.setItem("mark_nub_local_events", JSON.stringify(localList));
+
+      if (sb && currentUser) {
+        try {
+          await sb.from("content_events").insert({
+            user_id: currentUser.id,
+            event_type: eventType,
+            subject_id: entry.subject_id,
+            item_id: entry.item_id,
+            item_title: entry.item_title
+          });
+        } catch { /* fallback to local log */ }
+      }
+    }
+
+    function startPresenceHeartbeat() {
+      stopPresenceHeartbeat();
+      if (!sb || !currentUser) return;
+      const beat = async () => {
+        try { await sb.from("profiles").update({ last_seen: new Date().toISOString() }).eq("id", currentUser.id); } catch {}
+      };
+      beat();
+      presenceTimerId = setInterval(beat, 25000);
+    }
+    function stopPresenceHeartbeat() {
+      if (presenceTimerId) { clearInterval(presenceTimerId); presenceTimerId = null; }
+    }
+
     function toggleAuthMode() {
       isSignUpMode = !isSignUpMode;
       document.getElementById("authTitle").textContent = isSignUpMode ? "إنشاء حساب جديد — MARK NUB" : "تسجيل الدخول — MARK NUB";
-      document.getElementById("authSub").textContent = isSignUpMode
-        ? "لازم تملأ كل البيانات المطلوبة عشان الحساب يتفعل"
-        : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
+      document.getElementById("authSub").textContent = isSignUpMode ? "لازم تملأ كل البيانات المطلوبة عشان الحساب يتفعل" : "سجّل بالبريد أو اليوزرنيم وكلمة السر";
       document.getElementById("loginFields").style.display = isSignUpMode ? "none" : "block";
       document.getElementById("signupFields").style.display = isSignUpMode ? "block" : "none";
       document.getElementById("authSubmitBtn").textContent = isSignUpMode ? "إنشاء الحساب" : "دخول";
@@ -665,57 +787,38 @@
       if (!sb) return;
       const password = document.getElementById("authPassword").value;
       const msg = document.getElementById("authMsg");
-
       if (!isSignUpMode) {
         const identifier = document.getElementById("authIdentifier").value.trim();
         if (!identifier || !password) { msg.textContent = "اكتب البريد أو اليوزرنيم وكلمة السر."; return; }
         msg.textContent = "جاري تسجيل الدخول...";
-
         let email = identifier.toLowerCase();
         if (!email.includes("@")) {
           const { data: resolvedEmail, error: rpcErr } = await sb.rpc("get_email_by_username", { p_username: email });
           if (rpcErr || !resolvedEmail) { msg.textContent = "اليوزرنيم ده مش موجود."; return; }
           email = resolvedEmail.toLowerCase();
         }
-
         const { data, error } = await sb.auth.signInWithPassword({ email, password });
         if (error) { msg.textContent = error.message; return; }
         if (data.user) await onUserLoggedIn(data.user);
         return;
       }
-
       const email = document.getElementById("signupEmail").value.trim().toLowerCase();
       const fullNameEn = document.getElementById("fullNameEn").value.trim().replace(/\s+/g, " ");
       const username = document.getElementById("usernameInput").value.trim().toLowerCase().replace(/^@+/, "");
       const phone = document.getElementById("phoneInput").value.trim();
       const studentCode = document.getElementById("studentCodeInput").value.trim();
-
-      if (!email || !fullNameEn || !username || !phone || !studentCode || !password) {
-        msg.textContent = "ممنوع التسجيل قبل ملء كل البيانات المطلوبة."; return;
-      }
-      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(fullNameEn)) {
-        msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل)."; return;
-      }
-      if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
-        msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف)."; return;
-      }
-      if (phone.length < 6 || studentCode.length < 2) {
-        msg.textContent = "تأكد من كتابة رقم الموبايل والكود الجامعي بشكل صحيح."; return;
-      }
-      if (password.length < 6) {
-        msg.textContent = "كلمة السر لازم تكون 6 أحرف على الأقل."; return;
-      }
-
+      if (!email || !fullNameEn || !username || !phone || !studentCode || !password) { msg.textContent = "ممنوع التسجيل قبل ملء كل البيانات المطلوبة."; return; }
+      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(fullNameEn)) { msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل)."; return; }
+      if (!/^[a-z0-9._-]{3,24}$/.test(username)) { msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف)."; return; }
+      if (phone.length < 6 || studentCode.length < 2) { msg.textContent = "تأكد من كتابة رقم الموبايل والكود الجامعي بشكل صحيح."; return; }
+      if (password.length < 6) { msg.textContent = "كلمة السر لازم تكون 6 أحرف على الأقل."; return; }
       msg.textContent = "جاري إنشاء الحساب...";
       const meta = { full_name_en: fullNameEn, username, phone, student_code: studentCode };
       const { data, error } = await sb.auth.signUp({ email, password, options: { data: meta } });
       if (error) {
-        msg.textContent = error.message.toLowerCase().includes("rate limit")
-          ? "تم الوصول للحد المؤقت لإرسال الإيميلات، جرّب بعد قليل أو راجع الدعم."
-          : error.message;
+        msg.textContent = error.message.toLowerCase().includes("rate limit") ? "تم الوصول للحد المؤقت لإرسال الإيميلات، جرّب بعد قليل أو راجع الدعم." : error.message;
         return;
       }
-
       window.__pendingSignupProfile = { id: data.user?.id, email, ...meta };
       if (!data.session) { msg.textContent = "تم إنشاء الحساب! فعّله من الإيميل ثم سجل دخول."; return; }
       if (data.user) await onUserLoggedIn(data.user);
@@ -748,15 +851,11 @@
     }
 
     async function handleLogout() {
-      if (!sb) return;
-      await sb.auth.signOut();
-      lastSyncedDayKey = null;
-      currentUser = null;
-      currentProfile = null;
-      profileRequiredMode = false;
-      currentView = "sections";
-      activeSection = null;
-      activeSubject = null;
+      stopPresenceHeartbeat();
+      if (sb) await sb.auth.signOut();
+      lastSyncedDayKey = null; currentUser = null; currentProfile = null; profileRequiredMode = false;
+      currentView = "sections"; activeSection = null; activeSubject = null;
+      document.body.classList.remove("capture-shielded", "anti-capture-active");
       document.getElementById("profileModal").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
@@ -772,39 +871,27 @@
 
     async function fetchMyProfile(userId) {
       if (!sb || !userId) return null;
-      const { data } = await sb
-        .from("profiles")
-        .select("id, email, full_name_en, username, phone, student_code, avatar_url, bio, last_seen")
-        .eq("id", userId)
-        .maybeSingle();
+      const { data } = await sb.from("profiles").select("id, email, full_name_en, username, phone, student_code, avatar_url, bio, last_seen").eq("id", userId).maybeSingle();
       return data || null;
     }
 
     async function onUserLoggedIn(user) {
       currentUser = user;
-
       const dbProfile = await fetchMyProfile(user.id);
-      const pending = window.__pendingSignupProfile && window.__pendingSignupProfile.id === user.id
-        ? window.__pendingSignupProfile : null;
+      const pending = window.__pendingSignupProfile && window.__pendingSignupProfile.id === user.id ? window.__pendingSignupProfile : null;
       const meta = user.user_metadata || {};
-
       const payload = {
-        id: user.id,
-        email: user.email,
+        id: user.id, email: user.email,
         full_name_en: dbProfile?.full_name_en || pending?.full_name_en || meta.full_name_en || "",
         username: dbProfile?.username || pending?.username || meta.username || "",
         phone: dbProfile?.phone || pending?.phone || meta.phone || "",
         student_code: dbProfile?.student_code || pending?.student_code || meta.student_code || "",
-        avatar_url: dbProfile?.avatar_url || "",
-        bio: dbProfile?.bio || meta.bio || "",
+        avatar_url: dbProfile?.avatar_url || "", bio: dbProfile?.bio || meta.bio || "",
         last_seen: new Date().toISOString()
       };
-
       currentProfile = payload;
       applyHeaderProfileUI(currentProfile, user);
-
-      const isAdmin = (user.email || "").toLowerCase() === ADMIN_EMAIL;
-      document.getElementById("adminPanelBtn").style.display = isAdmin ? "inline-block" : "none";
+      document.getElementById("adminPanelBtn").style.display = isAdminUser() ? "inline-block" : "none";
 
       if (sb) {
         const dayKey = `${user.id}_${new Date().toISOString().slice(0, 10)}`;
@@ -821,13 +908,10 @@
         }
       }
 
-      if (!isProfileComplete(currentProfile)) {
-        await openProfileModal(true);
-        return;
-      }
-
+      if (!isProfileComplete(currentProfile)) { await openProfileModal(true); return; }
       setProfileRequiredLock(false);
       setPlatformLocked(false);
+      startPresenceHeartbeat();
       renderView();
     }
 
@@ -837,12 +921,10 @@
       document.getElementById("profileMsg").textContent = "جاري تحميل بياناتك...";
       setProfileRequiredLock(forceRequired);
       document.getElementById("profileModal").style.display = "flex";
-
       const dbProfile = await fetchMyProfile(currentUser.id);
       if (dbProfile) currentProfile = { ...(currentProfile || {}), ...dbProfile };
       const meta = currentUser.user_metadata || {};
       const p = currentProfile || {};
-
       bindAvatarImg(document.getElementById("profileAvatarPreview"), p.avatar_url || "");
       document.getElementById("profileFullNameInput").value = p.full_name_en || meta.full_name_en || "";
       document.getElementById("profileUsernameInput").value = p.username || meta.username || "";
@@ -850,9 +932,7 @@
       document.getElementById("profilePhoneInput").value = p.phone || meta.phone || "";
       document.getElementById("profileEmailDisplay").value = currentUser.email || "";
       document.getElementById("profileBioInput").value = p.bio || meta.bio || "";
-      document.getElementById("profileMsg").textContent = forceRequired
-        ? "أكمل الاسم الثلاثي (3 مقاطع إنجليزي)، اليوزرنيم، الكود، ورقم الموبايل للدخول."
-        : "";
+      document.getElementById("profileMsg").textContent = forceRequired ? "أكمل الاسم الثلاثي (3 مقاطع إنجليزي)، اليوزرنيم، الكود، ورقم الموبايل للدخول." : "";
     }
 
     function closeProfileModal() {
@@ -876,88 +956,45 @@
       if (!sb || !currentUser) return;
       const msg = document.getElementById("profileMsg");
       const btn = document.getElementById("saveProfileBtn");
-
       const full_name_en = document.getElementById("profileFullNameInput").value.trim().replace(/\s+/g, " ");
       const username = document.getElementById("profileUsernameInput").value.trim().toLowerCase().replace(/^@+/, "");
       const student_code = document.getElementById("profileCodeInput").value.trim();
       const phone = document.getElementById("profilePhoneInput").value.trim();
       const bio = document.getElementById("profileBioInput").value.trim();
-
-      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(full_name_en)) {
-        msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل).";
-        return;
-      }
-      if (!/^[a-z0-9._-]{3,24}$/.test(username)) {
-        msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف).";
-        return;
-      }
-      if (student_code.length < 2 || phone.length < 6) {
-        msg.textContent = "اكتب الكود الجامعي ورقم الموبايل بشكل صحيح.";
-        return;
-      }
-
-      btn.disabled = true;
-      msg.textContent = "جاري حفظ التعديلات...";
-
+      if (!/^[A-Za-z]+(?:\s+[A-Za-z]+){2,}$/.test(full_name_en)) { msg.textContent = "اكتب الاسم الثلاثي بالإنجليزي (3 مقاطع على الأقل)."; return; }
+      if (!/^[a-z0-9._-]{3,24}$/.test(username)) { msg.textContent = "اليوزرنيم لازم يكون حروف إنجليزي أو أرقام (3-24 حرف)."; return; }
+      if (student_code.length < 2 || phone.length < 6) { msg.textContent = "اكتب الكود الجامعي ورقم الموبايل بشكل صحيح."; return; }
+      btn.disabled = true; msg.textContent = "جاري حفظ التعديلات...";
       try {
         let avatarUrl = currentProfile?.avatar_url || "";
         if (selectedAvatarFile) {
           const ext = (selectedAvatarFile.name.split(".").pop() || "jpg").toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
           const filePath = `${currentUser.id}/avatar_${Date.now()}.${ext}`;
           const { error: uploadErr } = await sb.storage.from("avatars").upload(filePath, selectedAvatarFile, { upsert: true });
-          if (uploadErr) {
-            throw new Error(`فشل رفع الصورة: ${uploadErr.message} (تأكد من إعدادات Storage في Supabase)`);
-          }
+          if (uploadErr) throw new Error(`فشل رفع الصورة: ${uploadErr.message}`);
           const { data: pubData } = sb.storage.from("avatars").getPublicUrl(filePath);
           avatarUrl = pubData.publicUrl;
         }
-
-        const updates = {
-          id: currentUser.id,
-          email: currentUser.email,
-          full_name_en,
-          username,
-          student_code,
-          phone,
-          bio,
-          last_seen: new Date().toISOString()
-        };
+        const updates = { id: currentUser.id, email: currentUser.email, full_name_en, username, student_code, phone, bio, last_seen: new Date().toISOString() };
         if (avatarUrl) updates.avatar_url = avatarUrl;
-
         const { error: dbErr } = await sb.from("profiles").upsert(updates);
         if (dbErr) throw dbErr;
-
-        await sb.auth.updateUser({
-          data: { full_name_en, username, student_code, phone, bio }
-        });
-
+        await sb.auth.updateUser({ data: { full_name_en, username, student_code, phone, bio } });
         currentProfile = { ...(currentProfile || {}), ...updates };
         applyHeaderProfileUI(currentProfile, currentUser);
         selectedAvatarFile = null;
         msg.textContent = "تم حفظ كل التعديلات بنجاح!";
-        setProfileRequiredLock(false);
-        setPlatformLocked(false);
-        renderView();
+        setProfileRequiredLock(false); setPlatformLocked(false); startPresenceHeartbeat(); renderView();
         setTimeout(() => { document.getElementById("profileModal").style.display = "none"; }, 700);
-      } catch (err) {
-        msg.textContent = err?.message || "حدث خطأ أثناء الحفظ.";
-      } finally {
-        btn.disabled = false;
-      }
+      } catch (err) { msg.textContent = err?.message || "حدث خطأ أثناء الحفظ."; }
+      finally { btn.disabled = false; }
     }
 
     async function saveExamScore(examTitle, score, total, durationSec) {
       if (!sb || !currentUser) return;
       const percent = total > 0 ? Number(((score / total) * 100).toFixed(2)) : 0;
-      await sb.from("exam_scores").insert({
-        user_id: currentUser.id,
-        subject_id: activeSubject,
-        exam_title: examTitle,
-        score,
-        total,
-        percent,
-        duration_sec: durationSec
-      });
+      await sb.from("exam_scores").insert({ user_id: currentUser.id, subject_id: activeSubject, exam_title: examTitle, score, total, percent, duration_sec: durationSec });
+      await trackEvent("finish_exam", { id: examTitle, title: examTitle, subject: activeSubject });
       await loadLeaderboard(activeSubject);
     }
 
@@ -968,101 +1005,52 @@
       document.getElementById("leaderboardTitle").textContent = `🏆 ترتيب الطلاب — ${subjObj?.label || ""}`;
       box.style.display = "block";
       if (!sb || !subjectId) { listEl.textContent = "غير متاح"; return; }
-
-      const { data: scores, error } = await sb
-        .from("exam_scores")
-        .select("user_id, exam_title, score, total, percent, duration_sec, created_at")
-        .eq("subject_id", subjectId)
-        .order("percent", { ascending: false })
-        .order("duration_sec", { ascending: true })
-        .limit(50);
-
-      if (error) {
-        listEl.innerHTML = "<div style='color:#94a3b8;'>تعذر قراءة الترتيب (تأكد من تفعيل سياسة SELECT لجدول exam_scores في Supabase).</div>";
-        return;
-      }
-
+      const { data: scores, error } = await sb.from("exam_scores").select("user_id, exam_title, score, total, percent, duration_sec, created_at").eq("subject_id", subjectId).order("percent", { ascending: false }).order("duration_sec", { ascending: true }).limit(50);
+      if (error) { listEl.innerHTML = "<div style='color:#94a3b8;'>تعذر قراءة الترتيب.</div>"; return; }
       const bestByUser = new Map();
       (scores || []).forEach((row) => {
         const prev = bestByUser.get(row.user_id);
-        if (!prev || row.percent > prev.percent || (row.percent === prev.percent && row.duration_sec < prev.duration_sec)) {
-          bestByUser.set(row.user_id, row);
-        }
+        if (!prev || row.percent > prev.percent || (row.percent === prev.percent && row.duration_sec < prev.duration_sec)) bestByUser.set(row.user_id, row);
       });
-
-      const topRows = [...bestByUser.values()]
-        .sort((a, b) => b.percent - a.percent || a.duration_sec - b.duration_sec)
-        .slice(0, 15);
-
-      if (!topRows.length) {
-        listEl.innerHTML = "<div style='color:#94a3b8;'>لا توجد درجات مسجلة في هذه المادة بعد. كن الأول!</div>";
-        return;
-      }
-
+      const topRows = [...bestByUser.values()].sort((a, b) => b.percent - a.percent || a.duration_sec - b.duration_sec).slice(0, 15);
+      if (!topRows.length) { listEl.innerHTML = "<div style='color:#94a3b8;'>لا توجد درجات مسجلة في هذه المادة بعد. كن الأول!</div>"; return; }
       const userIds = topRows.map((r) => r.user_id);
       const { data: profs } = await sb.from("profiles").select("id, full_name_en, username, avatar_url").in("id", userIds);
       const profMap = new Map((profs || []).map((p) => [p.id, p]));
       const medals = ["🥇", "🥈", "🥉"];
-
       listEl.innerHTML = topRows.map((r, idx) => {
         const p = profMap.get(r.user_id) || {};
         const name = p.full_name_en || p.username || "طالب";
         const isMe = currentUser && r.user_id === currentUser.id;
         const avatar = p.avatar_url || DEFAULT_AVATAR_SVG;
-        return `
-          <div class="lb-row ${isMe ? "me" : ""}">
-            <div class="lb-left">
-              <div class="lb-rank">${medals[idx] || `#${idx + 1}`}</div>
-              <img class="lb-avatar" src="${avatar}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" alt="avatar" />
-              <div>
-                <div><b>${name}</b> ${isMe ? "<span style='color:#00d4ff;font-size:12px;'>(أنت)</span>" : ""}</div>
-                <div style="color:#94a3b8;font-size:12px;">${r.exam_title} • ${r.duration_sec || 0}ث</div>
-              </div>
-            </div>
-            <div class="lb-score">${r.score}/${r.total} (${r.percent}%)</div>
-          </div>
-        `;
+        return `<div class="lb-row ${isMe ? "me" : ""}"><div class="lb-left"><div class="lb-rank">${medals[idx] || `#${idx + 1}`}</div><img class="lb-avatar" src="${avatar}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" alt="avatar" /><div><div><b>${name}</b> ${isMe ? "<span style='color:#00d4ff;font-size:12px;'>(أنت)</span>" : ""}</div><div style="color:#94a3b8;font-size:12px;">${r.exam_title} • ${r.duration_sec || 0}ث</div></div></div><div class="lb-score">${r.score}/${r.total} (${r.percent}%)</div></div>`;
       }).join("");
     }
 
-    async function logLectureView(lectureId) {
-      if (!sb || !lectureId) return;
+    async function logLectureView(item) {
+      if (!sb || !item?.id) return;
       const { data: { user } } = await sb.auth.getUser();
       if (!user) return;
-      await sb.from("lecture_views").insert({ user_id: user.id, lecture_id: lectureId });
+      await sb.from("lecture_views").insert({ user_id: user.id, lecture_id: item.id });
+      await trackEvent("view_video", item);
     }
 
     function closeAdminPanel() { document.getElementById("adminModal").style.display = "none"; }
-
-    function formatStudentsText(list) {
-      return list.map((p, i) => `${i + 1}) ${p.full_name_en || "—"} | كود: ${p.student_code || "—"} | رقم: ${p.phone || "—"} | يوزر: @${p.username || "—"} | إيميل: ${p.email || "—"}`).join("\n");
-    }
-
+    function formatStudentsText(list) { return list.map((p, i) => `${i + 1}) ${p.full_name_en || "—"} | كود: ${p.student_code || "—"} | رقم: ${p.phone || "—"} | يوزر: @${p.username || "—"} | إيميل: ${p.email || "—"}`).join("\n"); }
     async function copyStudentsList() {
       const msg = document.getElementById("adminMsg");
       if (!adminProfilesCache.length) { msg.textContent = "مفيش طلاب لنسخهم."; return; }
-      try {
-        await navigator.clipboard.writeText(formatStudentsText(adminProfilesCache));
-        msg.textContent = "تم نسخ ليستة الطلاب بنجاح!";
-      } catch {
-        msg.textContent = "تعذر النسخ التلقائي.";
-      }
+      try { await navigator.clipboard.writeText(formatStudentsText(adminProfilesCache)); msg.textContent = "تم نسخ ليستة الطلاب بنجاح!"; }
+      catch { msg.textContent = "تعذر النسخ التلقائي."; }
     }
-
     function downloadStudentsCSV() {
       const msg = document.getElementById("adminMsg");
       if (!adminProfilesCache.length) { msg.textContent = "مفيش طلاب لتحميلهم."; return; }
       const headers = ["Name", "Student Code", "Phone", "Username", "Email", "Bio"];
-      const rows = adminProfilesCache.map((p) => [p.full_name_en, p.student_code, p.phone, p.username, p.email, p.bio]
-        .map((v) => `"${String(v || "").replace(/"/g, '""')}"`).join(","));
-      const csv = "\uFEFF" + [headers.join(","), ...rows].join("\n");
-      const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+      const rows = adminProfilesCache.map((p) => [p.full_name_en, p.student_code, p.phone, p.username, p.email, p.bio].map((v) => `"${String(v || "").replace(/"/g, '""')}"`).join(","));
+      const blob = new Blob(["\uFEFF" + [headers.join(","), ...rows].join("\n")], { type: "text/csv;charset=utf-8;" });
       const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "mark-nub-students.csv";
-      a.click();
-      URL.revokeObjectURL(url);
+      const a = document.createElement("a"); a.href = url; a.download = "mark-nub-students.csv"; a.click(); URL.revokeObjectURL(url);
       msg.textContent = "تم تحميل ملف CSV.";
     }
 
@@ -1071,21 +1059,20 @@
       document.getElementById("adminModal").style.display = "flex";
       document.getElementById("adminMsg").textContent = "";
       const statsEl = document.getElementById("adminStats");
+      const breakdownEl = document.getElementById("adminContentBreakdown");
       const listEl = document.getElementById("adminUsersList");
       statsEl.textContent = "جاري التحميل...";
-      listEl.innerHTML = "";
+      breakdownEl.innerHTML = ""; listEl.innerHTML = "";
 
-      const { data: profiles, error: pErr } = await sb
-        .from("profiles")
-        .select("id, email, full_name_en, username, phone, student_code, avatar_url, bio, last_seen");
-      const { data: views, error: vErr } = await sb
-        .from("lecture_views")
-        .select("user_id, lecture_id, viewed_at");
+      const { data: profiles, error: pErr } = await sb.from("profiles").select("id, email, full_name_en, username, phone, student_code, avatar_url, bio, last_seen");
+      const { data: views, error: vErr } = await sb.from("lecture_views").select("user_id, lecture_id, viewed_at");
+      if (pErr || vErr) { statsEl.textContent = "تعذر قراءة البيانات."; return; }
 
-      if (pErr || vErr) {
-        statsEl.textContent = "تعذر قراءة البيانات. تأكد من تشغيل SQL وتحديث سياسات RLS.";
-        return;
-      }
+      let events = readLocalEvents();
+      try {
+        const { data: dbEvents } = await sb.from("content_events").select("user_id, event_type, subject_id, item_id, item_title, created_at").limit(2000);
+        if (Array.isArray(dbEvents) && dbEvents.length) events = dbEvents;
+      } catch {}
 
       const now = Date.now();
       const dayMs = 24 * 60 * 60 * 1000;
@@ -1093,23 +1080,41 @@
       const list = profiles || [];
       adminProfilesCache = list;
 
+      const liveNowCount = list.filter((p) => p.last_seen && (now - new Date(p.last_seen).getTime()) <= 65000).length;
+      const downloadsCount = events.filter((e) => e.event_type === "download").length;
+      const examsFinished = events.filter((e) => e.event_type === "finish_exam").length;
+      const summariesOpened = events.filter((e) => e.event_type === "open_summary").length;
+
       statsEl.innerHTML = `
+        <div>🟢 نشطين الآن (آخر دقيقة): <b>${liveNowCount}</b></div>
         <div>👥 إجمالي المسجلين: <b>${list.length}</b></div>
-        <div>🟢 دخلوا اليوم: <b>${list.filter((p) => p.last_seen && p.last_seen.startsWith(todayStr)).length}</b></div>
+        <div>📅 دخلوا اليوم: <b>${list.filter((p) => p.last_seen && p.last_seen.startsWith(todayStr)).length}</b></div>
         <div>⚡ نشطين آخر 7 أيام: <b>${list.filter((p) => p.last_seen && (now - new Date(p.last_seen).getTime()) <= 7 * dayMs).length}</b></div>
-        <div>👀 شافوا الشرح: <b>${new Set((views || []).map((v) => v.user_id)).size}</b> • ▶️ إجمالي المشاهدات: <b>${(views || []).length}</b></div>
+        <div>👀 مشاهدات الشرح: <b>${(views || []).length}</b> • 📝 فتح تلخيصات: <b>${summariesOpened}</b> • 🧠 إنهاء امتحانات: <b>${examsFinished}</b> • ⬇️ التحميلات: <b>${downloadsCount}</b></div>
       `;
 
-      listEl.innerHTML = list.map((p) => `
-        <div style="display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.1);">
-          <img src="${p.avatar_url || DEFAULT_AVATAR_SVG}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #00d4ff;flex-shrink:0;" alt="avatar" />
-          <div>
-            <div><b>${p.full_name_en || "—"}</b> | كود: <b>${p.student_code || "—"}</b></div>
-            <div style="color:#94a3b8;">@${p.username || "—"} • ${p.phone || "—"} • ${p.email || ""}</div>
-            ${p.bio ? `<div style="color:#facc15;margin-top:2px;">"${p.bio}"</div>` : ""}
-          </div>
-        </div>
-      `).join("") || "لا يوجد طلاب بعد.";
+      const byItem = new Map();
+      (views || []).forEach((v) => {
+        const key = `video:${v.lecture_id}`;
+        const row = byItem.get(key) || { label: v.lecture_id, type: "شرح", users: new Set(), total: 0 };
+        row.users.add(v.user_id); row.total += 1; byItem.set(key, row);
+      });
+      events.forEach((e) => {
+        const key = `${e.event_type}:${e.item_title || e.item_id || "—"}`;
+        const typeMap = { view_video: "شرح", open_pdf: "PDF", open_summary: "تلخيص", start_exam: "بدء امتحان", finish_exam: "إنهاء امتحان", download: "تحميل" };
+        const row = byItem.get(key) || { label: e.item_title || e.item_id || "—", type: typeMap[e.event_type] || e.event_type, users: new Set(), total: 0 };
+        if (e.user_id) row.users.add(e.user_id); row.total += 1; byItem.set(key, row);
+      });
+
+      const topItems = [...byItem.values()].sort((a, b) => b.total - a.total).slice(0, 25);
+      breakdownEl.innerHTML = `<div style="font-weight:900;color:var(--gold);margin-bottom:6px;">📌 تفصيل التفاعل حسب المحاضرة / الملف</div>` + (topItems.length
+        ? `<table class="admin-table"><thead><tr><th>النوع</th><th>العنصر</th><th>عدد الطلاب</th><th>إجمالي المرات</th></tr></thead><tbody>${topItems.map((r) => `<tr><td>${r.type}</td><td>${r.label}</td><td>${r.users.size}</td><td>${r.total}</td></tr>`).join("")}</tbody></table>`
+        : `<div style="color:#94a3b8;">لا توجد أحداث مسجلة بعد.</div>`);
+
+      listEl.innerHTML = list.map((p) => {
+        const isOnline = p.last_seen && (now - new Date(p.last_seen).getTime()) <= 65000;
+        return `<div style="display:flex; gap:10px; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.1);"><img src="${p.avatar_url || DEFAULT_AVATAR_SVG}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" style="width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #00d4ff;flex-shrink:0;" alt="avatar" /><div><div><b>${p.full_name_en || "—"}</b> ${isOnline ? "<span style='color:#22c55e;font-weight:900;'>● نشط الآن</span>" : ""} | كود: <b>${p.student_code || "—"}</b></div><div style="color:#94a3b8;">@${p.username || "—"} • ${p.phone || "—"} • ${p.email || ""}</div>${p.bio ? `<div style="color:#facc15;margin-top:2px;">"${p.bio}"</div>` : ""}</div></div>`;
+      }).join("") || "لا يوجد طلاب بعد.";
     }
 
     async function loadRepoFiles() {
@@ -1118,17 +1123,12 @@
       if (!res.ok) throw new Error("API error");
       const data = await res.json();
       const blobs = (data.tree || []).filter((item) => item.type === "blob");
-
       const pdfItems = [], sumItems = [], videoItems = [], examItems = [];
       for (const subj of SUBJECTS) {
-        blobs.filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path))
-          .forEach((b) => pdfItems.push({ subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""), url: encodeURI(RAW_BASE + b.path), pagesUrl: encodeURI(PAGES_BASE + b.path) }));
-        blobs.filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path))
-          .forEach((b) => sumItems.push({ subject: subj.id, title: b.path.slice(subj.sumDir.length).replace(/\.(jpeg|jpg|png|webp)$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
-        blobs.filter((b) => b.path.startsWith(subj.vidDir) && /\.(mp4|webm|mov)$/i.test(b.path))
-          .forEach((b) => videoItems.push({ subject: subj.id, title: b.path.slice(subj.vidDir.length).replace(/\.[^.]+$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
-        blobs.filter((b) => b.path.startsWith(subj.examDir) && /\.json$/i.test(b.path))
-          .forEach((b) => examItems.push({ subject: subj.id, title: b.path.slice(subj.examDir.length).replace(/\.json$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
+        blobs.filter((b) => b.path.startsWith(subj.pdfDir) && /\.pdf$/i.test(b.path)).forEach((b) => pdfItems.push({ subject: subj.id, title: b.path.slice(subj.pdfDir.length).replace(/\.pdf$/i, ""), url: encodeURI(RAW_BASE + b.path), pagesUrl: encodeURI(PAGES_BASE + b.path) }));
+        blobs.filter((b) => b.path.startsWith(subj.sumDir) && /\.(jpeg|jpg|png|webp)$/i.test(b.path)).forEach((b) => sumItems.push({ subject: subj.id, title: b.path.slice(subj.sumDir.length).replace(/\.(jpeg|jpg|png|webp)$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
+        blobs.filter((b) => b.path.startsWith(subj.vidDir) && /\.(mp4|webm|mov)$/i.test(b.path)).forEach((b) => videoItems.push({ subject: subj.id, title: b.path.slice(subj.vidDir.length).replace(/\.[^.]+$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
+        blobs.filter((b) => b.path.startsWith(subj.examDir) && /\.json$/i.test(b.path)).forEach((b) => examItems.push({ subject: subj.id, title: b.path.slice(subj.examDir.length).replace(/\.json$/i, ""), url: encodeURI(RAW_BASE + b.path) }));
       }
       repoFiles = { pdf: pdfItems, summaries: sumItems, videos: videoItems, exams: examItems };
       renderView();
@@ -1150,7 +1150,6 @@
       const registry = [...(LECTURE_REGISTRY[subjectId] || [])].sort((a, b) => a.order - b.order);
       const rawList = repoFiles[section] || [];
       const used = new Set();
-
       const merged = registry.map((reg) => {
         const matched = matchRepoItem(rawList, reg, subjectId);
         if (matched) used.add(matched.url);
@@ -1160,13 +1159,18 @@
         if (section === "pdf") return { id: lectureId, subject: subjectId, title: reg.title, url: matched?.url || reg.pdfUrl || "", pagesUrl: matched?.pagesUrl || "", available: Boolean(matched?.url || reg.pdfUrl), order: reg.order };
         return { id: lectureId, subject: subjectId, title: reg.title, url: matched?.url || reg.sumUrl || "", available: Boolean(matched?.url || reg.sumUrl), order: reg.order };
       });
-
-      const extra = rawList
-        .filter((x) => x.subject === subjectId && !used.has(x.url))
-        .sort((a, b) => extractLectureNumber(a.title) - extractLectureNumber(b.title))
-        .map((x) => ({ ...x, id: `${subjectId}_${normalizeKey(x.title)}`, available: true, order: 900 + extractLectureNumber(x.title) }));
-
+      const extra = rawList.filter((x) => x.subject === subjectId && !used.has(x.url)).sort((a, b) => extractLectureNumber(a.title) - extractLectureNumber(b.title)).map((x) => ({ ...x, id: `${subjectId}_${normalizeKey(x.title)}`, available: true, order: 900 + extractLectureNumber(x.title) }));
       return [...merged, ...extra];
+    }
+
+    function getSavedExamProgress(exam) {
+      try {
+        const raw = localStorage.getItem(getUserStorageKey("exam_save", exam.id || exam.title));
+        return raw ? JSON.parse(raw) : null;
+      } catch { return null; }
+    }
+    function clearSavedExamProgress(exam) {
+      try { localStorage.removeItem(getUserStorageKey("exam_save", exam.id || exam.title)); } catch {}
     }
 
     function toEmbedVideoUrl(url) {
@@ -1182,59 +1186,89 @@
       const dlg = document.getElementById("viewerDialog");
       if (dlg?.requestFullscreen && !document.fullscreenElement) dlg.requestFullscreen().catch(() => {});
     }
-
     document.getElementById("fullscreenBtn")?.addEventListener("click", () => {
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
       else requestDialogFullscreen();
     });
 
-    async function openExam(exam) {
+    async function openExam(exam, forceFresh = false) {
       if (!exam.available || !exam.url) return;
       if (typeof activeExamCleanup === "function") activeExamCleanup();
+      if (typeof activeLectureCleanup === "function") { activeLectureCleanup(); activeLectureCleanup = null; }
 
       const dlg = document.getElementById("viewerDialog");
+      const pauseBtn = document.getElementById("pauseExamBtn");
       document.getElementById("viewerDownloadLink").style.display = "none";
       document.getElementById("viewerTabLink").style.display = "none";
+      pauseBtn.style.display = "inline-block";
       document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title}`;
       const body = document.getElementById("viewerBody");
       body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
       dlg.showModal();
       requestDialogFullscreen();
 
-      let rawQuestions = [];
-      try {
-        const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
-        const data = await res.json();
-        rawQuestions = Array.isArray(data) ? data : (data.questions || []);
-      } catch { body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>"; return; }
-      if (!rawQuestions.length) { body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>"; return; }
-
-      const preparedQuestions = rawQuestions.map((q) => {
-        const rawOpts = q.options || q.opts || [];
-        const rawAns = Number(q.answer ?? q.ans ?? 0);
-        const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
-        const qEn = cleanDisplayText(q.question_en || "");
-        const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
-        const expEn = cleanDisplayText(q.explanation_en || "");
-        if (q.type === "tf" || rawOpts.length === 2) return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
-        const shuffled = shuffleOptions(rawOpts, rawAns);
-        return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
-      });
+      const saved = forceFresh ? null : getSavedExamProgress(exam);
+      let preparedQuestions = saved?.preparedQuestions || [];
+      if (!preparedQuestions.length) {
+        let rawQuestions = [];
+        try {
+          const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
+          const data = await res.json();
+          rawQuestions = Array.isArray(data) ? data : (data.questions || []);
+        } catch { body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>"; pauseBtn.style.display = "none"; return; }
+        if (!rawQuestions.length) { body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>"; pauseBtn.style.display = "none"; return; }
+        preparedQuestions = rawQuestions.map((q) => {
+          const rawOpts = q.options || q.opts || [];
+          const rawAns = Number(q.answer ?? q.ans ?? 0);
+          const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
+          const qEn = cleanDisplayText(q.question_en || "");
+          const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
+          const expEn = cleanDisplayText(q.explanation_en || "");
+          if (q.type === "tf" || rawOpts.length === 2) return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
+          const shuffled = shuffleOptions(rawOpts, rawAns);
+          return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
+        });
+      }
 
       const QUESTION_SECONDS = 120;
-      const state = preparedQuestions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
-      const examStartedAt = Date.now();
-      let scoreSubmitted = false, index = 0, timerId = null, autoNextId = null, closed = false;
+      const state = saved?.state && saved.state.length === preparedQuestions.length
+        ? saved.state
+        : preparedQuestions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+      const elapsedBeforePause = Number(saved?.elapsedBeforePause || 0);
+      const examStartedAt = Date.now() - elapsedBeforePause * 1000;
+      let scoreSubmitted = false, index = Number(saved?.index || 0), timerId = null, autoNextId = null, closed = false;
+
+      if (!saved) trackEvent("start_exam", exam);
+
+      function persistPauseState() {
+        const payload = {
+          index,
+          state,
+          preparedQuestions,
+          elapsedBeforePause: Math.max(elapsedBeforePause, Math.round((Date.now() - examStartedAt) / 1000)),
+          savedAt: new Date().toISOString()
+        };
+        localStorage.setItem(getUserStorageKey("exam_save", exam.id || exam.title), JSON.stringify(payload));
+      }
 
       function stopTimers() {
         if (timerId) { clearInterval(timerId); timerId = null; }
         if (autoNextId) { clearTimeout(autoNextId); autoNextId = null; }
       }
-      activeExamCleanup = () => { closed = true; stopTimers(); };
 
-      function formatTime(sec) {
-        return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
-      }
+      activeExamPauseHandler = () => {
+        stopTimers();
+        persistPauseState();
+        pauseBtn.style.display = "none";
+        if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+        body.innerHTML = "";
+        dlg.close();
+        renderView();
+      };
+      pauseBtn.onclick = activeExamPauseHandler;
+      activeExamCleanup = () => { closed = true; stopTimers(); pauseBtn.style.display = "none"; pauseBtn.onclick = null; };
+
+      function formatTime(sec) { return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`; }
 
       function renderQuestion() {
         if (closed) return;
@@ -1244,6 +1278,7 @@
         const opts = q.options || [], correctIdx = Number(q.answer ?? 0);
 
         body.innerHTML = `
+          ${saved ? `<div class="resume-hint">▶ تم استئناف الامتحان من السؤال ${index + 1} (محفوظ مسبقًا)</div>` : ""}
           <div class="exam-meta">
             <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${typeLabel}</span>
             <strong id="qTimer" class="exam-timer">⏱ ${formatTime(st.timeLeft)}</strong>
@@ -1286,31 +1321,20 @@
 
         body.querySelectorAll("#optsWrap .q-opt").forEach((btn) => btn.addEventListener("click", () => {
           if (st.locked) return;
-          stopTimers(); st.picked = Number(btn.dataset.oi); st.locked = true; renderQuestion();
+          stopTimers(); st.picked = Number(btn.dataset.oi); st.locked = true; persistPauseState(); renderQuestion();
         }));
-        document.getElementById("prevQBtn")?.addEventListener("click", () => { if (index > 0) { index -= 1; renderQuestion(); } });
-        document.getElementById("nextQBtn")?.addEventListener("click", () => { if (index < preparedQuestions.length - 1) { index += 1; renderQuestion(); } else renderSummary(); });
+        document.getElementById("prevQBtn")?.addEventListener("click", () => { if (index > 0) { index -= 1; persistPauseState(); renderQuestion(); } });
+        document.getElementById("nextQBtn")?.addEventListener("click", () => { if (index < preparedQuestions.length - 1) { index += 1; persistPauseState(); renderQuestion(); } else renderSummary(); });
         document.getElementById("finishExamBtn")?.addEventListener("click", renderSummary);
       }
 
       async function renderSummary() {
-        stopTimers();
+        stopTimers(); pauseBtn.style.display = "none"; clearSavedExamProgress(exam);
         const correctCount = preparedQuestions.reduce((acc, q, i) => acc + (state[i].locked && state[i].picked === Number(q.answer ?? 0) ? 1 : 0), 0);
         const unanswered = state.filter((s) => s.picked === null).length;
         const durationSec = Math.max(1, Math.round((Date.now() - examStartedAt) / 1000));
         if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec); }
-        body.innerHTML = `
-          <div class="q-card" style="text-align:center;">
-            <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3>
-            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p>
-            <p style="color:var(--gold);font-size:16px;">تم تسجيل درجتك في لوحة الترتيب التنافسية 🏆</p>
-            <p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
-          </div>
-          <div class="exam-nav">
-            <button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button>
-            <button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button>
-          </div>
-        `;
+        body.innerHTML = `<div class="q-card" style="text-align:center;"><h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3><p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p><p style="color:var(--gold);font-size:16px;">تم تسجيل درجتك في لوحة الترتيب التنافسية 🏆</p><p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p></div><div class="exam-nav"><button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button><button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button></div>`;
         document.getElementById("reviewExamBtn")?.addEventListener("click", () => { index = 0; renderQuestion(); });
         document.getElementById("retryExamBtn")?.addEventListener("click", () => {
           state.forEach((s) => { s.picked = null; s.locked = false; s.timeLeft = QUESTION_SECONDS; s.timedOut = false; });
@@ -1323,15 +1347,20 @@
     function openViewer(item, type) {
       if (!item.available || !item.url) return;
       if (typeof activeExamCleanup === "function") activeExamCleanup();
+      if (typeof activeLectureCleanup === "function") { activeLectureCleanup(); activeLectureCleanup = null; }
+      document.getElementById("pauseExamBtn").style.display = "none";
+
       const dlg = document.getElementById("viewerDialog");
       const dl = document.getElementById("viewerDownloadLink");
       const tab = document.getElementById("viewerTabLink");
       document.getElementById("viewerTitle").textContent = item.title;
       tab.style.display = "inline-block";
       tab.href = item.pagesUrl || item.url;
+      tab.onclick = () => trackEvent("download", item);
 
       if (type === "pdf") {
-        dl.style.display = "inline-block"; dl.href = item.url;
+        trackEvent("open_pdf", item);
+        dl.style.display = "inline-block"; dl.href = item.url; dl.onclick = () => trackEvent("download", item);
         const directUrl = item.pagesUrl || item.url;
         const pdfJsUrl = `https://mozilla.github.io/pdf.js/web/viewer.html?file=${encodeURIComponent(item.url)}`;
         document.getElementById("viewerBody").innerHTML = `
@@ -1349,13 +1378,31 @@
         jsBtn?.addEventListener("click", () => { frame.src = pdfJsUrl; jsBtn.classList.add("btn--primary"); pagesBtn.classList.remove("btn--primary"); });
       } else if (type === "videos") {
         dl.style.display = "none";
-        logLectureView(item.id);
+        logLectureView(item);
         const embed = toEmbedVideoUrl(item.url);
-        document.getElementById("viewerBody").innerHTML = embed
-          ? `<iframe class="modal-frame" src="${embed}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="${item.title}"></iframe>`
-          : `<video class="modal-video" src="${item.url}" controls autoplay playsinline></video>`;
+        const posKey = getUserStorageKey("video_pos", item.id || item.title);
+        const savedPos = Number(localStorage.getItem(posKey) || 0);
+        if (embed) {
+          localStorage.setItem(posKey, JSON.stringify({ lastOpenedAt: new Date().toISOString() }));
+          document.getElementById("viewerBody").innerHTML = `
+            <div class="resume-hint">🎬 آخر فتح للمحاضرة محفوظ تلقائيًا (ملاحظة: مشغلات Drive/YouTube الخارجية لا تسمح بالرجوع لثانية محددة برمجيًا).</div>
+            <iframe class="modal-frame" src="${embed}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="${item.title}"></iframe>
+          `;
+        } else {
+          document.getElementById("viewerBody").innerHTML = `
+            ${savedPos > 1 ? `<div class="resume-hint">▶ تم استئناف المحاضرة من الدقيقة ${Math.floor(savedPos / 60)}:${String(Math.floor(savedPos % 60)).padStart(2, "0")}</div>` : ""}
+            <video id="localLectureVideo" class="modal-video" src="${item.url}" controls autoplay playsinline></video>
+          `;
+          const vid = document.getElementById("localLectureVideo");
+          const savePos = () => { if (vid && !Number.isNaN(vid.currentTime) && vid.currentTime > 1) localStorage.setItem(posKey, String(vid.currentTime)); };
+          vid?.addEventListener("loadedmetadata", () => { if (savedPos > 1 && savedPos < (vid.duration || Infinity) - 2) vid.currentTime = savedPos; });
+          const interval = setInterval(savePos, 5000);
+          vid?.addEventListener("pause", savePos);
+          activeLectureCleanup = () => { clearInterval(interval); savePos(); };
+        }
       } else {
-        dl.style.display = "inline-block"; dl.href = item.url;
+        trackEvent("open_summary", item);
+        dl.style.display = "inline-block"; dl.href = item.url; dl.onclick = () => trackEvent("download", item);
         document.getElementById("viewerBody").innerHTML = `<img class="modal-img" src="${item.url}" alt="${item.title}" />`;
       }
       dlg.showModal();
@@ -1377,12 +1424,7 @@
       backBtn.style.display = currentView === "sections" ? "none" : "inline-block";
       searchInput.style.display = currentView === "content" ? "inline-block" : "none";
 
-      if (currentView === "sections") {
-        breadcrumb.innerHTML = "<span>القائمة الرئيسية</span> — اختر القسم";
-        stats.textContent = "";
-        return;
-      }
-
+      if (currentView === "sections") { breadcrumb.innerHTML = "<span>القائمة الرئيسية</span> — اختر القسم"; stats.textContent = ""; return; }
       const secLabel = SECTION_LABELS[activeSection] || "";
 
       if (currentView === "subjects") {
@@ -1391,44 +1433,29 @@
         subjectsView.innerHTML = SUBJECTS.map((s) => {
           const items = getMergedSectionList(activeSection, s.id);
           const avail = items.filter((x) => x.available).length;
-          return `
-            <button class="subject-card" type="button" onclick="chooseSubject('${s.id}')">
-              <span class="subject-card__name">${s.label}</span>
-              <span class="subject-card__hint">${avail} متاح من ${items.length}</span>
-            </button>
-          `;
+          return `<button class="subject-card" type="button" onclick="chooseSubject('${s.id}')"><span class="subject-card__name">${s.label}</span><span class="subject-card__hint">${avail} متاح من ${items.length}</span></button>`;
         }).join("");
         return;
       }
 
       const subjObj = SUBJECTS.find((s) => s.id === activeSubject);
       breadcrumb.innerHTML = `${secLabel} ← ${subjObj?.label || ""} ← <span>المحتوى</span>`;
-
-      const list = getMergedSectionList(activeSection, activeSubject)
-        .filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
+      const list = getMergedSectionList(activeSection, activeSubject).filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
       stats.textContent = `${list.filter((x) => x.available).length} متاح من ${list.length}`;
-
       const grid = document.getElementById("contentGrid");
       const lbSec = document.getElementById("leaderboardSection");
-
-      if (activeSection === "exams") loadLeaderboard(activeSubject);
-      else lbSec.style.display = "none";
-
-      if (!list.length) {
-        grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${secLabel} — ${subjObj?.label || ""}</h3><p>لا توجد محاضرات مطابقة.</p></div>`;
-        return;
-      }
+      if (activeSection === "exams") loadLeaderboard(activeSubject); else lbSec.style.display = "none";
+      if (!list.length) { grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${secLabel} — ${subjObj?.label || ""}</h3><p>لا توجد محاضرات مطابقة.</p></div>`; return; }
 
       if (activeSection === "exams") {
-        grid.innerHTML = list.map((item, idx) => `
-          <article class="card">
-            <span class="card__subj">${subjObj.label}</span>
-            <h3 class="card__title">${item.title}</h3>
-            <span class="card__status">${item.available ? "جاهز للبدء" : "قيد الرفع"}</span>
-            <div class="card__actions"><button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button></div>
-          </article>
-        `).join("");
-        grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)])));
+        grid.innerHTML = list.map((item, idx) => {
+          const saved = item.available ? getSavedExamProgress(item) : null;
+          const statusText = !item.available ? "قيد الرفع" : (saved ? `متوقف عند سؤال ${Number(saved.index || 0) + 1}` : "جاهز للبدء");
+          return `<article class="card"><span class="card__subj">${subjObj.label}</span><h3 class="card__title">${item.title}</h3><span class="card__status">${statusText}</span><div class="card__actions">${saved ? `<button class="btn btn--success" data-resume="${idx}" type="button">استئناف</button><button class="btn" data-fresh="${idx}" type="button">بدء جديد</button>` : `<button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button>`}</div></article>`;
+        }).join("");
+        grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)], false)));
+        grid.querySelectorAll("[data-resume]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.resume)], false)));
+        grid.querySelectorAll("[data-fresh]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.fresh)], true)));
         return;
       }
 
@@ -1440,15 +1467,17 @@
           ${activeSection === "summaries" && item.available ? `<img class="card__thumb" src="${item.url}" alt="${item.title}" loading="lazy" />` : ""}
           <div class="card__actions">
             <button class="btn btn--primary" data-open="${idx}" type="button" ${item.available ? "" : "disabled"}>فتح</button>
-            ${(activeSection === "pdf" || activeSection === "summaries") && item.available ? `<a class="btn" href="${item.url}" download>تحميل</a>` : ""}
+            ${(activeSection === "pdf" || activeSection === "summaries") && item.available ? `<a class="btn" href="${item.url}" download data-dl="${idx}">تحميل</a>` : ""}
           </div>
         </article>
       `).join("");
       grid.querySelectorAll("[data-open]").forEach((btn) => btn.addEventListener("click", () => openViewer(list[Number(btn.dataset.open)], activeSection)));
+      grid.querySelectorAll("[data-dl]").forEach((a) => a.addEventListener("click", () => trackEvent("download", list[Number(a.dataset.dl)])));
     }
 
     document.getElementById("closeViewerBtn")?.addEventListener("click", () => {
       if (typeof activeExamCleanup === "function") activeExamCleanup();
+      if (typeof activeLectureCleanup === "function") { activeLectureCleanup(); activeLectureCleanup = null; }
       if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
       document.getElementById("viewerBody").innerHTML = "";
       document.getElementById("viewerDialog")?.close();
@@ -1470,15 +1499,9 @@
       })();
 
       sb.auth.onAuthStateChange(async (event, session) => {
-        if (event === "PASSWORD_RECOVERY") {
-          document.getElementById("resetOverlay").style.display = "flex";
-          return;
-        }
+        if (event === "PASSWORD_RECOVERY") { document.getElementById("resetOverlay").style.display = "flex"; return; }
         if (event === "TOKEN_REFRESHED" || event === "USER_UPDATED") return;
-        if (event === "SIGNED_OUT") {
-          handleLogout();
-          return;
-        }
+        if (event === "SIGNED_OUT") { handleLogout(); return; }
         const profileModalOpen = document.getElementById("profileModal")?.style.display === "flex";
         if (session && session.user) {
           if (currentUser && currentUser.id === session.user.id && profileModalOpen) return;
