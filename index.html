@@ -234,11 +234,40 @@
     .admin-table th, .admin-table td { border-bottom: 1px solid rgba(255,255,255,0.12); padding: 7px 6px; text-align: right; }
     .admin-table th { color: var(--cyan); }
 
-    .lb-box {
-      margin-top: 20px; background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 18px;
+    .lb-fab {
+      position: fixed; bottom: 72px; left: 16px; z-index: 9400;
+      display: none; align-items: center; gap: 6px;
+      padding: 11px 16px; border-radius: 999px;
+      background: var(--gold); color: #070b14;
+      border: 0; font-family: inherit; font-size: 14px; font-weight: 900;
+      cursor: pointer; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5);
     }
-    .lb-title { margin: 0 0 12px; font-size: 20px; font-weight: 900; color: var(--gold); }
+    .lb-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+    .lb-tab {
+      flex: 1; padding: 9px; border-radius: 10px;
+      border: 1px solid var(--border); background: rgba(7, 11, 20, 0.8);
+      color: var(--muted); font-family: inherit; font-size: 13px; font-weight: 800; cursor: pointer;
+    }
+    .lb-tab.active { background: var(--cyan); color: #070b14; border-color: transparent; }
+
+    .setup-diffs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0 14px; }
+    .setup-diff-btn {
+      padding: 11px 8px; border-radius: 10px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--text); font-family: inherit; font-weight: 800; cursor: pointer;
+    }
+    .setup-diff-btn.active { background: var(--cyan); color: #070b14; border-color: transparent; }
+
+    .append-bar {
+      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      margin: 14px 0 18px; padding: 12px 14px; border-radius: 12px;
+      background: rgba(15, 23, 42, 0.9); border: 1px solid var(--border);
+    }
+    .append-bar input {
+      width: 110px; padding: 8px 10px; border-radius: 10px;
+      border: 1px solid var(--border); background: #070b14; color: var(--text);
+      font-family: inherit; font-weight: 800;
+    }
+
     .lb-row {
       display: flex; align-items: center; justify-content: space-between; gap: 10px;
       padding: 10px 12px; border-radius: 12px; background: rgba(7, 11, 20, 0.72);
@@ -357,10 +386,6 @@
 
     <section id="contentView" style="display:none;">
       <div class="grid" id="contentGrid"></div>
-      <section id="leaderboardSection" class="lb-box" style="display:none;">
-        <h3 id="leaderboardTitle" class="lb-title">🏆 لوحة ترتيب الطلاب</h3>
-        <div id="leaderboardList">جاري تحميل الترتيب...</div>
-      </section>
     </section>
   </main>
 
@@ -368,6 +393,42 @@
     <span>MARK NUB • Developer: MARK</span>
     <a id="footerWaLink" class="wa-btn" target="_blank" rel="noopener">واتساب (+639078069898)</a>
   </footer>
+
+  <button id="lbFabBtn" class="lb-fab" type="button" onclick="openLeaderboardModal()">🏆 الترتيب</button>
+
+  <div id="leaderboardModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="ترتيب الطلاب">
+    <div class="auth-card" style="max-width:520px; max-height:86vh; overflow-y:auto;">
+      <h3 id="lbModalTitle" style="color:var(--gold);">🏆 ترتيب الطلاب</h3>
+      <div class="lb-tabs">
+        <button class="lb-tab" data-diff="easy" type="button" onclick="switchLbDifficulty('easy')">سهل</button>
+        <button class="lb-tab active" data-diff="medium" type="button" onclick="switchLbDifficulty('medium')">متوسط</button>
+        <button class="lb-tab" data-diff="hard" type="button" onclick="switchLbDifficulty('hard')">صعب</button>
+      </div>
+      <div id="lbModalList">جاري التحميل...</div>
+      <button class="btn" style="width:100%; margin-top:12px;" type="button" onclick="closeLeaderboardModal()">إغلاق</button>
+    </div>
+  </div>
+
+  <div id="quizSetupModal" class="auth-overlay" style="display:none;" role="dialog" aria-label="إعداد الكويز">
+    <div class="auth-card" style="max-width:440px;">
+      <h3 id="quizSetupTitle" style="color:var(--cyan);">إعداد الكويز</h3>
+      <p class="auth-sub" id="quizSetupBankInfo">جاري فحص بنك الأسئلة...</p>
+
+      <label class="field-label">اختر مستوى الصعوبة</label>
+      <div class="setup-diffs">
+        <button class="setup-diff-btn" data-qdiff="easy" type="button" onclick="selectQuizDifficulty('easy')">سهل</button>
+        <button class="setup-diff-btn active" data-qdiff="medium" type="button" onclick="selectQuizDifficulty('medium')">متوسط</button>
+        <button class="setup-diff-btn" data-qdiff="hard" type="button" onclick="selectQuizDifficulty('hard')">صعب</button>
+      </div>
+
+      <label class="field-label" for="quizCountInput">عدد الأسئلة (الحد الأدنى 30)</label>
+      <input id="quizCountInput" type="number" min="1" value="30" />
+
+      <div id="quizSetupMsg" class="auth-msg"></div>
+      <button id="startConfiguredQuizBtn" class="btn btn--primary" style="width:100%;" type="button">ابدأ الكويز</button>
+      <button class="btn" style="width:100%; margin-top:8px;" type="button" onclick="closeQuizSetupModal()">إلغاء</button>
+    </div>
+  </div>
 
   <div id="authOverlay" class="auth-overlay" role="dialog" aria-label="تسجيل الدخول">
     <div class="auth-card">
@@ -595,6 +656,11 @@
     let adminProfilesCache = [];
     let profileRequiredMode = false;
 
+    let activeLbDiff = "medium";
+    let pendingQuizExam = null;
+    let pendingQuizPool = [];
+    let selectedQuizDifficulty = "medium";
+
     function isAdminUser() {
       return (currentUser?.email || "").toLowerCase() === ADMIN_EMAIL;
     }
@@ -725,6 +791,22 @@
       return { options: items.map((x) => x.text), answer: nextAns >= 0 ? nextAns : 0 };
     }
 
+    function prepareQuestionItem(q) {
+      const rawOpts = q.options || q.opts || [];
+      const rawAns = Number(q.answer ?? q.ans ?? 0);
+      const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
+      const qEn = cleanDisplayText(q.question_en || "");
+      const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
+      const expEn = cleanDisplayText(q.explanation_en || "");
+      const diff = String(q.difficulty || q.level || "medium").toLowerCase();
+      const qKey = normalizeKey(qAr || qEn) || JSON.stringify([qAr, qEn, rawOpts]);
+      if (q.type === "tf" || rawOpts.length === 2) {
+        return { ...q, _key: qKey, difficulty: diff, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
+      }
+      const shuffled = shuffleOptions(rawOpts, rawAns);
+      return { ...q, _key: qKey, difficulty: diff, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
+    }
+
     function getUserStorageKey(prefix, id) {
       return `mark_nub_${prefix}_${currentUser?.id || "guest"}_${encodeURIComponent(id)}`;
     }
@@ -756,7 +838,7 @@
             item_id: entry.item_id,
             item_title: entry.item_title
           });
-        } catch { /* fallback to local log */ }
+        } catch {}
       }
     }
 
@@ -860,6 +942,7 @@
       document.body.classList.remove("capture-shielded", "anti-capture-active");
       document.getElementById("profileModal").style.display = "none";
       document.getElementById("adminPanelBtn").style.display = "none";
+      document.getElementById("lbFabBtn").style.display = "none";
       document.getElementById("userBadge").textContent = "غير مسجل";
       bindAvatarImg(document.getElementById("headerAvatarImg"), "");
       setPlatformLocked(true);
@@ -992,30 +1075,55 @@
       finally { btn.disabled = false; }
     }
 
-    async function saveExamScore(examTitle, score, total, durationSec) {
+    async function saveExamScore(examTitle, score, total, durationSec, difficulty = "medium") {
       if (!sb || !currentUser) return;
+      const diff = ["easy", "medium", "hard"].includes(difficulty) ? difficulty : "medium";
+      const taggedTitle = examTitle.includes(`[${diff}]`) ? examTitle : `${examTitle} [${diff}]`;
       const percent = total > 0 ? Number(((score / total) * 100).toFixed(2)) : 0;
-      await sb.from("exam_scores").insert({ user_id: currentUser.id, subject_id: activeSubject, exam_title: examTitle, score, total, percent, duration_sec: durationSec });
-      await trackEvent("finish_exam", { id: examTitle, title: examTitle, subject: activeSubject });
-      await loadLeaderboard(activeSubject);
+      await sb.from("exam_scores").insert({ user_id: currentUser.id, subject_id: activeSubject, exam_title: taggedTitle, score, total, percent, duration_sec: durationSec });
+      await trackEvent("finish_exam", { id: taggedTitle, title: taggedTitle, subject: activeSubject });
+      if (document.getElementById("leaderboardModal").style.display === "flex") {
+        await loadLeaderboard(activeSubject, activeLbDiff);
+      }
     }
 
-    async function loadLeaderboard(subjectId) {
-      const box = document.getElementById("leaderboardSection");
-      const listEl = document.getElementById("leaderboardList");
+    function openLeaderboardModal() {
+      document.getElementById("leaderboardModal").style.display = "flex";
+      loadLeaderboard(activeSubject, activeLbDiff);
+    }
+    function closeLeaderboardModal() {
+      document.getElementById("leaderboardModal").style.display = "none";
+    }
+    function switchLbDifficulty(diff) {
+      activeLbDiff = diff;
+      document.querySelectorAll(".lb-tab").forEach((b) => b.classList.toggle("active", b.dataset.diff === diff));
+      loadLeaderboard(activeSubject, diff);
+    }
+
+    async function loadLeaderboard(subjectId, difficulty = "medium") {
+      const listEl = document.getElementById("lbModalList");
       const subjObj = SUBJECTS.find((s) => s.id === subjectId);
-      document.getElementById("leaderboardTitle").textContent = `🏆 ترتيب الطلاب — ${subjObj?.label || ""}`;
-      box.style.display = "block";
+      const diffLabels = { easy: "سهل", medium: "متوسط", hard: "صعب" };
+      document.getElementById("lbModalTitle").textContent = `🏆 ترتيب الطلاب — ${subjObj?.label || ""} (${diffLabels[difficulty] || difficulty})`;
       if (!sb || !subjectId) { listEl.textContent = "غير متاح"; return; }
-      const { data: scores, error } = await sb.from("exam_scores").select("user_id, exam_title, score, total, percent, duration_sec, created_at").eq("subject_id", subjectId).order("percent", { ascending: false }).order("duration_sec", { ascending: true }).limit(50);
+      listEl.innerHTML = "<div style='text-align:center;color:#94a3b8;'>جاري تحميل الترتيب...</div>";
+
+      const { data: scores, error } = await sb.from("exam_scores").select("user_id, exam_title, score, total, percent, duration_sec, created_at").eq("subject_id", subjectId).order("percent", { ascending: false }).order("duration_sec", { ascending: true }).limit(100);
       if (error) { listEl.innerHTML = "<div style='color:#94a3b8;'>تعذر قراءة الترتيب.</div>"; return; }
+
+      const filtered = (scores || []).filter((r) => {
+        const title = String(r.exam_title || "").toLowerCase();
+        if (title.includes(`[${difficulty}]`) || title.includes(`(${difficulty})`)) return true;
+        return difficulty === "medium" && !title.includes("[easy]") && !title.includes("[hard]");
+      });
+
       const bestByUser = new Map();
-      (scores || []).forEach((row) => {
+      filtered.forEach((row) => {
         const prev = bestByUser.get(row.user_id);
         if (!prev || row.percent > prev.percent || (row.percent === prev.percent && row.duration_sec < prev.duration_sec)) bestByUser.set(row.user_id, row);
       });
       const topRows = [...bestByUser.values()].sort((a, b) => b.percent - a.percent || a.duration_sec - b.duration_sec).slice(0, 15);
-      if (!topRows.length) { listEl.innerHTML = "<div style='color:#94a3b8;'>لا توجد درجات مسجلة في هذه المادة بعد. كن الأول!</div>"; return; }
+      if (!topRows.length) { listEl.innerHTML = `<div style='text-align:center;color:#94a3b8;'>لا توجد درجات مسجلة لمستوى "${diffLabels[difficulty]}" بعد.</div>`; return; }
       const userIds = topRows.map((r) => r.user_id);
       const { data: profs } = await sb.from("profiles").select("id, full_name_en, username, avatar_url").in("id", userIds);
       const profMap = new Map((profs || []).map((p) => [p.id, p]));
@@ -1027,6 +1135,57 @@
         const avatar = p.avatar_url || DEFAULT_AVATAR_SVG;
         return `<div class="lb-row ${isMe ? "me" : ""}"><div class="lb-left"><div class="lb-rank">${medals[idx] || `#${idx + 1}`}</div><img class="lb-avatar" src="${avatar}" onerror="this.onerror=null;this.src='${DEFAULT_AVATAR_SVG}'" alt="avatar" /><div><div><b>${name}</b> ${isMe ? "<span style='color:#00d4ff;font-size:12px;'>(أنت)</span>" : ""}</div><div style="color:#94a3b8;font-size:12px;">${r.exam_title} • ${r.duration_sec || 0}ث</div></div></div><div class="lb-score">${r.score}/${r.total} (${r.percent}%)</div></div>`;
       }).join("");
+    }
+
+    function selectQuizDifficulty(diff) {
+      selectedQuizDifficulty = diff;
+      document.querySelectorAll(".setup-diff-btn").forEach((b) => b.classList.toggle("active", b.dataset.qdiff === diff));
+    }
+    function closeQuizSetupModal() {
+      pendingQuizExam = null;
+      pendingQuizPool = [];
+      document.getElementById("quizSetupModal").style.display = "none";
+    }
+
+    async function openQuizSetup(exam) {
+      if (!exam.available || !exam.url) return;
+      pendingQuizExam = exam;
+      selectedQuizDifficulty = "medium";
+      selectQuizDifficulty("medium");
+      document.getElementById("quizSetupTitle").textContent = `إعداد: ${exam.title}`;
+      document.getElementById("quizSetupBankInfo").textContent = "جاري تحميل بنك الأسئلة...";
+      document.getElementById("quizSetupMsg").textContent = "";
+      document.getElementById("quizSetupModal").style.display = "flex";
+
+      let rawQuestions = [];
+      try {
+        const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
+        const data = await res.json();
+        rawQuestions = Array.isArray(data) ? data : (data.questions || []);
+      } catch {
+        document.getElementById("quizSetupBankInfo").textContent = "تعذر قراءة ملف JSON.";
+        return;
+      }
+
+      pendingQuizPool = rawQuestions.map(prepareQuestionItem);
+      const minCount = Math.min(30, pendingQuizPool.length || 30);
+      const input = document.getElementById("quizCountInput");
+      input.value = String(minCount);
+      document.getElementById("quizSetupBankInfo").textContent = `إجمالي الأسئلة المتاحة في البنك: ${pendingQuizPool.length}`;
+
+      document.getElementById("startConfiguredQuizBtn").onclick = () => {
+        const requested = Math.max(1, Number(input.value || 30));
+        const matching = pendingQuizPool.filter((q) => q.difficulty === selectedQuizDifficulty);
+        const others = pendingQuizPool.filter((q) => q.difficulty !== selectedQuizDifficulty);
+        const ordered = [...matching, ...others].slice(0, Math.min(requested, pendingQuizPool.length));
+        if (!ordered.length) {
+          document.getElementById("quizSetupMsg").textContent = "لا توجد أسئلة متاحة.";
+          return;
+        }
+        const chosenExam = { ...pendingQuizExam, difficulty: selectedQuizDifficulty, fullPool: pendingQuizPool };
+        closeQuizSetupModal();
+        openExam(chosenExam, true, ordered);
+      };
     }
 
     async function logLectureView(item) {
@@ -1193,7 +1352,17 @@
       else requestDialogFullscreen();
     });
 
-    async function openExam(exam, forceFresh = false) {
+    async function fetchExamBankPool(exam) {
+      if (Array.isArray(exam.fullPool) && exam.fullPool.length) return exam.fullPool;
+      try {
+        const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
+        const data = await res.json();
+        const raw = Array.isArray(data) ? data : (data.questions || []);
+        return raw.map(prepareQuestionItem);
+      } catch { return []; }
+    }
+
+    async function openExam(exam, forceFresh = false, customQuestions = null) {
       if (!exam.available || !exam.url) return;
       if (typeof activeExamCleanup === "function") activeExamCleanup();
       if (typeof activeLectureCleanup === "function") { activeLectureCleanup(); activeLectureCleanup = null; }
@@ -1203,34 +1372,25 @@
       document.getElementById("viewerDownloadLink").style.display = "none";
       document.getElementById("viewerTabLink").style.display = "none";
       pauseBtn.style.display = "inline-block";
-      document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title}`;
+      const examDifficulty = exam.difficulty || "medium";
+      document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title} [${examDifficulty}]`;
       const body = document.getElementById("viewerBody");
       body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
       dlg.showModal();
       requestDialogFullscreen();
 
       const saved = forceFresh ? null : getSavedExamProgress(exam);
-      let preparedQuestions = saved?.preparedQuestions || [];
+      let preparedQuestions = Array.isArray(customQuestions) && customQuestions.length
+        ? customQuestions.map(prepareQuestionItem)
+        : (saved?.preparedQuestions || []).map(prepareQuestionItem);
+
       if (!preparedQuestions.length) {
-        let rawQuestions = [];
-        try {
-          const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
-          const data = await res.json();
-          rawQuestions = Array.isArray(data) ? data : (data.questions || []);
-        } catch { body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON.</p>"; pauseBtn.style.display = "none"; return; }
-        if (!rawQuestions.length) { body.innerHTML = "<p>ملف الامتحان لا يحتوي على أسئلة.</p>"; pauseBtn.style.display = "none"; return; }
-        preparedQuestions = rawQuestions.map((q) => {
-          const rawOpts = q.options || q.opts || [];
-          const rawAns = Number(q.answer ?? q.ans ?? 0);
-          const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
-          const qEn = cleanDisplayText(q.question_en || "");
-          const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
-          const expEn = cleanDisplayText(q.explanation_en || "");
-          if (q.type === "tf" || rawOpts.length === 2) return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
-          const shuffled = shuffleOptions(rawOpts, rawAns);
-          return { ...q, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
-        });
+        const pool = await fetchExamBankPool(exam);
+        if (!pool.length) { body.innerHTML = "<p>تعذر قراءة ملف الامتحان JSON أو لا يحتوي على أسئلة.</p>"; pauseBtn.style.display = "none"; return; }
+        preparedQuestions = pool;
       }
+
+      let fullBankPool = Array.isArray(exam.fullPool) && exam.fullPool.length ? exam.fullPool : null;
 
       const QUESTION_SECONDS = 120;
       const state = saved?.state && saved.state.length === preparedQuestions.length
@@ -1247,6 +1407,7 @@
           index,
           state,
           preparedQuestions,
+          difficulty: examDifficulty,
           elapsedBeforePause: Math.max(elapsedBeforePause, Math.round((Date.now() - examStartedAt) / 1000)),
           savedAt: new Date().toISOString()
         };
@@ -1256,6 +1417,52 @@
       function stopTimers() {
         if (timerId) { clearInterval(timerId); timerId = null; }
         if (autoNextId) { clearTimeout(autoNextId); autoNextId = null; }
+      }
+
+      async function appendMoreQuestions(extraCount) {
+        const addNum = Math.max(1, Number(extraCount || 10));
+        if (!fullBankPool) fullBankPool = await fetchExamBankPool(exam);
+        const existingKeys = new Set(preparedQuestions.map((q) => q._key || normalizeKey(q.question_ar || q.question_en || "")));
+        const unused = fullBankPool.filter((q) => !existingKeys.has(q._key));
+        const matching = unused.filter((q) => q.difficulty === examDifficulty);
+        const others = unused.filter((q) => q.difficulty !== examDifficulty);
+        const candidates = [...matching, ...others].slice(0, addNum);
+        if (!candidates.length) {
+          const stEl = document.getElementById("appendStatusMsg");
+          if (stEl) stEl.textContent = "لا توجد أسئلة إضافية غير مستخدمة في البنك حاليًا.";
+          return;
+        }
+        const prevLen = preparedQuestions.length;
+        preparedQuestions.push(...candidates);
+        candidates.forEach(() => state.push({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+        scoreSubmitted = false;
+        persistPauseState();
+        index = prevLen;
+        renderQuestion();
+      }
+
+      function renderAppendBar(context = "running") {
+        const label = context === "summary" ? "زوّد أسئلة وكمل في نفس الامتحان:" : "إضافة أسئلة للجلسة:";
+        return `
+          <div class="append-bar">
+            <span style="font-weight:800;color:var(--cyan);font-size:13px;">${label}</span>
+            <input id="appendCountInput" type="number" min="1" value="10" />
+            <button class="btn btn--warning" id="appendSubmitBtn" type="button" style="flex:0 0 auto;">إضافة</button>
+            <button class="btn" type="button" data-quick-add="10" style="flex:0 0 auto;">+10</button>
+            <button class="btn" type="button" data-quick-add="20" style="flex:0 0 auto;">+20</button>
+            <span id="appendStatusMsg" style="font-size:12px;color:var(--gold);font-weight:700;"></span>
+          </div>
+        `;
+      }
+
+      function bindAppendBarEvents() {
+        document.getElementById("appendSubmitBtn")?.addEventListener("click", () => {
+          const v = document.getElementById("appendCountInput")?.value;
+          appendMoreQuestions(v);
+        });
+        body.querySelectorAll("[data-quick-add]").forEach((btn) => {
+          btn.addEventListener("click", () => appendMoreQuestions(Number(btn.dataset.quickAdd)));
+        });
       }
 
       activeExamPauseHandler = () => {
@@ -1282,9 +1489,10 @@
         body.innerHTML = `
           ${saved ? `<div class="resume-hint">▶ تم استئناف الامتحان من السؤال ${index + 1} (محفوظ مسبقًا)</div>` : ""}
           <div class="exam-meta">
-            <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${typeLabel}</span>
+            <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${typeLabel} • [${examDifficulty}]</span>
             <strong id="qTimer" class="exam-timer">⏱ ${formatTime(st.timeLeft)}</strong>
           </div>
+          ${renderAppendBar("running")}
           <div class="q-card">
             <div class="q-text-ar">${q.question_ar}</div>
             ${q.question_en ? `<div class="q-text-en" dir="ltr">${q.question_en}</div>` : ""}
@@ -1307,6 +1515,8 @@
             <button class="btn btn--primary" id="nextQBtn" type="button">${index === preparedQuestions.length - 1 ? "النتيجة" : "السؤال التالي"}</button>
           </div>
         `;
+
+        bindAppendBarEvents();
 
         if (!st.locked) {
           timerId = setInterval(() => {
@@ -1335,8 +1545,21 @@
         const correctCount = preparedQuestions.reduce((acc, q, i) => acc + (state[i].locked && state[i].picked === Number(q.answer ?? 0) ? 1 : 0), 0);
         const unanswered = state.filter((s) => s.picked === null).length;
         const durationSec = Math.max(1, Math.round((Date.now() - examStartedAt) / 1000));
-        if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec); }
-        body.innerHTML = `<div class="q-card" style="text-align:center;"><h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3><p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p><p style="color:var(--gold);font-size:16px;">تم تسجيل درجتك في لوحة الترتيب التنافسية 🏆</p><p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p></div><div class="exam-nav"><button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button><button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button></div>`;
+        if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec, examDifficulty); }
+        body.innerHTML = `
+          <div class="q-card" style="text-align:center;">
+            <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان [${examDifficulty}]</h3>
+            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p>
+            <p style="color:var(--gold);font-size:16px;">تم تسجيل درجتك في لوحة الترتيب التنافسية 🏆</p>
+            <p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
+          </div>
+          ${renderAppendBar("summary")}
+          <div class="exam-nav">
+            <button class="btn" id="reviewExamBtn" type="button">مراجعة الأسئلة</button>
+            <button class="btn btn--primary" id="retryExamBtn" type="button">إعادة الامتحان</button>
+          </div>
+        `;
+        bindAppendBarEvents();
         document.getElementById("reviewExamBtn")?.addEventListener("click", () => { index = 0; renderQuestion(); });
         document.getElementById("retryExamBtn")?.addEventListener("click", () => {
           state.forEach((s) => { s.picked = null; s.locked = false; s.timeLeft = QUESTION_SECONDS; s.timedOut = false; });
@@ -1419,12 +1642,14 @@
       const breadcrumb = document.getElementById("breadcrumb");
       const searchInput = document.getElementById("searchInput");
       const stats = document.getElementById("stats");
+      const lbFab = document.getElementById("lbFabBtn");
 
       sectionsView.style.display = currentView === "sections" ? "grid" : "none";
       subjectsView.style.display = currentView === "subjects" ? "grid" : "none";
       contentView.style.display = currentView === "content" ? "block" : "none";
       backBtn.style.display = currentView === "sections" ? "none" : "inline-block";
       searchInput.style.display = currentView === "content" ? "inline-block" : "none";
+      lbFab.style.display = (currentView === "content" && activeSection === "exams") ? "inline-flex" : "none";
 
       if (currentView === "sections") { breadcrumb.innerHTML = "<span>القائمة الرئيسية</span> — اختر القسم"; stats.textContent = ""; return; }
       const secLabel = SECTION_LABELS[activeSection] || "";
@@ -1445,8 +1670,6 @@
       const list = getMergedSectionList(activeSection, activeSubject).filter((x) => !searchQuery || x.title.toLowerCase().includes(searchQuery.toLowerCase()));
       stats.textContent = `${list.filter((x) => x.available).length} متاح من ${list.length}`;
       const grid = document.getElementById("contentGrid");
-      const lbSec = document.getElementById("leaderboardSection");
-      if (activeSection === "exams") loadLeaderboard(activeSubject); else lbSec.style.display = "none";
       if (!list.length) { grid.innerHTML = `<div class="empty-box" style="grid-column:1/-1;"><h3>${secLabel} — ${subjObj?.label || ""}</h3><p>لا توجد محاضرات مطابقة.</p></div>`; return; }
 
       if (activeSection === "exams") {
@@ -1455,9 +1678,9 @@
           const statusText = !item.available ? "قيد الرفع" : (saved ? `متوقف عند سؤال ${Number(saved.index || 0) + 1}` : "جاهز للبدء");
           return `<article class="card"><span class="card__subj">${subjObj.label}</span><h3 class="card__title">${item.title}</h3><span class="card__status">${statusText}</span><div class="card__actions">${saved ? `<button class="btn btn--success" data-resume="${idx}" type="button">استئناف</button><button class="btn" data-fresh="${idx}" type="button">بدء جديد</button>` : `<button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button>`}</div></article>`;
         }).join("");
-        grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.exam)], false)));
+        grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openQuizSetup(list[Number(btn.dataset.exam)])));
         grid.querySelectorAll("[data-resume]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.resume)], false)));
-        grid.querySelectorAll("[data-fresh]").forEach((btn) => btn.addEventListener("click", () => openExam(list[Number(btn.dataset.fresh)], true)));
+        grid.querySelectorAll("[data-fresh]").forEach((btn) => btn.addEventListener("click", () => openQuizSetup(list[Number(btn.dataset.fresh)])));
         return;
       }
 
