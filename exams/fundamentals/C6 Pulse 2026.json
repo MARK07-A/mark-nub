@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which heart chamber's contraction forces waves of blood through the arteries to create the pulse?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as preparing the Pulse lecture PDF?",
+    "options": [
+      "Prof. Dr. Manal Salah",
+      "Dr. Rasha Mohamed",
+      "Dr. Yosreah Mohamed",
+      "Fady Magdy"
+    ],
+    "answer": 0,
+    "explanation_en": "The title slide credits Prof. Dr. Manal Salah of Ain Shams University."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which heart chamber's contraction forces blood waves through arteries?",
+    "options": [
+      "Left ventricle",
+      "Right atrium",
+      "Left atrium",
+      "Right ventricle"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines pulse as waves of blood forced through arteries by left ventricular contraction."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which brainstem centers control the heart through autonomic innervation?",
+    "options": [
+      "Cardiac centers",
+      "Respiratory pons",
+      "Thalamic nuclei",
+      "Cortical gyri"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac centers in the medulla of the brainstem control the heart via sympathetic or parasympathetic innervation."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which three characteristics of pulse are listed in the lecture?",
+    "options": [
+      "Rate, rhythm, vol",
+      "Speed, tone, heat",
+      "Rate, flow, sound",
+      "Depth, gasp, tint"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse characteristics are rate/frequency, rhythm/regularity, and volume/amplitude/strength."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the normal adult heart rate range in the age table?",
+    "options": [
+      "60-100/min",
+      "120-160/min",
+      "90-140/min",
+      "40-60/min"
+    ],
+    "answer": 0,
+    "explanation_en": "The table lists adolescents to adults as 60-100 beats/min."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the infant (1 month to 1 year) heart rate range?",
+    "options": [
+      "120-160/min",
+      "90-140/min",
+      "80-110/min",
+      "75-100/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Infants (1m-1yr) have a listed range of 120-160 beats/min."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the toddler (1-3 years) heart rate range?",
+    "options": [
+      "90-140/min",
+      "120-160/min",
+      "80-110/min",
+      "60-100/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Toddlers (1-3yr) have a listed range of 90-140 beats/min."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the preschool (3-6 years) heart rate range?",
+    "options": [
+      "80-110/min",
+      "120-160/min",
+      "90-140/min",
+      "75-100/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Preschool children (3-6yr) have a listed range of 80-110 beats/min."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the school-age (6-12 years) heart rate range?",
+    "options": [
+      "75-100/min",
+      "120-160/min",
+      "90-140/min",
+      "60-100/min"
+    ],
+    "answer": 0,
+    "explanation_en": "School-age children (6-12yr) have a listed range of 75-100 beats/min."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Approximately how much does pulse rate rise per degree of temperature elevation?",
+    "options": [
+      "10 beats/min",
+      "2 beats/min",
+      "25 beats/min",
+      "1 beat/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse rate rises about 10 beats/min for every degree of temperature elevation."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which drug is given as a positive chronotropic example?",
+    "options": [
+      "Atropine",
+      "Digitalis",
+      "Lanoxin",
+      "Warfarin"
+    ],
+    "answer": 0,
+    "explanation_en": "Positive chronotropic drugs increase pulse rate, such as atropine."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which drug is given as a negative chronotropic example?",
+    "options": [
+      "Digitalis",
+      "Atropine",
+      "Epinephrine",
+      "Salbutamol"
+    ],
+    "answer": 0,
+    "explanation_en": "Negative chronotropic drugs decrease pulse rate, such as digitalis (lanoxin)."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the adult threshold defining tachycardia?",
+    "options": [
+      "Above 100 bpm",
+      "Below 60 bpm",
+      "Above 80 bpm",
+      "Below 70 bpm"
+    ],
+    "answer": 0,
+    "explanation_en": "Tachycardia is an abnormally elevated pulse rate above 100 bpm in adults."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the adult threshold defining bradycardia?",
+    "options": [
+      "Below 60 bpm",
+      "Above 100 bpm",
+      "Below 80 bpm",
+      "Above 90 bpm"
+    ],
+    "answer": 0,
+    "explanation_en": "Bradycardia is an abnormally slow pulse rate below 60 bpm in adults."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How is pulse deficit defined in the lecture?",
+    "options": [
+      "Apical minus radial",
+      "Systolic minus dias",
+      "HR minus RR",
+      "Left minus right"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse deficit is the difference between the apical and radial pulse rates."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which diagnostic test may be ordered to document arrhythmia?",
+    "options": [
+      "ECG",
+      "MRI",
+      "X-ray",
+      "EEG"
+    ],
+    "answer": 0,
+    "explanation_en": "To document arrhythmia, a physician may order an electrocardiogram (ECG)."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term is listed as a synonym for abnormal rhythm?",
+    "options": [
+      "Dysrhythmia",
+      "Bradypnea",
+      "Cyanosis",
+      "Orthopnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Abnormal rhythm is called arrhythmia or dysrhythmia."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which descriptive grade is NOT listed for pulse strength?",
+    "options": [
+      "Normal",
+      "Thready",
+      "Weak",
+      "Spongy"
+    ],
+    "answer": 3,
+    "explanation_en": "Pulse strength may be graded or described as normal, thready, weak, or bounding."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which two main methods are listed for pulse assessment?",
+    "options": [
+      "Palpation; auscult",
+      "Percussion; MRI",
+      "Biopsy; Doppler",
+      "Spirometry; CT"
+    ],
+    "answer": 0,
+    "explanation_en": "Methods for pulse assessment are palpation and auscultation."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which fingers are used to palpate the pulse in the lecture?",
+    "options": [
+      "Middle three tips",
+      "Thumb and index",
+      "Pinky only",
+      "Knuckles flat"
+    ],
+    "answer": 0,
+    "explanation_en": "The pulse is palpated with the tip of the middle three fingers of one hand."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which stethoscope part auscultates bowel, lung, and heart sounds?",
+    "options": [
+      "Diaphragm",
+      "Bell",
+      "Earpiece",
+      "Tubing"
+    ],
+    "answer": 0,
+    "explanation_en": "Bowel, lung, and heart sounds are auscultated using the diaphragm."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which stethoscope part auscultates heart and vascular sounds?",
+    "options": [
+      "Bell",
+      "Diaphragm",
+      "Chest clip",
+      "Clamp"
+    ],
+    "answer": 0,
+    "explanation_en": "Heart and vascular sounds are auscultated using the bell."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which pulse site is NOT listed on the Pulse sites slide?",
+    "options": [
+      "Temporal",
+      "Carotid",
+      "Femoral",
+      "Hepatic"
+    ],
+    "answer": 3,
+    "explanation_en": "Listed sites are temporal, carotid, ulnar, brachial, radial, femoral, popliteal, posterior tibial, and dorsalis pedis."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which pattern has a premature beat alternating with one normal sinus beat?",
+    "options": [
+      "Bigeminy",
+      "Trigeminy",
+      "Bradycardia",
+      "Tachycardia"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulsus bigeminus (bigeminy) is a premature weak beat alternating with a normal sinus beat."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which pattern has a premature beat alternating with two normal sinus beats?",
+    "options": [
+      "Trigeminy",
+      "Bigeminy",
+      "Deficit",
+      "Bounding"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulsus trigeminus (trigeminy) is a premature beat alternating with two normal sinus beats."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the most common site for routine pulse assessment?",
+    "options": [
+      "Radial",
+      "Femoral",
+      "Carotid",
+      "Temporal"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 182 lists radial as the most common site for routine pulse assessment."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "A pulse rate of 110 bpm in an adult is classified as:",
+    "options": [
+      "Tachycardia",
+      "Bradycardia",
+      "Dysrhythmia",
+      "Apnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 183 identifies 110 bpm as tachycardia."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which vessel carries oxygenated blood from the lungs to the left atrium?",
+    "options": [
+      "Pulmonary vein",
+      "Pulmonary artery",
+      "Aorta",
+      "Vena cava"
+    ],
+    "answer": 0,
+    "explanation_en": "The heart diagram labels pulmonary vein entering the left atrium."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which valve lies between the left atrium and left ventricle?",
+    "options": [
+      "Mitral valve",
+      "Tricuspid valve",
+      "Pulmonary valve",
+      "Aortic valve"
+    ],
+    "answer": 0,
+    "explanation_en": "The heart diagram labels the mitral valve between the left atrium and left ventricle."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which valve lies between the right atrium and right ventricle?",
+    "options": [
+      "Tricuspid valve",
+      "Mitral valve",
+      "Aortic valve",
+      "Pulmonary valve"
+    ],
+    "answer": 0,
+    "explanation_en": "The heart diagram labels the tricuspid valve between the right atrium and right ventricle."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which large vessel carries deoxygenated blood from the lower body?",
+    "options": [
+      "Inferior vena cava",
+      "Superior vena cava",
+      "Aorta",
+      "Carotid artery"
+    ],
+    "answer": 0,
+    "explanation_en": "The heart diagram labels the inferior vena cava entering the right atrium."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How does hemorrhage affect the pulse rate?",
+    "options": [
+      "Increases rate",
+      "Decreases rate",
+      "Stops recoil",
+      "No change"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood loss increases sympathetic stimulation, increasing pulse rate."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How do rest and sleep affect pulse rate compared with exercise?",
+    "options": [
+      "Decrease rate",
+      "Increase rate",
+      "Double rate",
+      "Freeze rate"
+    ],
+    "answer": 0,
+    "explanation_en": "Exercise increases pulse rate, while rest and sleep decrease it."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which foot pulse site is listed at the bottom of the diagram?",
+    "options": [
+      "Dorsalis pedis",
+      "Brachial",
+      "Temporal",
+      "Ulnar"
+    ],
+    "answer": 0,
+    "explanation_en": "Posterior tibial and dorsalis pedis are the foot/ankle pulse sites listed."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which knee-area pulse site is listed in the lecture?",
+    "options": [
+      "Popliteal",
+      "Radial",
+      "Carotid",
+      "Temporal"
+    ],
+    "answer": 0,
+    "explanation_en": "Popliteal is listed among the peripheral pulse sites."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which groin-area pulse site is listed in the lecture?",
+    "options": [
+      "Femoral",
+      "Ulnar",
+      "Temporal",
+      "Dorsalis"
+    ],
+    "answer": 0,
+    "explanation_en": "Femoral is listed among the pulse sites."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which neck pulse site is listed in the lecture?",
+    "options": [
+      "Carotid",
+      "Popliteal",
+      "Femoral",
+      "Radial"
+    ],
+    "answer": 0,
+    "explanation_en": "Carotid is listed among the pulse sites."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which arm pulse site is listed alongside radial and ulnar?",
+    "options": [
+      "Brachial",
+      "Femoral",
+      "Popliteal",
+      "Carotid"
+    ],
+    "answer": 0,
+    "explanation_en": "Brachial, radial, and ulnar are upper-limb pulse sites listed on slide 176."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How do stress and emotions affect overall heart activity?",
+    "options": [
+      "Increase activity",
+      "Stop activity",
+      "Lower BP only",
+      "No effect"
+    ],
+    "answer": 0,
+    "explanation_en": "Stress and emotions increase the overall activity of the heart."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which disease is listed as decreasing pulse rate?",
+    "options": [
+      "Heart block",
+      "Infection",
+      "Anemia",
+      "Thyrotoxicosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 168 notes heart block can decrease pulse rate, whereas infection, thyrotoxicosis, PE, and anemia increase it."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Pulse rate generally decreases as age increases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 163 states pulse rate decreases with increase in age."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Standing or sitting pulse rate is typically higher than lying down.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 167 states pulse rate in standing or sitting is higher than lying down."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Auscultation of the apical pulse uses a stethoscope.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 174 states auscultation of apical pulse by a stethoscope gives accurate rate assessment."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A pulse deficit is assessed by comparing radial and apical rates.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 170 specifies assessing radial and apical rates and comparing them."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Atropine is a negative chronotropic drug.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Atropine is a positive chronotropic drug that increases pulse rate."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Digitalis (lanoxin) is a negative chronotropic drug.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 166 lists digitalis (lanoxin) as a negative chronotropic drug."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Adult bradycardia is defined as a pulse rate above 100 bpm.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Adult bradycardia is below 60 bpm; above 100 bpm is tachycardia."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Bounding is one of the terms listed for pulse strength.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 171 lists normal, thready, weak, and bounding."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Pulmonary conditions causing poor oxygenation can increase pulse rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 167 notes diseases causing poor oxygenation increase pulse rate."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "The lecture lists both ventricular tachycardia and atrial fibrillation in its objectives.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 157 includes both in the objectives list."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does a pulse deficit occur according to slide 170?",
+    "options": [
+      "Inefficient beat",
+      "Wide cuff",
+      "Cold skin",
+      "Deep breath"
+    ],
+    "answer": 0,
+    "explanation_en": "An inefficient heart contraction fails to transmit a pulse wave to the peripheral pulse site."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "When is apical auscultation especially useful according to slide 174?",
+    "options": [
+      "Irregular rhythm",
+      "Normal resting",
+      "Post-meal only",
+      "Routine check"
+    ],
+    "answer": 0,
+    "explanation_en": "It is useful when peripheral pulses are difficult to assess or when rhythm is irregular."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the lecture explain the sex difference in pulse rate?",
+    "options": [
+      "Female slightly up",
+      "Male much higher",
+      "Identical rates",
+      "Zero after 20"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 164 states female pulse rate is slightly more than male until menopause."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pressure is used during palpation to locate strongest pulsation?",
+    "options": [
+      "Light pressure",
+      "Firm crushing",
+      "No contact",
+      "Vibration"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 173 instructs using light pressure to locate the area of strongest pulsation."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which disease group is listed as increasing pulse rate on slide 168?",
+    "options": [
+      "Infection; anemia",
+      "Heart block only",
+      "Hypothermia",
+      "Sleep apnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 168 lists infection, thyrotoxicosis, pulmonary embolism, and anemia as increasing pulse rate."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two terms describe pulse volume in the lecture?",
+    "options": [
+      "Amplitude; streng",
+      "Rate; frequency",
+      "Rhythm; interval",
+      "Tone; pitch"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 162 lists volume, amplitude, or strength as the third pulse characteristic."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two terms describe pulse rhythm in the lecture?",
+    "options": [
+      "Regularity; time",
+      "Strength; recoil",
+      "Rate; volume",
+      "Apex; base"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 169 defines rhythm by time intervals between beats; abnormal rhythm is arrhythmia/dysrhythmia."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which contrast matches positive vs negative chronotropic drugs?",
+    "options": [
+      "Raise vs lower HR",
+      "Raise vs lower BP",
+      "Dry vs wet skin",
+      "Fast vs slow RR"
+    ],
+    "answer": 0,
+    "explanation_en": "Positive chronotropic drugs increase pulse rate; negative chronotropic drugs decrease it."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which physiological mechanism drives tachycardia during hemorrhage?",
+    "options": [
+      "Sympathetic surge",
+      "Vagal braking",
+      "Valvular leak",
+      "Venous pooling"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 166 states blood loss increases sympathetic stimulation, increasing pulse rate."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which stethoscope overlap appears in slide 175?",
+    "options": [
+      "Heart in both",
+      "Lungs in bell",
+      "Bowel in bell",
+      "No overlap"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 175 lists heart sounds under diaphragm and heart/vascular sounds under bell."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which objective term is NOT explicitly defined on a later slide in C6?",
+    "options": [
+      "Atrial fib",
+      "Tachycardia",
+      "Bradycardia",
+      "Bigeminy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 157 lists atrial fibrillation and ventricular tachycardia in objectives, though dedicated slides only cover tachycardia, bradycardia, bigeminy, and trigeminy."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which age group has the widest listed heart rate span?",
+    "options": [
+      "Adolescent-adult",
+      "Preschool",
+      "School age",
+      "Toddler"
+    ],
+    "answer": 0,
+    "explanation_en": "Adolescents to adults span 40 bpm (60-100), matching infants (120-160); toddlers span 50 (90-140)."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which term describes the mechanical wave created by arterial expansion and recoil?",
+    "options": [
+      "Pulse wave",
+      "Murmur",
+      "S3 gallop",
+      "Thrill"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 160 defines pulse via alternating expansion and recoil of arteries."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which site pairing represents the lower-extremity pulses on slide 176?",
+    "options": [
+      "Femoral; popliteal",
+      "Radial; ulnar",
+      "Temporal; carotid",
+      "Brachial; radial"
+    ],
+    "answer": 0,
+    "explanation_en": "Femoral, popliteal, posterior tibial, and dorsalis pedis are lower-extremity sites."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which site pairing represents the head/neck pulses on slide 176?",
+    "options": [
+      "Temporal; carotid",
+      "Brachial; ulnar",
+      "Femoral; tibial",
+      "Popliteal; pedis"
+    ],
+    "answer": 0,
+    "explanation_en": "Temporal and carotid are located on the head and neck."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 169 for ECG?",
+    "options": [
+      "Electrocariogram",
+      "Echocardiogram",
+      "Electroenceph",
+      "Ergometry"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 169 prints 'electrocariogram (ECG)'."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 181 for atrial fibrillation?",
+    "options": [
+      "Aterial fibril",
+      "Aortic fibril",
+      "Apical fibril",
+      "Axillary fibril"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 181 prints 'ateriał fibrillation'."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 175 for auscultated?",
+    "options": [
+      "Osculated",
+      "Palpated",
+      "Percussed",
+      "Inspected"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 175 prints 'osculated'."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which structure is NOT a heart valve on slide 159?",
+    "options": [
+      "Carina",
+      "Tricuspid",
+      "Mitral",
+      "Aortic"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 159 labels tricuspid, pulmonary, mitral, and aortic valves."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which vessel carries blood from the right ventricle to the lungs?",
+    "options": [
+      "Pulmonary artery",
+      "Aorta",
+      "Carotid",
+      "Femoral"
+    ],
+    "answer": 0,
+    "explanation_en": "The pulmonary artery exits the right ventricle toward the lungs."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which vessel carries blood from the left ventricle to the body?",
+    "options": [
+      "Aorta",
+      "Vena cava",
+      "Pulmonary vein",
+      "Jugular"
+    ],
+    "answer": 0,
+    "explanation_en": "The aorta receives blood ejected from the left ventricle."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does temperature elevation affect the pulse rate calculation in C6?",
+    "options": [
+      "+10/min per deg",
+      "-10/min per deg",
+      "+2/min per deg",
+      "No change"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse rate rises about 10 beats/min for every degree of temperature elevation."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which rhythm abnormality alternates 1 premature beat with 1 normal beat?",
+    "options": [
+      "Bigeminy",
+      "Trigeminy",
+      "Sinus arrest",
+      "Asystole"
+    ],
+    "answer": 0,
+    "explanation_en": "Bigeminy is a premature weak beat alternating with a normal sinus beat."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which rhythm abnormality alternates 1 premature beat with 2 normal beats?",
+    "options": [
+      "Trigeminy",
+      "Bigeminy",
+      "Tachycardia",
+      "Bradycardia"
+    ],
+    "answer": 0,
+    "explanation_en": "Trigeminy is a premature beat alternating with two normal sinus beats."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position yields a lower pulse rate than standing?",
+    "options": [
+      "Lying down",
+      "Sitting upright",
+      "Walking brisk",
+      "Squatting"
+    ],
+    "answer": 0,
+    "explanation_en": "Standing or sitting pulse rate is higher than in lying down position."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which condition is listed alongside infection and anemia as raising HR?",
+    "options": [
+      "Thyrotoxicosis",
+      "Heart block",
+      "Hypothermia",
+      "Sleep"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 168 lists infection, thyrotoxicosis, pulmonary embolism, and anemia."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which condition is listed alongside infection and anemia as a PE?",
+    "options": [
+      "Pulmonary embol",
+      "Mitral stenosis",
+      "Varicose vein",
+      "Aortic coarct"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 168 lists pulmonary embolism among diseases increasing pulse rate."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing action determines whether a pulse deficit exists?",
+    "options": [
+      "Compare rates",
+      "Warm the wrist",
+      "Elevate legs",
+      "Give atropine"
+    ],
+    "answer": 0,
+    "explanation_en": "Assess radial and apical rates and then compare them."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pulse characteristic reflects ejected volume against the arterial wall?",
+    "options": [
+      "Volume/strength",
+      "Rate/frequency",
+      "Rhythm/interval",
+      "Sound/pitch"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 171 defines volume as blood ejected against the arterial wall with each contraction."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pulse characteristic reflects time intervals between beats?",
+    "options": [
+      "Rhythm",
+      "Volume",
+      "Amplitude",
+      "Strength"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 169 defines rhythm as time intervals between each pulse beat."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item appears on slide 158 but not as a separate objective?",
+    "options": [
+      "Introduction",
+      "Bigeminy",
+      "Trigeminy",
+      "Pulse deficit"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 158 starts with Introduction; slide 157 lists specific definitions in objectives."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement best describes the middle-three-finger palpation rule?",
+    "options": [
+      "Tips of 3 fingers",
+      "Palm of hand",
+      "Thumb alone",
+      "Index only"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 173 specifies the tip of the middle three fingers of one hand."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor is tied to menopause in slide 164?",
+    "options": [
+      "Sex difference",
+      "Age table",
+      "Hemorrhage",
+      "Heart block"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 164 links female-male pulse difference to menopause."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which medication name appears in parentheses after digitalis?",
+    "options": [
+      "Lanoxin",
+      "Atropine",
+      "Heparin",
+      "Furosemide"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 166 writes digitalis (lanoxin)."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pulse site is located on the medial forearm/wrist side?",
+    "options": [
+      "Ulnar",
+      "Temporal",
+      "Femoral",
+      "Popliteal"
+    ],
+    "answer": 0,
+    "explanation_en": "Ulnar is listed among the nine pulse sites on slide 176."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pulse site is located behind/along the ankle medially?",
+    "options": [
+      "Posterior tibial",
+      "Carotid",
+      "Brachial",
+      "Temporal"
+    ],
+    "answer": 0,
+    "explanation_en": "Posterior tibial is listed alongside dorsalis pedis."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which phrasing describes the third pulse definition on slide 160?",
+    "options": [
+      "Tap felt in art",
+      "Murmur heard",
+      "Vein bulge",
+      "Cap refill"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 160 defines pulse as a tap felt in arteries from left ventricular contraction."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which heart chamber receives blood from the superior and inferior vena cava?",
     "options": [
       "Right atrium",
       "Left atrium",
       "Right ventricle",
       "Left ventricle"
     ],
-    "answer": 3,
-    "explanation_en": "Pulse is defined as waves of blood forced through arteries by contraction of the left ventricle."
+    "answer": 0,
+    "explanation_en": "The diagram shows both venae cavae entering the right atrium."
   },
   {
-    "id": 2,
+    "id": 89,
     "type": "mcq",
-    "question_en": "What creates the alternating expansion and recoil of arteries during each cardiac cycle?",
+    "difficulty": "medium",
+    "question_en": "Which heart chamber receives oxygenated blood from the pulmonary veins?",
     "options": [
-      "Contraction of the diaphragm",
-      "Waves of blood forced through the arteries",
-      "Relaxation of the vena cava",
-      "Closing of the tricuspid valve only"
-    ],
-    "answer": 1,
-    "explanation_en": "The pulse consists of waves of blood created by alternating expansion and recoil of arteries during each cardiac cycle."
-  },
-  {
-    "id": 3,
-    "type": "mcq",
-    "question_en": "Where are the cardiac centers that control the heart located?",
-    "options": [
-      "Cerebral cortex",
-      "Medulla of the brain stem",
-      "Cerebellum",
-      "Spinal cord"
-    ],
-    "answer": 1,
-    "explanation_en": "The cardiac centers located in the medulla of the brain stem control the heart through sympathetic or parasympathetic innervations."
-  },
-  {
-    "id": 4,
-    "type": "mcq",
-    "question_en": "Through which two nervous system pathways do the cardiac centers regulate the heart?",
-    "options": [
-      "Somatic and sensory",
-      "Sympathetic and parasympathetic innervations",
-      "Motor and olfactory",
-      "Voluntary and reflex"
-    ],
-    "answer": 1,
-    "explanation_en": "The cardiac centers in the medulla control the heart through sympathetic or parasympathetic innervations."
-  },
-  {
-    "id": 5,
-    "type": "mcq",
-    "question_en": "Which of the following are the three main characteristics of the pulse?",
-    "options": [
-      "Rate, rhythm, and volume (amplitude/strength)",
-      "Temperature, depth, and effort",
-      "Pressure, viscosity, and color",
-      "Speed, sound, and location"
+      "Left atrium",
+      "Right atrium",
+      "Right ventricle",
+      "Left ventricle"
     ],
     "answer": 0,
-    "explanation_en": "The three characteristics of pulse are rate (frequency), rhythm (regularity), and volume (amplitude or strength)."
+    "explanation_en": "The diagram shows pulmonary veins entering the left atrium."
   },
   {
-    "id": 6,
+    "id": 90,
     "type": "mcq",
-    "question_en": "How does age generally affect the normal pulse rate?",
+    "difficulty": "medium",
+    "question_en": "Which clinical consequence follows an inefficient cardiac contraction?",
     "options": [
-      "Pulse rate increases with increasing age",
-      "Pulse rate decreases with increasing age",
-      "Pulse rate remains constant from birth to adulthood",
-      "Age has no effect on pulse rate"
+      "Pulse deficit",
+      "High BMR",
+      "Wide QRS",
+      "Dry mucosa"
+    ],
+    "answer": 0,
+    "explanation_en": "An inefficient contraction that fails to transmit a peripheral wave creates a pulse deficit."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A female pulse rate is described on slide 164 as slightly higher than a male's until menopause.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 164 gives this exact explanation."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A positive chronotropic drug decreases the pulse rate.",
+    "options": [
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "The lecture states that pulse rate decreases with an increase in age."
+    "explanation_en": "False. Positive chronotropic drugs increase the pulse rate."
   },
   {
-    "id": 7,
-    "type": "mcq",
-    "question_en": "What is the normal heart rate range for infants (1 month to 1 year) according to the lecture?",
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Heart block is listed among diseases that decrease pulse rate.",
     "options": [
-      "60\u2013100 beats/min",
-      "75\u2013100 beats/min",
-      "90\u2013140 beats/min",
-      "120\u2013160 beats/min"
+      "True",
+      "False"
     ],
-    "answer": 3,
-    "explanation_en": "Infants (1 month to 1 year) have a normal heart rate of 120\u2013160 beats/min."
+    "answer": 0,
+    "explanation_en": "True. Slide 168 states heart block can decrease pulse rate."
   },
   {
-    "id": 8,
-    "type": "mcq",
-    "question_en": "What is the normal heart rate range for toddlers (1 year to 3 years)?",
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Palpation uses firm crushing pressure to flatten the artery.",
     "options": [
-      "60\u2013100 beats/min",
-      "80\u2013110 beats/min",
-      "90\u2013140 beats/min",
-      "120\u2013160 beats/min"
-    ],
-    "answer": 2,
-    "explanation_en": "Toddlers (1 year to 3 years) have a normal heart rate of 90\u2013140 beats/min."
-  },
-  {
-    "id": 9,
-    "type": "mcq",
-    "question_en": "What is the normal heart rate range for preschool children (3 years to 6 years)?",
-    "options": [
-      "60\u2013100 beats/min",
-      "75\u2013100 beats/min",
-      "80\u2013110 beats/min",
-      "120\u2013160 beats/min"
-    ],
-    "answer": 2,
-    "explanation_en": "Preschool children (3 years to 6 years) have a normal heart rate of 80\u2013110 beats/min."
-  },
-  {
-    "id": 10,
-    "type": "mcq",
-    "question_en": "What is the normal heart rate range for school-age children (6 years to 12 years)?",
-    "options": [
-      "60\u2013100 beats/min",
-      "75\u2013100 beats/min",
-      "90\u2013140 beats/min",
-      "120\u2013160 beats/min"
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "School-age children (6 years to 12 years) have a normal heart rate of 75\u2013100 beats/min."
+    "explanation_en": "False. Slide 173 specifies light pressure."
   },
   {
-    "id": 11,
-    "type": "mcq",
-    "question_en": "What is the normal heart rate range for adolescents and adults?",
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "An ECG may be ordered to document an arrhythmia.",
     "options": [
-      "40\u201360 beats/min",
-      "60\u2013100 beats/min",
-      "80\u2013120 beats/min",
-      "100\u2013140 beats/min"
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 169 states this."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Pulsus bigeminus consists of a premature beat alternating with two normal sinus beats.",
+    "options": [
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "The normal pulse rate for adolescents and adults is 60\u2013100 beats/min."
+    "explanation_en": "False. That describes trigeminy; bigeminy alternates with one normal sinus beat."
   },
   {
-    "id": 12,
-    "type": "mcq",
-    "question_en": "How does sex affect pulse rate according to the lecture?",
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The bell of the stethoscope is used for heart and vascular sounds.",
     "options": [
-      "Pulse rate in males is always double that of females",
-      "Pulse rate in females is slightly more than in males till menopause",
-      "Sex has no effect on pulse rate",
-      "Pulse rate in females is lower than in males during childhood"
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 175 states this."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Ulnar and dorsalis pedis are both listed on slide 176.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both appear in the pulse sites list."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Pulse rate increases by roughly 10 beats/min for each degree of temperature rise.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 165 states this."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Poor oxygenation from pulmonary disease generally lowers the pulse rate.",
+    "options": [
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "The lecture states that pulse rate in females is slightly more than in males until menopause."
+    "explanation_en": "False. Slide 167 states diseases causing poor oxygenation increase pulse rate."
   },
   {
-    "id": 13,
+    "id": 101,
     "type": "mcq",
-    "question_en": "How do rest and sleep affect the pulse rate?",
+    "difficulty": "hard",
+    "question_en": "A nurse counts an apical rate of 92 bpm and radial rate of 80 bpm. What is the pulse deficit?",
     "options": [
-      "They increase pulse rate",
-      "They decrease pulse rate",
-      "They cause atrial fibrillation",
-      "They have no effect"
+      "12 bpm",
+      "172 bpm",
+      "0 bpm",
+      "80 bpm"
     ],
-    "answer": 1,
-    "explanation_en": "Exercise and muscular activity increase pulse rate, while rest and sleep decrease pulse rate."
+    "answer": 0,
+    "explanation_en": "Pulse deficit is the difference between apical and radial rates (92 - 80 = 12 bpm)."
   },
   {
-    "id": 14,
+    "id": 102,
     "type": "mcq",
-    "question_en": "By approximately how many beats per minute does the pulse rate rise for every degree of temperature elevation?",
+    "difficulty": "hard",
+    "question_en": "An adult's temperature rises by 2 degrees. Using C6's rule, what approximate HR rise is expected?",
     "options": [
+      "20 beats/min",
       "2 beats/min",
       "5 beats/min",
-      "10 beats/min",
-      "25 beats/min"
-    ],
-    "answer": 2,
-    "explanation_en": "The pulse rate rises about 10 beats/min for every degree of temperature elevation."
-  },
-  {
-    "id": 15,
-    "type": "mcq",
-    "question_en": "How do stress and emotions affect the heart?",
-    "options": [
-      "They decrease overall heart activity",
-      "They increase the overall activity of the heart",
-      "They cause permanent heart block",
-      "They stop sympathetic stimulation"
-    ],
-    "answer": 1,
-    "explanation_en": "Stress and emotions increase the overall activity of the heart."
-  },
-  {
-    "id": 16,
-    "type": "mcq",
-    "question_en": "Which of the following is an example of a positive chronotropic drug that increases pulse rate?",
-    "options": [
-      "Digitalis (Lanoxin)",
-      "Atropine",
-      "Insulin",
-      "Aspirin"
-    ],
-    "answer": 1,
-    "explanation_en": "Positive chronotropic drugs such as atropine increase the pulse rate."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "Which of the following is an example of a negative chronotropic drug that decreases pulse rate?",
-    "options": [
-      "Atropine",
-      "Epinephrine",
-      "Digitalis (Lanoxin)",
-      "Caffeine"
-    ],
-    "answer": 2,
-    "explanation_en": "Negative chronotropic drugs such as digitalis (Lanoxin) decrease the pulse rate."
-  },
-  {
-    "id": 18,
-    "type": "mcq",
-    "question_en": "Why does hemorrhage increase the pulse rate?",
-    "options": [
-      "Loss of blood increases parasympathetic stimulation",
-      "Loss of blood increases sympathetic stimulation",
-      "Loss of blood decreases body temperature",
-      "Loss of blood blocks the aorta"
-    ],
-    "answer": 1,
-    "explanation_en": "Loss of blood during hemorrhage increases sympathetic stimulation, which increases the pulse rate."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "question_en": "How does body position affect the pulse rate?",
-    "options": [
-      "Standing or sitting pulse rate is higher than lying down",
-      "Lying down pulse rate is higher than standing",
-      "Position changes never affect pulse rate",
-      "Sitting lowers the pulse rate below sleeping rate"
+      "50 beats/min"
     ],
     "answer": 0,
-    "explanation_en": "The pulse rate in a standing or sitting position is higher than in a lying down position."
+    "explanation_en": "Slide 165 states pulse rises ~10 beats/min per degree (2 x 10 = 20 beats/min)."
   },
   {
-    "id": 20,
+    "id": 103,
     "type": "mcq",
-    "question_en": "How do pulmonary conditions causing poor oxygenation affect the pulse rate?",
+    "difficulty": "hard",
+    "question_en": "A patient has an irregular peripheral pulse on palpation. Which C6 assessment step is best?",
     "options": [
-      "They decrease the pulse rate",
-      "They increase the pulse rate",
-      "They eliminate the apical pulse",
-      "They have no effect"
-    ],
-    "answer": 1,
-    "explanation_en": "Any pulmonary diseases causing poor oxygenation increase the pulse rate."
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "Which of the following disease conditions DECREASES the pulse rate?",
-    "options": [
-      "Infection",
-      "Thyrotoxicosis",
-      "Anemia",
-      "Heart block"
-    ],
-    "answer": 3,
-    "explanation_en": "Infection, thyrotoxicosis, pulmonary embolism, and anemia increase pulse rate, while heart block decreases pulse rate."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a disease that increases pulse rate?",
-    "options": [
-      "Infection",
-      "Pulmonary embolism",
-      "Anemia",
-      "Heart block"
-    ],
-    "answer": 3,
-    "explanation_en": "Heart block decreases the pulse rate, whereas infection, thyrotoxicosis, pulmonary embolism, and anemia increase it."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "What does 'pulse rhythm' refer to?",
-    "options": [
-      "The volume of blood ejected per beat",
-      "The time intervals between each pulse beat",
-      "The number of breaths per minute",
-      "The pressure inside the left atrium"
-    ],
-    "answer": 1,
-    "explanation_en": "Pulse rhythm refers to the time intervals between each pulse beat."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "What is an abnormal pulse rhythm called?",
-    "options": [
-      "Tachypnea or bradypnea",
-      "Arrhythmia or dysrhythmia",
-      "Pulse deficit",
-      "Hypotension"
-    ],
-    "answer": 1,
-    "explanation_en": "An abnormal pulse rhythm is called an arrhythmia or dysrhythmia."
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "Which test may a physician order to document an arrhythmia?",
-    "options": [
-      "Complete blood count (CBC)",
-      "Electrocardiogram (ECG)",
-      "Chest X-ray",
-      "Urinalysis"
-    ],
-    "answer": 1,
-    "explanation_en": "To document an arrhythmia, a physician may order an electrocardiogram (ECG)."
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "What is a 'pulse deficit'?",
-    "options": [
-      "A pulse rate below 60 beats/min",
-      "The difference between the apical and radial pulse rates",
-      "A pulse rate above 100 beats/min",
-      "The absence of a carotid pulse"
-    ],
-    "answer": 1,
-    "explanation_en": "Pulse deficit is the difference between the apical and radial pulse rates caused by inefficient contractions that fail to transmit a pulse wave to the peripheral site."
-  },
-  {
-    "id": 27,
-    "type": "mcq",
-    "question_en": "To assess a pulse deficit, which two pulse rates does the nurse compare?",
-    "options": [
-      "Temporal and carotid",
-      "Apical and radial",
-      "Femoral and popliteal",
-      "Brachial and ulnar"
-    ],
-    "answer": 1,
-    "explanation_en": "To assess a pulse deficit, the nurse assesses the radial and apical rates and then compares them."
-  },
-  {
-    "id": 28,
-    "type": "mcq",
-    "question_en": "What does pulse 'volume' refer to?",
-    "options": [
-      "The volume of blood ejected against the arterial wall with each heart contraction",
-      "The speed of blood flow in the veins",
-      "The total amount of blood in the body",
-      "The time between heartbeats"
+      "Apical auscult",
+      "Firm wrist grip",
+      "Skip counting",
+      "Only foot site"
     ],
     "answer": 0,
-    "explanation_en": "Pulse volume is the volume of blood ejected against the arterial wall with each heart contraction."
+    "explanation_en": "Slide 174 states apical auscultation is useful when peripheral pulses are hard to assess or rhythm is irregular."
   },
   {
-    "id": 29,
+    "id": 104,
     "type": "mcq",
-    "question_en": "Which of the following terms are used to describe pulse strength (volume)?",
-    "options": [
-      "Normal, thready, weak, or bounding",
-      "Tachycardia, bradycardia, or apnea",
-      "Regular or irregular only",
-      "High, medium, or silent"
-    ],
-    "answer": 0,
-    "explanation_en": "Pulse strength may be graded or described as normal, thready, weak, or bounding."
-  },
-  {
-    "id": 30,
-    "type": "mcq",
-    "question_en": "Which fingers should be used to palpate a pulse?",
-    "options": [
-      "Thumb only",
-      "Tip of the middle three fingers of one hand",
-      "Little finger only",
-      "Palm of the entire hand"
-    ],
-    "answer": 1,
-    "explanation_en": "The pulse is palpated with the tip of the middle three fingers of one hand using light pressure."
-  },
-  {
-    "id": 31,
-    "type": "mcq",
-    "question_en": "Which method provides the MOST accurate assessment of the pulse rate?",
-    "options": [
-      "Palpation of the radial pulse",
-      "Palpation of the dorsalis pedis pulse",
-      "Auscultation of the apical pulse with a stethoscope",
-      "Inspection of the neck veins"
-    ],
-    "answer": 2,
-    "explanation_en": "Auscultation of the apical pulse by a stethoscope provides the most accurate assessment of the pulse rate."
-  },
-  {
-    "id": 32,
-    "type": "mcq",
-    "question_en": "When is auscultation of the apical pulse especially useful?",
-    "options": [
-      "Only during sleep",
-      "When peripheral pulses are difficult to assess or the rhythm is irregular",
-      "When measuring body temperature",
-      "When the patient is exercising"
-    ],
-    "answer": 1,
-    "explanation_en": "Auscultation of the apical pulse is useful when peripheral pulses are difficult to assess or when the rhythm of the pulse is irregular."
-  },
-  {
-    "id": 33,
-    "type": "mcq",
-    "question_en": "Which part of the stethoscope is used to auscultate bowel, lung, and heart sounds?",
-    "options": [
-      "The tubing",
-      "The earpieces",
-      "The diaphragm",
-      "The bell only"
-    ],
-    "answer": 2,
-    "explanation_en": "Bowel, lung, and heart sounds are auscultated using the diaphragm of the stethoscope."
-  },
-  {
-    "id": 34,
-    "type": "mcq",
-    "question_en": "Which part of the stethoscope is used to auscultate vascular and certain heart sounds?",
-    "options": [
-      "The bell",
-      "The diaphragm only",
-      "The tubing",
-      "The earpiece"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture notes that heart and vascular sounds are auscultated using the bell of the stethoscope."
-  },
-  {
-    "id": 35,
-    "type": "mcq",
-    "question_en": "What is the most common site for routine pulse assessment?",
-    "options": [
-      "Femoral",
-      "Radial",
-      "Carotid",
-      "Temporal"
-    ],
-    "answer": 1,
-    "explanation_en": "The radial artery is the most common site for routine pulse assessment."
-  },
-  {
-    "id": 36,
-    "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a pulse site in the lecture?",
-    "options": [
-      "Dorsalis pedis",
-      "Posterior tibial",
-      "Popliteal",
-      "Jugular vein"
-    ],
-    "answer": 3,
-    "explanation_en": "The listed pulse sites are temporal, carotid, ulnar, brachial, radial, femoral, popliteal, posterior tibial, and dorsalis pedis."
-  },
-  {
-    "id": 37,
-    "type": "mcq",
-    "question_en": "A pulse rate of 110 beats per minute in an adult is called:",
+    "difficulty": "hard",
+    "question_en": "A patient is receiving digitalis (lanoxin) and has HR 54 bpm. Which C6 term describes this rate?",
     "options": [
       "Bradycardia",
       "Tachycardia",
-      "Dysrhythmia",
-      "Apnea"
+      "Bigeminy",
+      "Trigeminy"
     ],
-    "answer": 1,
-    "explanation_en": "Tachycardia is an abnormally elevated pulse rate above 100 beats per minute in adults."
+    "answer": 0,
+    "explanation_en": "Adult pulse rate below 60 bpm is bradycardia; digitalis is a negative chronotropic drug."
   },
   {
-    "id": 38,
+    "id": 105,
     "type": "mcq",
-    "question_en": "What is bradycardia in adults?",
+    "difficulty": "hard",
+    "question_en": "A patient with acute hemorrhage has sympathetic activation. Which HR trend matches C6?",
     "options": [
-      "A pulse rate above 100 beats/min",
-      "A pulse rate below 60 beats/min",
-      "A difference between apical and radial pulses",
-      "A bounding pulse"
+      "Elevated HR",
+      "Suppressed HR",
+      "Fixed 50 bpm",
+      "Zero pulse"
     ],
-    "answer": 1,
-    "explanation_en": "Bradycardia is an abnormally slow pulse rate below 60 beats per minute in adults."
+    "answer": 0,
+    "explanation_en": "Blood loss increases sympathetic stimulation, increasing pulse rate."
   },
   {
-    "id": 39,
+    "id": 106,
     "type": "mcq",
-    "question_en": "What is pulsus bigeminus (bigeminy)?",
+    "difficulty": "hard",
+    "question_en": "A 4-year-old child has HR 102 bpm. Using the C6 age table, how is this classified?",
     "options": [
-      "A premature (weak) beat alternating with two normal sinus beats",
-      "A premature (weak) beat alternating with a normal sinus (strong) beat",
-      "A pulse rate above 100 bpm",
-      "A completely absent pulse"
+      "Normal range",
+      "Bradycardic",
+      "Tachycardic",
+      "Deficit"
     ],
-    "answer": 1,
-    "explanation_en": "Pulsus bigeminus (bigeminy) is when a premature (weak) beat alternates with a normal sinus (strong) beat."
+    "answer": 0,
+    "explanation_en": "Preschool (3-6yr) normal range is 80-110 beats/min."
   },
   {
-    "id": 40,
+    "id": 107,
     "type": "mcq",
-    "question_en": "What is pulsus trigeminus (trigeminy)?",
+    "difficulty": "hard",
+    "question_en": "A 9-year-old child has HR 108 bpm. Using the C6 age table, how is this classified?",
     "options": [
-      "A premature beat alternating with one normal sinus beat",
-      "A premature beat alternating with two normal sinus beats",
-      "Three premature beats with no normal beats",
-      "A slow regular pulse below 60 bpm"
+      "Above table",
+      "Below table",
+      "Within table",
+      "Hypothermic"
+    ],
+    "answer": 0,
+    "explanation_en": "School-age (6-12yr) range is 75-100 beats/min, so 108 bpm exceeds the table range."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A 2-year-old has HR 125 bpm. Using the C6 age table, how is this classified?",
+    "options": [
+      "Within table",
+      "Below table",
+      "Above table",
+      "Bradycardic"
+    ],
+    "answer": 0,
+    "explanation_en": "Toddlers (1-3yr) normal range is 90-140 beats/min."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which rhythm distinction separates bigeminy from trigeminy on slides 179-180?",
+    "options": [
+      "1 vs 2 normal",
+      "Fast vs slow",
+      "Apex vs radial",
+      "Warm vs cold"
+    ],
+    "answer": 0,
+    "explanation_en": "Bigeminy alternates a premature beat with 1 normal sinus beat; trigeminy alternates with 2 normal beats."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical error would confuse 'volume' with 'rhythm' during pulse assessment?",
+    "options": [
+      "Force vs timing",
+      "Apex vs carotid",
+      "Bell vs cuff",
+      "Age vs sex"
+    ],
+    "answer": 0,
+    "explanation_en": "Volume is blood ejected against the arterial wall; rhythm is time intervals between beats."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which medication pairing correctly contrasts chronotropic effects on slide 166?",
+    "options": [
+      "Atrop; digitalis",
+      "Digital; atrop",
+      "Lanoxin; atrop",
+      "Both raise HR"
+    ],
+    "answer": 0,
+    "explanation_en": "Atropine is positive chronotropic (increases HR); digitalis/lanoxin is negative chronotropic (decreases HR)."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient stands up from lying flat. Which C6 positional effect is expected?",
+    "options": [
+      "Higher HR",
+      "Lower HR",
+      "Zero deficit",
+      "Slower recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "Standing or sitting pulse rate is higher than lying down."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which disease pairing on slide 168 represents opposite HR directions?",
+    "options": [
+      "Anemia; block",
+      "PE; infection",
+      "Thyro; anemia",
+      "PE; thyro"
+    ],
+    "answer": 0,
+    "explanation_en": "Anemia increases pulse rate; heart block decreases pulse rate."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why is a pulse deficit clinically linked to an 'inefficient contraction'?",
+    "options": [
+      "Wave not sent",
+      "Valve closed",
+      "Cuff too tight",
+      "Room too warm"
+    ],
+    "answer": 0,
+    "explanation_en": "An inefficient beat fails to transmit a pulse wave to the peripheral pulse site."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which anatomical pathway matches left ventricular ejection on slide 159?",
+    "options": [
+      "Aortic valve",
+      "Tricuspid",
+      "Pulmonary V",
+      "Vena cava"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood exits the left ventricle through the aortic valve into the aorta."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which anatomical pathway matches right ventricular ejection on slide 159?",
+    "options": [
+      "Pulmonary valve",
+      "Mitral valve",
+      "Aortic valve",
+      "Pulmonary V"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood exits the right ventricle through the pulmonary valve into the pulmonary artery."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment error occurs if a nurse uses only the bell for lung sounds?",
+    "options": [
+      "Wrong scope side",
+      "Missed deficit",
+      "Wrong age row",
+      "Bad ECG lead"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 175 specifies bowel, lung, and heart sounds with the diaphragm, and heart/vascular with the bell."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the C6 definition of pulse?",
+    "options": [
+      "Expansion/recoil",
+      "Venous return",
+      "Alveolar gas",
+      "Capillary leak"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulse reflects alternating expansion and recoil of arteries from left ventricular contraction."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse evaluates a 7-month-old infant with HR 135 bpm. Which interpretation fits?",
+    "options": [
+      "Normal infant",
+      "Adult brady",
+      "Adult tachy",
+      "Deficit"
+    ],
+    "answer": 0,
+    "explanation_en": "Infants (1m-1yr) have a normal range of 120-160 beats/min."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which site list on slide 176 contains nine arterial locations?",
+    "options": [
+      "Temp to pedis",
+      "Only 3 sites",
+      "Only 5 sites",
+      "No foot sites"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 176 lists temporal, carotid, ulnar, brachial, radial, femoral, popliteal, posterior tibial, and dorsalis pedis."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor is NOT one of the 10 numbered items on slides 163-168?",
+    "options": [
+      "Sleep apnea",
+      "Age",
+      "Sex",
+      "Hemorrhage"
+    ],
+    "answer": 0,
+    "explanation_en": "The 10 numbered factors are age, sex, exercise/rest, temperature, stress/emotions, medications, hemorrhage, position, pulmonary, and disease."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best describes a 'premature beat' in bigeminy on slide 179?",
+    "options": [
+      "Weak alternate",
+      "Strong only",
+      "Absent beat",
+      "Fixed 100 bpm"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 179 describes a premature beat (weak) alternating with a normal sinus beat (strong)."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical action follows detecting an abnormal rhythm on palpation?",
+    "options": [
+      "Apical/ECG plan",
+      "Ignore trend",
+      "Raise pillows",
+      "Skip meds"
+    ],
+    "answer": 0,
+    "explanation_en": "Apical auscultation helps assess irregular rhythms, and a physician may order an ECG to document arrhythmia."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement contrasts pulse strength grades on slide 171?",
+    "options": [
+      "Norm/thrd/wk/bnd",
+      "High/low/mid",
+      "1+/2+/3+/4+",
+      "Fast/slow/flat"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 171 lists normal, thready, weak, or bounding."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which characteristic is counted 'per minute' during palpation on slide 173?",
+    "options": [
+      "Rate, rhythm/vol",
+      "Skin color",
+      "Blood pH",
+      "Pupil size"
+    ],
+    "answer": 0,
+    "explanation_en": "Palpation counts the rate and determines rhythm and volume per minute."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which autonomic division is paired with sympathetic in slide 161?",
+    "options": [
+      "Parasympathetic",
+      "Somatic motor",
+      "Enteric reflex",
+      "Vestibular"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac centers control the heart through sympathetic or parasympathetic innervations."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement accurately reflects the lecture's 'questions' review slide 181?",
+    "options": [
+      "Asks definitions",
+      "Gives answers",
+      "Lists labs",
+      "Shows ECG"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 181 asks students to define pulse, deficit, tachycardia, bradycardia, bigeminy, trigeminy, VT, and AF."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement matches the two-part relationship between exercise and sleep?",
+    "options": [
+      "Up vs down HR",
+      "Both up HR",
+      "Both down HR",
+      "No effect"
+    ],
+    "answer": 0,
+    "explanation_en": "Exercise and muscular activity increase pulse rate, while rest and sleep decrease it."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which lower-extremity pulse lies distal to the popliteal artery on the medial ankle?",
+    "options": [
+      "Posterior tibial",
+      "Temporal",
+      "Brachial",
+      "Carotid"
+    ],
+    "answer": 0,
+    "explanation_en": "Posterior tibial is located along the lower leg/ankle region."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which upper-extremity pulse lies on the thumb side of the wrist?",
+    "options": [
+      "Radial",
+      "Popliteal",
+      "Femoral",
+      "Carotid"
+    ],
+    "answer": 0,
+    "explanation_en": "Radial is the routine wrist pulse site."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which heart chamber pumps blood into the aorta?",
+    "options": [
+      "Left ventricle",
+      "Right ventricle",
+      "Left atrium",
+      "Right atrium"
+    ],
+    "answer": 0,
+    "explanation_en": "Left ventricular contraction forces waves of blood into the aorta and arteries."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which heart chamber pumps blood into the pulmonary artery?",
+    "options": [
+      "Right ventricle",
+      "Left ventricle",
+      "Right atrium",
+      "Left atrium"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows the pulmonary artery arising from the right ventricle."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which disease is explicitly named as a hyperthyroid condition on slide 168?",
+    "options": [
+      "Thyrotoxicosis",
+      "Heart block",
+      "Hemophilia",
+      "Cirrhosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 168 lists thyrotoxicosis among diseases increasing pulse rate."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical note is true about slide 156's cover graphic?",
+    "options": [
+      "Heart/vessels",
+      "Lung alveoli",
+      "Brain cortex",
+      "Kidney nephron"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 156 shows an anatomical illustration of the heart and major blood vessels."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best describes the two-hand comparison for pulse deficit?",
+    "options": [
+      "Radial vs apical",
+      "Left vs right",
+      "Foot vs neck",
+      "Arm vs leg"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 170 specifies assessing radial and apical rates and comparing them."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor acts through increased sympathetic stimulation on slide 166?",
+    "options": [
+      "Hemorrhage",
+      "Sleep",
+      "Lanoxin",
+      "Rest"
+    ],
+    "answer": 0,
+    "explanation_en": "Loss of blood increases sympathetic stimulation, increasing pulse rate."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment method is described as 'most accurate' for pulse rate?",
+    "options": [
+      "Apical auscult",
+      "Foot palpation",
+      "Visual check",
+      "Cuff deflation"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 174 states auscultation of apical pulse by a stethoscope provides the most accurate assessment."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which term is NOT in the lecture's pulse-strength list?",
+    "options": [
+      "Arrhythmia",
+      "Normal",
+      "Thready",
+      "Bounding"
+    ],
+    "answer": 0,
+    "explanation_en": "Arrhythmia describes rhythm, not strength."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which age row immediately precedes school age in the C6 table?",
+    "options": [
+      "Preschool",
+      "Infants",
+      "Toddlers",
+      "Adults"
+    ],
+    "answer": 0,
+    "explanation_en": "Preschool (3-6yr) precedes school age (6-12yr)."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which age row immediately follows school age in the C6 table?",
+    "options": [
+      "Adolescent-adult",
+      "Preschool",
+      "Toddlers",
+      "Infants"
+    ],
+    "answer": 0,
+    "explanation_en": "Adolescents to adults (60-100/min) follow school age (75-100/min)."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "An adult pulse rate of 55 bpm meets the C6 definition of bradycardia.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Below 60 bpm in adults is bradycardia."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "An adult pulse rate of 105 bpm meets the C6 definition of bradycardia.",
+    "options": [
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "Pulsus trigeminus (trigeminy) is when a premature beat alternates with two normal sinus beats."
+    "explanation_en": "False. Above 100 bpm in adults is tachycardia."
   },
   {
-    "id": 41,
+    "id": 143,
     "type": "tf",
-    "question_en": "The pulse is created by the contraction of the right ventricle forcing blood into the aorta.",
+    "difficulty": "hard",
+    "question_en": "Pulse deficit occurs when every apical beat transmits a strong radial wave.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. The pulse is created by waves of blood forced through arteries by the contraction of the left ventricle."
+    "explanation_en": "False. It occurs when an inefficient contraction fails to transmit a peripheral wave."
   },
   {
-    "id": 42,
+    "id": 144,
     "type": "tf",
-    "question_en": "The pulse rate decreases as age increases.",
+    "difficulty": "hard",
+    "question_en": "The cardiac centers in the medulla regulate heart rate via sympathetic and parasympathetic pathways.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Infants have a heart rate of 120\u2013160 bpm, while adolescents and adults have 60\u2013100 bpm."
+    "explanation_en": "True. Slide 161 states this."
   },
   {
-    "id": 43,
+    "id": 145,
     "type": "tf",
-    "question_en": "Atropine is a positive chronotropic drug that increases the pulse rate.",
+    "difficulty": "hard",
+    "question_en": "Preschool children (3-6 years) have a listed heart rate range of 80-110/min.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Positive chronotropic drugs such as atropine increase pulse rate."
+    "explanation_en": "True. Slide 163 lists 80-110/min."
   },
   {
-    "id": 44,
+    "id": 146,
     "type": "tf",
-    "question_en": "Digitalis (Lanoxin) is a positive chronotropic drug that increases the pulse rate.",
+    "difficulty": "hard",
+    "question_en": "Infection and pulmonary embolism are listed as decreasing pulse rate.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Digitalis (Lanoxin) is a negative chronotropic drug that decreases the pulse rate."
+    "explanation_en": "False. Slide 168 lists both as increasing pulse rate."
   },
   {
-    "id": 45,
+    "id": 147,
     "type": "tf",
-    "question_en": "Pulse rate in a lying down position is higher than in a standing or sitting position.",
+    "difficulty": "hard",
+    "question_en": "Radial is the most common site for routine pulse assessment according to slide 182.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Option b (Radial) is the correct answer on slide 182."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Pulsus trigeminus alternates a premature beat with two normal sinus beats.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 180 defines trigeminy this way."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Palpation is performed with the thumb alone to exert firm pressure.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. The pulse rate in a standing or sitting position is higher than in a lying down position."
+    "explanation_en": "False. Slide 173 specifies the tip of the middle three fingers with light pressure."
   },
   {
-    "id": 46,
+    "id": 150,
     "type": "tf",
-    "question_en": "A pulse deficit is the difference between the apical and radial pulse rates.",
+    "difficulty": "hard",
+    "question_en": "Resting and sleeping tend to lower the pulse rate relative to exercise.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. It occurs when an inefficient heart contraction fails to transmit a pulse wave to the peripheral pulse site."
-  },
-  {
-    "id": 47,
-    "type": "tf",
-    "question_en": "Light pressure with the middle three fingers is used when palpating a pulse.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Light pressure with the tips of the middle three fingers of one hand is used to locate the strongest pulsation."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "question_en": "Tachycardia is defined as an abnormally slow pulse rate below 60 beats per minute in adults.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. That defines bradycardia. Tachycardia is an abnormally elevated pulse rate above 100 beats per minute in adults."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "Heart block is a disease condition that decreases the pulse rate.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. The lecture states that some diseases decrease pulse rate, such as heart block."
-  },
-  {
-    "id": 50,
-    "type": "tf",
-    "question_en": "Hemorrhage causes a loss of blood that increases sympathetic stimulation and raises the pulse rate.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Loss of blood increases sympathetic stimulation, thereby increasing the pulse rate."
+    "explanation_en": "True. Slide 164 states rest and sleep decrease pulse rate."
   }
 ]
