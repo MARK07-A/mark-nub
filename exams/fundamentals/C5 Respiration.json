@@ -2,85 +2,1830 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which of the following is part of the upper respiratory tract?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on the Respiration title slide?",
     "options": [
-      "Trachea",
-      "Bronchi",
-      "Larynx",
-      "Alveoli"
+      "Dr. Rasha Mohamed",
+      "Dr. Yosreah Mohamed",
+      "Fady Magdy",
+      "Dr. Omar Hassan"
     ],
-    "answer": 2,
-    "explanation_en": "The upper respiratory tract consists of the nose and nasal cavity, pharynx, and larynx."
+    "answer": 0,
+    "explanation_en": "The title slide credits Dr. Rasha Mohamed."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "What is the main function of the nose and nasal cavity?",
+    "difficulty": "easy",
+    "question_en": "Which structure filters, warms, and humidifies inspired air?",
     "options": [
-      "Exchange oxygen and carbon dioxide",
-      "Filter, warm, and humidify inspired air",
-      "Contain the vocal cords",
-      "Produce pleural fluid"
+      "Nose/nasal cavity",
+      "Trachea",
+      "Bronchioles",
+      "Pleura"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation_en": "The nose and nasal cavity filter, warm, and humidify inspired air."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which upper respiratory structure acts as a passageway for air from the nose and mouth toward the larynx?",
+    "difficulty": "easy",
+    "question_en": "Which upper airway structure contains the vocal cords?",
     "options": [
+      "Larynx",
       "Pharynx",
-      "Trachea",
-      "Bronchioles",
-      "Diaphragm"
+      "Nostril",
+      "Carina"
     ],
     "answer": 0,
-    "explanation_en": "The pharynx is the passageway for air from the nose and mouth toward the larynx."
+    "explanation_en": "The larynx maintains an airway, protects the lower tract during swallowing, and contains the vocal cords."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "Which structure maintains an airway, protects the lower respiratory tract during swallowing, and contains the vocal cords?",
+    "difficulty": "easy",
+    "question_en": "Which structure is the passageway from nose and mouth toward the larynx?",
     "options": [
       "Pharynx",
-      "Larynx",
       "Trachea",
-      "Bronchi"
+      "Alveoli",
+      "Diaphragm"
     ],
-    "answer": 1,
-    "explanation_en": "The larynx maintains an airway, protects the lower respiratory tract during swallowing, and contains the vocal cords."
+    "answer": 0,
+    "explanation_en": "The pharynx serves as the passageway for air from the nose and mouth toward the larynx."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "What is the main function of the trachea?",
+    "difficulty": "easy",
+    "question_en": "Which lower airway structure conducts air toward the bronchi?",
     "options": [
-      "Exchange gases with the blood",
-      "Conduct air toward the bronchi",
-      "Reduce friction during breathing",
-      "Filter and warm inspired air"
+      "Trachea",
+      "Alveoli",
+      "Pleura",
+      "Capillaries"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation_en": "The trachea conducts air toward the bronchi."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which structures are smaller airways that distribute air throughout the lungs?",
+    "difficulty": "easy",
+    "question_en": "Which microscopic sacs exchange oxygen and carbon dioxide?",
     "options": [
-      "Bronchioles",
-      "Larynx",
-      "Pleura",
-      "Pharynx"
+      "Alveoli",
+      "Bronchi",
+      "Trachea",
+      "Larynx"
     ],
     "answer": 0,
-    "explanation_en": "Bronchioles are smaller airways that distribute air throughout the lungs."
+    "explanation_en": "Alveoli are microscopic air sacs where O2 and CO2 are exchanged."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which structure is the primary site for oxygen and carbon dioxide exchange in the lungs?",
+    "difficulty": "easy",
+    "question_en": "Which double-layered membrane surrounds each lung?",
+    "options": [
+      "Pleura",
+      "Pericardium",
+      "Peritoneum",
+      "Meninges"
+    ],
+    "answer": 0,
+    "explanation_en": "The pleura is the double-layered membrane surrounding each lung."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which muscle is the main muscle responsible for quiet inspiration?",
+    "options": [
+      "Diaphragm",
+      "Trapezius",
+      "Sternocleidomastoid",
+      "Pectoralis"
+    ],
+    "answer": 0,
+    "explanation_en": "The diaphragm is the main muscle responsible for quiet inspiration."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the normal adult respiratory rate stated in the lecture?",
+    "options": [
+      "12-20/min",
+      "30-60/min",
+      "6-10/min",
+      "24-32/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Healthy adult normal respiratory rate is 12-20 times/minute."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the usual ratio of respiration rate to pulse rate?",
+    "options": [
+      "1:4",
+      "1:1",
+      "1:8",
+      "2:1"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes the usual ratio of respiration rate to pulse rate is around 1:4."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which brainstem centers primarily regulate breathing?",
+    "options": [
+      "Medulla and pons",
+      "Cerebellum; basal",
+      "Thalamus; pineal",
+      "Hippocampus; lobe"
+    ],
+    "answer": 0,
+    "explanation_en": "Breathing is regulated primarily by respiratory centers in the medulla oblongata and pons."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which brain region controls voluntary breathing actions like talking?",
+    "options": [
+      "Cerebral cortex",
+      "Medulla oblongata",
+      "Pons varolii",
+      "Cerebellum"
+    ],
+    "answer": 0,
+    "explanation_en": "Voluntary control of breathing is controlled by the cerebral cortex."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How is most oxygen transported in the blood?",
+    "options": [
+      "Bound to hemoglobin",
+      "As bicarbonate",
+      "As carbonic acid",
+      "In platelets"
+    ],
+    "answer": 0,
+    "explanation_en": "Most oxygen is carried bound to hemoglobin in red blood cells."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How is most carbon dioxide transported in the blood?",
+    "options": [
+      "Bicarbonate ions",
+      "Bound to albumin",
+      "Free gas bubbles",
+      "In leukocytes"
+    ],
+    "answer": 0,
+    "explanation_en": "Most carbon dioxide is transported as bicarbonate ions."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes normal, unlabored breathing?",
+    "options": [
+      "Eupnea",
+      "Apnea",
+      "Dyspnea",
+      "Orthopnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Eupnea is normal, unlabored breathing."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes abnormally rapid breathing?",
+    "options": [
+      "Tachypnea",
+      "Bradypnea",
+      "Apnea",
+      "Eupnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Tachypnea is abnormally rapid breathing."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes abnormally slow breathing?",
+    "options": [
+      "Bradypnea",
+      "Tachypnea",
+      "Hyperpnea",
+      "Polypnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Bradypnea is abnormally slow breathing."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes the absence of breathing?",
+    "options": [
+      "Apnea",
+      "Eupnea",
+      "Dyspnea",
+      "Orthopnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Apnea is the absence or temporary cessation of breathing."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes difficulty or discomfort in breathing?",
+    "options": [
+      "Dyspnea",
+      "Eupnea",
+      "Apnea",
+      "Stertorous"
+    ],
+    "answer": 0,
+    "explanation_en": "Dyspnea is the subjective sensation of difficult or uncomfortable breathing."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes breathlessness when lying flat?",
+    "options": [
+      "Orthopnea",
+      "Bradypnea",
+      "Eupnea",
+      "Cyanosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Orthopnea is breathlessness when lying flat, often relieved by sitting upright."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes bluish skin/mucosa from low blood O2?",
+    "options": [
+      "Cyanosis",
+      "Erythema",
+      "Pallor",
+      "Jaundice"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyanosis is blueness or discoloration of skin and mucous membranes caused by lack of O2."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes breathing with abnormal snore-like sounds?",
+    "options": [
+      "Stertorous",
+      "Orthopnea",
+      "Eupnea",
+      "Polypnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Stertorous breathing is breathing accompanied by abnormal sounds resembling snores."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the newborn respiratory rate range on the physiological slide?",
+    "options": [
+      "30-60/min",
+      "12-20/min",
+      "16-18/min",
+      "20-26/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 144 states newborns have a respiratory rate of 30-60 breaths per minute."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate at birth listed on slide 145?",
+    "options": [
+      "30-40/min",
+      "12-16/min",
+      "18-20/min",
+      "26-30/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 30-40 times/minute at birth."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate during the first year of life?",
+    "options": [
+      "26-30/min",
+      "30-40/min",
+      "20-26/min",
+      "16-18/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 26-30 times/minute during the first year."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate during the second year of life?",
+    "options": [
+      "20-26/min",
+      "30-40/min",
+      "18-20/min",
+      "12-16/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 20-26 times/minute during the second year."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate in adolescence listed on slide 145?",
+    "options": [
+      "18-20/min",
+      "30-40/min",
+      "26-30/min",
+      "12-16/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 18-20 times/minute in adolescence."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate in middle age listed on slide 145?",
+    "options": [
+      "16-18/min",
+      "26-30/min",
+      "12-16/min",
+      "30-40/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 16-18 times/minute in middle age."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the respiratory rate in old age listed on slide 145?",
+    "options": [
+      "12-16/min",
+      "20-26/min",
+      "30-40/min",
+      "26-30/min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists 12-16 times/minute in old age."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of cellular respiration requires oxygen?",
+    "options": [
+      "Aerobic resp",
+      "Anaerobic resp",
+      "Fermentation",
+      "Glycolysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Aerobic respiration requires oxygen, whereas anaerobic respiration does not."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of respiration is the breathing process itself?",
+    "options": [
+      "External resp",
+      "Internal resp",
+      "Cellular resp",
+      "Tissue resp"
+    ],
+    "answer": 0,
+    "explanation_en": "External respiration is the breathing process involving inhalation and exhalation."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of respiration involves gas exchange between blood and cells?",
+    "options": [
+      "Internal resp",
+      "External resp",
+      "Alveolar resp",
+      "Pulmonary resp"
+    ],
+    "answer": 0,
+    "explanation_en": "Internal respiration involves gas exchange between the blood and body cells."
+  },
+  {
+    "id": 33,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which volume threshold defines deep respiration on slide 149?",
+    "options": [
+      "More than 500cc",
+      "Less than 500cc",
+      "Exactly 200cc",
+      "Under 100cc"
+    ],
+    "answer": 0,
+    "explanation_en": "Deep respiration is when inspired and expired volume is more than 500cc per breath."
+  },
+  {
+    "id": 34,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which volume threshold defines shallow respiration on slide 149?",
+    "options": [
+      "Less than 500cc",
+      "More than 500cc",
+      "Over 1000cc",
+      "Exactly 750cc"
+    ],
+    "answer": 0,
+    "explanation_en": "Shallow respiration is when inspired and expired volume is less than 500cc per breath."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which duration is given for each Cheyne-Stokes paroxysm on slide 149?",
+    "options": [
+      "30-40 seconds",
+      "5-10 seconds",
+      "2-3 minutes",
+      "10-15 minutes"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 149 notes each paroxysm of Cheyne-Stokes respiration lasts 30-40 seconds."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which medication class is listed under respiratory medications?",
+    "options": [
+      "Bronchodilators",
+      "Anticoagulants",
+      "Laxatives",
+      "Statins"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists bronchodilators and mucolytics for respiratory support."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term on slide 149 means rapid breathing?",
+    "options": [
+      "Polypnea",
+      "Bradypnea",
+      "Apnea",
+      "Eupnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 149 defines polypnea as rapid breathing."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which vital organs are especially named under importance of respiration?",
+    "options": [
+      "Brain and heart",
+      "Liver and skin",
+      "Spleen and bone",
+      "Stomach; colon"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiration supports normal functioning of vital organs, especially the brain and heart."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Approximately how long can breathing be voluntarily suspended?",
+    "options": [
+      "More than 45 s",
+      "More than 5 min",
+      "Less than 2 s",
+      "Up to 10 min"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 139 notes breathing can be suspended voluntarily for more than 45 seconds or so."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which reference textbook is cited at the end of the lecture?",
+    "options": [
+      "Potter & Perry",
+      "Guyton & Hall",
+      "Netter Atlas",
+      "Robbins Path"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 154 cites Potter, Perry, Stockert, Hall, & Ostendorf (2025) Fundamentals of Nursing."
+  },
+  {
+    "id": 41,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Inspiration is normally an active process.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 130 states inspiration is normally an active process."
+  },
+  {
+    "id": 42,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "During inspiration, the diaphragm flattens and moves downward.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both slides 130 and 131 describe diaphragmatic contraction and flattening."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "During expiration, thoracic cavity volume increases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. During expiration, the chest cavity is reduced and volume decreases."
+  },
+  {
+    "id": 44,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Respiration helps maintain acid-base balance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 129 lists maintaining acid-base balance under importance of respiration."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Breathing rate naturally speeds up during sleep.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 143 states breathing rate naturally slows during sleep."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Higher altitudes have lower oxygen levels.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 143 states higher altitudes have lower oxygen levels."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Erect posture restricts chest expansion compared with lying flat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Erect posture allows full chest expansion; stooped or lying-flat can restrict it."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Bronchi carry air into the right and left lungs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 125 states bronchi carry air into the right and left lungs."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Mucolytics are mentioned among medications supporting respiratory function.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 151 lists bronchodilators and mucolytics."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Chronic smoking can decrease the respiratory rate by shrinking lung volume.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 147 states chronic smoking can alter lung structures and increase respiratory rate."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does intrapulmonary pressure change during inspiration?",
+    "options": [
+      "Below atmospheric",
+      "Above atmospheric",
+      "Remains zero",
+      "Equals aortic"
+    ],
+    "answer": 0,
+    "explanation_en": "Intrapulmonary pressure decreases below atmospheric pressure so air flows in."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What drives air out of the lungs during expiration?",
+    "options": [
+      "Positive pressure",
+      "Vacuum suction",
+      "Active rib pull",
+      "Glottis closure"
+    ],
+    "answer": 0,
+    "explanation_en": "Chest reduction increases internal pressure (positive pressure), driving air out."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How do low blood oxygen levels (hypoxia) affect breathing?",
+    "options": [
+      "Stimulate faster",
+      "Stop breathing",
+      "Lower depth only",
+      "No effect"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxia stimulates an increase in breathing rate to bring more oxygen into the body."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does blood acidosis stimulate respiration?",
+    "options": [
+      "Expels acidic CO2",
+      "Retains HCO3",
+      "Blocks alveoli",
+      "Slows medulla"
+    ],
+    "answer": 0,
+    "explanation_en": "Acidosis stimulates respiration to help expel CO2, which is acidic."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does dehydration affect the respiratory tract?",
+    "options": [
+      "Thicker mucus",
+      "Dilates bronchi",
+      "Lowers rate",
+      "Adds surfactant"
+    ],
+    "answer": 0,
+    "explanation_en": "Dehydration reduces lubrication and increases mucus viscosity, irritating the tract."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which medications can decrease respiratory rate and depth?",
+    "options": [
+      "Sedatives",
+      "Amphetamines",
+      "Cocaine",
+      "Stimulants"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 147 notes bronchodilators and sedatives can decrease rate/depth, while amphetamines and cocaine increase them."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which substances can increase respiratory rate and depth?",
+    "options": [
+      "Amphetamines",
+      "Sedatives",
+      "Barbiturates",
+      "Opiates"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 147 lists amphetamines and cocaine as increasing respiratory rate and depth."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does hyperventilation differ from hypoventilation?",
+    "options": [
+      "Excess vs low vent",
+      "Slow vs fast rate",
+      "Dry vs wet cough",
+      "Pain vs no pain"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyperventilation is ventilation greater than metabolic needs; hypoventilation is inadequate ventilation."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pattern features rapid gasps with short pauses between sets?",
+    "options": [
+      "Biot's",
+      "Eupnea",
+      "Polypnea",
+      "Orthopnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 150 labels Biot's as rapid gasps with short pauses between sets."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pattern features prolonged inspiration and shortened expiration?",
+    "options": [
+      "Apneustic",
+      "Eupnea",
+      "Bradypnea",
+      "Biot's"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 150 labels apneustic as prolonged inspiration and shortened expiration."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pattern combines tachypnea and hyperpnea on slide 150?",
+    "options": [
+      "Kussmaul's",
+      "Biot's",
+      "Eupnea",
+      "Apnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 150 associates Kussmaul's with tachypnea and hyperpnea."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which characteristic assesses the regularity of breathing?",
+    "options": [
+      "Rhythm",
+      "Depth",
+      "Effort",
+      "Rate"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 141 defines rhythm as regularity of breathing."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which characteristic assesses the amount of air moved per breath?",
+    "options": [
+      "Depth",
+      "Rate",
+      "Rhythm",
+      "Symmetry"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 141 defines depth as amount of air moved per breath."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which characteristic assesses symmetry of chest expansion?",
+    "options": [
+      "Chest movement",
+      "Effort",
+      "Rate",
+      "Sounds"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 141 defines chest movement as symmetry of expansion."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which hormone group is explicitly listed under physiological factors?",
+    "options": [
+      "Estrogen; thyroid",
+      "Insulin; ghrelin",
+      "ADH; oxytocin",
+      "Renin; EPO"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 144 lists cortisol, estrogen, progesterone, and thyroid hormone."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does anemia affect respiratory rate in C5?",
+    "options": [
+      "Increases rate",
+      "Decreases rate",
+      "Stops O2 bind",
+      "Fixes pH"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 146 states anemia leads to an increased respiratory rate."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which airway clearance intervention is listed on slide 151?",
+    "options": [
+      "Effective cough",
+      "IV insulin",
+      "Foley care",
+      "Suture trim"
+    ],
+    "answer": 0,
+    "explanation_en": "Airway clearance includes positioning, effective coughing, and suctioning."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which oxygenation intervention is listed on slide 151?",
+    "options": [
+      "Prescribed O2",
+      "Room air only",
+      "Cold compress",
+      "Bed rest only"
+    ],
+    "answer": 0,
+    "explanation_en": "Oxygenation includes administering prescribed oxygen."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the role of pleural fluid in the respiratory tract?",
+    "options": [
+      "Reduces friction",
+      "Produces mucus",
+      "Filters dust",
+      "Warms air"
+    ],
+    "answer": 0,
+    "explanation_en": "Pleural fluid reduces friction during breathing and couples lung movement to the chest wall."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which structure marks the bifurcation of the trachea on the diagram?",
+    "options": [
+      "Carina",
+      "Glottis",
+      "Epiglottis",
+      "Pharynx"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 126 labels the carina of the trachea."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does pain after abdominal or chest surgery alter breathing?",
+    "options": [
+      "Shallow; reduced",
+      "Deep; faster",
+      "Apneic only",
+      "Unchanged"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 147 states pain after abdominal or chest surgery may cause shallow breathing and reduce lung expansion."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which secondary CO2 transport route is listed on slide 136?",
+    "options": [
+      "Bind hemoglobin",
+      "Urine excretion",
+      "Sweat loss",
+      "Fat storage"
+    ],
+    "answer": 0,
+    "explanation_en": "Some CO2 binds to hemoglobin, and a smaller amount is dissolved in plasma."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which secondary O2 transport route is listed on slide 136?",
+    "options": [
+      "Dissolved plasma",
+      "Bicarbonate",
+      "Carbamino",
+      "Ammonia"
+    ],
+    "answer": 0,
+    "explanation_en": "Most O2 binds hemoglobin; a small amount is dissolved in plasma."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which symptom indicates lack of sufficient oxygen for tissue cells?",
+    "options": [
+      "Air hunger",
+      "Sneezing",
+      "Hiccups",
+      "Yawning"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 149 defines air hunger as a symptom indicating lack of sufficient oxygen for tissue cells."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which phrase describes Cheyne-Stokes respiration on slide 149?",
+    "options": [
+      "Hyperpnea/apnea",
+      "Constant apnea",
+      "Single gasp",
+      "Slow sigh"
+    ],
+    "answer": 0,
+    "explanation_en": "Cheyne-Stokes consists of periods of hyperpnea followed by apnea in a rhythmic cycle."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which phrase describes hyperpnea on slide 149?",
+    "options": [
+      "Rate/depth up",
+      "Rate down only",
+      "No air move",
+      "Snoring only"
+    ],
+    "answer": 0,
+    "explanation_en": "Hyperpnea is increased respiration where both rate and depth may be increased."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two terms describe the obstructed airway inset on slide 126?",
+    "options": [
+      "Mucus; swelling",
+      "Wide lumen",
+      "Thin walls",
+      "Dry alveoli"
+    ],
+    "answer": 0,
+    "explanation_en": "The obstructed airway inset highlights inflammation/swelling, contracted smooth muscle, and excess mucus."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing assessment pairs with breath sounds on slide 151?",
+    "options": [
+      "O2 saturation",
+      "Skin turgor",
+      "Pupil reflex",
+      "Grip strength"
+    ],
+    "answer": 0,
+    "explanation_en": "Assessment includes monitoring respirations, breath sounds, and oxygen saturation."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which patient education item is listed on slide 151?",
+    "options": [
+      "Breathing exerc",
+      "Diet restriction",
+      "Ear irrigation",
+      "Cast care"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient education includes breathing exercises and lifestyle changes."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which communication directive appears on slide 151?",
+    "options": [
+      "Prompt provider",
+      "Delay charting",
+      "Skip handoff",
+      "Mute alarms"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 151 highlights prompt communication with the healthcare provider."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which age-related trend is visible across slides 144-145?",
+    "options": [
+      "Rate falls age",
+      "Rate rises age",
+      "Rate flat 30",
+      "Rate zero 60"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiratory rate decreases from newborns (30-60) to old age (12-16/min)."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which voluntary action is listed under partial control on slide 139?",
+    "options": [
+      "Swallowing/cough",
+      "Alveolar diff",
+      "RBC synthesis",
+      "Pleural fluid"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 139 cites talking, singing, breath-holding, swallowing, coughing, and sucking."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which structure distributes and regulates airflow inside the lungs?",
+    "options": [
+      "Bronchi/bronchi",
+      "Nasal hairs",
+      "Diaphragm",
+      "Sternum"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 127 states bronchi and bronchioles distribute and regulate airflow."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which difference exists between slide 144 and slide 145 for newborns?",
+    "options": [
+      "30-60 vs 30-40",
+      "12-20 vs 5-10",
+      "No difference",
+      "Both 50-60"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 144 says newborns 30-60/min; slide 145 says at birth 30-40/min."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which muscle action elevates the ribs during inspiration?",
+    "options": [
+      "External interc",
+      "Internal interc",
+      "Rectus abdom",
+      "Transversus"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 131 states external intercostal muscles elevate the ribs during inspiration."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which muscle action occurs to the diaphragm during expiration?",
+    "options": [
+      "Relaxes upward",
+      "Contracts flat",
+      "Pulls outward",
+      "Locks stiff"
+    ],
+    "answer": 0,
+    "explanation_en": "During expiration, the diaphragm relaxes and moves upward into a dome shape."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence follows high blood CO2 levels on slide 142?",
+    "options": [
+      "Faster breath",
+      "Slower breath",
+      "Lower pH rise",
+      "Apnea lock"
+    ],
+    "answer": 0,
+    "explanation_en": "High blood CO2 triggers faster respiration to remove the excess."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which consequence follows exercise on slide 143?",
+    "options": [
+      "Faster breath",
+      "Lower O2 need",
+      "Stiff pleura",
+      "Dry alveoli"
+    ],
+    "answer": 0,
+    "explanation_en": "Exercise increases oxygen demand, leading to a faster breathing rate."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement describes the 'effort' characteristic on slide 141?",
+    "options": [
+      "Work to breathe",
+      "Breaths/min",
+      "Air per breath",
+      "Regularity"
+    ],
+    "answer": 0,
+    "explanation_en": "Effort is the work required to breathe."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement describes 'respiratory sounds' on slide 141?",
+    "options": [
+      "Normal/abnormal",
+      "Rib count",
+      "Pulse ratio",
+      "Cap refill"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiratory sounds assess the presence of normal or abnormal sounds."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Most carbon dioxide is transported bound to hemoglobin rather than as bicarbonate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Most CO2 is transported as bicarbonate ions."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Hypoventilation can cause carbon dioxide retention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 148 defines hypoventilation as inadequate ventilation potentially causing CO2 retention."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Hyperventilation means alveolar ventilation is less than metabolic needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hyperventilation is greater than required for metabolic needs."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Anaerobic respiration is a form of cellular respiration that does not require oxygen.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 140 defines anaerobic respiration as not requiring oxygen."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Anemia leads to a decreased respiratory rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 146 states anemia leads to an increased respiratory rate."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Suctioning is listed under airway clearance interventions on slide 151.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 151 lists positioning, effective coughing, and suctioning."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Orthopnea is typically relieved by sitting upright.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 148 states orthopnea is often relieved by sitting upright."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "If pulse rate increases, respiratory rate usually increases correspondingly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 137 states this relationship."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Dehydration decreases mucus viscosity in the airways.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Dehydration increases the viscosity of mucus."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The lecture repeats 'Factors affecting respiration' twice in its outline.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 123 lists 'Factors affecting respiration' twice."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A postoperative abdominal client breathes shallowly with tidal volume ~350cc. Which C5 terms apply?",
+    "options": [
+      "Pain; shallow",
+      "Apnea; deep",
+      "Eupnea; wide",
+      "Polypnea; full"
+    ],
+    "answer": 0,
+    "explanation_en": "Post-op pain causes shallow breathing (<500cc) and reduced lung expansion."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client's pulse rises from 76 to 108/min. Applying the C5 1:4 ratio, what direction fits RR?",
+    "options": [
+      "Corresponding up",
+      "Drop to 4/min",
+      "Stay fixed 12",
+      "Inverse drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 137 notes if pulse increases, respiration usually increases correspondingly."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client has dyspnea only when lying flat in bed. Which nursing positioning supports them?",
+    "options": [
+      "Sit upright",
+      "Flat supine",
+      "Prone flat",
+      "Trendelenburg"
+    ],
+    "answer": 0,
+    "explanation_en": "Orthopnea is breathlessness when lying flat, often relieved by sitting upright."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client develops acidosis and breathes rapidly and deeply. Which chemical trigger is primary?",
+    "options": [
+      "Low pH/high CO2",
+      "High O2 only",
+      "Low hemoglobin",
+      "Sleep onset"
+    ],
+    "answer": 0,
+    "explanation_en": "High CO2 and acidosis stimulate faster respiration to expel acidic CO2."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A dehydrated client has thick, irritating secretions. Which factor is compounding airway defense?",
+    "options": [
+      "Viscous mucus",
+      "Wide glottis",
+      "High PaO2",
+      "Flat diaphragm"
+    ],
+    "answer": 0,
+    "explanation_en": "Dehydration reduces lubrication and increases mucus viscosity, compromising defense mechanisms."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of drugs on slide 147 has opposite stated effects on respiratory rate/depth?",
+    "options": [
+      "Sedat vs amphet",
+      "Broncho vs mucol",
+      "Saline vs O2",
+      "Cortisol vs T4"
+    ],
+    "answer": 0,
+    "explanation_en": "Sedatives can decrease rate/depth, while amphetamines and cocaine increase them."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client with anemia has RR 24/min. Which C5 physiological mechanism explains this?",
+    "options": [
+      "O2 compensation",
+      "Sleep slowing",
+      "Bicarbonate drop",
+      "Rib paralysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 146 notes anemia leads to an increased respiratory rate."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During quiet inspiration, which sequence correctly orders mechanical events?",
+    "options": [
+      "Flat, expand, in",
+      "Up, shrink, out",
+      "Relax, drop, out",
+      "Close, rise, in"
+    ],
+    "answer": 0,
+    "explanation_en": "Diaphragm flattens and ribs elevate -> thorax expands -> pressure drops -> air flows in."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which mechanism is NOT a muscle contraction in quiet expiration?",
+    "options": [
+      "Elastic recoil",
+      "Diaphragm pull",
+      "External lift",
+      "Scalene heave"
+    ],
+    "answer": 0,
+    "explanation_en": "Elastic lungs decrease in size as diaphragm and ribs relax, pushing air out."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client has 35-second cycles of hyperpnea alternating with apnea. Which pattern is this?",
+    "options": [
+      "Cheyne-Stokes",
+      "Eupnea",
+      "Polypnea",
+      "Stertorous"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 149 describes Cheyne-Stokes as hyperpnea followed by apnea in 30-40s cycles."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates internal respiration from external respiration?",
+    "options": [
+      "Cell vs breath",
+      "CO2 vs O2 only",
+      "Pons vs cortex",
+      "Mucus vs pleura"
+    ],
+    "answer": 0,
+    "explanation_en": "External is breathing (in/out); internal is gas exchange between blood and body cells."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates aerobic from anaerobic cellular respiration?",
+    "options": [
+      "O2 requirement",
+      "Rib movement",
+      "Pleural fluid",
+      "Vocal cords"
+    ],
+    "answer": 0,
+    "explanation_en": "Aerobic requires oxygen; anaerobic does not."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student confuses cyanosis and air hunger. What is the C5 distinction?",
+    "options": [
+      "Color vs symptom",
+      "Rate vs depth",
+      "Acid vs base",
+      "Core vs surf"
+    ],
+    "answer": 0,
+    "explanation_en": "Cyanosis is bluish skin/mucosa discoloration; air hunger is a symptom of insufficient tissue O2."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "At high altitude, which dual compensation is described across slides 143 and 146?",
+    "options": [
+      "Faster/deep; Hgb",
+      "Slower/flat; low",
+      "Apnea; no Hgb",
+      "Brady; low CO2"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 143 and 146 note faster/deeper breathing and higher hemoglobin levels at high altitudes."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which airway-anatomy error would misidentify the upper vs lower tract?",
+    "options": [
+      "Trachea upper",
+      "Nose upper",
+      "Pharynx upper",
+      "Larynx upper"
+    ],
+    "answer": 0,
+    "explanation_en": "Trachea belongs to the lower respiratory tract, not the upper tract."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error would misidentify the two primary gas-transport mechanisms?",
+    "options": [
+      "O2 HCO3; CO2 Hgb",
+      "O2 Hgb; CO2 HCO3",
+      "O2 plasma; CO2 HCO3",
+      "O2 Hgb; CO2 plasma"
+    ],
+    "answer": 0,
+    "explanation_en": "Most O2 binds hemoglobin, whereas most CO2 travels as bicarbonate ions."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A 70-year-old adult has RR 14/min. Which C5 age category matches?",
+    "options": [
+      "Old age",
+      "Adolescence",
+      "First year",
+      "Newborn"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists old age as 12-16 times/minute."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An 18-month-old toddler has RR 24/min. Which C5 age category matches?",
+    "options": [
+      "Second year",
+      "Middle age",
+      "Old age",
+      "At birth"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists second year of life as 20-26 times/minute."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A 6-month-old infant has RR 28/min. Which C5 age category matches?",
+    "options": [
+      "First year",
+      "Adolescence",
+      "Middle age",
+      "Old age"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists first year of life as 26-30 times/minute."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A 45-year-old adult has RR 17/min. Which C5 age category matches?",
+    "options": [
+      "Middle age",
+      "Second year",
+      "First year",
+      "Newborn"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 145 lists middle age as 16-18 times/minute."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing priority directly addresses an obstructed airway with excess mucus?",
+    "options": [
+      "Airway clearance",
+      "Sedative bolus",
+      "Flat supine",
+      "Skip O2 sat"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 151 prioritizes airway clearance (positioning, effective coughing, suctioning) and oxygenation."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which detail on slide 130 notes air entry into the lungs?",
+    "options": [
+      "Through glottis",
+      "Through pleura",
+      "Through aorta",
+      "Through sternum"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 130 states air pressure outside forces air into the lungs through the glottis."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which hormone list in C5 includes a stress steroid alongside sex/thyroid hormones?",
+    "options": [
+      "Cortisol group",
+      "Insulin group",
+      "GH group",
+      "PTH group"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 144 lists cortisol, estrogen, progesterone, and thyroid hormone."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does C5 list both 'Types of Respiration' and 'Respiratory types' in the outline?",
+    "options": [
+      "Outline repeat",
+      "Separate labs",
+      "Drug classes",
+      "Age tables"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 123 contains duplicate outline entries for types and factors."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical sign is checked by observing symmetry of chest expansion?",
+    "options": [
+      "Chest movement",
+      "Rhythm",
+      "Rate",
+      "Effort"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 141 maps chest movement to symmetry of expansion."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which breathing pattern on slide 150 shows alternating rises/falls with apnea?",
+    "options": [
+      "Cheyne-Stokes",
+      "Eupnea",
+      "Bradypnea",
+      "Tachypnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 150 labels Cheyne-Stokes as increase and decrease in respirations with apnea."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which term on slide 148 refers to carbon dioxide retention risk?",
+    "options": [
+      "Hypoventilation",
+      "Hyperventilation",
+      "Eupnea",
+      "Orthopnea"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoventilation is inadequate alveolar ventilation potentially causing CO2 retention."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing intervention supports both oxygenation and mobilization?",
+    "options": [
+      "O2; mobilize",
+      "Restrain; sedate",
+      "Fast; supine",
+      "Delay; chart"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 151 includes administering prescribed oxygen and patient mobilization."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the role of the diaphragm in slide 127?",
+    "options": [
+      "Contracts; insp",
+      "Relaxes; insp",
+      "Filters; air",
+      "Exchanges; O2"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 127 states the diaphragm produces inspiration by contracting."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the role of the pleura in slide 127?",
+    "options": [
+      "Friction; couple",
+      "Conduct; air",
+      "Warm; air",
+      "Filter; dust"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 127 states the pleura reduces friction and helps couple lung movement to the chest wall."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two terms describe the bronchial-tree functions on slide 127?",
+    "options": [
+      "Distribute/regul",
+      "Filter/warm",
+      "Exchange/gas",
+      "Couple/wall"
+    ],
+    "answer": 0,
+    "explanation_en": "Bronchi and bronchioles distribute and regulate airflow."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which chemical factor responds directly to increased blood acidity?",
+    "options": [
+      "Blood pH",
+      "Sleep stage",
+      "Body posture",
+      "Hair length"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 142 notes acidosis stimulates respiration to expel CO2."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which finding is an abnormal respiratory sound described on slide 149?",
+    "options": [
+      "Snore-like",
+      "Silent flow",
+      "Even rhythm",
+      "Clear base"
+    ],
+    "answer": 0,
+    "explanation_en": "Stertorous breathing is accompanied by abnormal sounds resembling snores."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 1 on slide 152?",
     "options": [
       "Alveoli",
       "Bronchi",
@@ -88,545 +1833,210 @@
       "Bronchioles"
     ],
     "answer": 0,
-    "explanation_en": "Alveoli are microscopic air sacs where oxygen and carbon dioxide are exchanged."
+    "explanation_en": "Alveoli are the primary site for gas exchange in the lungs."
   },
   {
-    "id": 8,
+    "id": 135,
     "type": "mcq",
-    "question_en": "What is the pleura?",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 2 on slide 152?",
     "options": [
-      "The main muscle of quiet inspiration",
-      "A double-layered membrane surrounding each lung",
-      "The passageway connecting the mouth to the larynx",
-      "Microscopic air sacs for gas exchange"
-    ],
-    "answer": 1,
-    "explanation_en": "The pleura is a double-layered membrane surrounding each lung; pleural fluid reduces friction during breathing."
-  },
-  {
-    "id": 9,
-    "type": "mcq",
-    "question_en": "Which muscle is primarily responsible for quiet inspiration?",
-    "options": [
-      "Sternocleidomastoid",
-      "Trapezius",
-      "Diaphragm",
-      "Abdominal muscles"
-    ],
-    "answer": 2,
-    "explanation_en": "The diaphragm is the main muscle responsible for quiet inspiration."
-  },
-  {
-    "id": 10,
-    "type": "mcq",
-    "question_en": "Which of the following is NOT listed as an importance of respiration?",
-    "options": [
-      "Supplies oxygen for cellular metabolism",
-      "Removes carbon dioxide produced by cellular metabolism",
-      "Helps maintain acid-base balance",
-      "Produces digestive enzymes in the stomach"
-    ],
-    "answer": 3,
-    "explanation_en": "Respiration supplies O2, removes CO2, helps maintain acid-base balance, and supports vital organs like the brain and heart."
-  },
-  {
-    "id": 11,
-    "type": "mcq",
-    "question_en": "What does each respiratory cycle consist of?",
-    "options": [
-      "Inhalation and cellular respiration",
-      "Inspiration and expiration",
-      "Internal and external respiration",
-      "Acidosis and alkalosis"
-    ],
-    "answer": 1,
-    "explanation_en": "Each respiratory cycle consists of inspiration (inhalation) and expiration (exhalation)."
-  },
-  {
-    "id": 12,
-    "type": "mcq",
-    "question_en": "The process of inhaling oxygen is normally an active process known as:",
-    "options": [
+      "Inspiration",
       "Expiration",
       "Ventilation",
-      "Inspiration",
-      "Apnea"
-    ],
-    "answer": 2,
-    "explanation_en": "Inspiration (inhalation) is the active process of inhaling oxygen into the lungs."
-  },
-  {
-    "id": 13,
-    "type": "mcq",
-    "question_en": "What happens to the diaphragm during inspiration?",
-    "options": [
-      "It relaxes and moves upward",
-      "It contracts, flattens, and moves downward",
-      "It remains completely stationary",
-      "It pulls the ribs inward"
-    ],
-    "answer": 1,
-    "explanation_en": "During inspiration, the dome-shaped diaphragm contracts, flattens, and moves downward to enlarge the chest cavity."
-  },
-  {
-    "id": 14,
-    "type": "mcq",
-    "question_en": "During inspiration, how does intrapulmonary pressure change?",
-    "options": [
-      "It increases above atmospheric pressure",
-      "It decreases below atmospheric pressure",
-      "It remains equal to atmospheric pressure",
-      "It drops to zero"
-    ],
-    "answer": 1,
-    "explanation_en": "As thoracic cavity volume increases during inspiration, intrapulmonary pressure decreases below atmospheric pressure, allowing air to flow into the lungs."
-  },
-  {
-    "id": 15,
-    "type": "mcq",
-    "question_en": "What occurs during expiration (exhalation)?",
-    "options": [
-      "The ribs move upward and outward",
-      "The diaphragm contracts and flattens",
-      "The chest cavity is reduced and internal pressure increases",
-      "External intercostal muscles contract"
-    ],
-    "answer": 2,
-    "explanation_en": "During expiration, the ribs move downward and inward, the diaphragm relaxes and moves upward, the chest cavity reduces, and internal pressure increases to drive air out."
-  },
-  {
-    "id": 16,
-    "type": "mcq",
-    "question_en": "How is most oxygen transported in the blood?",
-    "options": [
-      "Dissolved in plasma",
-      "As bicarbonate ions",
-      "Bound to hemoglobin in red blood cells",
-      "Attached to white blood cells"
-    ],
-    "answer": 2,
-    "explanation_en": "Most oxygen is carried bound to hemoglobin in red blood cells, with a small amount dissolved in plasma."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "How is most carbon dioxide transported in the blood?",
-    "options": [
-      "As bicarbonate ions",
-      "Bound to platelets",
-      "Dissolved strictly in red blood cells",
-      "As pure gas bubbles"
+      "Respiration"
     ],
     "answer": 0,
-    "explanation_en": "Most carbon dioxide is transported as bicarbonate ions; some binds to hemoglobin and a smaller amount is dissolved in plasma."
+    "explanation_en": "Inspiration (inhalation) is the process of inhaling oxygen."
   },
   {
-    "id": 18,
+    "id": 136,
     "type": "mcq",
-    "question_en": "What is the normal respiration rate for healthy adults?",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 3 on slide 153?",
     "options": [
-      "8\u201312 times/minute",
-      "12\u201320 times/minute",
-      "20\u201330 times/minute",
-      "30\u201340 times/minute"
-    ],
-    "answer": 1,
-    "explanation_en": "The normal respiration rate for healthy adults is 12\u201320 breaths per minute."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "question_en": "What is the usual ratio of respiration rate to pulse rate?",
-    "options": [
-      "1:2",
-      "1:4",
-      "1:6",
-      "4:1"
-    ],
-    "answer": 1,
-    "explanation_en": "The usual ratio of respiration rate to pulse rate is around 1:4."
-  },
-  {
-    "id": 20,
-    "type": "mcq",
-    "question_en": "Which parts of the brainstem primarily regulate breathing?",
-    "options": [
-      "Cerebellum and thalamus",
-      "Medulla oblongata and pons",
-      "Hypothalamus and amygdala",
-      "Basal ganglia and hippocampus"
-    ],
-    "answer": 1,
-    "explanation_en": "Breathing is regulated primarily by respiratory centers in the brainstem, especially the medulla oblongata and pons."
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "Which brain region provides voluntary control of breathing, such as during talking or singing?",
-    "options": [
-      "Medulla oblongata",
-      "Pons",
-      "Cerebral cortex",
-      "Spinal cord"
-    ],
-    "answer": 2,
-    "explanation_en": "Voluntary control of breathing (e.g., talking, singing, breath-holding) is controlled by the cerebral cortex."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "For approximately how long can breathing be suspended voluntarily before one is compelled to take a breath?",
-    "options": [
-      "10 seconds",
-      "20 seconds",
-      "More than 45 seconds or so",
-      "3 minutes"
-    ],
-    "answer": 2,
-    "explanation_en": "The lecture notes that breathing can be suspended voluntarily for more than 45 seconds or so before one is compelled to take a breath."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "Which type of respiration involves gas exchange between the blood and body cells?",
-    "options": [
-      "External respiration",
-      "Internal respiration",
-      "Cellular respiration",
-      "Anaerobic respiration"
-    ],
-    "answer": 1,
-    "explanation_en": "Internal respiration involves gas exchange between the blood and body cells."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "What is the key difference between aerobic and anaerobic cellular respiration?",
-    "options": [
-      "Aerobic occurs in the nose, anaerobic in the lungs",
-      "Aerobic requires oxygen while anaerobic does not",
-      "Anaerobic produces more oxygen than aerobic",
-      "Aerobic does not convert food to energy"
-    ],
-    "answer": 1,
-    "explanation_en": "Aerobic respiration is a cellular respiration that requires oxygen, while anaerobic respiration does not."
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "When assessing the 'depth' of respiration, what is the nurse evaluating?",
-    "options": [
-      "Number of breaths per minute",
-      "Regularity of breathing",
-      "Amount of air moved per breath",
-      "Symmetry of chest expansion"
-    ],
-    "answer": 2,
-    "explanation_en": "Depth refers to the amount of air moved per breath."
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "How does a decrease in blood oxygen levels (hypoxia) affect respiration?",
-    "options": [
-      "It slows the breathing rate",
-      "It stimulates an increase in the breathing rate",
-      "It causes permanent apnea",
-      "It has no effect on breathing"
-    ],
-    "answer": 1,
-    "explanation_en": "Hypoxia (decreased blood oxygen) stimulates an increase in the breathing rate to bring more oxygen into the body."
-  },
-  {
-    "id": 27,
-    "type": "mcq",
-    "question_en": "How does acidosis (increased blood acidity) affect respiration?",
-    "options": [
-      "It depresses respiration to retain CO2",
-      "It stimulates respiration to help expel acidic CO2",
-      "It stops the diaphragm from contracting",
-      "It decreases the need for oxygen"
-    ],
-    "answer": 1,
-    "explanation_en": "Changes in blood pH, particularly acidosis, stimulate respiration to help expel carbon dioxide (CO2), which is acidic."
-  },
-  {
-    "id": 28,
-    "type": "mcq",
-    "question_en": "Which physiological factor naturally causes the breathing rate to slow down?",
-    "options": [
-      "Exercise",
-      "High altitude",
-      "Sleep",
-      "Anemia"
-    ],
-    "answer": 2,
-    "explanation_en": "The breathing rate naturally slows during sleep, whereas exercise, high altitude, and anemia increase it."
-  },
-  {
-    "id": 29,
-    "type": "mcq",
-    "question_en": "What is the normal respiratory rate at birth according to the age-based list in the lecture?",
-    "options": [
-      "12\u201316 times/minute",
-      "18\u201320 times/minute",
-      "20\u201326 times/minute",
-      "30\u201340 times/minute"
-    ],
-    "answer": 3,
-    "explanation_en": "The age-based slide lists the rate of respiration at birth as 30\u201340 times/minute (while another slide notes newborns have 30\u201360 breaths/min)."
-  },
-  {
-    "id": 30,
-    "type": "mcq",
-    "question_en": "What is the normal respiratory rate during old age according to the lecture?",
-    "options": [
-      "12\u201316 times/minute",
-      "16\u201318 times/minute",
-      "20\u201326 times/minute",
-      "26\u201330 times/minute"
+      "Diaphragm",
+      "Intercostal",
+      "Sternocleido",
+      "Trapezius"
     ],
     "answer": 0,
-    "explanation_en": "According to the lecture, old age has a respiratory rate of 12\u201316 times/minute."
+    "explanation_en": "The diaphragm flattens during inspiration to expand the chest cavity."
   },
   {
-    "id": 31,
+    "id": 137,
     "type": "mcq",
-    "question_en": "How does dehydration affect the respiratory tract?",
-    "options": [
-      "It thins out mucus secretions",
-      "It reduces lubrication and increases the viscosity of mucus",
-      "It expands the alveoli",
-      "It slows down the pulse rate"
-    ],
-    "answer": 1,
-    "explanation_en": "Dehydration affects mucous membranes, reducing lubrication and increasing the viscosity of mucus, which can irritate the respiratory tract."
-  },
-  {
-    "id": 32,
-    "type": "mcq",
-    "question_en": "Which substances are noted in the lecture as increasing respiratory rate and depth?",
-    "options": [
-      "Sedatives",
-      "Amphetamines and cocaine",
-      "Pain after abdominal surgery",
-      "Lying flat"
-    ],
-    "answer": 1,
-    "explanation_en": "Amphetamines and cocaine can increase respiratory rate and depth, whereas sedatives (and bronchodilators as stated in the slide) decrease them."
-  },
-  {
-    "id": 33,
-    "type": "mcq",
-    "question_en": "What term describes normal, regular, unlabored breathing?",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 4 on slide 153?",
     "options": [
       "Tachypnea",
       "Bradypnea",
-      "Eupnea",
+      "Apnea",
       "Dyspnea"
     ],
-    "answer": 2,
-    "explanation_en": "Eupnea is normal, regular, unlabored breathing."
+    "answer": 0,
+    "explanation_en": "Tachypnea describes abnormally rapid breathing."
   },
   {
-    "id": 34,
+    "id": 138,
     "type": "mcq",
-    "question_en": "What term describes abnormally rapid breathing?",
+    "difficulty": "hard",
+    "question_en": "Which clinical consequence follows prolonged voluntary breath-holding?",
     "options": [
-      "Bradypnea",
-      "Apnea",
-      "Dyspnea",
-      "Tachypnea"
-    ],
-    "answer": 3,
-    "explanation_en": "Tachypnea is abnormally rapid breathing."
-  },
-  {
-    "id": 35,
-    "type": "mcq",
-    "question_en": "What is orthopnea?",
-    "options": [
-      "Absence of breathing",
-      "Breathlessness when lying flat, often relieved by sitting upright",
-      "Abnormally slow breathing",
-      "Blueness of the skin caused by lack of oxygen"
-    ],
-    "answer": 1,
-    "explanation_en": "Orthopnea is difficulty breathing or breathlessness while lying in a horizontal/flat position, often relieved by sitting upright."
-  },
-  {
-    "id": 36,
-    "type": "mcq",
-    "question_en": "What is cyanosis?",
-    "options": [
-      "Breathing accompanied by snoring sounds",
-      "A temporary cessation of breathing",
-      "Blueness or discoloration of the skin and mucous membrane caused by lack of O2",
-      "Volume of air inspired less than 500 cc"
-    ],
-    "answer": 2,
-    "explanation_en": "Cyanosis is blueness or discoloration of the skin and mucous membranes caused by lack of oxygen in the blood."
-  },
-  {
-    "id": 37,
-    "type": "mcq",
-    "question_en": "Which respiratory pattern consists of periods of hyperpnea followed by a period of apnea in a rhythmic cycle lasting 30\u201340 seconds?",
-    "options": [
-      "Biot's respiration",
-      "Kussmaul's respiration",
-      "Cheyne-Stokes respiration",
-      "Apneustic breathing"
-    ],
-    "answer": 2,
-    "explanation_en": "Cheyne-Stokes respiration consists of periods of hyperpnea followed by periods of apnea in a rhythmic cycle, each paroxysm lasting 30\u201340 seconds."
-  },
-  {
-    "id": 38,
-    "type": "mcq",
-    "question_en": "What is stertorous breathing?",
-    "options": [
-      "Deep respirations over 500 cc",
-      "Prolonged inspiration and shortened expiration",
-      "Breathing accompanied by abnormal sounds resembling snores",
-      "Rapid gasps with short pauses"
-    ],
-    "answer": 2,
-    "explanation_en": "Stertorous breathing is breathing accompanied by abnormal sounds resembling snores."
-  },
-  {
-    "id": 39,
-    "type": "mcq",
-    "question_en": "When is respiration classified as 'shallow respiration' according to the lecture?",
-    "options": [
-      "When the volume of air inspired and expired is more than 500 cc",
-      "When the volume of air inspired and expired is less than 500 cc",
-      "When the rate is below 12 breaths/minute",
-      "When breathing stops temporarily"
-    ],
-    "answer": 1,
-    "explanation_en": "Shallow respiration occurs when the air inspired and expired is less than 500 cc with each respiration; deep respiration is more than 500 cc."
-  },
-  {
-    "id": 40,
-    "type": "mcq",
-    "question_en": "Which of the following is included in basic nursing interventions for airway clearance?",
-    "options": [
-      "Positioning, effective coughing, and suctioning",
-      "Restricting all patient mobilization",
-      "Withholding prescribed oxygen",
-      "Administering sedatives to slow breathing"
+      "Compelled breath",
+      "Permanent apnea",
+      "Zero CO2",
+      "Instant sleep"
     ],
     "answer": 0,
-    "explanation_en": "Basic nursing interventions for airway clearance include positioning, effective coughing, and suctioning."
+    "explanation_en": "Slide 139 notes after ~45+ seconds one is compelled to take a breath."
   },
   {
-    "id": 41,
-    "type": "tf",
-    "question_en": "The trachea is part of the upper respiratory tract.",
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which paired intervention matches medication support on slide 151?",
     "options": [
-      "True",
-      "False"
+      "Broncho; mucol",
+      "Insulin; heparin",
+      "Statins; PPI",
+      "NSAIDs; SSRI"
     ],
-    "answer": 1,
-    "explanation_en": "False. The trachea is part of the lower respiratory tract, along with the bronchi, bronchioles, alveoli, lungs, pleura, and diaphragm."
+    "answer": 0,
+    "explanation_en": "Medication administration includes bronchodilators and mucolytics."
   },
   {
-    "id": 42,
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which anatomical pairing matches the BYJU'S inhalation/exhalation diagram?",
+    "options": [
+      "Lung/rib/diaph",
+      "Heart/aorta/val",
+      "Brain/pons/cord",
+      "Liver/bile/duct"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 135 labels 1 Lung, 2 Ribs, and 3 Diaphragm."
+  },
+  {
+    "id": 141,
     "type": "tf",
-    "question_en": "Inspiration is normally an active process that enlarges the chest cavity.",
+    "difficulty": "hard",
+    "question_en": "During expiration, the ribs move downward and inward as chest volume decreases.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Inspiration is normally an active process in which the intercostal muscles and diaphragm contract to enlarge the chest cavity."
+    "explanation_en": "True. Slide 132 describes ribs moving downward and inward during expiration."
   },
   {
-    "id": 43,
+    "id": 142,
     "type": "tf",
-    "question_en": "Most carbon dioxide in the blood is transported bound to hemoglobin.",
+    "difficulty": "hard",
+    "question_en": "Orthopnea is defined as normal, unlabored breathing at rest.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Most carbon dioxide is transported as bicarbonate ions; only some binds to hemoglobin and a smaller amount is dissolved in plasma."
+    "explanation_en": "False. Eupnea is normal, unlabored breathing; orthopnea is breathlessness when lying flat."
   },
   {
-    "id": 44,
+    "id": 143,
     "type": "tf",
-    "question_en": "If a patient's pulse rate increases, the respiration rate will usually increase correspondingly.",
+    "difficulty": "hard",
+    "question_en": "Biot's respiration is depicted on slide 150 as rapid gasps with short pauses between sets.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. The usual ratio is about 1:4, and if the pulse increases, respiration usually increases correspondingly."
+    "explanation_en": "True. Slide 150 gives this exact description for Biot's."
   },
   {
-    "id": 45,
+    "id": 144,
     "type": "tf",
-    "question_en": "Respiration is completely involuntary and cannot be controlled voluntarily.",
+    "difficulty": "hard",
+    "question_en": "Apneustic breathing on slide 150 involves prolonged inspiration and shortened expiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 150 gives this exact description for apneustic."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Normal adult respiratory rate in C5 is 12-20 times/minute.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 137 states 12-20 times/minute."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Most oxygen in the blood is transported as bicarbonate ions.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. While essentially involuntary, respiration is partly under voluntary control via the cerebral cortex (e.g., talking, singing, breath-holding)."
+    "explanation_en": "False. Most oxygen is bound to hemoglobin; most CO2 is transported as bicarbonate ions."
   },
   {
-    "id": 46,
+    "id": 147,
     "type": "tf",
-    "question_en": "An erect body posture allows for full chest expansion compared to a stooped or lying-flat position.",
+    "difficulty": "hard",
+    "question_en": "Monitoring for signs of respiratory distress is included in nursing support on slide 151.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. An erect posture allows for full chest expansion, whereas a stooped or lying-flat position can restrict it."
+    "explanation_en": "True. Slide 151 explicitly lists monitoring for signs of respiratory distress."
   },
   {
-    "id": 47,
+    "id": 148,
     "type": "tf",
-    "question_en": "Pain, especially following abdominal or chest surgery, may cause shallow breathing and reduce effective lung expansion.",
+    "difficulty": "hard",
+    "question_en": "A stooped or lying-flat posture can restrict chest expansion.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Pain following abdominal or chest surgery may cause shallow breathing and reduce effective lung expansion."
+    "explanation_en": "True. Slide 144 states stooped or lying-flat positions can restrict chest expansion."
   },
   {
-    "id": 48,
+    "id": 149,
     "type": "tf",
-    "question_en": "Hypoventilation is alveolar ventilation greater than required for metabolic needs.",
+    "difficulty": "hard",
+    "question_en": "Deep respiration refers to volumes less than 500cc per breath.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. That defines hyperventilation. Hypoventilation is inadequate alveolar ventilation, potentially causing carbon dioxide retention."
+    "explanation_en": "False. Deep respiration is more than 500cc per breath."
   },
   {
-    "id": 49,
+    "id": 150,
     "type": "tf",
-    "question_en": "Bradypnea refers to abnormally slow breathing.",
+    "difficulty": "hard",
+    "question_en": "Respiration is primarily an involuntary act regulated by brainstem centers.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Bradypnea is abnormally slow breathing, whereas tachypnea is abnormally rapid breathing."
-  },
-  {
-    "id": 50,
-    "type": "tf",
-    "question_en": "Pleural fluid increases friction between the lung and chest wall during breathing.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Pleural fluid reduces friction during breathing and helps couple lung movement to the chest wall."
+    "explanation_en": "True. Slides 138-139 state respiration is primarily involuntary and brainstem-regulated."
   }
 ]
