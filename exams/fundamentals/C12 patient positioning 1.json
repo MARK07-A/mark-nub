@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which of the following best defines patient positioning?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on C12 Patient Positioning?",
     "options": [
-      "Placing the patient in a specific posture to achieve therapeutic benefits, comfort, prevent complications, facilitate procedures, and promote body alignment",
-      "Restricting the patient to a flat supine posture throughout hospitalization",
-      "Applying physical restraints to limit all voluntary limb movement",
-      "Administering oral and intravenous medications according to schedule"
+      "Dr/Asmaa Ahmed Hasan",
+      "Dr. Fady Magdy Fathy",
+      "Amira Heyday",
+      "Asmaa Ahmed"
     ],
     "answer": 0,
-    "explanation_en": "Patient positioning is defined as placing the patient in a specific posture to achieve therapeutic benefits, comfort, prevent complications, facilitate procedures, and promote body alignment."
+    "explanation_en": "Slide 1 lists Dr/Asmaa Ahmed Hasan."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a purpose of patient positioning?",
+    "difficulty": "easy",
+    "question_en": "Which reposition interval is required for bedridden patients?",
     "options": [
-      "Promote comfort and rest",
-      "Prevent complications such as pressure ulcers and DVT",
-      "Increase pain and muscle strain",
-      "Facilitate procedures and examination"
+      "Every 2 hours",
+      "Every 4 hours",
+      "Every 6 hours",
+      "Every 8 hours"
     ],
-    "answer": 2,
-    "explanation_en": "Positioning aims to relieve pain and reduce muscle strain, not increase them."
+    "answer": 0,
+    "explanation_en": "Principle 5 specifies q2h for bedridden patients."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "What is the first general principle a nurse should perform before repositioning a patient?",
+    "difficulty": "easy",
+    "question_en": "Which reposition interval is required for chair-bound patients?",
     "options": [
-      "Raise the bed to maximum height",
-      "Explain the procedure to the patient to gain cooperation and reduce anxiety",
-      "Remove all pillows and support devices from the bed",
-      "Turn off the call bell"
+      "Every 1 hour",
+      "Every 2 hours",
+      "Every 4 hours",
+      "Every 6 hours"
     ],
-    "answer": 1,
-    "explanation_en": "Explaining the procedure to the patient helps gain cooperation and reduce anxiety."
+    "answer": 0,
+    "explanation_en": "Principle 5 specifies q1h for chair-bound patients."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "Which action demonstrates proper body mechanics for nurse safety during positioning?",
+    "difficulty": "easy",
+    "question_en": "What angle range defines Low Fowler's position?",
     "options": [
-      "Adjusting bed height to waist level, bending the knees instead of the back, and using a wide base of support",
-      "Keeping the bed at its lowest level and bending strictly at the waist",
-      "Standing with feet tightly together while lifting a heavy patient alone",
-      "Pulling the patient across the mattress without a lift sheet"
+      "15-30 degrees",
+      "30-45 degrees",
+      "60-90 degrees",
+      "0-10 degrees"
     ],
     "answer": 0,
-    "explanation_en": "Proper body mechanics include adjusting the bed to waist level, bending the knees (not the back), maintaining a wide base of support, getting help for heavy patients, and using lift or slide sheets."
+    "explanation_en": "Slide 4 lists Low Fowler as 15-30 degrees."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "To maintain proper body alignment during positioning, the nurse should:",
+    "difficulty": "easy",
+    "question_en": "What angle range defines Semi-Fowler's position?",
     "options": [
-      "Hyperextend all major joints to prevent stiffness",
-      "Maintain anatomical position, support joints in functional position, and avoid hyperextension",
-      "Avoid using pillows, rolls, or sandbags",
-      "Place direct pressure on the patient's chest"
+      "30-45 degrees",
+      "15-30 degrees",
+      "60-90 degrees",
+      "0-15 degrees"
     ],
-    "answer": 1,
-    "explanation_en": "Proper alignment requires maintaining anatomical position, supporting joints in a functional position, avoiding hyperextension, and using pillows, rolls, and sandbags."
+    "answer": 0,
+    "explanation_en": "Slide 4 lists Semi-Fowler as 30-45 degrees."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "How frequently should a nurse reposition a bedridden patient and a chair-bound patient for pressure relief (if not contraindicated)?",
+    "difficulty": "easy",
+    "question_en": "What angle range defines High Fowler's position?",
     "options": [
-      "Every 4 hours for bedridden and every 2 hours for chair-bound",
-      "Every 2 hours (q2h) for bedridden and every 1 hour (q1h) for chair-bound",
-      "Every 6 hours for both bedridden and chair-bound",
-      "Once per shift for bedridden and every 3 hours for chair-bound"
+      "60-90 degrees",
+      "15-30 degrees",
+      "30-45 degrees",
+      "0-15 degrees"
     ],
-    "answer": 1,
-    "explanation_en": "For pressure relief, bedridden patients should be repositioned at least every 2 hours (q2h), and chair-bound patients every 1 hour (q1h)."
+    "answer": 0,
+    "explanation_en": "Slide 4 lists High Fowler as 60-90 degrees."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which support devices are used to protect bony prominences and maintain neutral body alignment?",
+    "difficulty": "easy",
+    "question_en": "Which position has the patient lying flat on the back?",
     "options": [
-      "Pillows, trochanter rolls, sandbags, and heel or elbow padding",
-      "Tight elastic bandages wrapped around the thorax",
-      "Plastic sheets placed directly under the heels",
-      "Wooden splints applied over all major joints"
+      "Supine position",
+      "Prone position",
+      "Lateral position",
+      "Knee-chest pose"
     ],
     "answer": 0,
-    "explanation_en": "Support devices include pillows, trochanter rolls, sandbags, and heel or elbow padding."
+    "explanation_en": "Supine is lying flat on back, face up, legs extended."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "What safety check must the nurse perform before moving a patient?",
+    "difficulty": "easy",
+    "question_en": "Which position has the patient lying face down?",
     "options": [
-      "Remove all IV lines and urinary catheters temporarily",
-      "Check tubes, IV lines, and catheters before moving and keep the call bell within reach",
-      "Apply extra pressure on the chest to stabilize breathing",
-      "Leave the bed wheels unlocked for easier shifting"
+      "Prone position",
+      "Supine position",
+      "Fowler position",
+      "Lithotomy pose"
     ],
-    "answer": 1,
-    "explanation_en": "Comfort and safety guidelines require checking tubes, IV lines, and catheters before moving, avoiding pressure on the chest, and keeping the call bell within reach."
+    "answer": 0,
+    "explanation_en": "Prone is lying on abdomen with face turned to side."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which items should be documented after repositioning a patient?",
+    "difficulty": "easy",
+    "question_en": "Which position tilts the whole bed head down 15-30 degrees?",
     "options": [
-      "Only the nurse's name and shift start time",
-      "Position, time, skin assessment, patient tolerance, and devices used",
-      "The patient's dietary preferences and family phone numbers",
-      "Only the room temperature and bed height"
+      "Trendelenburg",
+      "Reverse Trend",
+      "Semi-Fowler",
+      "Orthopneic"
     ],
-    "answer": 1,
-    "explanation_en": "Documentation should include the position, time, skin assessment, tolerance, and devices used."
+    "answer": 0,
+    "explanation_en": "Trendelenburg tilts whole bed head down 15-30 degrees."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Which of the following is an example of a medical order or contraindication affecting positioning?",
+    "difficulty": "easy",
+    "question_en": "Which position is also known as Kraske position?",
     "options": [
-      "Patient's age and fragile skin",
-      "No head elevation after spinal anesthesia",
-      "Using a lift sheet for a heavy patient",
-      "Closing the privacy curtain"
+      "Jackknife pose",
+      "Sims position",
+      "Supine pose",
+      "Lateral pose"
     ],
-    "answer": 1,
-    "explanation_en": "Medical orders and contraindications include restrictions such as no head elevation after spinal anesthesia."
+    "answer": 0,
+    "explanation_en": "Slide 6 labels Jackknife (Kraske) position."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "What is the head-of-bed angle for a Low Fowler's position, and who is it typically used for?",
+    "difficulty": "easy",
+    "question_en": "Which position is also called semi-prone?",
     "options": [
-      "15–30 degrees, used for cardiac patients",
-      "30–45 degrees, used for severe dyspnea",
-      "60–90 degrees, used for post-op spinal surgery",
-      "0 degrees flat, used for shock"
+      "Sims position",
+      "Prone position",
+      "Supine position",
+      "Fowler position"
     ],
     "answer": 0,
-    "explanation_en": "Low Fowler's position is 15–30 degrees and is commonly used for cardiac patients."
+    "explanation_en": "Slide 5 labels Sims' Position (Semi-Prone)."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Which variation of Fowler's position is the most common and is set at 30–45 degrees?",
+    "difficulty": "easy",
+    "question_en": "Which elevation height is used for legs-elevated supine?",
     "options": [
-      "Low Fowler's",
-      "Semi-Fowler's",
-      "High Fowler's",
-      "Orthopneic"
+      "15-20 cm above",
+      "5-10 cm above",
+      "30-40 cm above",
+      "0-5 cm above"
     ],
-    "answer": 1,
-    "explanation_en": "Semi-Fowler's (30–45 degrees) is the most common position, used for feeding, dyspnea, post-op care, and NG tube care."
+    "answer": 0,
+    "explanation_en": "Slide 6 specifies 15-20 cm above heart level."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "High Fowler's position (60–90 degrees) is primarily indicated for:",
+    "difficulty": "easy",
+    "question_en": "Which target SpO2 goal is listed in Planning?",
     "options": [
-      "Rectal examination and enema administration",
-      "Severe dyspnea, eating, and improving lung expansion",
-      "Post-operative spine surgery and back burns",
-      "Hypotension and shock"
+      "SpO2 > 95%",
+      "SpO2 > 85%",
+      "SpO2 > 88%",
+      "SpO2 > 90%"
     ],
-    "answer": 1,
-    "explanation_en": "High Fowler's position (60–90 degrees) is used for severe dyspnea, eating, and maximizing lung expansion."
+    "answer": 0,
+    "explanation_en": "Planning goal 3 states SpO2 > 95%."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "In which position does the patient lie flat on their back, face up, with legs extended?",
+    "difficulty": "easy",
+    "question_en": "How many times per day is passive ROM performed?",
     "options": [
-      "Prone",
-      "Supine",
-      "Lateral",
-      "Sims'"
+      "3 times/day",
+      "1 time/day",
+      "2 times/day",
+      "6 times/day"
     ],
-    "answer": 1,
-    "explanation_en": "Supine is lying flat on the back, face upward, with legs extended."
+    "answer": 0,
+    "explanation_en": "Implementation 5 states passive ROM 3 times/day."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "Which of the following is an indication for the supine position?",
+    "difficulty": "easy",
+    "question_en": "How often are deep breathing and coughing encouraged?",
     "options": [
-      "Physical exam of the abdomen or chest, post-op check, and paracentesis",
-      "Drainage of mouth secretions in unconscious patients",
-      "Rectal examination and sigmoidoscopy",
-      "Proctology surgery such as hemorrhoidectomy"
+      "Every 2 hours",
+      "Every 6 hours",
+      "Every 8 hours",
+      "Once per shift"
     ],
     "answer": 0,
-    "explanation_en": "The supine position is indicated for physical exams of the abdomen and chest, post-op checks, and paracentesis."
+    "explanation_en": "Implementation 6 states q2h in high Fowler."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "Which position involves lying on the abdomen with the face turned to the side?",
+    "difficulty": "easy",
+    "question_en": "Which skin complication is most important in C12?",
     "options": [
-      "Supine",
-      "Prone",
-      "Lateral",
-      "Trendelenburg"
+      "Pressure ulcers",
+      "Folliculitis",
+      "Urticaria",
+      "Erythema nodosum"
     ],
-    "answer": 1,
-    "explanation_en": "In the prone position, the patient lies on their abdomen with the face turned to the side and arms at the sides or flexed at the head."
+    "answer": 0,
+    "explanation_en": "Slide 6 states pressure ulcers (Stage I-IV) are most important."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "The prone position is indicated for which of the following?",
+    "difficulty": "easy",
+    "question_en": "Which respiratory complication is listed on Slide 7?",
     "options": [
-      "Pregnancy and abdominal surgery",
-      "Post-op spine, back burns, drainage of mouth secretions, and improving oxygenation in ARDS",
-      "Severe cardiac and respiratory distress",
-      "Vaginal examination and childbirth"
+      "Atelectasis",
+      "Pneumothorax",
+      "Empyema",
+      "Bronchiectasis"
     ],
-    "answer": 1,
-    "explanation_en": "Prone position is used for post-op spine, back burns, drainage of mouth secretions, and improving oxygenation in ARDS (proning)."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists atelectasis under respiratory complications."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "In which patients is the prone position contraindicated?",
+    "difficulty": "easy",
+    "question_en": "Which urinary complication can follow urinary stasis?",
     "options": [
-      "Patients with back burns",
-      "Patients with cardiac/respiratory distress, abdominal surgery, or pregnancy",
-      "Patients needing mouth secretion drainage",
-      "Patients with ARDS requiring proning"
+      "UTI and stones",
+      "Polyuria only",
+      "Glycosuria",
+      "Hematuria only"
     ],
-    "answer": 1,
-    "explanation_en": "Prone position is contraindicated in cardiac/respiratory distress, abdominal surgery, and pregnancy."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists urinary stasis -> UTI, renal calculi."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Why is the left lateral position preferred for pregnant women?",
+    "difficulty": "easy",
+    "question_en": "Which GI complication results from reduced peristalsis?",
     "options": [
-      "It promotes gastric emptying and prevents aspiration",
-      "It improves placental perfusion and prevents vena cava compression",
-      "It increases intracranial pressure",
-      "It distends the jugular vein for central line insertion"
+      "Constipation",
+      "Diarrhea",
+      "Melena",
+      "Ascites"
     ],
-    "answer": 1,
-    "explanation_en": "Left lateral is preferred in pregnancy because it improves placental perfusion and prevents vena cava compression."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists constipation (decreased peristalsis)."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "How is the patient positioned in Sims' (semi-prone) position?",
+    "difficulty": "easy",
+    "question_en": "Which neurological complication is listed on Slide 7?",
     "options": [
-      "Flat on the back with feet placed in stirrups",
-      "Left side-lying but more prone, with the left arm behind, right arm forward, left leg slightly flexed, and right leg sharply flexed up toward the abdomen",
-      "Kneeling on the bed with the chest down and buttocks elevated",
-      "Sitting upright leaning forward over a bedside table"
+      "Nerve pressure",
+      "Seizures",
+      "Tremors",
+      "Aphasia"
     ],
-    "answer": 1,
-    "explanation_en": "Sims' position is a semi-prone left side-lying posture with the left arm behind, right arm forward, left leg slightly flexed, and right leg sharply flexed toward the abdomen."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists nerve compression."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which position is described as supine with legs flexed and abducted, feet in stirrups, and buttocks at the edge of the table?",
+    "difficulty": "easy",
+    "question_en": "Which device supports the hip/femur to prevent rotation?",
     "options": [
-      "Dorsal lithotomy",
-      "Jackknife (Kraske)",
-      "Trendelenburg",
-      "Knee-chest"
+      "Trochanter roll",
+      "Nasogastric tube",
+      "Pulse oximeter",
+      "Tourniquet"
     ],
     "answer": 0,
-    "explanation_en": "Dorsal lithotomy involves lying supine with legs flexed and abducted, feet in stirrups, and buttocks at the table edge."
+    "explanation_en": "Principle 6 lists trochanter rolls and sandbags."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "What are the primary indications for the dorsal lithotomy position?",
+    "difficulty": "easy",
+    "question_en": "Which bed height matches nurse body mechanics?",
     "options": [
-      "Vaginal exam, childbirth, gynecological surgery, and catheterization",
-      "Rectal exam and sigmoidoscopy",
-      "Abdominal exam and paracentesis",
-      "Hemorrhoid surgery"
+      "Waist level",
+      "Floor level",
+      "Chest level",
+      "Shoulder level"
     ],
     "answer": 0,
-    "explanation_en": "Dorsal lithotomy is used for vaginal exams, childbirth, gynecological surgery, and catheterization."
+    "explanation_en": "Principle 3 advises adjusting bed height to waist level."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "In the Trendelenburg position, how is the bed tilted?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Part I #1 in C12?",
     "options": [
-      "Whole bed tilted head down 15–30 degrees (head lower than feet)",
-      "Whole bed tilted head up with feet down",
-      "Only the head of the bed raised 30–45 degrees",
-      "Bed bent at the middle with hips flexed"
+      "b (Posture)",
+      "a (Medication)",
+      "c (Handwash)",
+      "d (Vitals)"
     ],
     "answer": 0,
-    "explanation_en": "In Trendelenburg, the whole bed is tilted head down 15–30 degrees so the head is lower than the feet."
+    "explanation_en": "Slide 10 answer key gives 1.b."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Which of the following is an indication for the Trendelenburg position?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Part I #2 in C12?",
     "options": [
-      "Increased intracranial pressure (ICP)",
-      "Hypotension, shock, and central line insertion (distends jugular vein)",
-      "Severe respiratory distress",
-      "Post-esophageal surgery"
+      "d (Pain/strain)",
+      "a (Comfort)",
+      "b (Complications)",
+      "c (Function)"
     ],
-    "answer": 1,
-    "explanation_en": "Trendelenburg is indicated for hypotension/shock (to increase venous return) and central line insertion (to distend the jugular vein)."
+    "answer": 0,
+    "explanation_en": "Slide 10 answer key gives 2.d."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "Which complication can occur from improper or prolonged use of the Trendelenburg position?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Part I #3 in C12?",
     "options": [
-      "Increased ICP, dyspnea, aspiration, and retinal detachment",
-      "Foot drop and muscle atrophy",
-      "Constipation and anorexia",
-      "Urinary stasis and renal calculi"
+      "b (q2h / q1h)",
+      "a (q1h bed)",
+      "c (q4h)",
+      "d (q6h)"
     ],
     "answer": 0,
-    "explanation_en": "Complications of Trendelenburg include increased ICP, dyspnea, aspiration, and retinal detachment."
+    "explanation_en": "Slide 10 answer key gives 3.b."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Reverse Trendelenburg position (whole bed tilted head up, feet down) is indicated to:",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Part I #4 in C12?",
     "options": [
-      "Prevent aspiration, promote gastric emptying, support post-esophageal surgery, and improve breathing",
-      "Treat acute shock by lowering the head below the feet",
-      "Provide first aid for umbilical cord prolapse",
-      "Perform proctology surgery"
+      "c (15-30 deg)",
+      "a (60-90 deg)",
+      "b (30-45 deg)",
+      "d (0 deg)"
     ],
     "answer": 0,
-    "explanation_en": "Reverse Trendelenburg prevents aspiration, promotes gastric emptying, aids post-esophageal surgery, and improves breathing."
+    "explanation_en": "Slide 10 answer key gives 4.c."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "Which position is used as first aid for umbilical cord prolapse or uterine prolapse, as well as sigmoidoscopy?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Part I #5 in C12?",
     "options": [
-      "Orthopneic",
-      "Knee-chest",
-      "Supine with legs elevated",
-      "Reverse Trendelenburg"
+      "a (30-45 most)",
+      "b (Childbirth)",
+      "c (Enema)",
+      "d (Head down)"
     ],
-    "answer": 1,
-    "explanation_en": "The knee-chest position is indicated for rectal/vaginal exams, sigmoidoscopy, and first aid for cord or uterine prolapse."
+    "answer": 0,
+    "explanation_en": "Slide 10 answer key gives 5.a."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Which position involves sitting upright and leaning forward over a bedside table with pillows to allow maximum chest expansion?",
+    "difficulty": "easy",
+    "question_en": "Which position uses stirrups with buttocks at table edge?",
     "options": [
-      "Orthopneic position",
-      "Sims' position",
-      "Jackknife position",
-      "Low Fowler's position"
+      "Dorsal lithotomy",
+      "Knee-chest",
+      "Jackknife",
+      "Orthopneic"
     ],
     "answer": 0,
-    "explanation_en": "The orthopneic position allows maximum chest expansion using accessory muscles for patients with severe dyspnea, COPD, asthma, heart failure, or orthopnea."
+    "explanation_en": "Slide 5 defines Dorsal Lithotomy this way."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Jackknife (Kraske) position is primarily indicated for:",
+    "difficulty": "easy",
+    "question_en": "Which position leans forward over a bedside table?",
     "options": [
-      "Proctology surgery such as hemorrhoids",
-      "Vaginal delivery",
-      "Severe dyspnea in COPD",
-      "Central line insertion"
+      "Orthopneic",
+      "Trendelenburg",
+      "Supine",
+      "Lateral"
     ],
     "answer": 0,
-    "explanation_en": "Jackknife (Kraske) position is prone with hips flexed and table bent at the middle, used for proctology surgery (hemorrhoids)."
+    "explanation_en": "Slide 6 defines Orthopneic position this way."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "How high are the legs raised in the 'Supine with Legs Elevated' position?",
+    "difficulty": "easy",
+    "question_en": "Which lateral side is preferred in pregnancy?",
     "options": [
-      "15–20 cm above heart level",
-      "45–60 cm above heart level",
-      "5–10 cm below heart level",
-      "90 degrees vertically"
+      "Left lateral",
+      "Right lateral",
+      "Prone flat",
+      "Lithotomy"
     ],
     "answer": 0,
-    "explanation_en": "In Supine with Legs Elevated, the legs are raised on pillows 15–20 cm above heart level to improve venous return."
+    "explanation_en": "Slide 5 notes left lateral improves placental perfusion."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which of the following is a musculoskeletal complication of improper positioning and immobility?",
+    "difficulty": "easy",
+    "question_en": "Which position is used for proctology/hemorrhoid surgery?",
     "options": [
-      "Atelectasis",
-      "Muscle atrophy, weakness, joint contractures, and foot drop",
-      "Orthostatic hypotension",
-      "Constipation"
+      "Jackknife",
+      "Low Fowler",
+      "Supine legs up",
+      "High Fowler"
     ],
-    "answer": 1,
-    "explanation_en": "Musculoskeletal complications include muscle atrophy, weakness, joint contractures, and foot drop."
+    "answer": 0,
+    "explanation_en": "Slide 6 lists proctology surgery (hemorrhoids)."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "What is listed as the most important integumentary complication of improper positioning?",
+    "difficulty": "easy",
+    "question_en": "Which position helps first aid for cord prolapse?",
     "options": [
-      "Pressure ulcers (Stage I–IV)",
-      "Hypostatic pneumonia",
-      "Renal calculi",
-      "Nerve compression"
+      "Knee-chest",
+      "Supine flat",
+      "Semi-Fowler",
+      "Reverse Trend"
     ],
     "answer": 0,
-    "explanation_en": "Pressure ulcers (Stage I–IV) are the most important integumentary complication of immobility and improper positioning."
+    "explanation_en": "Slide 6 lists cord prolapse or uterine prolapse."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Atelectasis is classified as which type of complication of immobility?",
+    "difficulty": "easy",
+    "question_en": "Which position is contraindicated in increased ICP?",
     "options": [
-      "Respiratory",
-      "Cardiovascular",
-      "Gastrointestinal",
-      "Urinary"
+      "Trendelenburg",
+      "High Fowler",
+      "Semi-Fowler",
+      "Reverse Trend"
     ],
     "answer": 0,
-    "explanation_en": "Atelectasis is a respiratory complication of immobility and improper positioning."
+    "explanation_en": "Slide 5 lists increased ICP as a Trendelenburg contraindication."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Which set correctly lists cardiovascular complications of immobility?",
+    "difficulty": "easy",
+    "question_en": "Which position is used for ARDS proning oxygenation?",
     "options": [
-      "Orthostatic hypotension, DVT (venous stasis), thromboembolism, and increased cardiac workload",
-      "Constipation and anorexia",
-      "Urinary stasis, UTI, and renal calculi",
-      "Joint contractures and foot drop"
+      "Prone position",
+      "Supine position",
+      "Lithotomy",
+      "Knee-chest"
     ],
     "answer": 0,
-    "explanation_en": "Cardiovascular complications include orthostatic hypotension, DVT (venous stasis), thromboembolism, and increased cardiac workload."
+    "explanation_en": "Slide 4 notes proning improves oxygenation in ARDS."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Decreased peristalsis leading to constipation and anorexia is which type of complication?",
+    "difficulty": "easy",
+    "question_en": "Which position is most common for NG tube and feeding?",
     "options": [
-      "Neurological",
-      "Gastrointestinal",
-      "Urinary",
-      "Respiratory"
+      "Semi-Fowler",
+      "Trendelenburg",
+      "Knee-chest",
+      "Jackknife"
     ],
-    "answer": 1,
-    "explanation_en": "Gastrointestinal complications of immobility include constipation (due to decreased peristalsis) and anorexia."
+    "answer": 0,
+    "explanation_en": "Slide 4 notes Semi-Fowler (30-45 deg) is most common."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "Urinary stasis resulting from immobility can lead to:",
+    "difficulty": "easy",
+    "question_en": "Which nursing process framework is listed on Slide 7-8?",
     "options": [
-      "UTI and renal calculi",
-      "Nerve compression",
-      "Atelectasis",
-      "Deep vein thrombosis"
+      "ADPIE steps",
+      "SBAR format",
+      "SOAPIE only",
+      "PIE chart"
     ],
     "answer": 0,
-    "explanation_en": "Urinary stasis increases the risk of urinary tract infection (UTI) and renal calculi."
+    "explanation_en": "Slides 7-8 cover Assessment, NANDA, Planning, Implementation, Evaluation."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Which of the following is an appropriate NANDA nursing diagnosis related to positioning?",
+    "difficulty": "easy",
+    "question_en": "Which item belongs in Documentation (Principle 8)?",
     "options": [
-      "Risk for Impaired Skin Integrity related to prolonged pressure and moisture",
-      "Improved Physical Mobility related to prolonged bed rest",
-      "Enhanced Gas Exchange related to supine positioning",
-      "Decreased Risk for Injury related to improper alignment"
+      "Skin tolerance",
+      "Billing code",
+      "Ward roster",
+      "Menu order"
     ],
     "answer": 0,
-    "explanation_en": "Listed NANDA diagnoses include Impaired Physical Mobility, Risk for Impaired Skin Integrity, Risk for Disuse Syndrome, Ineffective Breathing Pattern, and Risk for Injury."
+    "explanation_en": "Document position, time, skin assessment, tolerance, devices."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "What is a target respiratory goal in the planning phase for positioning care?",
+    "difficulty": "easy",
+    "question_en": "Which item must be within reach before leaving?",
     "options": [
-      "Patient will maintain effective breathing with SpO2 > 95%",
-      "Patient will maintain a respiratory rate below 8 breaths/min",
-      "Patient will avoid deep breathing exercises",
-      "Patient will remain strictly flat in bed"
+      "Call bell",
+      "Bedpan",
+      "Thermometer",
+      "Stethoscope"
     ],
     "answer": 0,
-    "explanation_en": "A planning goal is for the patient to maintain effective breathing with SpO2 > 95%."
+    "explanation_en": "Principle 7 and Implementation 8 require call bell within reach."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "During implementation, how often should the nurse perform passive range-of-motion (ROM) exercises to prevent contractures?",
+    "difficulty": "easy",
+    "question_en": "Which musculoskeletal complication causes ankle flexion?",
     "options": [
-      "Once a week",
-      "3 times/day",
-      "Once every 48 hours",
-      "Only upon discharge"
+      "Foot drop",
+      "Lordosis",
+      "Kyphosis",
+      "Scoliosis"
     ],
-    "answer": 1,
-    "explanation_en": "Passive ROM exercises are recommended 3 times/day to prevent contractures."
+    "answer": 0,
+    "explanation_en": "Slide 6 lists foot drop under musculoskeletal complications."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Which finding during the evaluation phase indicates the absence of DVT?",
+    "difficulty": "easy",
+    "question_en": "Which cardiovascular complication involves venous stasis?",
     "options": [
-      "No calf pain or swelling",
-      "Presence of redness over bony prominences",
-      "Severe dyspnea while lying flat",
-      "Inability to dorsiflex the foot"
+      "DVT clots",
+      "Bradycardia",
+      "Heart block",
+      "Pericarditis"
     ],
     "answer": 0,
-    "explanation_en": "Evaluation criteria include no DVT signs such as calf pain or swelling."
+    "explanation_en": "Slide 7 lists DVT thromboembolism (venous stasis)."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Explaining the positioning procedure to the patient helps gain cooperation and reduce anxiety.",
+    "difficulty": "easy",
+    "question_en": "Patient positioning can prevent pressure ulcers, contractures, and DVT.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Explaining the procedure is a core principle to gain cooperation and reduce anxiety."
+    "explanation_en": "True. Slide 2 lists these complications under purposes."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "Suffocation can occur as a complication of the prone position if the patient's face is not turned to the side.",
+    "difficulty": "easy",
+    "question_en": "Bedridden patients should be repositioned at least every 2 hours.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "In the prone position, the face must be turned to the side to prevent suffocation; pressure on genitalia and breasts is also a complication."
+    "explanation_en": "True. Principle 5 confirms q2h for bedridden."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "The knee-chest position is very embarrassing for patients, so the nurse should provide privacy and keep it short.",
+    "difficulty": "easy",
+    "question_en": "Chair-bound patients should be repositioned at least every 4 hours.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "The handout notes that the knee-chest position is very embarrassing and requires privacy and a short duration."
+    "answer": 1,
+    "explanation_en": "False. Chair-bound patients require q1h if not contraindicated."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Trendelenburg position is recommended for patients with increased intracranial pressure (ICP).",
+    "difficulty": "easy",
+    "question_en": "Semi-Fowler's position is 30-45 degrees.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "Trendelenburg is contraindicated in patients with increased ICP because it worsens intracranial pressure."
+    "answer": 0,
+    "explanation_en": "True. Slide 4 confirms this."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "Nerve compression is a neurological complication of improper positioning and immobility.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Nerve compression is listed as the neurological complication of improper positioning and immobility."
-  },
-  {
-    "id": 46,
-    "type": "tf",
-    "question_en": "Supine with legs elevated helps prevent DVT, reduces edema, and improves venous return.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Raising the legs 15–20 cm above heart level aids DVT prevention, edema, varicose veins, mild shock, and venous return."
-  },
-  {
-    "id": 47,
-    "type": "tf",
-    "question_en": "Deep breathing and coughing exercises should be encouraged every 2 hours in High Fowler's position.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "During implementation, nurses encourage deep breathing and coughing q2h in High Fowler's position."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "question_en": "Providing a back massage during repositioning helps improve circulation.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Back massage during repositioning is implemented to improve circulation."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "An unconscious patient requires less attention to limb positioning than an alert patient.",
+    "difficulty": "easy",
+    "question_en": "Trendelenburg position tilts the head higher than the feet.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Unconscious patients require extra care and frequent checking of limb positions."
+    "explanation_en": "False. Trendelenburg tilts head down 15-30 degrees."
   },
   {
-    "id": 50,
+    "id": 46,
     "type": "tf",
-    "question_en": "Lateral (side-lying) position is indicated for rest, pressure relief, postpartum perineal care, enemas, rectal exams, and unconscious patients to prevent aspiration.",
+    "difficulty": "easy",
+    "question_en": "Left lateral is preferred for pregnant women to avoid vena cava compression.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "All of these are listed indications for the lateral (side-lying) position."
+    "explanation_en": "True. Slide 5 confirms this."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Passive ROM is recommended 3 times per day in Implementation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 confirms this."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Knee-chest position is very embarrassing and needs privacy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 6 confirms this."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Part II #1-5 in C12 are all marked True in the handout key.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 10 marks all 5 True/False items True."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Pressure ulcers in C12 are staged I-IV.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 6 lists Stage I-IV."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why is head elevation avoided after spinal anesthesia?",
+    "options": [
+      "Order/contra",
+      "Improves BP",
+      "Aids feeding",
+      "Speeds voiding"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 cites medical orders/contraindications such as no head elevation."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which indication pairs with Reverse Trendelenburg?",
+    "options": [
+      "Aspiration/GER",
+      "Shock/CVP",
+      "Cord prolapse",
+      "Hemorrhoids"
+    ],
+    "answer": 0,
+    "explanation_en": "Reverse Trendelenburg prevents aspiration and aids gastric emptying."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which indication pairs with Trendelenburg position?",
+    "options": [
+      "Shock/CVP",
+      "GERD/reflux",
+      "COPD/dyspnea",
+      "Hemorrhoids"
+    ],
+    "answer": 0,
+    "explanation_en": "Trendelenburg is used for hypotension/shock and central line insertion."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication risks suffocation in prone position?",
+    "options": [
+      "Face un-turned",
+      "Soft pillow",
+      "Low bed rail",
+      "Warm blanket"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 warns of suffocation if face is not turned."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which prone pressure sites are specifically noted in C12?",
+    "options": [
+      "Genitalia/breast",
+      "Sacrum/heel",
+      "Occiput/scap",
+      "Ischial tub"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 notes pressure on genitalia and breasts."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which indication fits Supine with Legs Elevated?",
+    "options": [
+      "Edema/varicose",
+      "Cord prolapse",
+      "Sigmoidoscopy",
+      "Esophageal op"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists DVT prevention, edema, varicose veins, mild shock."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which NANDA diagnosis matches 'prolonged pressure/moisture'?",
+    "options": [
+      "Risk skin integ",
+      "Ineffective air",
+      "Constipation",
+      "Fluid excess"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists Risk for Impaired Skin Integrity."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which NANDA diagnosis matches 'supine & immobility'?",
+    "options": [
+      "Ineffective brth",
+      "Acute pain",
+      "Hyperthermia",
+      "Urinary ret"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists Ineffective Breathing Pattern."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which NANDA diagnosis matches 'improper positioning'?",
+    "options": [
+      "Risk injury/nerv",
+      "Risk falls",
+      "Deficient know",
+      "Nausea"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists Risk for Injury (nerve damage, foot drop)."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which implementation step improves back circulation?",
+    "options": [
+      "Back massage",
+      "Tight restraint",
+      "Cold compress",
+      "Flat supine"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists back massage during repositioning."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which implementation step suits unconscious patients?",
+    "options": [
+      "Extra limb chk",
+      "Self-transfer",
+      "High stool",
+      "Oral fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 notes extra care and checking limb position."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which evaluation sign rules out DVT in C12?",
+    "options": [
+      "No pain/swell",
+      "Clear lungs",
+      "Warm feet",
+      "Pink gums"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists no DVT signs (no calf pain, swelling)."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which evaluation sign rules out atelectasis in C12?",
+    "options": [
+      "Clear lungs",
+      "Intact heels",
+      "No foot drop",
+      "Calm voice"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists lungs clear, no atelectasis."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which evaluation sign rules out contractures in C12?",
+    "options": [
+      "Joints mobile",
+      "Clear lungs",
+      "No DVT",
+      "Normal BP"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists joints mobile, no foot drop."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose of positioning covers 'drainage of secretions'?",
+    "options": [
+      "Therapeutic",
+      "Comfort only",
+      "Exam only",
+      "Documentation"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists drainage of secretions under therapeutic purposes."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose covers 'catheter insertion' and X-ray?",
+    "options": [
+      "Procedures",
+      "Rest only",
+      "Hydration",
+      "Discharge"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists physical exam, surgery, X-ray, catheter insertion."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics cue precedes lifting in C12?",
+    "options": [
+      "Raise/lock bed",
+      "Unlock wheels",
+      "Bend waist",
+      "Pull solo"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: raise bed, lock wheels, get assistance, use lift sheet."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor affects skin fragility most in C12?",
+    "options": [
+      "Elderly age",
+      "Eye color",
+      "Room floor",
+      "Chart style"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists age (elderly fragile skin)."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor is NOT in the 5-item list on Slide 3?",
+    "options": [
+      "Blood type",
+      "Condition",
+      "Age/weight",
+      "LOC"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists condition, age/weight, LOC, orders/contraindications, surgery."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position supports severe COPD and orthopnea?",
+    "options": [
+      "Orthopneic",
+      "Supine flat",
+      "Trendelenburg",
+      "Lithotomy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 notes orthopneic allows maximum chest expansion."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits enema and rectal exam besides Sims?",
+    "options": [
+      "Lateral pose",
+      "High Fowler",
+      "Reverse Trend",
+      "Supine legs up"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists enema and rectal exam under lateral position."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits postpartum perineal care in C12?",
+    "options": [
+      "Lateral pose",
+      "Trendelenburg",
+      "Jackknife",
+      "Supine flat"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 notes lateral is good for perineal postpartum."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits paracentesis and abdominal exam?",
+    "options": [
+      "Supine pose",
+      "Prone pose",
+      "Jackknife",
+      "Knee-chest"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists abdominal/chest exam, post-op check, paracentesis."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication is listed under Trendelenburg retinal risk?",
+    "options": [
+      "Retinal detach",
+      "Cataracts",
+      "Glaucoma",
+      "Presbyopia"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists retinal detachment under Trendelenburg complications."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication is listed under cardiovascular in C12?",
+    "options": [
+      "High workload",
+      "Bradycardia",
+      "Syncope only",
+      "Murmur"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists increased cardiac workload."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication is listed under GI besides constipation?",
+    "options": [
+      "Anorexia",
+      "Vomiting",
+      "Ileus",
+      "Jaundice"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists constipation and anorexia."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication is listed under musculoskeletal besides drop?",
+    "options": [
+      "Atrophy/stiff",
+      "Fracture",
+      "Osteomyelitis",
+      "Gout"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6-7 lists muscle atrophy, weakness, contractures, foot drop."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which device protects bony prominences in Principle 6?",
+    "options": [
+      "Heel/elbow pad",
+      "Cast saw",
+      "Sling shot",
+      "Splint wire"
+    ],
+    "answer": 0,
+    "explanation_en": "Principle 6 lists heel or elbow padding."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which alignment rule prevents joint overstretching?",
+    "options": [
+      "Avoid hyperext",
+      "Lock knees",
+      "Twist hips",
+      "Arch neck"
+    ],
+    "answer": 0,
+    "explanation_en": "Principle 4 specifies avoid hyperextension."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on Slide 1-3 Arabic university text?",
+    "options": [
+      "جامعة اللهمة",
+      "جامعة القاهرة",
+      "جامعة عين شمس",
+      "جامعة الإسكندرية"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide text extracts 'جامعة اللهمة ببني سويف' / 'التهمة'."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on Slide 10 Part II True/False items?",
+    "options": [
+      "Empty ()",
+      "Roman numerals",
+      "Answer key",
+      "Footnotes"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II items 1-5 have empty parentheses '()'."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which complication appears in Slide 10 T/F #4 not Slide 7?",
+    "options": [
+      "Hypostatic pna",
+      "Atelectasis",
+      "DVT",
+      "Contractures"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 T/F #4 mentions hypostatic pneumonia."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits gynecological surgery and childbirth?",
+    "options": [
+      "Lithotomy",
+      "Prone",
+      "Orthopneic",
+      "Jackknife"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists vaginal exam, childbirth, gynecological surgery, catheterization."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits sigmoidoscopy in C12?",
+    "options": [
+      "Knee-chest",
+      "Low Fowler",
+      "Supine",
+      "Reverse Trend"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists rectal exam, sigmoidoscopy, vaginal exam, prolapse."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits post-esophageal surgery?",
+    "options": [
+      "Reverse Trend",
+      "Trendelenburg",
+      "Lithotomy",
+      "Knee-chest"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists post esophageal surgery under Reverse Trendelenburg."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits post-op spine and back burns?",
+    "options": [
+      "Prone pose",
+      "Supine pose",
+      "Lithotomy",
+      "Orthopneic"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists post-op spine and back burns under prone."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits Low Fowler's primary focus?",
+    "options": [
+      "Cardiac care",
+      "Sigmoidoscopy",
+      "Hemorrhoids",
+      "Cord prolapse"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists Low Fowler (15-30 deg) for cardiac."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position fits High Fowler's primary focus?",
+    "options": [
+      "Severe dyspnea",
+      "Enema admin",
+      "Rectal exam",
+      "Cord prolapse"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists High Fowler (60-90 deg) for severe dyspnea."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing step precedes moving a patient with tubes?",
+    "options": [
+      "Check lines",
+      "Pull IV out",
+      "Clamp drain",
+      "Remove Foley"
+    ],
+    "answer": 0,
+    "explanation_en": "Principle 7: check tubes, IV, catheters before moving."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which goal in Planning addresses skin breakdown?",
+    "options": [
+      "No ulcer",
+      "Clear lungs",
+      "No DVT",
+      "Low HR"
+    ],
+    "answer": 0,
+    "explanation_en": "Planning goal 1: maintain skin integrity, no pressure ulcer."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Prone position is contraindicated in abdominal surgery and pregnancy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 4 confirms these contraindications."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Reverse Trendelenburg is indicated for hypotension and shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Trendelenburg is used for shock; Reverse Trendelenburg prevents aspiration."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Checking tubes, IVs, and catheters before moving is part of safety.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Principle 7 confirms this."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "NANDA diagnosis 3 in C12 is Risk for Disuse Syndrome.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 7 confirms this."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Using a lift sheet during repositioning helps protect the nurse's back.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Principle 3 and Implementation 2 confirm this."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Jackknife position is mainly used for cardiac catheterization.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 6 lists proctology surgery (hemorrhoids)."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Orthopneic position allows maximum chest expansion using accessory muscles.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 6 confirms this."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Planning goal 5 states to reposition q6h as tolerated.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Planning goal 5 states q2h as tolerated."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Documenting position, time, skin assessment, tolerance, and devices is required.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Principle 8 confirms this."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Supine with legs elevated raises legs 15-20 cm above heart level.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 6 confirms this."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A post-op abdominal surgery patient needs turning. Which position to avoid?",
+    "options": [
+      "Prone pose",
+      "Semi-Fowler",
+      "Low Fowler",
+      "Reverse Trend"
+    ],
+    "answer": 0,
+    "explanation_en": "Prone is contraindicated after abdominal surgery."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with elevated ICP needs shock care. Which bed tilt is unsafe?",
+    "options": [
+      "Trendelenburg",
+      "Reverse Trend",
+      "Semi-Fowler",
+      "Legs flat"
+    ],
+    "answer": 0,
+    "explanation_en": "Trendelenburg increases ICP and is contraindicated."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A pregnant patient at 34 weeks needs side-lying rest. Best choice?",
+    "options": [
+      "Left lateral",
+      "Right lateral",
+      "Prone flat",
+      "Trendelenburg"
+    ],
+    "answer": 0,
+    "explanation_en": "Left lateral improves placental perfusion and avoids vena cava compression."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A COPD patient has severe dyspnea at rest. Best C12 position?",
+    "options": [
+      "Orthopneic",
+      "Supine flat",
+      "Trendelenburg",
+      "Lithotomy"
+    ],
+    "answer": 0,
+    "explanation_en": "Orthopneic maximizes chest expansion with accessory muscles."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient just had spinal anesthesia. Priority positioning rule?",
+    "options": [
+      "No head elev",
+      "High Fowler",
+      "Knee-chest",
+      "Jackknife"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 cites no head elevation after spinal anesthesia."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair contrasts Trendelenburg vs Reverse Trendelenburg?",
+    "options": [
+      "Down vs up",
+      "Side vs back",
+      "Sit vs kneel",
+      "Flex vs abduct"
+    ],
+    "answer": 0,
+    "explanation_en": "Trendelenburg tilts head down; Reverse Trendelenburg tilts head up."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair contrasts Prone vs Supine indications?",
+    "options": [
+      "Spine vs abd",
+      "Shock vs COPD",
+      "UTI vs DVT",
+      "ICP vs edema"
+    ],
+    "answer": 0,
+    "explanation_en": "Prone fits spine/back burns; supine fits abdominal/chest exam."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing diagnosis pairs with 'foot drop & nerve damage'?",
+    "options": [
+      "Risk injury",
+      "Constipation",
+      "Anorexia",
+      "Fluid def"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists Risk for Injury (nerve damage, foot drop)."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error during repositioning risks shearing and back strain?",
+    "options": [
+      "Drag/bend",
+      "Lift/squat",
+      "Sheet/level",
+      "Help/lock"
+    ],
+    "answer": 0,
+    "explanation_en": "Bending the back or moving without lift sheets/help causes injury."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which item in C12's Outlines is listed twice in the bullet list?",
+    "options": [
+      "Therapeutic",
+      "Definition",
+      "Complication",
+      "ADPIE"
+    ],
+    "answer": 0,
+    "explanation_en": "Outlines list Therapeutic Positions and Nursing Care - ADPIE."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is specifically noted as 'Very embarrassing'?",
+    "options": [
+      "Knee-chest",
+      "Supine",
+      "Semi-Fowler",
+      "Lateral"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 explicitly notes knee-chest is very embarrassing."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is noted for 'COVID use' proning?",
+    "options": [
+      "Prone pose",
+      "Lithotomy",
+      "Orthopneic",
+      "Trendelenburg"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 mentions ARDS (Proning - COVID use)."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position aids 'central line insertion' via distension?",
+    "options": [
+      "Trendelenburg",
+      "Reverse Trend",
+      "High Fowler",
+      "Jackknife"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 notes central line insertion (distends jugular)."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 complication links 'urinary stasis' to stones?",
+    "options": [
+      "Renal calculi",
+      "Hyponatremia",
+      "Glucosuria",
+      "Proteinuria"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7: urinary stasis -> UTI, renal calculi."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 complication links 'venous stasis' to clots?",
+    "options": [
+      "DVT/thrombo",
+      "Endocarditis",
+      "Tamponade",
+      "Angina"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7: DVT thromboembolism (venous stasis)."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 evaluation criterion checks calf pain and swelling?",
+    "options": [
+      "No DVT signs",
+      "Clear lungs",
+      "No ulcers",
+      "Calm mood"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: no DVT signs (no calf pain, swelling)."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 evaluation criterion checks bony prominences?",
+    "options": [
+      "Skin intact",
+      "Joints mobile",
+      "Clear lungs",
+      "No DVT"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: skin intact, no redness over bony prominences."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 evaluation criterion checks joint range?",
+    "options": [
+      "Joints mobile",
+      "Skin intact",
+      "Clear lungs",
+      "No DVT"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: joints mobile, no foot drop."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 evaluation criterion checks respiratory status?",
+    "options": [
+      "Lungs clear",
+      "Skin intact",
+      "Joints mobile",
+      "No DVT"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: lungs clear, no atelectasis."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 evaluation criterion checks subjective relief?",
+    "options": [
+      "Comfortable",
+      "Skin intact",
+      "Joints mobile",
+      "Clear lungs"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8: patient comfortable."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is described as 'Most common' for feeding?",
+    "options": [
+      "Semi-Fowler",
+      "Low Fowler",
+      "High Fowler",
+      "Prone"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 labels Semi-Fowler (30-45 deg) as most common."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is used for 'mild shock' leg elevation?",
+    "options": [
+      "Legs up 15-20",
+      "High Fowler",
+      "Knee-chest",
+      "Jackknife"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists shock (mild) under supine with legs elevated."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is used for 'urinary catheterization'?",
+    "options": [
+      "Lithotomy",
+      "Prone",
+      "Jackknife",
+      "Orthopneic"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists catheterization under dorsal lithotomy."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is used for 'perineal wound care'?",
+    "options": [
+      "Sims pose",
+      "High Fowler",
+      "Trendelenburg",
+      "Supine flat"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists perineal wound care under Sims' position."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 position is used for 'gastric emptying'?",
+    "options": [
+      "Reverse Trend",
+      "Trendelenburg",
+      "Lithotomy",
+      "Knee-chest"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists promotes gastric emptying under Reverse Trendelenburg."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 principle protects the chest from impaired breathing?",
+    "options": [
+      "Comfort/safe",
+      "Privacy",
+      "Document",
+      "Alignment"
+    ],
+    "answer": 0,
+    "explanation_en": "Principle 7: no pressure on chest that impairs breathing."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 principle uses sandbags and pillows for alignment?",
+    "options": [
+      "Body align",
+      "Privacy",
+      "Document",
+      "Bed height"
+    ],
+    "answer": 0,
+    "explanation_en": "Principle 4 & 6 specify pillows, rolls, sandbags."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 assessment item checks ability to cooperate/move?",
+    "options": [
+      "Ability move",
+      "Eye color",
+      "Shoe size",
+      "Room TV"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 Assessment lists pain, skin, ROM, strength, tubes, ability to move."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 assessment item checks baseline diagnosis?",
+    "options": [
+      "Diagnosis",
+      "Menu order",
+      "Visitor log",
+      "Parking"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 Assessment lists diagnosis, contraindications, orders."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 assessment item checks self-care capacity?",
+    "options": [
+      "Self-care",
+      "Insurance",
+      "Discharge",
+      "Pharmacy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 Assessment #2: assess self-care ability for positioning."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part I item tests definition directly?",
+    "options": [
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part I #1 defines patient positioning."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part I item tests EXCEPT logic directly?",
+    "options": [
+      "Item 2",
+      "Item 1",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part I #2 asks for purposes EXCEPT one."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part I item tests q2h/q1h intervals directly?",
+    "options": [
+      "Item 3",
+      "Item 1",
+      "Item 2",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part I #3 asks about pressure relief intervals."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part I item tests Low Fowler angle directly?",
+    "options": [
+      "Item 4",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Part I #4 asks for Low Fowler angle."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part I item tests Semi-Fowler uses directly?",
+    "options": [
+      "Item 5",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Part I #5 asks about Semi-Fowler description."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part II item tests consent/explanation directly?",
+    "options": [
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II #1 covers explaining procedure to reduce anxiety."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part II item tests q2h omission directly?",
+    "options": [
+      "Item 2",
+      "Item 1",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II #2 covers complications if not repositioned q2h."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part II item tests Stage I-IV ulcers directly?",
+    "options": [
+      "Item 3",
+      "Item 1",
+      "Item 2",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II #3 covers pressure ulcers Stage I-IV."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part II item tests lung complications directly?",
+    "options": [
+      "Item 4",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II #4 covers atelectasis and hypostatic pneumonia."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C12 Part II item tests DVT/thromboembolism directly?",
+    "options": [
+      "Item 5",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Part II #5 covers cardiovascular complications."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Semi-Fowler's position is 60-90 degrees and used only for cardiac arrest.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Semi-Fowler is 30-45 degrees and most common for feeding/dyspnea/NG tube."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Trendelenburg is contraindicated in increased ICP and respiratory distress.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 5 confirms these contraindications."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Reverse Trendelenburg helps prevent aspiration and promotes gastric emptying.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 5 confirms this."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Prone position should be used for all patients with severe cardiac distress.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 4 lists cardiac/respiratory distress as a contraindication."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Dorsal lithotomy places feet in stirrups with buttocks at the table edge.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 5 confirms this."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Jackknife position bends the table at the middle with head and feet down.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 6 confirms this."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "NANDA diagnosis 4 in C12 is Ineffective Breathing Pattern.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 7 confirms this."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Back massage during repositioning is listed under Implementation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 confirms this."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Evaluation checks for no redness over bony prominences.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 confirms this."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "C12 Part I #2 answer is b.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 10 answer key gives 2.d."
   }
 ]
