@@ -3,663 +3,2040 @@
     "id": 1,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "How is shock defined in the lecture?",
+    "question_en": "What is the best definition of shock?",
     "options": [
-      "Circulatory failure with inadequate oxygen delivery",
-      "Sudden rise in arterial blood pressure",
-      "Excessive circulating plasma volume",
-      "Transient drop in core body temperature"
+      "Sudden rise in blood pressure",
+      "Inadequate tissue oxygen delivery",
+      "Increase in circulating blood volume",
+      "Decrease in core body temperature"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation_en": "Shock is a life-threatening state of circulatory failure causing inadequate tissue oxygen delivery and/or utilization."
   },
   {
     "id": 2,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which four main classifications of shock are presented in the lecture?",
+    "question_en": "Which sequence describes the progression of shock?",
     "options": [
-      "Hypovolemic, cardiogenic, distributive, obstructive",
-      "Hemorrhagic, septic, neurogenic, anaphylactic",
-      "Compensated, progressive, irreversible, refractory",
-      "Arterial, venous, capillary, lymphatic"
+      "Reduced perfusion, hypoxia, organ dysfunction",
+      "Hypoxia, high perfusion, organ recovery",
+      "Organ dysfunction, high BP, hypoxia",
+      "Vasoconstriction, high oxygen, organ failure"
     ],
     "answer": 0,
-    "explanation_en": "The lecture classifies shock into hypovolemic, cardiogenic, distributive, and obstructive types."
+    "explanation_en": "Reduced tissue perfusion leads to cellular hypoxia and eventually organ dysfunction."
   },
   {
     "id": 3,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which shock type results from reduced circulating blood volume?",
+    "question_en": "How many main classifications of shock are presented in the lecture?",
     "options": [
-      "Hypovolemic shock",
-      "Cardiogenic shock",
-      "Neurogenic shock",
-      "Obstructive shock"
+      "Two",
+      "Three",
+      "Four",
+      "Five"
     ],
-    "answer": 0,
-    "explanation_en": "Hypovolemic shock is caused by reduced circulating blood volume from fluid or blood loss."
+    "answer": 2,
+    "explanation_en": "Shock is classified into four main types: hypovolemic, cardiogenic, distributive, and obstructive."
   },
   {
     "id": 4,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which shock type primarily reflects failure of cardiac pumping?",
+    "question_en": "Which type of shock is caused by reduced circulating blood volume?",
     "options": [
-      "Cardiogenic shock",
-      "Hypovolemic shock",
-      "Anaphylactic shock",
-      "Septic shock"
+      "Cardiogenic",
+      "Hypovolemic",
+      "Distributive",
+      "Obstructive"
     ],
-    "answer": 0,
-    "explanation_en": "Cardiogenic shock results from the heart's inability to pump an adequate amount of blood."
+    "answer": 1,
+    "explanation_en": "Hypovolemic shock is defined by reduced circulating blood volume."
   },
   {
     "id": 5,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which shock type involves abnormal vasodilation and blood distribution?",
+    "question_en": "Which type of shock results from failure of cardiac pumping?",
     "options": [
-      "Distributive shock",
-      "Obstructive shock",
-      "Hypovolemic shock",
-      "Hemorrhagic shock"
+      "Hypovolemic",
+      "Cardiogenic",
+      "Distributive",
+      "Obstructive"
     ],
-    "answer": 0,
-    "explanation_en": "Distributive shock is caused by widespread vasodilation and abnormal blood distribution."
+    "answer": 1,
+    "explanation_en": "Cardiogenic shock is caused by the inability or failure of the heart to pump effectively."
   },
   {
     "id": 6,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which shock type is caused by mechanical obstruction to blood flow?",
+    "question_en": "Which type of shock involves abnormal vasodilation and blood distribution?",
     "options": [
-      "Obstructive shock",
-      "Distributive shock",
-      "Cardiogenic shock",
-      "Hypovolemic shock"
+      "Obstructive",
+      "Cardiogenic",
+      "Distributive",
+      "Hypovolemic"
     ],
-    "answer": 0,
-    "explanation_en": "Obstructive shock stems from a mechanical obstruction reducing venous return or cardiac output."
+    "answer": 2,
+    "explanation_en": "Distributive shock is caused by widespread, abnormal vasodilation and abnormal blood distribution."
   },
   {
     "id": 7,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which three subtypes belong to distributive shock?",
+    "question_en": "Which type of shock is caused by a mechanical obstruction to circulation?",
     "options": [
-      "Septic, anaphylactic, neurogenic",
-      "Tamponade, embolism, pneumothorax",
-      "Dehydration, burns, hemorrhage",
-      "MI, heart failure, arrhythmia"
+      "Distributive",
+      "Hypovolemic",
+      "Cardiogenic",
+      "Obstructive"
     ],
-    "answer": 0,
-    "explanation_en": "Distributive shock includes septic, anaphylactic, and neurogenic shock."
+    "answer": 3,
+    "explanation_en": "Obstructive shock is caused by a mechanical obstruction to blood flow reducing venous return or cardiac output."
   },
   {
     "id": 8,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which hormone is identified in the review question as increasing water reabsorption?",
+    "question_en": "Which of the following is a subtype of distributive shock?",
     "options": [
-      "Antidiuretic hormone (ADH)",
-      "Insulin",
-      "Thyroxine",
-      "Glucagon"
+      "Hemorrhagic shock",
+      "Septic shock",
+      "Tamponade shock",
+      "Arrhythmic shock"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture review item specifies antidiuretic hormone (ADH)."
+    "answer": 1,
+    "explanation_en": "Distributive shock includes septic, anaphylactic, and neurogenic shock."
   },
   {
     "id": 9,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the target oxygen saturation (SpO2) goal cited across shock slides?",
+    "question_en": "Septic shock is caused by which condition?",
     "options": [
-      "SpO2 >= 94%",
-      "SpO2 >= 80%",
-      "SpO2 >= 85%",
-      "SpO2 >= 75%"
+      "Severe infection",
+      "Allergic reaction",
+      "Spinal injury",
+      "Heart attack"
     ],
     "answer": 0,
-    "explanation_en": "Cardiogenic, distributive, neurogenic, anaphylactic, and obstructive slides cite aiming for SpO2 >= 94%."
+    "explanation_en": "Septic shock is due to severe infection, such as sepsis."
   },
   {
     "id": 10,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the target Mean Arterial Pressure (MAP) listed for reassessment?",
+    "question_en": "Anaphylactic shock is caused by which trigger?",
     "options": [
-      "MAP = 65 mmHg",
-      "MAP = 40 mmHg",
-      "MAP = 95 mmHg",
-      "MAP = 110 mmHg"
+      "Severe dehydration",
+      "Severe allergic reaction",
+      "Pulmonary embolism",
+      "Myocardial infarction"
     ],
-    "answer": 0,
-    "explanation_en": "Hospital reassessment lists improved blood pressure with MAP = 65 mmHg."
+    "answer": 1,
+    "explanation_en": "Anaphylactic shock is due to a sudden, severe allergic reaction."
   },
   {
     "id": 11,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the target hourly urine output shown in the hospital management slide?",
+    "question_en": "Neurogenic shock is caused by loss of which nervous system function?",
     "options": [
-      "0.5 mL/kg/hr",
-      "0.1 mL/kg/hr",
-      "2.0 mL/kg/hr",
-      "5.0 mL/kg/hr"
+      "Parasympathetic tone",
+      "Sympathetic tone",
+      "Sensory reflex",
+      "Motor strength"
     ],
-    "answer": 0,
-    "explanation_en": "The hospital emergency slide lists the urine output goal as 0.5 mL/kg/hr."
+    "answer": 1,
+    "explanation_en": "Neurogenic shock is due to loss of sympathetic nerve tone, usually from spinal cord injury."
   },
   {
     "id": 12,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which urine output threshold is listed as reduced in hypovolemic shock?",
+    "question_en": "Which hormone increases water reabsorption during shock?",
     "options": [
-      "Less than 30 mL/hour",
-      "Less than 150 mL/hour",
-      "More than 100 mL/hour",
-      "More than 200 mL/hour"
+      "Insulin",
+      "Thyroxine",
+      "Glucagon",
+      "Antidiuretic hormone"
     ],
-    "answer": 0,
-    "explanation_en": "The hypovolemic signs slide lists reduced urine output as < 30 mL/hour."
+    "answer": 3,
+    "explanation_en": "According to the lecture review question, antidiuretic hormone (ADH) increases water reabsorption during shock."
   },
   {
     "id": 13,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which large-bore IV gauges are recommended for initial hospital shock access?",
+    "question_en": "Severe hemorrhage most commonly causes which type of shock?",
     "options": [
-      "18G to 16G",
-      "26G to 24G",
-      "22G to 20G",
-      "30G to 28G"
+      "Cardiogenic shock",
+      "Neurogenic shock",
+      "Hypovolemic shock",
+      "Anaphylactic shock"
     ],
-    "answer": 0,
-    "explanation_en": "The hospital management slide specifies large-bore IV access (18G-16G)."
+    "answer": 2,
+    "explanation_en": "Severe hemorrhage causes a significant loss of blood volume, leading to hypovolemic shock."
   },
   {
     "id": 14,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What is the first-line immediate medication for anaphylactic shock?",
+    "question_en": "Shock is a life-threatening state of circulatory failure.",
     "options": [
-      "Intramuscular epinephrine",
-      "Oral diphenhydramine",
-      "Intravenous insulin",
-      "Subcutaneous heparin"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "IM epinephrine (0.3-0.5 mg in mid-outer thigh) is the immediate first-line treatment for anaphylaxis."
+    "explanation_en": "Shock is defined as a life-threatening state of circulatory failure."
   },
   {
     "id": 15,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What does NPO stand for in general shock first aid?",
+    "question_en": "Reduced tissue perfusion leads to cellular hypoxia.",
     "options": [
-      "Nothing by mouth",
-      "Normal perfusion only",
-      "Negative pressure oxygen",
-      "Nasal pulse oximetry"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "NPO means nothing by mouth (no food or drink)."
+    "explanation_en": "Reduced tissue perfusion progresses to cellular hypoxia and organ dysfunction."
   },
   {
     "id": 16,
-    "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which biomarker evaluates tissue hypoperfusion severity and treatment response?",
-    "options": [
-      "Serum lactate",
-      "Uric acid",
-      "Amylase",
-      "Ferritin"
-    ],
-    "answer": 0,
-    "explanation_en": "The diagnostic chart lists serum lactate to assess hypoperfusion severity and response to therapy."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which cardiac biomarkers appear on the diagnostic investigations chart?",
-    "options": [
-      "Troponin I/T, BNP, NT-proBNP",
-      "ALT, AST, bilirubin, INR",
-      "CRP, procalcitonin, cultures",
-      "Urea, BUN, creatinine"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiac biomarkers listed are Troponin I/T, BNP, and NT-proBNP."
-  },
-  {
-    "id": 18,
-    "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which crystalloid fluids are named for hypovolemic fluid resuscitation?",
-    "options": [
-      "Normal saline or Ringer's lactate",
-      "Dextrose 50% or albumin",
-      "Mannitol or bicarbonate",
-      "Packed cells or platelets"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture names Normal Saline or Ringer's Lactate for rapid fluid resuscitation."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which spinal cord injury level is noted for increasing neurogenic shock risk?",
-    "options": [
-      "Above T6 level",
-      "Below L4 level",
-      "Sacral S2 level",
-      "Coccygeal level"
-    ],
-    "answer": 0,
-    "explanation_en": "Neurogenic shock is commonly associated with spinal cord injury above T6."
-  },
-  {
-    "id": 20,
-    "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which blood product abbreviation is cited for hemorrhagic volume restoration?",
-    "options": [
-      "PRBC",
-      "WBC",
-      "IVIG",
-      "TPA"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture cites PRBC (packed red blood cells) as ordered for blood replacement."
-  },
-  {
-    "id": 21,
-    "type": "medium",
-    "question_en": "How does neurogenic shock typically differ in heart rate from hypovolemic shock?",
-    "options": [
-      "Bradycardia vs tachycardia",
-      "Hypertension vs hypotension",
-      "Dry skin vs flushed skin",
-      "High urine vs oliguria"
-    ],
-    "answer": 0,
-    "explanation_en": "Neurogenic shock often presents with bradycardia and hypotension, whereas hypovolemic shock causes tachycardia."
-  },
-  {
-    "id": 22,
-    "type": "medium",
-    "question_en": "Which skin finding is characteristic early in septic and neurogenic shock?",
-    "options": [
-      "Warm skin",
-      "Cyanotic mottling",
-      "Petechial purpura",
-      "Scleroderma plaques"
-    ],
-    "answer": 0,
-    "explanation_en": "Early sepsis ('warm shock') and neurogenic shock (vasodilation) feature warm skin."
-  },
-  {
-    "id": 23,
-    "type": "medium",
-    "question_en": "Why should large-volume IV fluid boluses be avoided in cardiogenic shock?",
-    "options": [
-      "Risk worsening pulmonary congestion",
-      "They dilute troponin levels",
-      "They cause rapid bradycardia",
-      "They block arterial lines"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiogenic shock features pulmonary congestion; slides advise avoiding routine large IV fluid boluses."
-  },
-  {
-    "id": 24,
-    "type": "medium",
-    "question_en": "Which immediate procedure treats obstructive shock from cardiac tamponade?",
-    "options": [
-      "Pericardiocentesis",
-      "Needle thoracostomy",
-      "Thrombolysis infusion",
-      "Hemodialysis"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiac tamponade requires urgent pericardiocentesis to relieve pericardial fluid compression."
-  },
-  {
-    "id": 25,
-    "type": "medium",
-    "question_en": "Which immediate procedure relieves obstructive shock from tension pneumothorax?",
-    "options": [
-      "Needle decompression then chest tube",
-      "Pericardiocentesis then pacing",
-      "Anticoagulation then heparin",
-      "Oral fluids then ambulation"
-    ],
-    "answer": 0,
-    "explanation_en": "Tension pneumothorax requires immediate needle thoracostomy decompression followed by chest tube insertion."
-  },
-  {
-    "id": 26,
-    "type": "medium",
-    "question_en": "Which urgent therapy is indicated for obstructive shock due to pulmonary embolism?",
-    "options": [
-      "Anticoagulation or thrombolysis",
-      "Pericardial window drain",
-      "High-dose insulin drip",
-      "Topical antihistamine"
-    ],
-    "answer": 0,
-    "explanation_en": "Pulmonary embolism management includes starting anticoagulation and preparing for thrombolysis as ordered."
-  },
-  {
-    "id": 27,
-    "type": "medium",
-    "question_en": "What is the recommended IM epinephrine dose and repeat interval for anaphylaxis?",
-    "options": [
-      "0.3-0.5 mg every 5-15 min",
-      "1.0-2.0 mg every 60 min",
-      "0.05 mg once daily",
-      "5.0 mg every 2 hours"
-    ],
-    "answer": 0,
-    "explanation_en": "The anaphylaxis slide specifies 0.3-0.5 mg IM in the mid-outer thigh, repeated every 5-15 minutes if needed."
-  },
-  {
-    "id": 28,
-    "type": "medium",
-    "question_en": "Which vasopressor is highlighted for persistent hypotension in septic/distributive shock?",
-    "options": [
-      "Norepinephrine",
-      "Adenosine",
-      "Digoxin",
-      "Nitroglycerin"
-    ],
-    "answer": 0,
-    "explanation_en": "Norepinephrine is explicitly named as a vasopressor for septic and distributive shock."
-  },
-  {
-    "id": 29,
-    "type": "medium",
-    "question_en": "Which rapid crystalloid volume is cited in the distributive shock management slide?",
-    "options": [
-      "30 mL/kg crystalloids",
-      "5 mL/kg crystalloids",
-      "100 mL/kg crystalloids",
-      "2 mL/kg crystalloids"
-    ],
-    "answer": 0,
-    "explanation_en": "The distributive shock slide cites rapid IV fluids such as 30 mL/kg of crystalloids."
-  },
-  {
-    "id": 30,
-    "type": "medium",
-    "question_en": "Which respiratory findings distinguish cardiogenic shock from pure hypovolemia?",
-    "options": [
-      "Crackles, frothy sputum, JVD",
-      "Dry wheezes without edema",
-      "Bradypnea with clear lungs",
-      "Normal neck veins always"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiogenic shock features dyspnea, pulmonary congestion (crackles, frothy sputum), and jugular vein distension."
-  },
-  {
-    "id": 31,
-    "type": "medium",
-    "question_en": "Which positioning guide is shown in the shock infographic for breathing difficulty?",
-    "options": [
-      "Semi-sitting 30-45 degrees",
-      "Flat prone position",
-      "Reverse Trendelenburg 90",
-      "Left lateral knee-chest"
-    ],
-    "answer": 0,
-    "explanation_en": "The positioning graphic shows semi-sitting (30-45 degrees) for breathing difficulty."
-  },
-  {
-    "id": 32,
-    "type": "medium",
-    "question_en": "Which coagulation test panel helps detect DIC in sepsis and bleeding?",
-    "options": [
-      "PT, INR, aPTT, D-dimer, fibrinogen",
-      "AST, ALT, albumin, ammonia",
-      "BUN, urea, creatinine, GFR",
-      "TSH, T3, T4, cortisol"
-    ],
-    "answer": 0,
-    "explanation_en": "The diagnostic chart lists PT, INR, aPTT, D-dimer, and fibrinogen to evaluate coagulopathy and DIC."
-  },
-  {
-    "id": 33,
-    "type": "medium",
-    "question_en": "Which diagnostic panel assesses 'shock liver' and hepatic hypoperfusion?",
-    "options": [
-      "ALT, AST, bilirubin, PT/INR",
-      "Na+, K+, Ca2+, Mg2+",
-      "CRP, procalcitonin, cultures",
-      "Hb, Hct, WBCs, platelets"
-    ],
-    "answer": 0,
-    "explanation_en": "Liver function tests (ALT, AST, bilirubin, PT/INR) evaluate hepatic involvement ('shock liver')."
-  },
-  {
-    "id": 34,
-    "type": "medium",
-    "question_en": "Which adjunct medication classes are listed for anaphylactic shock?",
-    "options": [
-      "Antihistamines, steroids, bronchodilators",
-      "Statins, nitrates, diuretics",
-      "Insulin, glucagon, dextrose",
-      "Warfarin, aspirin, clopidogrel"
-    ],
-    "answer": 0,
-    "explanation_en": "Adjunct medications listed for anaphylaxis are antihistamines, corticosteroids, and bronchodilators."
-  },
-  {
-    "id": 35,
-    "type": "medium",
-    "question_en": "Which complications are specifically cited for prevention in neurogenic shock?",
-    "options": [
-      "Pressure injury and DVT",
-      "Gastric ulcers and gout",
-      "Cataracts and tinnitus",
-      "Gallstones and pancreatitis"
-    ],
-    "answer": 0,
-    "explanation_en": "Neurogenic shock nursing care includes keeping the patient warm and preventing pressure injury and DVT."
-  },
-  {
-    "id": 36,
-    "type": "hard",
-    "question_en": "A post-MI patient has BP 86/54, HR 118, JVD, and bibasilar crackles; priority action?",
-    "options": [
-      "O2, ECG, inotropes; avoid big fluids",
-      "Rapid 3L saline bolus; ambulate",
-      "Oral fluids; delay physician call",
-      "Remove ECG leads; lower head"
-    ],
-    "answer": 0,
-    "explanation_en": "Signs indicate cardiogenic shock; prioritize ABCs, oxygen, ECG monitoring, vasoactive support, and avoid large fluid boluses."
-  },
-  {
-    "id": 37,
-    "type": "hard",
-    "question_en": "A trauma patient above T6 has BP 80/50, HR 52, and warm dry skin; likely shock?",
-    "options": [
-      "Neurogenic distributive shock",
-      "Hypovolemic hemorrhagic shock",
-      "Anaphylactic histamine shock",
-      "Early septic warm shock"
-    ],
-    "answer": 0,
-    "explanation_en": "Loss of sympathetic tone above T6 produces hypotension, bradycardia, and warm, dry skin."
-  },
-  {
-    "id": 38,
-    "type": "hard",
-    "question_en": "After a bee sting, a patient has stridor, lip swelling, and wheezing; first step?",
-    "options": [
-      "IM epinephrine and high-flow O2",
-      "Wait for CBC and blood culture",
-      "Give oral antihistamine only",
-      "Place in Trendelenburg alone"
-    ],
-    "answer": 0,
-    "explanation_en": "Anaphylaxis requires activating emergency help, immediate IM epinephrine, high-flow oxygen, and IV isotonic fluids."
-  },
-  {
-    "id": 39,
-    "type": "hard",
-    "question_en": "Which mechanism explains why tension pneumothorax causes obstructive shock?",
-    "options": [
-      "Mediastinal shift lowers venous return",
-      "Histamine dilates coronary arteries",
-      "Platelet loss stops clotting",
-      "Myocardial necrosis lowers EF"
-    ],
-    "answer": 0,
-    "explanation_en": "Air under pressure collapses the lung and shifts the mediastinum, reducing venous return."
-  },
-  {
-    "id": 40,
-    "type": "hard",
-    "question_en": "Which step belongs in the exact ABCDE assessment framework in the lecture?",
-    "options": [
-      "D = Disability, E = Exposure",
-      "D = Diuresis, E = Electrolytes",
-      "D = Dextrose, E = Embolism",
-      "D = Defibrillation, E = Echo"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture defines ABCDE as Airway, Breathing, Circulation, Disability (neurologic), and Exposure."
-  },
-  {
-    "id": 41,
-    "type": "hard",
-    "question_en": "In septic shock, why might a patient's skin later shift from warm to cool?",
-    "options": [
-      "Progression beyond early warm shock",
-      "Immediate reversal of vasodilation",
-      "Excessive supplemental oxygen",
-      "Normalization of cardiac output"
-    ],
-    "answer": 0,
-    "explanation_en": "The distributive shock table notes septic shock causes warm skin early ('warm shock'), which later may become cool."
-  },
-  {
-    "id": 42,
-    "type": "hard",
-    "question_en": "Which combination represents the four-stage overall management flow in the infographic?",
-    "options": [
-      "ABC, monitoring, treatment, reassess",
-      "Labs, discharge, diet, physio",
-      "Triage, biopsy, rehab, billing",
-      "Sedation, fasting, casting, rest"
-    ],
-    "answer": 0,
-    "explanation_en": "The overall flow diagram sequences ABC Assessment, Monitoring, Treatment, and Reassessment & Documentation."
-  },
-  {
-    "id": 43,
-    "type": "hard",
-    "question_en": "Which test pair is specifically linked to preparing blood units in hemorrhagic shock?",
-    "options": [
-      "Blood grouping and crossmatching",
-      "Procalcitonin and sputum culture",
-      "Troponin T and NT-proBNP",
-      "AST and indirect bilirubin"
-    ],
-    "answer": 0,
-    "explanation_en": "Item 11 on the diagnostic chart is Blood Grouping & Crossmatching to prepare blood units in hemorrhagic shock."
-  },
-  {
-    "id": 44,
     "type": "tf",
     "difficulty": "easy",
-    "question_en": "Severe hemorrhage commonly causes hypovolemic shock.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Hemorrhage (trauma, postpartum, GI bleed) is a primary cause of hypovolemic shock."
-  },
-  {
-    "id": 45,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Septic shock is a subtype of distributive shock.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Distributive shock includes septic, anaphylactic, and neurogenic shock."
-  },
-  {
-    "id": 46,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Third-space fluid loss and excessive diuretics can contribute to hypovolemic shock.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "The hypovolemic causes slide lists excessive diuretics, prolonged fever, and third-space loss."
-  },
-  {
-    "id": 47,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Cardiac tamponade impairs cardiac filling by accumulating fluid in the pericardial sac.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "The obstructive shock chart defines cardiac tamponade as fluid accumulating in the pericardial sac compressing the heart."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Serum electrolytes are monitored in shock because imbalances can trigger cardiac arrhythmias.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "The diagnostic chart notes electrolytes (Na+, K+, Ca2+, Mg2+) detect imbalances that may cause arrhythmias."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Treating the underlying cause is excluded from hospital shock management priorities.",
+    "question_en": "Septic shock is classified as a type of cardiogenic shock.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "The lecture repeatedly emphasizes identifying and treating the underlying cause urgently."
+    "explanation_en": "Septic shock is classified as a type of distributive shock."
   },
   {
-    "id": 50,
+    "id": 17,
     "type": "tf",
-    "difficulty": "hard",
-    "question_en": "In anaphylaxis, histamine release causes vasodilation, fluid shift, and airway obstruction.",
+    "difficulty": "easy",
+    "question_en": "Massive pulmonary embolism is a cause of obstructive shock.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The anaphylactic shock slide defines it as massive histamine/mediator release causing vasodilation, fluid shift, and airway obstruction."
+    "explanation_en": "Massive pulmonary embolism, cardiac tamponade, and tension pneumothorax are the three causes of obstructive shock."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is a cause of hypovolemic shock?",
+    "options": [
+      "Severe diarrhea",
+      "Spinal injury",
+      "Latex allergy",
+      "Cardiac tamponade"
+    ],
+    "answer": 0,
+    "explanation_en": "Severe dehydration from vomiting or diarrhea is a cause of hypovolemic shock."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Extensive burns cause hypovolemic shock primarily through which mechanism?",
+    "options": [
+      "Major fluid loss",
+      "Heart pump failure",
+      "Airway obstruction",
+      "Allergic reaction"
+    ],
+    "answer": 0,
+    "explanation_en": "Extensive burns cause major fluid loss leading to reduced circulating volume."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which urine output threshold indicates oliguria in hypovolemic shock?",
+    "options": [
+      "Less than 10 mL/hr",
+      "Less than 30 mL/hr",
+      "Less than 60 mL/hr",
+      "Less than 100 mL/hr"
+    ],
+    "answer": 1,
+    "explanation_en": "Reduced urine output in hypovolemic shock is defined as less than 30 mL/hour."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which IV fluids are listed for initial resuscitation in hypovolemic shock?",
+    "options": [
+      "Normal saline or Ringer's",
+      "Dextrose 5% in water",
+      "Albumin or mannitol",
+      "Hypertonic saline only"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal Saline or Ringer's Lactate (crystalloids) are used for rapid fluid resuscitation."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which blood product is specifically mentioned for hypovolemic shock management?",
+    "options": [
+      "Packed red blood cells",
+      "Cryoprecipitate units",
+      "Granulocyte concentrates",
+      "Albumin infusions"
+    ],
+    "answer": 0,
+    "explanation_en": "PRBC (packed red blood cells) are administered as ordered to restore circulating volume."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which condition is the primary cardiac cause of cardiogenic shock?",
+    "options": [
+      "Acute myocardial infarction",
+      "Severe dehydration",
+      "Insect sting reaction",
+      "Tension pneumothorax"
+    ],
+    "answer": 0,
+    "explanation_en": "Acute myocardial infarction (MI) is a primary cause of cardiogenic shock."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which respiratory finding is characteristic of cardiogenic shock?",
+    "options": [
+      "Pulmonary congestion",
+      "Dry cough only",
+      "Slow deep breathing",
+      "Clear lung sounds"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiogenic shock presents with dyspnea and pulmonary congestion, such as crackles and frothy sputum."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the target oxygen saturation (SpO2) emphasized across shock types?",
+    "options": [
+      "At least 88%",
+      "At least 90%",
+      "At least 94%",
+      "At least 99%"
+    ],
+    "answer": 2,
+    "explanation_en": "Oxygen therapy across shock types aims to maintain SpO2 at or above 94%."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which fluid approach is recommended in cardiogenic shock?",
+    "options": [
+      "Rapid large fluid boluses",
+      "Avoid large volume fluids",
+      "Give 30 mL/kg crystalloids",
+      "Give oral fluids freely"
+    ],
+    "answer": 1,
+    "explanation_en": "In cardiogenic shock, avoid large volume IV fluids and give small boluses only if needed."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which vasoactive medications are mentioned for cardiogenic shock?",
+    "options": [
+      "Dobutamine and norepinephrine",
+      "Epinephrine and heparin",
+      "Insulin and glucagon",
+      "Aspirin and ibuprofen"
+    ],
+    "answer": 0,
+    "explanation_en": "Inotropes/vasopressors such as dobutamine and norepinephrine are given as ordered in cardiogenic shock."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the recommended rapid IV fluid dose in distributive shock?",
+    "options": [
+      "10 mL/kg crystalloids",
+      "20 mL/kg crystalloids",
+      "30 mL/kg crystalloids",
+      "50 mL/kg crystalloids"
+    ],
+    "answer": 2,
+    "explanation_en": "Initial management of distributive shock includes rapid IV fluids such as 30 mL/kg of crystalloids."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the skin typically feel early in septic shock ('warm shock')?",
+    "options": [
+      "Warm and flushed",
+      "Cold and clammy",
+      "Pale and dry",
+      "Blue and mottled"
+    ],
+    "answer": 0,
+    "explanation_en": "Early in sepsis ('warm shock'), the skin is warm and flushed; later it may become cool."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which first-line vasopressor is used if hypotension persists in septic shock?",
+    "options": [
+      "Norepinephrine",
+      "Atropine",
+      "Furosemide",
+      "Morphine"
+    ],
+    "answer": 0,
+    "explanation_en": "Norepinephrine is started if hypotension persists after IV fluid resuscitation in distributive/septic shock."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Spinal cord injury above which level commonly triggers neurogenic shock?",
+    "options": [
+      "Above C1",
+      "Above T6",
+      "Above L1",
+      "Above S2"
+    ],
+    "answer": 1,
+    "explanation_en": "Neurogenic shock is most commonly caused by spinal cord injury above the T6 level."
+  },
+  {
+    "id": 32,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Neurogenic shock is uniquely characterized by bradycardia along with hypotension.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Unlike most other types of shock that cause tachycardia, neurogenic shock features bradycardia with hypotension."
+  },
+  {
+    "id": 33,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The skin in neurogenic shock is typically warm and dry.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Because of vasodilation and loss of sympathetic tone, neurogenic shock causes warm, dry skin."
+  },
+  {
+    "id": 34,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Routine large IV fluid boluses are strongly recommended in cardiogenic shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Routine large fluid boluses should be avoided in cardiogenic shock."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which dose and route of epinephrine is first-line for anaphylactic shock?",
+    "options": [
+      "0.3–0.5 mg IM",
+      "3–5 mg IV",
+      "0.3–0.5 mg oral",
+      "1–2 mg subcutaneous"
+    ],
+    "answer": 0,
+    "explanation_en": "Give epinephrine 0.3–0.5 mg IM immediately into the mid-outer thigh for anaphylaxis."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "At what interval can IM epinephrine be repeated in anaphylactic shock?",
+    "options": [
+      "Every 1–2 minutes",
+      "Every 5–15 minutes",
+      "Every 30–45 minutes",
+      "Every 60–90 minutes"
+    ],
+    "answer": 1,
+    "explanation_en": "IM epinephrine (0.3–0.5 mg) can be repeated every 5–15 minutes if needed."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which anatomical site is recommended for IM epinephrine injection?",
+    "options": [
+      "Deltoid muscle",
+      "Mid-outer thigh",
+      "Gluteal muscle",
+      "Anterior forearm"
+    ],
+    "answer": 1,
+    "explanation_en": "Epinephrine should be injected IM into the mid-outer thigh."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which three adjunct medications are used as prescribed in anaphylactic shock?",
+    "options": [
+      "Antihistamine, corticosteroid, bronchodilator",
+      "Antibiotic, diuretic, anticoagulant",
+      "Insulin, beta-blocker, aspirin",
+      "Vasopressin, heparin, morphine"
+    ],
+    "answer": 0,
+    "explanation_en": "Adjunct medications for anaphylaxis include antihistamines, corticosteroids, and bronchodilators."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which massive mediator release causes vasodilation and airway obstruction in anaphylaxis?",
+    "options": [
+      "Insulin release",
+      "Histamine release",
+      "Thyroxine release",
+      "Glucagon release"
+    ],
+    "answer": 1,
+    "explanation_en": "Anaphylactic shock is due to massive release of histamine and other mediators."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the immediate treatment for tension pneumothorax causing obstructive shock?",
+    "options": [
+      "Needle decompression and chest tube",
+      "Urgent pericardiocentesis procedure",
+      "Anticoagulation and thrombolysis",
+      "IM epinephrine injection"
+    ],
+    "answer": 0,
+    "explanation_en": "Tension pneumothorax requires immediate needle thoracostomy decompression followed by chest tube insertion."
+  },
+  {
+    "id": 41,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the urgent procedure to relieve cardiac tamponade?",
+    "options": [
+      "Needle thoracostomy",
+      "Pericardiocentesis",
+      "Thrombolysis",
+      "Intubation"
+    ],
+    "answer": 1,
+    "explanation_en": "Cardiac tamponade is relieved by urgent pericardiocentesis to remove fluid from the pericardial sac."
+  },
+  {
+    "id": 42,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the primary medication strategy for massive pulmonary embolism?",
+    "options": [
+      "Anticoagulation and thrombolysis",
+      "High-dose corticosteroids",
+      "IM epinephrine repeats",
+      "Oral beta-blockers"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulmonary embolism is treated with anticoagulation as prescribed and thrombolysis if indicated."
+  },
+  {
+    "id": 43,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which large-bore IV gauge size is recommended in hospital shock management?",
+    "options": [
+      "24G–22G",
+      "22G–20G",
+      "18G–16G",
+      "12G–10G"
+    ],
+    "answer": 2,
+    "explanation_en": "Hospital emergency management recommends large-bore IV access (18G–16G), preferably two lines."
+  },
+  {
+    "id": 44,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the hourly urine output goal per kilogram in hospital shock management?",
+    "options": [
+      "0.1 mL/kg/hr",
+      "0.5 mL/kg/hr",
+      "2.0 mL/kg/hr",
+      "5.0 mL/kg/hr"
+    ],
+    "answer": 1,
+    "explanation_en": "The target urine output via urinary catheter is 0.5 mL/kg/hr."
+  },
+  {
+    "id": 45,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What target mean arterial pressure (MAP) indicates improved perfusion in shock?",
+    "options": [
+      "45 mmHg",
+      "55 mmHg",
+      "65 mmHg",
+      "85 mmHg"
+    ],
+    "answer": 2,
+    "explanation_en": "Reassessment evaluates improved blood pressure with a target MAP of 65 mmHg."
+  },
+  {
+    "id": 46,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which serum biomarker evaluates severity of hypoperfusion and response to treatment?",
+    "options": [
+      "Serum lactate",
+      "Serum albumin",
+      "Serum amylase",
+      "Serum lipase"
+    ],
+    "answer": 0,
+    "explanation_en": "Serum lactate assesses the severity of hypoperfusion and monitors response to treatment."
+  },
+  {
+    "id": 47,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which blood test panel specifically detects DIC in sepsis and bleeding?",
+    "options": [
+      "Coagulation profile",
+      "Liver enzymes",
+      "Cardiac biomarkers",
+      "Blood glucose"
+    ],
+    "answer": 0,
+    "explanation_en": "The coagulation profile (PT, INR, aPTT, D-dimer, fibrinogen) evaluates clotting disorders and detects DIC."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In general first aid for shock, the patient should be given nothing by mouth (NPO).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 10 of general first aid for shock specifies Nothing by Mouth (NPO)."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A semi-sitting position of 30–45 degrees is used for shock patients with difficulty breathing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Positioning guidelines show a 30–45° semi-sitting position for patients with difficulty breathing."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Jugular vein distension (JVD) is a common finding in hypovolemic shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "JVD is seen in cardiogenic and obstructive shock, whereas hypovolemic shock has reduced circulating volume."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the letter 'A' stand for in the ABCDE assessment?",
+    "options": [
+      "Allergy",
+      "Airway",
+      "Artery",
+      "Anxiety"
+    ],
+    "answer": 1,
+    "explanation_en": "In ABCDE, A stands for Airway."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the letter 'B' stand for in the ABCDE assessment?",
+    "options": [
+      "Bleeding",
+      "Breathing",
+      "Bradycardia",
+      "Burns"
+    ],
+    "answer": 1,
+    "explanation_en": "In ABCDE, B stands for Breathing."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the letter 'C' stand for in the ABCDE assessment?",
+    "options": [
+      "Circulation",
+      "Consciousness",
+      "Compression",
+      "Coughing"
+    ],
+    "answer": 0,
+    "explanation_en": "In ABCDE, C stands for Circulation."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the letter 'D' stand for in the ABCDE assessment?",
+    "options": [
+      "Dehydration",
+      "Disability",
+      "Dyspnea",
+      "Diarrhea"
+    ],
+    "answer": 1,
+    "explanation_en": "In ABCDE, D stands for Disability (neurological level of consciousness)."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the letter 'E' stand for in the ABCDE assessment?",
+    "options": [
+      "Elevation",
+      "Exposure",
+      "Edema",
+      "Epistaxis"
+    ],
+    "answer": 1,
+    "explanation_en": "In ABCDE, E stands for Exposure (general examination)."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the very first step in general first aid for shock?",
+    "options": [
+      "Ensure scene safety",
+      "Start IV fluids",
+      "Give oral water",
+      "Insert chest tube"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 1 of general first aid for shock is to ensure scene safety."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which emergency number is depicted in the general first aid slide?",
+    "options": [
+      "112",
+      "123",
+      "180",
+      "199"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 depicts emergency help number 112."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does NPO stand for in shock first aid?",
+    "options": [
+      "Normal pulse only",
+      "Nothing by mouth",
+      "No pressure outside",
+      "Narrow passage open"
+    ],
+    "answer": 1,
+    "explanation_en": "NPO stands for Nothing by Mouth (no food or drink)."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of shock includes anaphylaxis?",
+    "options": [
+      "Hypovolemic",
+      "Cardiogenic",
+      "Distributive",
+      "Obstructive"
+    ],
+    "answer": 2,
+    "explanation_en": "Anaphylactic shock is a subtype of distributive shock."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes a decreased urine output?",
+    "options": [
+      "Polyuria",
+      "Oliguria",
+      "Hematuria",
+      "Dysuria"
+    ],
+    "answer": 1,
+    "explanation_en": "Oliguria refers to decreased urine output, a key sign of shock."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes an increased heart rate?",
+    "options": [
+      "Bradycardia",
+      "Tachycardia",
+      "Tachypnea",
+      "Hypotension"
+    ],
+    "answer": 1,
+    "explanation_en": "Tachycardia means an increased heart rate."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes low blood pressure?",
+    "options": [
+      "Hypertension",
+      "Hypotension",
+      "Tachypnea",
+      "Hypoxemia"
+    ],
+    "answer": 1,
+    "explanation_en": "Hypotension means low blood pressure."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which term describes hives seen in anaphylactic shock?",
+    "options": [
+      "Urticaria",
+      "Cyanosis",
+      "Edema",
+      "Stridor"
+    ],
+    "answer": 0,
+    "explanation_en": "Urticaria is the medical term for hives."
+  },
+  {
+    "id": 64,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Tachypnea means an increased respiratory rate.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Tachypnea refers to an increased breathing rate."
+  },
+  {
+    "id": 65,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Keeping the patient warm is part of general first aid for shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 9 of general first aid for shock is to keep the patient warm."
+  },
+  {
+    "id": 66,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Hypoxemia refers to a decreased SpO2 level.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Decreased SpO2 indicates hypoxemia."
+  },
+  {
+    "id": 67,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Cardiogenic shock is caused by excessive fluid loss from burns.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Extensive burns cause hypovolemic shock; cardiogenic shock is caused by heart pumping failure."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which diagnostic test measures pH, PaO2, PaCO2, and HCO3-?",
+    "options": [
+      "ABG",
+      "CBC",
+      "BMP",
+      "CRP"
+    ],
+    "answer": 0,
+    "explanation_en": "Arterial Blood Gases (ABG) evaluate oxygenation, ventilation, and acid-base balance."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which diagnostic test includes Hb, Hct, WBCs, and platelets?",
+    "options": [
+      "CBC",
+      "ABG",
+      "LFT",
+      "KFT"
+    ],
+    "answer": 0,
+    "explanation_en": "Complete Blood Count (CBC) evaluates blood loss, infection, and platelet disorders."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which markers evaluate kidney function and acute kidney injury (AKI) in shock?",
+    "options": [
+      "Urea, BUN, creatinine",
+      "ALT, AST, bilirubin",
+      "Troponin, BNP, NT-proBNP",
+      "PT, INR, aPTT"
+    ],
+    "answer": 0,
+    "explanation_en": "Kidney function tests include urea, BUN, and creatinine."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which markers evaluate liver injury ('shock liver')?",
+    "options": [
+      "ALT, AST, bilirubin, PT/INR",
+      "Urea, BUN, creatinine",
+      "Na+, K+, Ca2+, Mg2+",
+      "CRP, procalcitonin"
+    ],
+    "answer": 0,
+    "explanation_en": "Liver function tests include ALT, AST, bilirubin, and PT/INR."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which electrolytes are checked in shock to detect imbalances causing arrhythmias?",
+    "options": [
+      "Na+, K+, Ca2+, Mg2+",
+      "Fe2+, Zn2+, Cu2+",
+      "O2, CO2, HCO3-",
+      "PT, INR, aPTT"
+    ],
+    "answer": 0,
+    "explanation_en": "Electrolytes monitored in shock include sodium, potassium, calcium, and magnesium."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cardiac biomarkers help identify myocardial injury and heart failure?",
+    "options": [
+      "Troponin I/T, BNP, NT-proBNP",
+      "ALT, AST, bilirubin",
+      "CRP, procalcitonin",
+      "D-dimer, fibrinogen"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac biomarkers include troponin I/T, BNP, and NT-proBNP."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which infection markers help detect bacterial infection in septic shock?",
+    "options": [
+      "CRP and procalcitonin",
+      "BNP and troponin",
+      "ALT and AST",
+      "BUN and creatinine"
+    ],
+    "answer": 0,
+    "explanation_en": "Infection markers include CRP and procalcitonin, alongside blood, urine, and sputum cultures."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which blood test prepares compatible units for hemorrhagic shock?",
+    "options": [
+      "Blood grouping and crossmatching",
+      "Serum lactate level",
+      "Sputum culture",
+      "Blood glucose"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood grouping and crossmatching prepares necessary blood units, especially in hemorrhagic shock."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which serious arrhythmias can cause cardiogenic shock?",
+    "options": [
+      "VT, VF, severe bradycardia",
+      "Occasional PACs only",
+      "Mild sinus arrhythmia",
+      "First-degree AV block"
+    ],
+    "answer": 0,
+    "explanation_en": "Serious arrhythmias causing cardiogenic shock include VT, VF, and severe bradycardia."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which food triggers are listed as common causes of anaphylactic shock?",
+    "options": [
+      "Peanuts, seafood, eggs",
+      "Rice, bread, apples",
+      "Water, juice, tea",
+      "Potatoes, carrots, peas"
+    ],
+    "answer": 0,
+    "explanation_en": "Common food triggers include peanuts, seafood, and eggs."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which medications are listed as common triggers of anaphylaxis?",
+    "options": [
+      "Antibiotics and NSAIDs",
+      "Antacids and vitamins",
+      "Saline and glucose",
+      "Oxygen and water"
+    ],
+    "answer": 0,
+    "explanation_en": "Medications such as antibiotics and NSAIDs can trigger anaphylactic shock."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which non-spinal medical causes can lead to neurogenic shock?",
+    "options": [
+      "Brain injury and spinal anesthesia",
+      "Severe burns and diarrhea",
+      "Bee sting and latex",
+      "Heart failure and MI"
+    ],
+    "answer": 0,
+    "explanation_en": "Neurogenic shock can be caused by spinal cord injury above T6, brain injury (high ICP), or spinal/epidural anesthesia."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the main hemodynamic change in distributive shock?",
+    "options": [
+      "Reduced systemic vascular resistance",
+      "Increased systemic vascular resistance",
+      "Increased circulating blood volume",
+      "Complete heart valve blockage"
+    ],
+    "answer": 0,
+    "explanation_en": "Widespread vasodilation in distributive shock leads to reduced systemic vascular resistance and hypotension."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the role of inotropes in hospital shock management?",
+    "options": [
+      "Improve heart contractility",
+      "Raise blood pressure via vessels",
+      "Treat bacterial infection",
+      "Reduce allergic swelling"
+    ],
+    "answer": 0,
+    "explanation_en": "Inotropes (like dobutamine) improve cardiac contractility, whereas vasopressors (like norepinephrine) raise blood pressure."
+  },
+  {
+    "id": 82,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Vasopressors are used to raise blood pressure in shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Vasopressors such as norepinephrine are used to raise blood pressure."
+  },
+  {
+    "id": 83,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Antibiotics should be given when sepsis is suspected.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Antibiotics are administered for suspected sepsis."
+  },
+  {
+    "id": 84,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Blood glucose monitoring is included in the 11 diagnostic investigations of shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 10 of diagnostic investigations is blood glucose to monitor hyperglycemia or hypoglycemia during shock."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "How does cardiac tamponade cause obstructive shock?",
+    "options": [
+      "Fluid in pericardial sac compresses heart",
+      "Air in pleural space collapses lung",
+      "Clot blocks main pulmonary artery",
+      "Severe bleeding reduces blood volume"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac tamponade occurs when fluid accumulates in the pericardial sac, compressing the heart and impairing filling."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "How does tension pneumothorax cause obstructive shock?",
+    "options": [
+      "Pleural air shifts mediastinum reducing return",
+      "Fluid fills pericardial sac compressing heart",
+      "Clot blocks pulmonary artery increasing resistance",
+      "Heart muscle dies reducing pumping power"
+    ],
+    "answer": 0,
+    "explanation_en": "Air under pressure in the pleural space collapses the lung and shifts the mediastinum, reducing venous return."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "How does massive pulmonary embolism cause obstructive shock?",
+    "options": [
+      "Clot blocks pulmonary artery raising resistance",
+      "Air fills pleural space collapsing lung",
+      "Fluid compresses heart inside sac",
+      "Allergen releases massive histamine"
+    ],
+    "answer": 0,
+    "explanation_en": "A clot blocking the pulmonary artery increases resistance to blood flow and causes obstructive shock."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which airway symptom is specifically listed for anaphylactic shock?",
+    "options": [
+      "Throat tightness and stridor",
+      "Productive frothy sputum",
+      "Deep Kussmaul breathing",
+      "Slow quiet respirations"
+    ],
+    "answer": 0,
+    "explanation_en": "Airway symptoms of anaphylaxis include throat tightness, stridor, hoarseness, and difficulty breathing."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which gastrointestinal symptoms can occur during anaphylactic shock?",
+    "options": [
+      "Nausea, vomiting, abdominal cramps",
+      "Constipation and dry mouth",
+      "Hematemesis and melena",
+      "Increased appetite and thirst"
+    ],
+    "answer": 0,
+    "explanation_en": "GI symptoms of anaphylaxis include nausea, vomiting, and abdominal cramps."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin swelling term is used for anaphylaxis on slide 18?",
+    "options": [
+      "Angioedema",
+      "Pitting edema",
+      "Ascites",
+      "Cyanosis"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 18 lists airway swelling (angioedema) as a key feature of anaphylactic shock."
+  },
+  {
+    "id": 91,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two long-term complications should nurses prevent in neurogenic shock?",
+    "options": [
+      "Pressure injury and DVT",
+      "Dehydration and burns",
+      "Anaphylaxis and sepsis",
+      "Pneumothorax and PE"
+    ],
+    "answer": 0,
+    "explanation_en": "Nursing management of neurogenic shock includes keeping the patient warm and preventing pressure injury and DVT."
+  },
+  {
+    "id": 92,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which positioning is appropriate for most shock patients vs. hypovolemic shock?",
+    "options": [
+      "Supine mostly; slight leg raise hypovolemic",
+      "Prone mostly; sitting up hypovolemic",
+      "Sitting mostly; prone hypovolemic",
+      "Side-lying mostly; standing hypovolemic"
+    ],
+    "answer": 0,
+    "explanation_en": "Supine is used in most cases, semi-sitting (30–45°) for dyspnea, and slight leg elevation for hypovolemia."
+  },
+  {
+    "id": 93,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What are the four stages in the overall emergency nursing management flow?",
+    "options": [
+      "ABC, monitoring, treatment, reassessment",
+      "Diagnosis, surgery, discharge, follow-up",
+      "Labs, X-ray, fluids, discharge",
+      "Oxygen, CPR, AED, transfer"
+    ],
+    "answer": 0,
+    "explanation_en": "The overall management flow is: ABC Assessment → Monitoring → Treatment → Reassessment & Documentation."
+  },
+  {
+    "id": 94,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the 7th and final step in the emergency nursing management of shock?",
+    "options": [
+      "Reassess perfusion and document",
+      "Establish IV access",
+      "Give oxygen",
+      "Recognize shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 7 is to reassess perfusion (BP, HR, RR, SpO2, cap refill, urine output, mental status) and document."
+  },
+  {
+    "id": 95,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which cultures are collected in suspected septic shock?",
+    "options": [
+      "Blood, urine, and sputum",
+      "Hair, nail, and skin",
+      "Sweat, tear, and saliva",
+      "Bone, fat, and muscle"
+    ],
+    "answer": 0,
+    "explanation_en": "Infection markers and cultures include blood, urine, and sputum cultures to identify microbes and antibiotic sensitivity."
+  },
+  {
+    "id": 96,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which specific treatment options are mentioned for cardiogenic shock beyond medications?",
+    "options": [
+      "IABP and revascularization",
+      "Pericardiocentesis and chest tube",
+      "Antibiotics and epinephrine",
+      "Tourniquet and elevation"
+    ],
+    "answer": 0,
+    "explanation_en": "Urgent medical consultation prepares for specific treatments such as inotropes, IABP, and revascularization."
+  },
+  {
+    "id": 97,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two other fluid losses can cause hypovolemic shock besides hemorrhage, burns, and GI loss?",
+    "options": [
+      "Excessive diuretics and third-space loss",
+      "Allergy and spinal anesthesia",
+      "MI and severe arrhythmias",
+      "PE and cardiac tamponade"
+    ],
+    "answer": 0,
+    "explanation_en": "Other fluid losses include excessive diuretics, prolonged fever, and third-space loss."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In cardiogenic shock, frothy sputum and crackles indicate pulmonary congestion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Pulmonary congestion in cardiogenic shock manifests as crackles and frothy sputum."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A decreased lactate level during reassessment indicates improved response to shock treatment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Reassessment looks for improved BP (MAP ≥ 65 mmHg), decreased lactate, improved perfusion, and stable vitals."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "CPR and AED should be initiated if indicated in general first aid for shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 12 of general first aid for shock is to initiate CPR and use an AED if indicated."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which vital sign on the cover monitor shows a heart rate of 120?",
+    "options": [
+      "HR 120",
+      "BP 120",
+      "RR 120",
+      "SpO2 120"
+    ],
+    "answer": 0,
+    "explanation_en": "The cover monitor displays HR 120, BP 90/60, SpO2 94%, and RR 24."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of shock results from severe valvular disease?",
+    "options": [
+      "Hypovolemic",
+      "Cardiogenic",
+      "Distributive",
+      "Obstructive"
+    ],
+    "answer": 1,
+    "explanation_en": "Severe valvular disease is a listed cause of cardiogenic shock."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of shock is caused by severe heart failure?",
+    "options": [
+      "Cardiogenic",
+      "Hypovolemic",
+      "Neurogenic",
+      "Anaphylactic"
+    ],
+    "answer": 0,
+    "explanation_en": "Severe heart failure reduces cardiac pumping and causes cardiogenic shock."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which insect stings are listed as triggers for anaphylactic shock?",
+    "options": [
+      "Bee and wasp",
+      "Ant and fly",
+      "Spider and tick",
+      "Mosquito and flea"
+    ],
+    "answer": 0,
+    "explanation_en": "Insect stings such as bee and wasp stings can trigger anaphylaxis."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which medical product material can trigger anaphylactic shock?",
+    "options": [
+      "Latex",
+      "Cotton",
+      "Glass",
+      "Steel"
+    ],
+    "answer": 0,
+    "explanation_en": "Latex in medical products is a listed trigger of anaphylactic shock."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which skin symptom is common in anaphylactic shock?",
+    "options": [
+      "Itching and hives",
+      "Cold clammy skin",
+      "Pale dry skin",
+      "Yellow jaundice"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin signs of anaphylaxis include itching, hives, redness, and swelling."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which respiratory sound is listed for anaphylactic shock?",
+    "options": [
+      "Wheezing",
+      "Snoring",
+      "Hiccups",
+      "Yawning"
+    ],
+    "answer": 0,
+    "explanation_en": "Respiratory symptoms include wheezing and dyspnea."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does JVD stand for?",
+    "options": [
+      "Jugular vein distension",
+      "Joint vascular damage",
+      "Jugular valve defect",
+      "Joint volume deficit"
+    ],
+    "answer": 0,
+    "explanation_en": "JVD stands for jugular vein distension."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which pulse quality is typical in hypovolemic and cardiogenic shock?",
+    "options": [
+      "Weak and thready",
+      "Strong and bounding",
+      "Slow and regular",
+      "Normal and full"
+    ],
+    "answer": 0,
+    "explanation_en": "Both hypovolemic and cardiogenic shock feature a weak, thready pulse."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What should you ask when assessing a patient's level of consciousness?",
+    "options": [
+      "Are you OK?",
+      "What is your job?",
+      "Where do you live?",
+      "How old are you?"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 illustrates asking 'Are you OK? Can you hear me?' to assess consciousness."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of IV fluid is Ringer's Lactate?",
+    "options": [
+      "Crystalloid",
+      "Colloid",
+      "Blood product",
+      "Vasopressor"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal Saline and Ringer's Lactate are crystalloid IV fluids."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does ECG stand for in shock monitoring?",
+    "options": [
+      "Electrocardiogram",
+      "Echocardiogram",
+      "Endoscopy graph",
+      "Electrolyte count"
+    ],
+    "answer": 0,
+    "explanation_en": "ECG monitoring continuously observes heart rhythm and detects arrhythmias."
+  },
+  {
+    "id": 113,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Cardiac tamponade is a type of obstructive shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac tamponade, PE, and tension pneumothorax cause obstructive shock."
+  },
+  {
+    "id": 114,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Tension pneumothorax is a type of hypovolemic shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Tension pneumothorax is a cause of obstructive shock."
+  },
+  {
+    "id": 115,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Severe vomiting can lead to hypovolemic shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Severe dehydration from vomiting or diarrhea causes hypovolemic shock."
+  },
+  {
+    "id": 116,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "IM epinephrine is the first-line treatment for anaphylactic shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "IM epinephrine is the immediate first-line treatment for anaphylaxis."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which temperature abnormalities can occur in septic shock?",
+    "options": [
+      "Fever or hypothermia",
+      "Only normal temperature",
+      "Only high fever",
+      "Only mild chill"
+    ],
+    "answer": 0,
+    "explanation_en": "Key features of septic shock include fever or hypothermia."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which mental status changes occur in septic shock?",
+    "options": [
+      "Confusion and restlessness",
+      "Deep peaceful sleep",
+      "Normal alertness",
+      "Increased memory"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered mentation such as confusion and restlessness is a feature of septic shock."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What neurological deficit occurs below the injury level in neurogenic shock?",
+    "options": [
+      "Loss of sensation and motor",
+      "Increased muscle spasms",
+      "Sharp pain sensation",
+      "Normal limb movement"
+    ],
+    "answer": 0,
+    "explanation_en": "Neurogenic shock can cause loss of sensation and motor function below the level of spinal injury."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which position should a neurogenic shock patient be placed in if no contraindication exists?",
+    "options": [
+      "Supine with legs elevated",
+      "Standing fully upright",
+      "Prone on the stomach",
+      "Sitting at 90 degrees"
+    ],
+    "answer": 0,
+    "explanation_en": "Position the patient supine with legs elevated if there is no contraindication."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two vasopressors are listed specifically for neurogenic shock?",
+    "options": [
+      "Norepinephrine and dopamine",
+      "Aspirin and heparin",
+      "Insulin and glucagon",
+      "Atropine and furosemide"
+    ],
+    "answer": 0,
+    "explanation_en": "Neurogenic shock notes state vasopressors such as norepinephrine or dopamine are often needed."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which facial structures commonly swell in anaphylactic shock?",
+    "options": [
+      "Face, lips, and tongue",
+      "Ears, hair, and scalp",
+      "Elbows, knees, and toes",
+      "Back, chest, and spine"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin signs of anaphylaxis include swelling of the face, lips, and tongue."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which circulatory symptoms occur in anaphylactic shock?",
+    "options": [
+      "Hypotension, tachycardia, syncope",
+      "Hypertension, bradycardia, fever",
+      "Normal BP and pulse",
+      "Slow pulse and redness"
+    ],
+    "answer": 0,
+    "explanation_en": "Circulatory signs of anaphylaxis include hypotension, tachycardia, dizziness, and syncope."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two mechanisms reduce cardiac filling in obstructive shock?",
+    "options": [
+      "Reduced venous return or output",
+      "Increased blood volume and BP",
+      "Excessive insulin release",
+      "Widespread nerve damage"
+    ],
+    "answer": 0,
+    "explanation_en": "Mechanical obstruction in obstructive shock reduces venous return or cardiac output."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which peripheral perfusion sign is seen in obstructive shock?",
+    "options": [
+      "Delayed capillary refill",
+      "Warm flushed skin",
+      "Strong bounding pulse",
+      "Rapid capillary refill"
+    ],
+    "answer": 0,
+    "explanation_en": "Poor peripheral perfusion in obstructive shock presents as cool, pale skin with delayed capillary refill."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which blood products are shown in the emergency nursing management infographic?",
+    "options": [
+      "PRBC and FFP",
+      "Insulin and saline",
+      "Albumin and water",
+      "Iron and calcium"
+    ],
+    "answer": 0,
+    "explanation_en": "The emergency nursing infographic depicts blood products such as PRBC and FFP."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which lab tests are listed as examples when establishing IV access in step 4?",
+    "options": [
+      "CBC, ABG, lactate",
+      "X-ray, CT, MRI",
+      "ECG, EEG, EMG",
+      "Urine, stool, sweat"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 4 includes establishing IV access and collecting blood tests such as CBC, ABG, and lactate."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How many large-bore IV lines are preferably established in hospital shock care?",
+    "options": [
+      "One line",
+      "Two lines",
+      "Three lines",
+      "Four lines"
+    ],
+    "answer": 1,
+    "explanation_en": "Preferably two large-bore IV lines (18G–16G) should be established."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which device is inserted to accurately monitor urine output in hospital shock care?",
+    "options": [
+      "Urinary catheter",
+      "Chest tube",
+      "Nasogastric tube",
+      "Endotracheal tube"
+    ],
+    "answer": 0,
+    "explanation_en": "A urinary catheter is inserted to measure hourly urine output (goal 0.5 mL/kg/hr)."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which five vital signs are monitored in step 11 of general first aid for shock?",
+    "options": [
+      "HR, BP, RR, SpO2, Temp",
+      "HR, pain, weight, height, BMI",
+      "BP, glucose, urine, height, Temp",
+      "RR, SpO2, sight, smell, Temp"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 11 monitors HR, BP, RR, SpO2, and temperature."
+  },
+  {
+    "id": 131,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In septic shock, warm skin may later become cool as shock progresses.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 18 notes septic shock causes warm skin early ('warm shock'), which later may become cool."
+  },
+  {
+    "id": 132,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Controlling external bleeding is step 7 in general first aid for shock.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 7 of general first aid for shock is to control external bleeding."
+  },
+  {
+    "id": 133,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "D-dimer and fibrinogen are part of the coagulation profile.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The coagulation profile includes PT, INR, aPTT, D-dimer, and fibrinogen."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A trauma patient has BP 86/54, HR 118, cold clammy skin, and urine output 15 mL/hr. Which shock is most likely?",
+    "options": [
+      "Hypovolemic shock",
+      "Neurogenic shock",
+      "Early septic shock",
+      "Anaphylactic shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Trauma with hypotension, tachycardia, cool clammy skin, and oliguria (<30 mL/hr) indicates hypovolemic shock."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with spinal injury at T4 has BP 80/50, HR 48, and warm dry skin. Which shock is most likely?",
+    "options": [
+      "Neurogenic shock",
+      "Hypovolemic shock",
+      "Cardiogenic shock",
+      "Obstructive shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Injury above T6 with hypotension, bradycardia, and warm dry skin is classic for neurogenic shock."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient after an antibiotic dose develops hives, stridor, wheezing, and BP 78/40. What is the immediate first action?",
+    "options": [
+      "Give IM epinephrine",
+      "Give IV furosemide",
+      "Give oral aspirin",
+      "Apply ice bag"
+    ],
+    "answer": 0,
+    "explanation_en": "IM epinephrine (0.3–0.5 mg in mid-outer thigh) is the immediate first-line treatment for anaphylaxis."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A post-MI patient has BP 84/52, JVD, crackles, and frothy sputum. Which fluid strategy is safest?",
+    "options": [
+      "Avoid large fluid boluses",
+      "Give 30 mL/kg rapidly",
+      "Give 2 liters saline",
+      "Give oral fluids now"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiogenic shock with pulmonary congestion requires avoiding large volume IV fluids."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with a stab wound to the chest has JVD, severe dyspnea, and absent breath sounds on one side. What is the urgent relief?",
+    "options": [
+      "Needle decompression",
+      "IM epinephrine",
+      "Oral antibiotics",
+      "Blood transfusion"
+    ],
+    "answer": 0,
+    "explanation_en": "Tension pneumothorax requires immediate needle thoracostomy decompression followed by chest tube insertion."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has fluid compressing the heart in the pericardial sac causing hypotension and JVD. What procedure relieves this?",
+    "options": [
+      "Pericardiocentesis",
+      "Chest tube",
+      "Intubation",
+      "Thrombolysis"
+    ],
+    "answer": 0,
+    "explanation_en": "Urgent pericardiocentesis removes pericardial fluid in cardiac tamponade."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which finding differentiates neurogenic shock from hypovolemic shock at the bedside?",
+    "options": [
+      "Bradycardia with warm dry skin",
+      "Tachycardia with cold clammy skin",
+      "Hypotension with low urine output",
+      "Dizziness with altered mentation"
+    ],
+    "answer": 0,
+    "explanation_en": "Neurogenic shock uniquely shows bradycardia and warm, dry skin, unlike the tachycardia and cool clammy skin of hypovolemic shock."
+  },
+  {
+    "id": 141,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which finding differentiates cardiogenic shock from hypovolemic shock?",
+    "options": [
+      "JVD and pulmonary congestion",
+      "Hypotension and tachycardia",
+      "Weak thready pulse",
+      "Cold clammy extremities"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiogenic shock features JVD and pulmonary congestion (crackles, frothy sputum) due to pump failure."
+  },
+  {
+    "id": 142,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A septic shock patient remains hypotensive after 30 mL/kg crystalloids. What medication is started next?",
+    "options": [
+      "Norepinephrine",
+      "Epinephrine IM",
+      "Furosemide IV",
+      "Aspirin oral"
+    ],
+    "answer": 0,
+    "explanation_en": "Vasopressors such as norepinephrine are started if hypotension persists after IV fluids in septic shock."
+  },
+  {
+    "id": 143,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the main goal of performing the 11 diagnostic investigations in shock?",
+    "options": [
+      "Identify cause, severity, organ impact",
+      "Delay treatment until tomorrow",
+      "Replace physical ABC assessment",
+      "Avoid giving IV fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Diagnostic labs aim to identify the cause of shock, assess hypoperfusion severity, detect organ dysfunction, and track response."
+  },
+  {
+    "id": 144,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which parameter is NOT part of the general reassessment checklist in step 7?",
+    "options": [
+      "Hair color and growth",
+      "BP, HR, RR, SpO2",
+      "Capillary refill and urine",
+      "Mental status"
+    ],
+    "answer": 0,
+    "explanation_en": "Reassessment checks BP, HR, RR, SpO2, capillary refill, urine output, and mental status."
+  },
+  {
+    "id": 145,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which type of shock causes abnormal vasodilation and fluid shift along with airway swelling?",
+    "options": [
+      "Anaphylactic shock",
+      "Hypovolemic shock",
+      "Cardiogenic shock",
+      "Obstructive shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Massive histamine release in anaphylaxis causes vasodilation, fluid shift, and airway obstruction."
+  },
+  {
+    "id": 146,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which type of shock is directly caused by prolonged fever and excessive diuretics?",
+    "options": [
+      "Hypovolemic shock",
+      "Cardiogenic shock",
+      "Distributive shock",
+      "Obstructive shock"
+    ],
+    "answer": 0,
+    "explanation_en": "Excessive diuretics, prolonged fever, and third-space loss are listed under hypovolemic shock causes."
+  },
+  {
+    "id": 147,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical sign on the cardiogenic shock monitor slide matches HR 118 and BP 86/54?",
+    "options": [
+      "SpO2 94%",
+      "SpO2 80%",
+      "SpO2 99%",
+      "SpO2 75%"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 monitor shows HR 118, BP 86/54, and SpO2 94%."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "All three subtypes of distributive shock involve abnormal vasodilation and reduced systemic vascular resistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Septic, anaphylactic, and neurogenic shock are all forms of distributive shock involving abnormal vasodilation."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In obstructive shock, urgent relief of the mechanical obstruction is essential.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Nursing management emphasizes urgent relief of the obstruction (PE, tamponade, or tension pneumothorax)."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Documenting assessment, interventions, and patient response is required in emergency nursing management.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 7 explicitly requires documenting assessment, interventions, and patient response."
   }
 ]
