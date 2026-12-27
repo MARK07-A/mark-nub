@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "From which Latin word is the term 'communication' derived, and what does it mean?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on C14 Communication?",
     "options": [
-      "Communis, meaning common (to share or participate)",
-      "Communi, meaning silent observation",
-      "Communicare, meaning medical treatment",
-      "Comitas, meaning personal isolation"
+      "Dr./ Mona Nadr",
+      "Dr. Sahar Ahmed",
+      "Dr/Asmaa Ahmed",
+      "Dr. Fady Magdy"
     ],
     "answer": 0,
-    "explanation_en": "The word 'communication' is derived from the Latin word 'communis', meaning common, which refers to sharing or participating."
+    "explanation_en": "Slide 2 lists Dr./ Mona Nadr."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "How is therapeutic communication best defined?",
+    "difficulty": "easy",
+    "question_en": "Which Latin word is the root of 'communication'?",
     "options": [
-      "Casual conversation between friends outside the hospital",
-      "Communication between a health care professional and a patient (and family) aimed at enhancing comfort, safety, trust, health, and well-being",
-      "One-way public speaking to a large university audience",
-      "Written documentation stored strictly in administrative archives"
+      "Communis",
+      "Verbum",
+      "Vox",
+      "Logos"
     ],
-    "answer": 1,
-    "explanation_en": "Therapeutic communication occurs between a health care professional and a patient (as well as the patient's family) to enhance comfort, safety, trust, health, and well-being."
+    "answer": 0,
+    "explanation_en": "Slide 4 states communication derives from Latin 'communis'."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a purpose of therapeutic communication?",
+    "difficulty": "easy",
+    "question_en": "How many levels of communication are listed on Slide 7?",
     "options": [
-      "To collect healthcare information about the patient",
-      "To develop trust and show caring",
-      "To explore feelings and assess behavior",
-      "To establish a personal friendship outside professional boundaries"
+      "Five levels",
+      "Two levels",
+      "Three levels",
+      "Eight levels"
     ],
-    "answer": 3,
-    "explanation_en": "Therapeutic communication collects information, provides feedback/education, assesses and modifies behavior, develops trust, shows caring, and explores feelings—it is kept strictly professional, not a friendship."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists five primary levels."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "How many primary levels of communication are described in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which level is internal dialogue with oneself?",
     "options": [
-      "Three",
-      "Four",
-      "Five",
-      "Six"
+      "Intrapersonal",
+      "Interpersonal",
+      "Small group",
+      "Mass media"
     ],
-    "answer": 2,
-    "explanation_en": "There are five levels of communication: intrapersonal, interpersonal, small group, public, and mass communication."
+    "answer": 0,
+    "explanation_en": "Slide 8 defines intrapersonal communication this way."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which level of communication involves internal dialogue with oneself, such as self-reflection and processing thoughts?",
+    "difficulty": "easy",
+    "question_en": "Which level is one-on-one between two people?",
     "options": [
-      "Interpersonal communication",
-      "Intrapersonal communication",
-      "Public communication",
-      "Mass communication"
+      "Interpersonal",
+      "Intrapersonal",
+      "Public",
+      "Mass media"
     ],
-    "answer": 1,
-    "explanation_en": "Intrapersonal communication is internal dialogue with oneself, including self-reflection, visualizing, and analyzing one's own experiences."
+    "answer": 0,
+    "explanation_en": "Slide 8 defines interpersonal communication this way."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "One-on-one communication between two people, such as a phone call or direct conversation, is known as:",
+    "difficulty": "easy",
+    "question_en": "Which group size is typical for small group communication?",
     "options": [
-      "Intrapersonal communication",
-      "Interpersonal communication",
-      "Small group communication",
-      "Mass communication"
+      "3 to 12 people",
+      "1 to 2 people",
+      "50 to 100",
+      "Over 1000"
     ],
-    "answer": 1,
-    "explanation_en": "Interpersonal communication is one-on-one interaction between two people."
+    "answer": 0,
+    "explanation_en": "Slide 8 notes typically 3 to 12 people."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Small group communication typically involves how many people?",
+    "difficulty": "easy",
+    "question_en": "Which level is one speaker addressing a large audience?",
     "options": [
-      "1 person",
-      "2 people",
-      "3 to 12 people",
-      "More than 100 people"
+      "Public",
+      "Intrapersonal",
+      "Interpersonal",
+      "Group"
     ],
-    "answer": 2,
-    "explanation_en": "Small group communication involves interactions among a small group, typically 3 to 12 people, centered around a shared goal."
+    "answer": 0,
+    "explanation_en": "Slide 8 defines public communication this way."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "A university lecture or public speech where one speaker addresses a large audience in a largely one-way interaction is an example of:",
+    "difficulty": "easy",
+    "question_en": "Which level uses TV, radio, or newspapers?",
     "options": [
-      "Public communication",
-      "Interpersonal communication",
-      "Intrapersonal communication",
-      "Small group communication"
+      "Mass media",
+      "Intrapersonal",
+      "Interpersonal",
+      "Group"
     ],
     "answer": 0,
-    "explanation_en": "Public communication involves one speaker addressing a large audience and is largely one-way."
+    "explanation_en": "Slide 8 defines mass communication this way."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Disseminating messages to a vast, widespread audience via television, radio, newspapers, or social media campaigns is called:",
+    "difficulty": "easy",
+    "question_en": "Which element initiates and encodes the message?",
     "options": [
-      "Interpersonal communication",
-      "Mass communication",
-      "Intrapersonal communication",
-      "Small group communication"
+      "Sender",
+      "Receiver",
+      "Feedback",
+      "Channel"
     ],
-    "answer": 1,
-    "explanation_en": "Mass communication relies on specialized media channels to reach a vast, widespread audience."
+    "answer": 0,
+    "explanation_en": "Slide 9-10 define sender/encoder this way."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "In the communication process, who is the person that initiates and encodes the message?",
+    "difficulty": "easy",
+    "question_en": "Which element interprets and decodes the message?",
     "options": [
       "Receiver",
       "Sender",
       "Channel",
-      "Feedback"
+      "Noise"
     ],
-    "answer": 1,
-    "explanation_en": "The sender (encoder/source) is the person who initiates, encodes, and conveys the message to another person."
+    "answer": 0,
+    "explanation_en": "Slide 10 defines receiver/decoder this way."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which element of the communication process represents the thought, idea, or emotion being conveyed?",
+    "difficulty": "easy",
+    "question_en": "Which element is the receiver's response?",
     "options": [
-      "Channel",
+      "Feedback",
+      "Sender",
       "Message",
-      "Receiver",
-      "Feedback"
+      "Channel"
     ],
-    "answer": 1,
-    "explanation_en": "The message is the thought, idea, information, or emotion conveyed through spoken/written words and nonverbal behaviors."
+    "answer": 0,
+    "explanation_en": "Slide 9-10 define feedback this way."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Face-to-face interaction, emails, phone calls, and broadcast media are examples of which element of communication?",
+    "difficulty": "easy",
+    "question_en": "Which element is the medium carrying the message?",
     "options": [
-      "Feedback",
       "Channel",
-      "Decoder",
-      "Sender"
+      "Feedback",
+      "Receiver",
+      "Empathy"
     ],
-    "answer": 1,
-    "explanation_en": "The channel is the medium used to transmit the message."
+    "answer": 0,
+    "explanation_en": "Slide 9-10 define channel this way."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "Which element of the communication process is responsible for receiving and decoding/interpreting the message?",
+    "difficulty": "easy",
+    "question_en": "Which method uses spoken words or signed language?",
     "options": [
-      "Sender",
-      "Receiver",
-      "Channel",
-      "Message"
+      "Verbal",
+      "Written",
+      "Visual",
+      "Proxemic"
     ],
-    "answer": 1,
-    "explanation_en": "The receiver (decoder) is the intended target or recipient who interprets/decodes the message."
+    "answer": 0,
+    "explanation_en": "Slide 11 defines verbal communication this way."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What is the purpose of 'feedback' in the communication process?",
+    "difficulty": "easy",
+    "question_en": "Which method creates a permanent text record?",
     "options": [
-      "To block the channel with noise",
-      "To indicate whether the message was understood",
-      "To replace the sender entirely",
-      "To eliminate nonverbal behaviors"
+      "Written",
+      "Verbal",
+      "Gestural",
+      "Haptic"
     ],
-    "answer": 1,
-    "explanation_en": "Feedback is the receiver's response to the sender that indicates whether the message was understood."
+    "answer": 0,
+    "explanation_en": "Slide 11 defines written communication this way."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "Which method of communication uses spoken words or signed language to orally share information and ideas?",
+    "difficulty": "easy",
+    "question_en": "Which method uses charts, graphs, and images?",
     "options": [
-      "Non-verbal communication",
-      "Verbal communication",
-      "Visual communication",
-      "Written communication"
+      "Visual",
+      "Verbal",
+      "Written",
+      "Olfactory"
     ],
-    "answer": 1,
-    "explanation_en": "Verbal communication involves the use of spoken words or signed language to share information and ideas."
+    "answer": 0,
+    "explanation_en": "Slide 11 defines visual communication this way."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "Which of the following is an example of non-verbal communication?",
+    "difficulty": "easy",
+    "question_en": "Which nonverbal type covers voice tone, pitch, volume?",
     "options": [
-      "Sending a printed email report",
-      "Facial expressions, gestures, eye contact, and body language",
-      "Drawing a bar graph on a chart",
-      "Delivering a spoken speech"
+      "Paralanguage",
+      "Proxemics",
+      "Haptics",
+      "Posture"
     ],
-    "answer": 1,
-    "explanation_en": "Non-verbal communication expresses information without words through facial expressions, gestures, body language, posture, eye contact, paralanguage, and proxemics."
+    "answer": 0,
+    "explanation_en": "Slide 11 diagram labels paralanguage."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which method of communication uses text, numbers, and printed symbols to create a permanent record?",
+    "difficulty": "easy",
+    "question_en": "Which nonverbal type covers personal space/distance?",
     "options": [
-      "Verbal communication",
-      "Written communication",
-      "Non-verbal communication",
-      "Visual communication"
+      "Proxemics",
+      "Paralanguage",
+      "Haptics",
+      "Gaze"
     ],
-    "answer": 1,
-    "explanation_en": "Written communication exchanges information using text, numbers, and printed symbols (e.g., emails, reports, messages) to create a permanent record."
+    "answer": 0,
+    "explanation_en": "Slide 11 diagram labels proxemics."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Using signs, charts, graphs, images, and videos to simplify complex data is known as:",
+    "difficulty": "easy",
+    "question_en": "Which nonverbal type covers touch?",
     "options": [
-      "Visual communication",
-      "Intrapersonal communication",
-      "Paralanguage",
-      "Written communication"
+      "Haptics",
+      "Proxemics",
+      "Kinesics",
+      "Syntax"
     ],
     "answer": 0,
-    "explanation_en": "Visual communication utilizes signs, charts, graphs, images, and videos to simplify complex data and reinforce messages visually."
+    "explanation_en": "Slide 11 diagram labels haptics."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Voice tone, pitch, and volume are components of which type of non-verbal communication?",
+    "difficulty": "easy",
+    "question_en": "Which key of communication organizes thoughts?",
     "options": [
-      "Proxemics",
-      "Paralanguage",
-      "Eye contact",
-      "Written symbols"
+      "Silence",
+      "Interrupting",
+      "Arguing",
+      "Judging"
     ],
-    "answer": 1,
-    "explanation_en": "Paralanguage refers to vocal cues such as voice tone, pitch, and volume."
+    "answer": 0,
+    "explanation_en": "Slide 13 lists maintaining silence."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "Noise, lack of privacy, and a rushed clinical environment belong to which category of factors affecting communication?",
+    "difficulty": "easy",
+    "question_en": "Which factor is described as 'a key to communication'?",
     "options": [
-      "Physiological",
-      "Environmental",
-      "Sociocultural",
-      "Developmental"
+      "Empathy",
+      "Sarcasm",
+      "Secrecy",
+      "Delay"
     ],
-    "answer": 1,
-    "explanation_en": "Environmental factors include noise, lack of privacy, and a rushed clinical environment that disrupt focus."
+    "answer": 0,
+    "explanation_en": "Slide 15 states empathy is a key to communication."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "A patient's severe pain, exhaustion, or cognitive decline blocking understanding is which factor affecting communication?",
+    "difficulty": "easy",
+    "question_en": "Which MCQ option blocks communication on Slide 17?",
     "options": [
-      "Environmental",
-      "Physiological",
-      "Psychological",
-      "Sociocultural"
+      "Why salt?",
+      "Look tired",
+      "Hard time",
+      "Use oxygen"
     ],
-    "answer": 1,
-    "explanation_en": "Physiological factors include severe pain, exhaustion, or cognitive decline that hinder comprehension."
+    "answer": 0,
+    "explanation_en": "Slide 17 MCQ highlights 'Why do you always put so much salt on your food?'."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "High anxiety, fear of a diagnosis, or a nurse's defensive attitude cutting off dialogue are examples of:",
+    "difficulty": "easy",
+    "question_en": "Which year appears on Slide 2 of C14?",
     "options": [
-      "Psychological factors",
-      "Environmental factors",
-      "Developmental factors",
-      "Visual factors"
+      "2025",
+      "2020",
+      "2021",
+      "2022"
     ],
     "answer": 0,
-    "explanation_en": "Psychological factors include high anxiety, fear of a diagnosis, and defensive attitudes."
+    "explanation_en": "Slide 2 displays 2025."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "Language differences, low health literacy, and cultural rules regarding eye contact or gender fall under which factor?",
+    "difficulty": "easy",
+    "question_en": "Which specialty is Dr. Mona Nadr listed under?",
     "options": [
-      "Physiological",
-      "Sociocultural",
-      "Environmental",
-      "Developmental"
+      "Med-Surgical",
+      "Pediatrics",
+      "Psychiatry",
+      "Radiology"
     ],
-    "answer": 1,
-    "explanation_en": "Sociocultural factors encompass language differences, low health literacy, and cultural norms regarding eye contact or gender."
+    "answer": 0,
+    "explanation_en": "Slide 2 lists Professor of Medical Surgical Nursing."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Using play to communicate with children or clear pacing for older adults illustrates which factor affecting communication?",
+    "difficulty": "easy",
+    "question_en": "Which goal defines therapeutic communication?",
     "options": [
-      "Developmental",
-      "Environmental",
-      "Psychological",
-      "Physiological"
+      "Comfort/trust",
+      "Sales pitch",
+      "Debate win",
+      "Gossip"
     ],
     "answer": 0,
-    "explanation_en": "Developmental factors require adapting the message to age differences, such as using play for children or clear pacing for older adults."
+    "explanation_en": "Slide 5 defines therapeutic communication this way."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "Which key of effective communication helps both the sender and the receiver organize their thoughts?",
+    "difficulty": "easy",
+    "question_en": "Which purpose involves exploring patient feelings?",
     "options": [
-      "Interrupting frequently",
-      "Maintaining silence",
-      "Avoiding eye contact",
-      "Using closed-ended questions only"
+      "Therapeutic",
+      "Marketing",
+      "Auditing",
+      "Billing"
     ],
-    "answer": 1,
-    "explanation_en": "Maintaining silence helps both the sender and the receiver organize their thoughts."
+    "answer": 0,
+    "explanation_en": "Slide 6 lists to explore feelings."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "In effective communication, what is the purpose of 'good listening'?",
+    "difficulty": "easy",
+    "question_en": "Which communication factor involves noise and privacy?",
     "options": [
-      "To prepare a defensive response",
-      "To allow understanding of the entire message and facilitate trust",
-      "To shorten the conversation immediately",
-      "To avoid asking related questions"
+      "Environmental",
+      "Developmental",
+      "Genetic",
+      "Surgical"
     ],
-    "answer": 1,
-    "explanation_en": "Good listening allows understanding of the entire message and facilitates trust."
+    "answer": 0,
+    "explanation_en": "Slide 12 lists environmental factors."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "What does 'acceptance' mean as a key to effective communication?",
+    "difficulty": "easy",
+    "question_en": "Which communication factor involves pain and exhaustion?",
     "options": [
-      "Full agreement with everything the patient says",
-      "Avoiding judgment and showing willingness to hear the person's message, even when you do not agree",
-      "Ignoring the patient's emotional reactions",
-      "Refusing to offer health information"
+      "Physiological",
+      "Cultural",
+      "Financial",
+      "Legal"
     ],
-    "answer": 1,
-    "explanation_en": "Acceptance means avoiding judgment and being willing to hear the message; it does not necessarily mean full agreement."
+    "answer": 0,
+    "explanation_en": "Slide 12 lists physiological factors."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Which questioning technique is listed as a key of effective communication to allow the patient to share information logically?",
+    "difficulty": "easy",
+    "question_en": "Which communication factor involves anxiety and fear?",
     "options": [
-      "Asking unrelated personal questions",
-      "Asking related and open-ended questions",
-      "Using judgmental 'why' questions",
-      "Maintaining a one-sided conversation"
+      "Psychological",
+      "Environmental",
+      "Dietary",
+      "Anatomical"
     ],
-    "answer": 1,
-    "explanation_en": "Asking related questions and using open-ended questions help the patient provide information logically."
+    "answer": 0,
+    "explanation_en": "Slide 12 lists psychological factors."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "How does observing the receiver's reactions through their behavior help communication?",
+    "difficulty": "easy",
+    "question_en": "Which communication factor involves language and literacy?",
     "options": [
-      "It provides feedback on the intended received message",
-      "It creates a barrier to communication",
-      "It replaces verbal communication entirely",
-      "It increases patient anxiety"
+      "Sociocultural",
+      "Physiological",
+      "Mechanical",
+      "Optical"
     ],
     "answer": 0,
-    "explanation_en": "Observing the receiver's behavioral reactions provides feedback on whether the intended message was received."
+    "explanation_en": "Slide 12 lists sociocultural factors."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "Why should a nurse offer information and avoid one-sided conversations?",
+    "difficulty": "easy",
+    "question_en": "Which communication factor involves age differences?",
     "options": [
-      "To help the patient with decision-making",
-      "To limit the patient's right to know about their illness",
-      "To decrease the time spent with patients",
-      "To increase false perception"
+      "Developmental",
+      "Environmental",
+      "Chemical",
+      "Thermal"
     ],
     "answer": 0,
-    "explanation_en": "Offering information and avoiding one-sided conversations helps support the patient's decision-making."
+    "explanation_en": "Slide 12 lists developmental factors."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which of the following is listed as a barrier of communication?",
+    "difficulty": "easy",
+    "question_en": "Which example fits developmental adaptation for kids?",
     "options": [
-      "Good listening",
-      "False perception and interpretation of the message",
-      "Maintaining silence",
-      "Empathy and acceptance"
+      "Using play",
+      "Legal fine print",
+      "Medical jargon",
+      "Fast lecture"
     ],
-    "answer": 1,
-    "explanation_en": "False perception and interpretation of the message is a major barrier to communication."
+    "answer": 0,
+    "explanation_en": "Slide 12 cites using play for children."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "Which situation can result in limited communication between a patient and a nurse?",
+    "difficulty": "easy",
+    "question_en": "Which example fits developmental adaptation for elders?",
     "options": [
-      "A patient placed in a private room and a nurse responsible for multiple patients",
-      "A nurse practicing active listening and empathy",
-      "Providing clear privacy and warmth",
-      "Asking open-ended questions"
+      "Clear pacing",
+      "Slang terms",
+      "Tiny font",
+      "Loud shouting"
     ],
     "answer": 0,
-    "explanation_en": "Limited communication may occur when a patient is in a private room or when the nurse is responsible for more than one patient."
+    "explanation_en": "Slide 12 cites clear pacing for older adults."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Misunderstanding a patient's rights—including their right to know more about their illness—acts as a:",
+    "difficulty": "easy",
+    "question_en": "Which relationship level suits nurse-patient care?",
     "options": [
-      "Key to effective communication",
-      "Barrier of communication",
-      "Level of communication",
-      "Method of visual communication"
+      "Professional",
+      "Friendship",
+      "Romantic",
+      "Business debt"
     ],
-    "answer": 1,
-    "explanation_en": "Misunderstanding patients' rights, including the right to know about their illness, is a barrier to communication."
+    "answer": 0,
+    "explanation_en": "Slide 16 states it should be kept on a professional level."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "In establishing a nurse–patient relationship, what is described as 'a key to communication'?",
+    "difficulty": "easy",
+    "question_en": "Which slide shows 'MCQS SIMPLIFIED' cover?",
     "options": [
-      "Personal friendship",
-      "Empathy and accepting the client's feelings",
-      "Judging the client's lifestyle",
-      "Denying negative feelings"
+      "Slide 17",
+      "Slide 1",
+      "Slide 6",
+      "Slide 12"
     ],
-    "answer": 1,
-    "explanation_en": "The nurse should show empathy and accept the client's feelings, which is described as 'a key to communication'."
+    "answer": 0,
+    "explanation_en": "Slide 17 displays Jaggan Saneja's MCQ cover."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "When viewing every patient as a unique individual without being judgmental, the nurse considers:",
+    "difficulty": "easy",
+    "question_en": "Which slide shows 'THANK YOU'?",
     "options": [
-      "Only the patient's medical diagnosis",
-      "Age, religion, nationality, education, occupation, and lifestyle",
-      "Only the patient's room number",
-      "Only the physician's schedule"
+      "Slide 18",
+      "Slide 1",
+      "Slide 9",
+      "Slide 14"
     ],
-    "answer": 1,
-    "explanation_en": "Every patient should be considered unique taking into account age, religion, nationality, education, occupation, and lifestyle without judgment."
+    "answer": 0,
+    "explanation_en": "Slide 18 displays THANK YOU."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "What is the role of 'warmth' in the nurse–patient relationship?",
+    "difficulty": "easy",
+    "question_en": "Which element is the thought or emotion conveyed?",
     "options": [
-      "To allow the patient to express feelings freely without fear",
-      "To turn the relationship into a personal friendship",
-      "To replace medical treatment",
-      "To avoid discussing the patient's choices"
+      "Message",
+      "Channel",
+      "Feedback",
+      "Receiver"
     ],
     "answer": 0,
-    "explanation_en": "Warmth provides an environment where the patient can express feelings freely without fear."
+    "explanation_en": "Slide 9 defines message this way."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "What does 'reassurance' involve in establishing a patient–nurse relationship?",
+    "difficulty": "easy",
+    "question_en": "Which key allows understanding the full message?",
     "options": [
-      "Giving false guarantees about a cure",
-      "Respecting the person, understanding their feelings, and restoring their self-confidence",
-      "Ignoring the patient's fears",
-      "Making all decisions without the patient's input"
+      "Good listen",
+      "Fast talk",
+      "Dismissal",
+      "Blaming"
     ],
-    "answer": 1,
-    "explanation_en": "Reassurance involves respect for the other person, understanding their feelings, and restoring their self-confidence."
+    "answer": 0,
+    "explanation_en": "Slide 13 lists good listening."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "At what level should the nurse–patient relationship be maintained?",
+    "difficulty": "easy",
+    "question_en": "Which key avoids judgment without full agreement?",
     "options": [
-      "A personal friendship level",
-      "A professional level",
-      "A strictly one-sided authoritative level",
-      "A casual social media level"
+      "Acceptance",
+      "Hostility",
+      "Denial",
+      "Skepticism"
     ],
-    "answer": 1,
-    "explanation_en": "The nurse–patient relationship is not personal and should not be a friendship; it must be kept on a professional level."
+    "answer": 0,
+    "explanation_en": "Slide 13 defines acceptance this way."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "Which of the following statements would BLOCK communication?",
+    "difficulty": "easy",
+    "question_en": "Which key avoids one-sided conversations?",
     "options": [
-      "\"You look kind of tired today.\"",
-      "\"Why do you always put so much salt on your food?\"",
-      "\"It sounds like this has been a hard time for you.\"",
-      "\"If you use your oxygen when you walk, you may be able to walk farther.\""
+      "Offering info",
+      "Lecturing",
+      "Whispering",
+      "Ignoring"
     ],
-    "answer": 1,
-    "explanation_en": "Asking 'Why do you always...' is judgmental and accusatory, which puts the patient on the defensive and blocks communication."
+    "answer": 0,
+    "explanation_en": "Slide 13 lists offering information."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "How should a nurse handle their own negative feelings or attitudes toward a client?",
+    "difficulty": "easy",
+    "question_en": "Which key limits discussion to a specific topic?",
     "options": [
-      "Be aware of their own feelings and attitudes and not deny negative feelings",
-      "Act out the negative feelings toward the patient",
-      "Refuse to provide care to the patient immediately",
-      "Complain about the patient in front of other patients"
+      "Focusing",
+      "Drifting",
+      "Interrupting",
+      "Deflecting"
     ],
     "answer": 0,
-    "explanation_en": "The nurse should be aware of their own feelings and attitudes toward the client and should not deny their own negative feelings."
+    "explanation_en": "Slide 13 lists focusing on a specific topic."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Communication is the process of transmitting information, ideas, and attitudes from one person to another.",
+    "difficulty": "easy",
+    "question_en": "Therapeutic communication aims to enhance comfort, safety, and trust.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Communication is defined as the art/process of transmitting information, ideas, and attitudes from one person to another."
+    "explanation_en": "True. Slide 5 confirms this."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "Public communication is a two-way one-on-one conversation between two friends.",
+    "difficulty": "easy",
+    "question_en": "Acceptance in communication means full agreement with the speaker.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "One-on-one communication is interpersonal; public communication involves one speaker addressing a large audience in a largely one-way interaction."
+    "explanation_en": "False. Slide 13 explicitly states acceptance is not full agreement."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "The message in the communication process includes both spoken/written words and nonverbal behaviors like facial expressions.",
+    "difficulty": "easy",
+    "question_en": "The nurse-patient relationship should be kept on a professional level.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The message encompasses spoken or written words as well as nonverbal behaviors such as facial expressions."
+    "explanation_en": "True. Slide 16 confirms this."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Acceptance in communication means the nurse must fully agree with everything the patient says.",
+    "difficulty": "easy",
+    "question_en": "Written communication creates a permanent record via reports or emails.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "Acceptance means avoiding judgment and being willing to listen; it does not mean full agreement."
+    "answer": 0,
+    "explanation_en": "True. Slide 11 confirms this."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "Focusing on a specific topic helps limit the area of discussion during effective communication.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Focusing on a specific topic is a key of effective communication that limits the area of discussion."
-  },
-  {
-    "id": 46,
-    "type": "tf",
-    "question_en": "Decrease in the time physicians spend with patients is listed as a barrier of communication.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Reduced time spent by physicians with patients is explicitly listed among the barriers to communication."
-  },
-  {
-    "id": 47,
-    "type": "tf",
-    "question_en": "The nurse–patient relationship should develop into a close personal friendship to build trust.",
+    "difficulty": "easy",
+    "question_en": "Intrapersonal communication happens between two people.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "The nurse–patient relationship is not personal and should not be a friendship; it must remain professional."
+    "explanation_en": "False. It is internal dialogue with oneself."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Small group communication typically involves 3 to 12 people.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 confirms this."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Feedback is the receiver's response to the sender.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 9-10 confirm this."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Encouraging the patient to share their choices helps the nurse determine the patient's needs.",
+    "difficulty": "easy",
+    "question_en": "Empathy is described as a key to communication on Slide 15.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Encouraging patients to share their choices helps identify their needs in the nurse–patient relationship."
+    "explanation_en": "True. Slide 15 confirms this."
   },
   {
     "id": 49,
     "type": "tf",
-    "question_en": "Keeping the patient's privacy is an important role of the nurse in establishing a patient–nurse relationship.",
+    "difficulty": "easy",
+    "question_en": "Public communication is largely one-way to a large audience.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Maintaining patient privacy and building trust are essential parts of the nurse's role."
+    "explanation_en": "True. Slide 8 confirms this."
   },
   {
     "id": 50,
     "type": "tf",
-    "question_en": "Building trust is important for interpersonal relationships in general and client–nurse relationships specifically.",
+    "difficulty": "easy",
+    "question_en": "C14 Slide 17 includes an essay question on the nurse's role.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Building trust is explicitly stated as important for interpersonal relationships generally and client–nurse relationships specially."
+    "explanation_en": "True. Slide 17 lists the essay question."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which barrier reflects nurses missing patient rights?",
+    "options": [
+      "Rights gap",
+      "Good listen",
+      "Clear pace",
+      "Warmth"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 cites misunderstanding of patient's rights."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which barrier reflects nurse workload across many patients?",
+    "options": [
+      "Multi-pt",
+      "Silence",
+      "Feedback",
+      "Empathy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 notes nurse responsible for more than one patient."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which barrier reflects a patient in a private room?",
+    "options": [
+      "Isolate rm",
+      "Group talk",
+      "TV ads",
+      "Poster"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 notes limited communication in a private room."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which barrier reflects physicians spending less time?",
+    "options": [
+      "Low time",
+      "Open Qs",
+      "Privacy",
+      "Acceptance"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 cites decrease in time physicians spend."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nurse role avoids denying negative feelings?",
+    "options": [
+      "Self-aware",
+      "Judgmental",
+      "Defensive",
+      "Detached"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15: aware of own feelings, does not deny negative ones."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nurse role restores self-confidence and respect?",
+    "options": [
+      "Reassure",
+      "Critique",
+      "Ignore",
+      "Command"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 defines reassurance this way."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nurse role lets feelings be expressed freely?",
+    "options": [
+      "Warmth",
+      "Sarcasm",
+      "Rush",
+      "Secrecy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 defines warmth this way."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nurse role involves sharing choices for needs?",
+    "options": [
+      "Encourage",
+      "Dictate",
+      "Forbid",
+      "Skip"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 lists encouraging patients to share choices."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which key uses behavior to judge comprehension?",
+    "options": [
+      "Observe Rxn",
+      "Guessing",
+      "Interrupt",
+      "Reading"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists observing receiver reactions."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which key gathers logical information step by step?",
+    "options": [
+      "Related Qs",
+      "Random Qs",
+      "Leading Qs",
+      "Rhetoric"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists asking related questions."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which key invites broad patient elaboration?",
+    "options": [
+      "Open-ended",
+      "Yes/no only",
+      "Silent nod",
+      "Form fill"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists using open-ended questions."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose provides education and training?",
+    "options": [
+      "Feedback",
+      "Admission",
+      "Discharge",
+      "Billing"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists feedback as healthcare info, education, training."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose assesses and modifies behavior?",
+    "options": [
+      "Behavior",
+      "Storage",
+      "Archive",
+      "Security"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists assessing and modifying behavior."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose gathers baseline patient history?",
+    "options": [
+      "Collect",
+      "Broadcast",
+      "Publish",
+      "Sponsor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists collecting healthcare information."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose builds interpersonal safety?",
+    "options": [
+      "Trust",
+      "Rivalry",
+      "Mystery",
+      "Distance"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists developing trust."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which purpose demonstrates genuine concern?",
+    "options": [
+      "Caring",
+      "Detachment",
+      "Apathy",
+      "Boredom"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists showing caring."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in C14 filename vs Slide 2?",
+    "options": [
+      "2026/2025",
+      "2020/2021",
+      "2023/2024",
+      "None"
+    ],
+    "answer": 0,
+    "explanation_en": "Filename says 2026; Slide 2 says 2025."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in Slide 13 acceptance note?",
+    "options": [
+      "not means",
+      "must mean",
+      "will mean",
+      "can mean"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 writes 'is not means full agreement'."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in Slide 14 private-room note?",
+    "options": [
+      "about more",
+      "for fewer",
+      "beyond one",
+      "under two"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 writes 'responsible about more than one patient'."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in Slide 15 patient-identity line?",
+    "options": [
+      "Identity",
+      "Identify",
+      "Verify",
+      "Confirm"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15 writes 'Identity that patient is a human being'."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in Slide 16 friendship line?",
+    "options": [
+      "personally",
+      "clinically",
+      "ethically",
+      "legally"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 writes 'not personally; it should not be a friendship'."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #9 on Slide 3?",
+    "options": [
+      "Nurse role",
+      "Purpose",
+      "Levels",
+      "Elements"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists Role of nurse in establishing a relationship."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #7 on Slide 3?",
+    "options": [
+      "Failure",
+      "Levels",
+      "Keys",
+      "Barriers"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists factors causing failure of communication."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #8 on Slide 3?",
+    "options": [
+      "Barriers",
+      "Purpose",
+      "Elements",
+      "Keys"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists barriers of communication."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #6 on Slide 3?",
+    "options": [
+      "Keys",
+      "Levels",
+      "Barriers",
+      "Purpose"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists keys of communication."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #5 on Slide 3?",
+    "options": [
+      "Elements",
+      "Purpose",
+      "Barriers",
+      "Role"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists elements of communication."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #4 on Slide 3?",
+    "options": [
+      "Levels",
+      "Keys",
+      "Barriers",
+      "Role"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists levels of communication."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #3 on Slide 3?",
+    "options": [
+      "Purposes",
+      "Levels",
+      "Elements",
+      "Barriers"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists purposes of communication."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #2 on Slide 3?",
+    "options": [
+      "Definition",
+      "Levels",
+      "Barriers",
+      "Role"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists definition vs therapeutic communication."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which outline item is #1 on Slide 3?",
+    "options": [
+      "Intro",
+      "Purpose",
+      "Keys",
+      "Role"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 lists Introduction."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which sociocultural factor alters meaning in C14?",
+    "options": [
+      "Eye rules",
+      "Pulse rate",
+      "Bed height",
+      "IV gauge"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 lists cultural rules regarding eye contact or gender."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which physiological factor blocks understanding?",
+    "options": [
+      "Severe pain",
+      "Email lag",
+      "Room echo",
+      "Slang"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 lists severe pain, exhaustion, cognitive decline."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which psychological factor cuts off dialogue?",
+    "options": [
+      "Defensivns",
+      "Lighting",
+      "Chair gap",
+      "Spelling"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 lists nurse's defensive attitude."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which environmental factor disrupts clinical focus?",
+    "options": [
+      "Rushed set",
+      "Low mood",
+      "Aphasia",
+      "Accent"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 lists rushed clinical environment."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nonverbal cue is grouped with gestures?",
+    "options": [
+      "Posture",
+      "Syntax",
+      "Grammar",
+      "Glossary"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 lists body language and posture."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nonverbal cue is grouped with pitch?",
+    "options": [
+      "Volume",
+      "Margin",
+      "Footer",
+      "Caption"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 lists voice tone, pitch, volume."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which channel example is digital on Slide 9?",
+    "options": [
+      "Emails",
+      "Stethos",
+      "Scalpel",
+      "Splint"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 lists digital communication (emails)."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which channel example is audio/video on Slide 9?",
+    "options": [
+      "Calls/vid",
+      "Billboards",
+      "Flyers",
+      "Posters"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 lists phone calls and video conferences."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which channel example is mass media on Slide 9?",
+    "options": [
+      "Broadcast",
+      "Whisper",
+      "Note",
+      "Handshake"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 lists social media, print, broadcast."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which receiver action indicates understanding?",
+    "options": [
+      "Feedback",
+      "Encoding",
+      "Routing",
+      "Filtering"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10: feedback indicates whether message was understood."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Noise can block communication according to Slide 14.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 14 confirms this."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A nurse should deny negative feelings toward a patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 15 states the nurse does not deny negative feelings."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Cultural rules about eye contact or gender can alter meaning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 confirms this."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Offering information helps avoid one-sided conversations.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 13 confirms this."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Therapeutic communication excludes the patient's family.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 5 includes the patient's family."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A university lecture is an example of public communication.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 confirms this."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Visual communication uses charts, graphs, and images.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 11 confirms this."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Maintaining silence can help organize thoughts.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 13 confirms this."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Privacy protection is part of the nurse's relationship role.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 16 confirms this."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Building trust is unimportant in nurse-client relationships.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 16 states building trust is important."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse asks 'Why do you always put so much salt on your food?'. Effect?",
+    "options": [
+      "Blocks talk",
+      "Builds trust",
+      "Shows warmth",
+      "Clarifies"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 MCQ identifies this as blocking communication."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient speaks limited English and avoids eye contact. Factor?",
+    "options": [
+      "Sociocult",
+      "Physiol",
+      "Envir",
+      "Mech"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 links language and eye-contact rules to sociocultural."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse feels irritated by a demanding patient. Best C14 stance?",
+    "options": [
+      "Own/prof",
+      "Deny/vent",
+      "Befriend",
+      "Ignore"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15-16: acknowledge feelings, stay professional, avoid judgment."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse teaches an 8-year-old before surgery. Best C14 adaptation?",
+    "options": [
+      "Use play",
+      "Read PDF",
+      "Use jargon",
+      "Skip talk"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 cites using play for children."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse explains discharge to an older adult. Best C14 adaptation?",
+    "options": [
+      "Clear pace",
+      "Fast slang",
+      "Whisper",
+      "Text only"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 cites clear pacing for older adults."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates communication from therapeutic?",
+    "options": [
+      "Goal/care",
+      "Words/ink",
+      "Voice/ear",
+      "Time/date"
+    ],
+    "answer": 0,
+    "explanation_en": "Therapeutic specifically targets patient comfort, safety, trust, health."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates public from mass media?",
+    "options": [
+      "Channel",
+      "Speaker",
+      "Topic",
+      "Tone"
+    ],
+    "answer": 0,
+    "explanation_en": "Mass communication relies on specialized media channels."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates verbal from written?",
+    "options": [
+      "Permanent",
+      "Meaning",
+      "Intent",
+      "Empathy"
+    ],
+    "answer": 0,
+    "explanation_en": "Written communication creates a permanent record."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which barrier arises from perceived indifference?",
+    "options": [
+      "No care",
+      "Loud fan",
+      "Small font",
+      "Late lab"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14: feeling he has not the interest of physicians/nurses."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which barrier arises from fear of nurse reaction?",
+    "options": [
+      "Fear rxn",
+      "Good pace",
+      "Privacy",
+      "Warmth"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14: negative reaction or fear of expected reaction."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide defines 'communis' as common?",
+    "options": [
+      "Slide 4",
+      "Slide 1",
+      "Slide 8",
+      "Slide 15"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 introduces the Latin root 'communis'."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide lists 'Five Levels of Communication'?",
+    "options": [
+      "Slide 7",
+      "Slide 2",
+      "Slide 11",
+      "Slide 16"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 presents the five levels."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide details 'Intrapersonal' to 'Mass'?",
+    "options": [
+      "Slide 8",
+      "Slide 3",
+      "Slide 12",
+      "Slide 17"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 defines all five levels."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide shows numbered 'PROCESS OF COMMUNICATION'?",
+    "options": [
+      "Slide 10",
+      "Slide 4",
+      "Slide 13",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 shows the numbered cycle."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide shows 'Types of Non-Verbal Communication'?",
+    "options": [
+      "Slide 11",
+      "Slide 5",
+      "Slide 14",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 displays the nonverbal grid."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide lists 'Factors affecting communication'?",
+    "options": [
+      "Slide 12",
+      "Slide 6",
+      "Slide 15",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 lists all five factor domains."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide lists 'Keys of effective communication'?",
+    "options": [
+      "Slide 13",
+      "Slide 7",
+      "Slide 16",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists the eight keys."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide lists 'Barriers of communication'?",
+    "options": [
+      "Slide 14",
+      "Slide 8",
+      "Slide 17",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 lists communication barriers."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide starts 'Role of nurse'?",
+    "options": [
+      "Slide 15",
+      "Slide 9",
+      "Slide 12",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15 begins the nurse's relationship role."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide continues 'Role of nurse' with warmth?",
+    "options": [
+      "Slide 16",
+      "Slide 10",
+      "Slide 13",
+      "Slide 18"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 continues warmth, reassurance, trust."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide contains the 'MCQS SIMPLIFIED' image?",
+    "options": [
+      "Slide 17",
+      "Slide 1",
+      "Slide 10",
+      "Slide 15"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 shows the MCQ book image."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide contains the 'THANK YOU' screen?",
+    "options": [
+      "Slide 18",
+      "Slide 2",
+      "Slide 11",
+      "Slide 16"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 18 is the closing slide."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 diagram shows 'You got me?' / 'I got you.'?",
+    "options": [
+      "Slide 8",
+      "Slide 1",
+      "Slide 5",
+      "Slide 13"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 includes the interpersonal graphic."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 image shows a VR headset interaction?",
+    "options": [
+      "Slide 11",
+      "Slide 2",
+      "Slide 6",
+      "Slide 16"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 includes a VR/communication photo."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 image shows a nurse touching a shoulder?",
+    "options": [
+      "Slide 6",
+      "Slide 1",
+      "Slide 12",
+      "Slide 17"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 shows a nurse placing a hand on a shoulder."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 term pairs with 'Encoder'?",
+    "options": [
+      "Sender",
+      "Receiver",
+      "Feedback",
+      "Channel"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 labels Sender / Encoder / Source."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 term pairs with 'Decoder'?",
+    "options": [
+      "Receiver",
+      "Sender",
+      "Message",
+      "Channel"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 labels Receiver / Decoder."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 key pairs with 'logical information'?",
+    "options": [
+      "Related Qs",
+      "Silence",
+      "Warmth",
+      "Privacy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13: asking related questions allows logical info."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 key pairs with 'decision-making'?",
+    "options": [
+      "Offer info",
+      "Silence",
+      "Posture",
+      "Proxemics"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13: offering information helps decision-making."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 role pairs with 'unique individual'?",
+    "options": [
+      "Age/relig",
+      "Uniform",
+      "Chart #",
+      "Ward bed"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15: age, religion, nationality, education, occupation, lifestyle."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 barrier pairs with 'false perception'?",
+    "options": [
+      "Misread",
+      "Silence",
+      "Warmth",
+      "Trust"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14: false perception and interpretation."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 barrier pairs with 'right to know'?",
+    "options": [
+      "Rights gap",
+      "Good pace",
+      "Empathy",
+      "Feedback"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14: misunderstanding of patient's right to know."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide 17 option supports walking distance?",
+    "options": [
+      "Use O2",
+      "Why salt",
+      "Look tired",
+      "Hard time"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 option D mentions oxygen while walking."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide 17 option validates hard times?",
+    "options": [
+      "Hard time",
+      "Why salt",
+      "Use O2",
+      "Look tired"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 option C validates difficulty."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 slide 17 option notes fatigue?",
+    "options": [
+      "Look tired",
+      "Why salt",
+      "Use O2",
+      "Hard time"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 option A notes looking tired."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 element links words and facial cues?",
+    "options": [
+      "Message",
+      "Channel",
+      "Feedback",
+      "Receiver"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9: message includes words and nonverbal behaviors."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 level covers a family meeting?",
+    "options": [
+      "Group",
+      "Intrapers",
+      "Public",
+      "Mass"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists family meeting under group communication."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 level covers a phone call with a friend?",
+    "options": [
+      "Interpers",
+      "Intrapers",
+      "Public",
+      "Mass"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists phone call under interpersonal."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 level covers self-reflection?",
+    "options": [
+      "Intrapers",
+      "Interpers",
+      "Group",
+      "Mass"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists self-reflection under intrapersonal."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C14 level covers social media campaigns?",
+    "options": [
+      "Mass",
+      "Intrapers",
+      "Interpers",
+      "Group"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists social media campaigns under mass."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Asking 'Why do you always put so much salt on your food?' blocks communication.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 17 MCQ flags this."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Acceptance requires the nurse to agree with every patient belief.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 13 explicitly states it is not full agreement."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A nurse should ignore her own negative feelings toward a patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 15 states the nurse does not deny negative feelings."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Nurse-patient relationships should become personal friendships.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 16 states it should stay professional."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Environmental factors include noise and lack of privacy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 confirms this."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Developmental factors require adapting messages by age.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 confirms this."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Feedback indicates whether the receiver understood the message.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 10 confirms this."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "C14 Slide 14 lists misunderstanding of patient rights as a barrier.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 14 confirms this."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Slide 2 of C14 lists Dr. Mona Nadr as a Medical Surgical professor.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 2 confirms this."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "C14 has 18 pages in the PDF.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The PDF metadata states 17 pages."
   }
 ]
