@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "What is described as the easiest and most important way to prevent the spread of infection?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on the title slide of C4 Hand Washing?",
     "options": [
-      "Wearing a surgical mask",
-      "Hand hygiene",
-      "Taking prophylactic antibiotics",
-      "Isolating all patients"
+      "Fady Magdy",
+      "Sahar Ahmed",
+      "Omar Hassan",
+      "Nadia Samir"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture states that hand hygiene is the easiest and most important way to prevent the spread of infection in healthcare."
+    "answer": 0,
+    "explanation_en": "The title slide lists Assist. Lect/ Fady Magdy."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a purpose of hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which purpose is explicitly listed first in the lecture's Purpose slide?",
     "options": [
-      "To clean contaminated hands",
-      "To remove dirt",
-      "To completely sterilize the skin",
-      "To prevent cross and nosocomial infection"
+      "Clean contaminated hands",
+      "Sterilize surgical tools",
+      "Dry skin oils",
+      "Warm the wrists"
     ],
-    "answer": 2,
-    "explanation_en": "Hand hygiene minimizes the number of microorganisms, removes dirt, cleans contaminated hands, and prevents cross and nosocomial infection, rather than sterilizing the skin."
+    "answer": 0,
+    "explanation_en": "Purpose 1 is to clean contaminated hands."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which type of microorganism is normally found in the creases of the skin?",
+    "difficulty": "easy",
+    "question_en": "Which infection type is named in Purpose 4 alongside cross infection?",
     "options": [
-      "Transient microbes",
-      "Resident microbes",
-      "Spore-forming pathogens",
-      "Nosocomial viruses"
+      "Nosocomial infection",
+      "Viral hepatitis",
+      "Rheumatic fever",
+      "Malaria"
     ],
-    "answer": 1,
-    "explanation_en": "Resident microbes are normally found in the creases of the skin, whereas transient microbes are picked up during daily activities."
+    "answer": 0,
+    "explanation_en": "Purpose 4 states to prevent cross and nosocomial infection."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "Which type of microorganism is normally picked up by the hands in the usual activities of daily living?",
+    "difficulty": "easy",
+    "question_en": "Which organic material is listed as an indication for hand hygiene?",
     "options": [
-      "Resident microbes",
-      "Transient microbes",
-      "Fungal spores",
-      "Deep tissue bacteria"
+      "Wound drainage",
+      "Saline mist",
+      "Mineral oil",
+      "Talc powder"
     ],
-    "answer": 1,
-    "explanation_en": "Transient microbes are normally picked up by the hands in the usual activities of daily living and can be removed by hand hygiene."
+    "answer": 0,
+    "explanation_en": "Indication 3 lists contact with organic material such as feces, wound drainage, and mucus."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "According to the WHO 'Your 5 Moments for Hand Hygiene', which of the following is Moment 1?",
+    "difficulty": "easy",
+    "question_en": "Which invasive procedure is listed as an indication for hand hygiene?",
     "options": [
-      "After touching a patient",
-      "Before clean/aseptic procedure",
-      "Before touching a patient",
-      "After body fluid exposure risk"
+      "Suction catheterization",
+      "Blood pressure check",
+      "Bed making",
+      "Chart review"
     ],
-    "answer": 2,
-    "explanation_en": "Moment 1 of the 5 Moments for Hand Hygiene is 'Before touching a patient'."
+    "answer": 0,
+    "explanation_en": "Indication 4 lists invasive procedures such as suction catheterization or injections."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which of the following is Moment 2 of the '5 Moments for Hand Hygiene'?",
+    "difficulty": "easy",
+    "question_en": "When is hand hygiene indicated relative to disposable gloves?",
     "options": [
-      "Before clean/aseptic procedure",
-      "After touching patient surroundings",
-      "Before touching a patient",
-      "After touching a patient"
+      "After removing them",
+      "Before buying them",
+      "During packaging",
+      "Instead of soap"
     ],
     "answer": 0,
-    "explanation_en": "Moment 2 is 'Before clean/aseptic procedure' (also labeled 'Before aseptic task')."
+    "explanation_en": "Indication 7 is after removing disposable gloves."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which of the following is Moment 3 of the '5 Moments for Hand Hygiene'?",
+    "difficulty": "easy",
+    "question_en": "Which shift timing is listed as an indication for hand hygiene?",
     "options": [
-      "After touching a patient",
-      "After body fluid exposure risk",
-      "Before touching a patient",
-      "After touching patient surroundings"
+      "Beginning and end",
+      "Mid-break only",
+      "After charting",
+      "Before rounding"
     ],
-    "answer": 1,
-    "explanation_en": "Moment 3 is 'After body fluid exposure risk'."
+    "answer": 0,
+    "explanation_en": "Indication 10 is at the beginning and end of the shift."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "Which of the following is Moment 5 of the '5 Moments for Hand Hygiene'?",
+    "difficulty": "easy",
+    "question_en": "Which maximum fingernail length is shown on the Fingernails slide?",
     "options": [
-      "Before clean/aseptic procedure",
-      "After touching a patient",
-      "After body fluid exposure risk",
-      "After touching patient surroundings"
+      "1/4 inch",
+      "1/2 inch",
+      "1/8 inch",
+      "1 inch"
     ],
-    "answer": 3,
-    "explanation_en": "Moment 5 is 'After touching patient surroundings'."
+    "answer": 0,
+    "explanation_en": "The Fingernails slide displays 1/4 inch with 'Keep fingernails SHORT!'."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which of the following is an indication for hand hygiene before preparing and administering medications?",
+    "difficulty": "easy",
+    "question_en": "Which duration is printed on the NHS hand-washing technique slide?",
     "options": [
-      "Only if hands are visibly soiled",
-      "It is always essential",
-      "Only for intravenous medications",
-      "It is not required if wearing gloves"
+      "15-30 seconds",
+      "5-10 seconds",
+      "60-90 seconds",
+      "3-5 minutes"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture lists 'Before preparing and administering medications' as one of the essential indications for hand hygiene."
+    "answer": 0,
+    "explanation_en": "The NHS slide states hand washing should take 15-30 seconds."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "When should hand hygiene be performed in relation to disposable gloves?",
+    "difficulty": "easy",
+    "question_en": "Which duration is printed on the WHO 'How to Handrub?' poster?",
     "options": [
-      "Only before putting them on",
-      "Never, because gloves prevent all contamination",
-      "After removing disposable gloves",
-      "Only if the gloves tear"
+      "20-30 seconds",
+      "5-10 seconds",
+      "40-60 seconds",
+      "2-4 minutes"
     ],
-    "answer": 2,
-    "explanation_en": "Hand hygiene is essential after removing disposable gloves."
+    "answer": 0,
+    "explanation_en": "The WHO poster specifies 20-30 seconds for handrub."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which of the following organic materials is explicitly mentioned as requiring hand hygiene after contact?",
+    "difficulty": "easy",
+    "question_en": "What is the total competency checklist score in the lecture?",
     "options": [
-      "Dry hair",
-      "Feces, wound drainage, and mucus",
-      "Intact clothing",
-      "Sterile gauze"
+      "20",
+      "10",
+      "15",
+      "25"
     ],
-    "answer": 1,
-    "explanation_en": "Hand hygiene is essential after contact with organic material such as feces, wound drainage, and mucus."
+    "answer": 0,
+    "explanation_en": "The checklist table ends with Total score: 20."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "In preparation for which type of procedure is hand hygiene essential?",
+    "difficulty": "easy",
+    "question_en": "Which equipment item is listed alongside sink, soap, and paper towel?",
     "options": [
-      "Invasive procedures such as suction catheterization or injections",
-      "Taking a patient's history",
-      "Adjusting the room temperature",
-      "Delivering a meal tray"
+      "Nail cleaner",
+      "Stethoscope",
+      "Thermometer",
+      "Tourniquet"
     ],
     "answer": 0,
-    "explanation_en": "Hand hygiene is essential in preparation for an invasive procedure, such as suction catheterization or injections."
+    "explanation_en": "Equipment includes sink with warm/cold water, tissue/towels, trash can, nail cleaner, and soap dispenser."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "What is defined as 'washing hands with plain soap and water'?",
+    "difficulty": "easy",
+    "question_en": "Which body site is assessed first (1-A) in the pre-procedure checklist?",
     "options": [
-      "Surgical antisepsis",
-      "Alcohol-based hand rub",
-      "Hand washing (Routine hand washing)",
-      "Antiseptic hand wash"
+      "The nails",
+      "The elbows",
+      "The shoulders",
+      "The ankles"
     ],
-    "answer": 2,
-    "explanation_en": "Hand washing (routine hand washing) is defined as washing hands with plain soap and water."
+    "answer": 0,
+    "explanation_en": "Pre-procedure assessment starts with A- The nails."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "Which type of hand hygiene involves washing hands with water and soap or another antiseptic agent?",
+    "difficulty": "easy",
+    "question_en": "Which body site is assessed under 1-B in the pre-procedure checklist?",
     "options": [
-      "Antiseptic hand wash",
-      "Plain hand washing",
-      "Alcohol-based hand rub",
-      "Waterless cleansing"
+      "The fingers",
+      "The knees",
+      "The ears",
+      "The neck"
     ],
     "answer": 0,
-    "explanation_en": "Antiseptic hand wash involves washing hands with water and soap or another antiseptic agent."
+    "explanation_en": "1-B is the fingers (remove jewelry and secure in a safe place)."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "What is surgical antisepsis?",
+    "difficulty": "easy",
+    "question_en": "Which body site is assessed under 1-C in the pre-procedure checklist?",
     "options": [
-      "Washing hands with plain soap after using the toilet",
-      "Hand washing with antiseptic soap or alcohol-based handrub before operations by surgical personnel",
-      "Rubbing hands with water only",
-      "Wearing double gloves without washing"
+      "The palm",
+      "The heel",
+      "The scalp",
+      "The jaw"
     ],
-    "answer": 1,
-    "explanation_en": "Surgical antisepsis is hand washing with antiseptic soap or alcohol-based handrub before operations by surgical personnel."
+    "answer": 0,
+    "explanation_en": "1-C is the palm (inspect for breaks or cuts)."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "After caring for a patient with known or suspected Clostridium difficile, which hand hygiene method is required?",
+    "difficulty": "easy",
+    "question_en": "Which body site is assessed under 1-D in the pre-procedure checklist?",
     "options": [
-      "Alcohol-based hand rub only",
-      "Routine hand washing with soap and water",
-      "Wiping hands with a dry paper towel",
-      "Rinsing with cold water only"
+      "The wrist",
+      "The thigh",
+      "The chest",
+      "The chin"
     ],
-    "answer": 1,
-    "explanation_en": "Soap and water are required for Clostridium difficile or other spore-forming pathogens because alcohol does not kill these spores; mechanical washing is needed to remove them."
+    "answer": 0,
+    "explanation_en": "1-D is the wrist (push sleeves above wrists, remove wristwatch)."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which method is described as the 'GOLD STANDARD' for routine hand hygiene if hands are NOT visibly soiled?",
+    "difficulty": "easy",
+    "question_en": "Which dressing is specified to cover open cuts on the hands?",
     "options": [
-      "Plain soap and water",
-      "Alcohol-based hand rub (ABHR)",
-      "Surgical scrub",
-      "Warm water rinse only"
+      "Waterproof plaster",
+      "Dry cotton ball",
+      "Paper tape",
+      "Elastic bandage"
     ],
-    "answer": 1,
-    "explanation_en": "Alcohol-based hand rub (ABHR) is the gold standard for routine hand hygiene when hands are not visibly soiled."
+    "answer": 0,
+    "explanation_en": "Open cuts should be covered with a waterproof plaster."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Why should rings and jewelry be removed before hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which hand hygiene type is defined as rubbing with an alcohol preparation?",
     "options": [
-      "They react chemically with plain soap",
-      "Skin underneath rings is more heavily colonized with microorganisms",
-      "They make hands too heavy to wash",
-      "They damage the paper towels"
+      "Alcohol-based rub",
+      "Plain soap wash",
+      "Surgical scrub",
+      "Steam rinse"
     ],
-    "answer": 1,
-    "explanation_en": "Studies demonstrate that skin underneath rings is more heavily colonized than comparable areas of skin on fingers without rings, and jewelry makes proper cleansing difficult."
+    "answer": 0,
+    "explanation_en": "Alcohol-based hand rub is rubbing hands with an alcohol-containing preparation."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "What is the maximum recommended length for fingernails according to the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which hand hygiene type is performed before operations by surgical personnel?",
     "options": [
-      "Not exceeding 1/2 inch",
-      "Not exceeding 1/4 inch",
-      "Not exceeding 1 inch",
-      "Length does not matter"
+      "Surgical antisepsis",
+      "Routine wash",
+      "Toilet wash",
+      "Meal wash"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture advises keeping fingernails short, not exceeding 1/4 inch."
+    "answer": 0,
+    "explanation_en": "Surgical antisepsis is hand washing with antiseptic soap or ABHR before operations by surgical personnel."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "Why should false nails and nail polish be avoided?",
+    "difficulty": "easy",
+    "question_en": "Which water flow rate is specified in Procedure step 2?",
     "options": [
-      "They are too expensive for nursing students",
-      "They prevent water from reaching the nails to clean them properly",
-      "They absorb alcohol hand rub too quickly",
-      "They cause allergic reactions to towels"
+      "Moderate",
+      "Maximum jet",
+      "Drip only",
+      "Pulsing"
     ],
-    "answer": 1,
-    "explanation_en": "False nails and nail polish prevent water from reaching the nails and cleaning them properly, and nails harbor microbes."
+    "answer": 0,
+    "explanation_en": "Step 2 instructs regulating the water flow to moderate and temperature to warm."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which areas of the hand are most often missed during hand washing according to the diagram?",
+    "difficulty": "easy",
+    "question_en": "How should hands be positioned relative to elbows during wetting?",
     "options": [
-      "The center of the palm",
-      "The wrists only",
-      "The fingertips, thumbs, and web spaces between fingers",
-      "The forearm"
+      "Lower than elbow",
+      "Higher than head",
+      "Level with chin",
+      "Behind the back"
     ],
-    "answer": 2,
-    "explanation_en": "The diagram highlighting areas most often missed shows the thumbs, fingertips/nails, and areas between the fingers in red (most often missed)."
+    "answer": 0,
+    "explanation_en": "Keep hands lower than elbows so water flows toward fingertips."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "How long should hand washing with soap and water take according to the NHS poster in the lecture?",
+    "difficulty": "easy",
+    "question_en": "How many circular strokes are specified in Procedure step 5?",
     "options": [
-      "5\u201310 seconds",
-      "15\u201330 seconds",
-      "1\u20132 minutes",
-      "3\u20135 minutes"
+      "5 strokes",
+      "2 strokes",
+      "10 strokes",
+      "15 strokes"
     ],
-    "answer": 1,
-    "explanation_en": "The NHS hand-washing technique poster states that hand washing should take 15\u201330 seconds."
+    "answer": 0,
+    "explanation_en": "Step 5 specifies rubbing hands together vigorously following 5 circular strokes with friction."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "What is the recommended duration for the entire alcohol-based handrub procedure according to the WHO poster?",
+    "difficulty": "easy",
+    "question_en": "Which direction is used to rinse hands under running water?",
     "options": [
-      "5\u201310 seconds",
-      "10\u201315 seconds",
-      "20\u201330 seconds",
-      "60 seconds"
+      "Fingertips to wrist",
+      "Wrist to elbow",
+      "Shoulder to palm",
+      "Elbow to thumb"
     ],
-    "answer": 2,
-    "explanation_en": "The WHO 'How to Handrub?' poster specifies a duration of 20\u201330 seconds for the entire procedure."
+    "answer": 0,
+    "explanation_en": "Rinse hands under running water from fingertips to wrist."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as required equipment for hand washing?",
+    "difficulty": "easy",
+    "question_en": "Which control is NOT listed for turning off water post-procedure?",
     "options": [
-      "Sink with warm and cold running water",
-      "Tissue paper or small towels",
-      "Trash can and nail cleaner",
-      "Sterile surgical gown"
+      "Chin lever",
+      "Foot controls",
+      "Knee controls",
+      "Paper towel"
     ],
-    "answer": 3,
-    "explanation_en": "Required equipment includes a sink with warm and cold running water, tissue paper or small towels, a trash can, a nail cleaner, and a soap dispenser or soap with a soap dish."
+    "answer": 0,
+    "explanation_en": "Post-procedure lists foot controls, knee controls, or a clean dry paper towel on a hand faucet."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "During pre-procedure assessment, what should be done if open cuts or breaks in the skin are found on the hands?",
+    "difficulty": "easy",
+    "question_en": "Where should hands be kept during and after drying?",
     "options": [
-      "Leave them uncovered to air dry",
-      "Cover them with a waterproof plaster",
-      "Wash them only with alcohol rub",
-      "Apply nail polish over them"
+      "At/below waist",
+      "Above shoulders",
+      "Against chest",
+      "Behind neck"
     ],
-    "answer": 1,
-    "explanation_en": "Open cuts or sore hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster."
+    "answer": 0,
+    "explanation_en": "Keep both hands at or below the waist level."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Why should uniform sleeves be pushed above the wrists and wristwatches removed before washing?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment is #1 on the 5 Moments diagram?",
     "options": [
-      "To keep the uniform fashionable",
-      "To provide complete access to fingers, hands, and wrists",
-      "To avoid getting water on the floor",
-      "To make the water warmer"
+      "Before touching",
+      "After fluids",
+      "After surroundings",
+      "After discharge"
     ],
-    "answer": 1,
-    "explanation_en": "Pushing sleeves above the wrists and removing the wristwatch provides complete access to the fingers, hands, and wrists."
+    "answer": 0,
+    "explanation_en": "Moment 1 is before touching a patient."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "Why must you avoid allowing your clothing to touch the sink during hand washing?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment is #2 on the 5 Moments diagram?",
     "options": [
-      "The sink is considered contaminated and wet clothes promote bacterial growth",
-      "The sink might stain the uniform",
-      "It blocks the water flow",
-      "It damages the soap dispenser"
+      "Before aseptic",
+      "After bathing",
+      "Before eating",
+      "After charting"
     ],
     "answer": 0,
-    "explanation_en": "The sink is considered contaminated; clothing may carry organisms from place to place, and wet clothes are a good area for bacterial growth."
+    "explanation_en": "Moment 2 is before a clean/aseptic procedure."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "What water temperature is recommended for hand washing and why?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment is #3 on the 5 Moments diagram?",
     "options": [
-      "Ice cold water to kill bacteria instantly",
-      "Boiling hot water to sterilize the skin",
-      "Warm water because it is comfortable and helps open pores without removing skin oils",
-      "Cold water because it closes pores"
+      "After fluid risk",
+      "Before admission",
+      "Before vitals",
+      "After handoff"
     ],
-    "answer": 2,
-    "explanation_en": "Warm water is more comfortable and helps open pores, aiding the removal of microorganisms without removing skin oils."
+    "answer": 0,
+    "explanation_en": "Moment 3 is after body fluid exposure risk."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "How should the hands be positioned relative to the elbows when wetting them under running water?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment is #4 on the 5 Moments diagram?",
     "options": [
-      "Hands higher than elbows",
-      "Hands lower than elbows so water flows toward fingertips",
-      "Hands strictly level with the shoulders",
-      "Elbows submerged inside the sink"
+      "After touching",
+      "Before shifting",
+      "Before dressing",
+      "After parking"
     ],
-    "answer": 1,
-    "explanation_en": "Hands should be kept lower than the elbows so water flows from the cleaner area (forearm) toward the more contaminated area (fingertips)."
+    "answer": 0,
+    "explanation_en": "Moment 4 is after touching a patient."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "What is the rationale for using friction with firm rubbing and circular motions during hand washing?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment is #5 on the 5 Moments diagram?",
     "options": [
-      "To dry the hands faster",
-      "To warm up cold water",
-      "To help loosen dirt and organisms",
-      "To avoid using soap"
+      "After surroundings",
+      "Before surgery",
+      "After meals",
+      "Before sleep"
     ],
-    "answer": 2,
-    "explanation_en": "Friction caused by firm rubbing and circular motions helps to loosen dirt and microorganisms from the skin."
+    "answer": 0,
+    "explanation_en": "Moment 5 is after touching patient surroundings."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "When applying soap, what is the main rationale for lathering vigorously?",
+    "difficulty": "easy",
+    "question_en": "Which medication-related indication is listed in the lecture?",
     "options": [
-      "Soap cleans fat and oil, and lather facilitates the removal of microorganisms",
-      "Lather makes the sink look clean",
-      "It cools the hands down",
-      "It replaces the need to rinse"
+      "Preparing/giving meds",
+      "Storing vials",
+      "Ordering refills",
+      "Reading labels"
     ],
     "answer": 0,
-    "explanation_en": "Soap cleans fat and oil, and lather facilitates the removal of microorganisms."
+    "explanation_en": "Indication 6 is before preparing and administrating medications."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "How many circular strokes with friction are recommended when rubbing hands together vigorously in the procedure table?",
+    "difficulty": "easy",
+    "question_en": "Which wound-related indication is listed in the lecture?",
     "options": [
-      "2 circular strokes",
-      "5 circular strokes",
-      "10 circular strokes",
-      "15 circular strokes"
+      "Before dressing",
+      "After suturing",
+      "During CT scan",
+      "At discharge"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture procedure states to rub hands together vigorously following 5 circular strokes with friction."
+    "answer": 0,
+    "explanation_en": "Indication 5 is before changing a dressing or having contact with open wounds."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Which step specifically cleans the thumbs during hand washing?",
+    "difficulty": "easy",
+    "question_en": "Which daily-living indication is listed in the lecture?",
     "options": [
-      "Rubbing hands palm to palm",
-      "Rotational rubbing of left thumb clasped in right palm and vice versa",
-      "Rubbing backs of fingers to opposing palms",
-      "Rubbing each wrist with the opposite hand"
+      "Before/after eating",
+      "Before sleeping",
+      "After brushing",
+      "During phone calls"
     ],
-    "answer": 1,
-    "explanation_en": "Thumbs are cleaned by rotational rubbing of the left thumb clasped in the right palm and vice versa."
+    "answer": 0,
+    "explanation_en": "Indication 9 is before and after eating."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "In which direction should hands be rinsed under running water?",
+    "difficulty": "easy",
+    "question_en": "Which bathroom-related indication is listed in the lecture?",
     "options": [
-      "From wrist to fingertips",
-      "From fingertips to wrist",
-      "Side to side across the palm",
-      "Direction does not matter"
+      "Before/after toilet",
+      "Before showering",
+      "During shaving",
+      "After combing"
     ],
-    "answer": 1,
-    "explanation_en": "Hands are rinsed under running water from fingertips to wrist so running water rinses microorganisms and dirt into the sink."
+    "answer": 0,
+    "explanation_en": "Indication 8 is before and after using the toilet."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "How should a hand-operated faucet be turned off after washing hands?",
+    "difficulty": "easy",
+    "question_en": "Which pathogen-related reason requires soap and water over alcohol?",
     "options": [
-      "With bare clean fingers",
-      "Using a clean dry paper towel and discarding it",
-      "Using the edge of your uniform",
-      "Leaving the water running continuously"
+      "Spore-forming germs",
+      "Dry skin",
+      "Mild odor",
+      "Cold hands"
     ],
-    "answer": 1,
-    "explanation_en": "To protect clean hands from contact with a solid contaminated surface, use a clean dry paper towel to turn off a hand faucet and then discard it."
+    "answer": 0,
+    "explanation_en": "C. difficile and other spore-forming pathogens require mechanical washing because alcohol does not kill spores."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "In what direction should hands be dried with a paper towel after washing?",
+    "difficulty": "easy",
+    "question_en": "Which step in the NHS diagram uses the elbow?",
     "options": [
-      "From forearm to fingertips",
-      "From fingers (cleanest) to wrist (least clean)",
-      "Only the palms need drying",
-      "Air drying on the uniform"
+      "Turning off tap",
+      "Applying soap",
+      "Wetting wrists",
+      "Lathering palms"
     ],
-    "answer": 1,
-    "explanation_en": "Hands should be dried thoroughly from fingers (cleanest area) to wrist (least clean area) and the paper towel discarded immediately."
+    "answer": 0,
+    "explanation_en": "NHS step 11 shows using the elbow to turn off the tap."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Which of the following is listed as a benefit of alcohol-based hand rubs (ABHR)?",
+    "difficulty": "easy",
+    "question_en": "Which step in the NHS diagram comes immediately after rinsing?",
     "options": [
-      "They are more irritating to skin than soap and water",
-      "They require more time than hand washing",
-      "They act quickly to kill microorganisms and are less irritating to skin",
-      "They kill Clostridium difficile spores effectively"
+      "Turning off tap",
+      "Rubbing thumbs",
+      "Lacing fingers",
+      "Applying gel"
     ],
-    "answer": 2,
-    "explanation_en": "Benefits of ABHR include requiring less time, acting quickly to kill microorganisms, reducing bacterial counts, and being less irritating to skin than soap and water."
+    "answer": 0,
+    "explanation_en": "NHS step 10 is rinsing hands with water, followed by step 11 turning off the tap."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "When using the alcohol gel technique shown on slide 36, what do you do after squirting gel into your left palm?",
+    "difficulty": "easy",
+    "question_en": "Which organization is printed on the WHO handrub poster in the PDF?",
     "options": [
-      "Rinse it off with warm water immediately",
-      "Dip your right hand fingers into the gel making contact with your left palm",
-      "Wipe it onto a paper towel",
-      "Blow on it until dry"
+      "World Health Org",
+      "Red Cross",
+      "UNICEF",
+      "OSHA"
     ],
-    "answer": 1,
-    "explanation_en": "The technique shows squirting gel into the left palm, then dipping the right hand fingers into the gel making contact with the left palm, and vice versa."
+    "answer": 0,
+    "explanation_en": "The poster carries the World Health Organization logo and 'Clean Your Hands'."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "Which of the following is a benefit of aseptic hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which year is printed on the WHO handrub poster in the PDF?",
     "options": [
-      "It promotes the growth of resident microorganisms",
-      "It removes transient microorganisms and inhibits growth of resident microorganisms",
-      "It is only used after touching intact skin",
-      "It requires completely different steps from routine hand washing"
+      "May 2009",
+      "January 2020",
+      "March 2015",
+      "June 2024"
     ],
-    "answer": 1,
-    "explanation_en": "Aseptic hand hygiene removes transient microorganisms and inhibits the growth of resident microorganisms; it is used prior to contact with mucous membranes, non-intact skin, or invasive medical devices."
+    "answer": 0,
+    "explanation_en": "The WHO poster footer reads May 2009."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "What is the total score listed on the hand washing procedure evaluation checklist at the end of the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which alcohol-gel squirt instruction appears on the ABHR slide?",
     "options": [
-      "10",
-      "15",
-      "20",
-      "25"
+      "Once or twice",
+      "Five times",
+      "Ten times",
+      "Never squirt"
     ],
-    "answer": 2,
-    "explanation_en": "The evaluation checklist at the end of the lecture lists a total score of 20."
+    "answer": 0,
+    "explanation_en": "The ABHR diagram instructs squirting once or twice into the palm of the left hand."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Alcohol-based hand rub is effective at killing Clostridium difficile spores.",
+    "difficulty": "easy",
+    "question_en": "Skin underneath rings is more heavily colonized than comparable skin on ring-free fingers.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Alcohol does not kill Clostridium difficile or other spore-forming pathogens; mechanical washing with soap and water is required."
+    "answer": 0,
+    "explanation_en": "True. The Rings and Jewelry slide states skin under rings is more heavily colonized."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "Hands should be washed with soap and water whenever they are visibly soiled.",
+    "difficulty": "easy",
+    "question_en": "Artificial nails and nail polish are encouraged during hand hygiene.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Routine hand washing with soap and water is required when hands are visibly dirty or soiled with blood or body fluids."
+    "answer": 1,
+    "explanation_en": "False. The lecture explicitly instructs avoiding artificial nails and nail polish."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "Skin underneath rings is less heavily colonized with microorganisms than skin on fingers without rings.",
+    "difficulty": "easy",
+    "question_en": "The sink is considered contaminated during hand washing.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Studies demonstrate that skin underneath rings is more heavily colonized than comparable areas of skin on fingers without rings."
+    "answer": 0,
+    "explanation_en": "True. The preparation rationale states the sink is considered contaminated."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Fingernails should be kept short, not exceeding 1/4 inch.",
+    "difficulty": "easy",
+    "question_en": "Uniform sleeves should stay pulled down over the wrists during hand washing.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Fingernails should be trimmed and kept short, not exceeding 1/4 inch, and artificial nails and nail polish should be avoided."
+    "answer": 1,
+    "explanation_en": "False. Push uniform sleeves above the wrists for complete access."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "During hand washing, the sink is considered a clean, sterile surface.",
+    "difficulty": "easy",
+    "question_en": "Drying hands proceeds from fingertips to wrist using a paper towel.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. The sink is considered contaminated, so clothing must not touch it during the procedure."
+    "answer": 0,
+    "explanation_en": "True. Dry thoroughly from finger to wrist and discard the towel immediately."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "Hand hygiene is essential at the beginning and end of the nursing shift.",
+    "difficulty": "easy",
+    "question_en": "Alcohol-based hand rub is effective when hands are visibly soiled with dirt.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Performing hand hygiene at the beginning and end of the shift is one of the 10 listed indications."
+    "answer": 1,
+    "explanation_en": "False. If hands are visibly soiled, they must be washed with soap and water."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "When wetting hands, you should keep your hands higher than your elbows.",
+    "difficulty": "easy",
+    "question_en": "Aseptic hand hygiene removes transient microorganisms.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Hands should be kept lower than the elbows so water flows from the cleaner area (forearm) toward the more contaminated area (fingertips)."
+    "answer": 0,
+    "explanation_en": "True. The lecture lists removing transient microbes as a benefit of aseptic hand hygiene."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Once dry after using alcohol-based hand rub for 20\u201330 seconds, your hands are safe.",
+    "difficulty": "easy",
+    "question_en": "Routine hand washing with soap and water is required after using the bathroom.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. The WHO poster states that the procedure takes 20\u201330 seconds and once dry, your hands are safe."
+    "explanation_en": "True. Slide 29 lists after using the bathroom as a required indication."
   },
   {
     "id": 49,
     "type": "tf",
-    "question_en": "Alcohol-based hand rubs are more irritating to the skin than soap and water.",
+    "difficulty": "easy",
+    "question_en": "Wet clothes are a poor environment for bacterial growth.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. One of the listed benefits of alcohol-based hand rubs is that they are less irritating to the skin than soap and water."
+    "explanation_en": "False. Wet clothes are considered a good area for growth of bacteria."
   },
   {
     "id": 50,
     "type": "tf",
-    "question_en": "Open cuts on the hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster.",
+    "difficulty": "easy",
+    "question_en": "The competency checklist assigns a total score of 20 points.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Open cuts or sore hands can harbor high concentrations of microorganisms and should be covered with a waterproof plaster."
+    "explanation_en": "True. The final row of the checklist shows Total score: 20."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why should clothing not touch the sink during hand washing?",
+    "options": [
+      "Spreads germs; wets",
+      "Scratches porcelain",
+      "Blocks water flow",
+      "Cools the soap"
+    ],
+    "answer": 0,
+    "explanation_en": "Clothing may carry organisms from place to place, and wet clothes promote bacterial growth."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why are hands kept lower than elbows during wetting?",
+    "options": [
+      "Clean to dirty flow",
+      "Prevents wrist dry",
+      "Saves soap foam",
+      "Reduces splash"
+    ],
+    "answer": 0,
+    "explanation_en": "Water flows from cleaner forearm toward more contaminated hands/fingertips."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the rationale for using warm water instead of stripping skin oils?",
+    "options": [
+      "Opens pores gently",
+      "Sterilizes tap",
+      "Dissolves gloves",
+      "Speeds drying"
+    ],
+    "answer": 0,
+    "explanation_en": "Warm water is comfortable and helps open pores to remove microbes without removing skin oils."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why must false nails and nail polish be removed before hand washing?",
+    "options": [
+      "Block water access",
+      "Color the lather",
+      "Soften cuticles",
+      "Dry the palms"
+    ],
+    "answer": 0,
+    "explanation_en": "False nails and nail polish prevent water from reaching nails and cleaning them properly."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why should open cuts on the hands be covered with waterproof plaster?",
+    "options": [
+      "Harbor high microbes",
+      "Improve grip",
+      "Reduce pain only",
+      "Prevent swelling"
+    ],
+    "answer": 0,
+    "explanation_en": "Open cuts or sore hands can harbor high concentrations of microorganisms."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which benefit of alcohol-based hand rubs is contrasted with soap and water?",
+    "options": [
+      "Less irritating",
+      "Removes heavy mud",
+      "Kills spores",
+      "Rinses debris"
+    ],
+    "answer": 0,
+    "explanation_en": "The ABHR slide notes alcohol-based rubs are less irritating to skin than soap and water."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which benefit is listed for aseptic hand hygiene regarding resident flora?",
+    "options": [
+      "Inhibits growth",
+      "Eliminates skin",
+      "Replaces gloves",
+      "Adds nutrients"
+    ],
+    "answer": 0,
+    "explanation_en": "Aseptic hand hygiene removes transient microbes and inhibits the growth of resident microbes."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in Procedure 5 comes immediately after 'Palm to palm with fingers interlaced'?",
+    "options": [
+      "Backs interlocked",
+      "Rinse with water",
+      "Dry with towel",
+      "Turn off tap"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5d is backs of fingers to opposing palms with fingers interlocked."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in Procedure 5 comes immediately after thumb rotational rubbing?",
+    "options": [
+      "Clasped finger rub",
+      "Initial wetting",
+      "Sleeve rolling",
+      "Sink inspection"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5f is rotational rubbing backwards and forwards with clasped fingers in opposite palm."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which rationale explains drying from fingertips to wrist?",
+    "options": [
+      "Clean to less clean",
+      "Prevents static",
+      "Warms knuckles",
+      "Preserves soap"
+    ],
+    "answer": 0,
+    "explanation_en": "Drying moves from cleanest (fingertips) to least clean (forearm) area."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which rationale explains turning off a hand faucet with a clean dry paper towel?",
+    "options": [
+      "Avoid solid contact",
+      "Dry the handle",
+      "Save paper",
+      "Lubricate valve"
+    ],
+    "answer": 0,
+    "explanation_en": "It protects clean hands from contact with a solid contaminated surface."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in the NHS 13-step diagram is absent from the shorter 5-step text list?",
+    "options": [
+      "Rubbing fingertips",
+      "Wetting hands",
+      "Lathering soap",
+      "Rinsing water"
+    ],
+    "answer": 0,
+    "explanation_en": "NHS step 8 explicitly shows rubbing tips of fingers in opposite palm in a circular motion."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which area is marked 'Most often missed' on the hand-washing diagram?",
+    "options": [
+      "Thumb and tips",
+      "Center of palm",
+      "Mid-forearm",
+      "Elbow crease"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram highlights fingertips, between fingers, and thumb base as most often missed."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which soap action is noted in Procedure step 4?",
+    "options": [
+      "Cleans fat and oil",
+      "Kills C. difficile",
+      "Hardens nails",
+      "Seals cuts"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 4 states soap cleans fat and oil and lather facilitates microbe removal."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which indication in C4 is NOT explicitly repeated on the C3-style summary slide?",
+    "options": [
+      "Before giving meds",
+      "Visibly soiled",
+      "After bathroom",
+      "C. difficile care"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 lists preparing/administrating medications, whereas slide 29 highlights visible soil, bathroom, and C. difficile."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which action is listed under 'Prepare my self' before washing?",
+    "options": [
+      "Stand at sink",
+      "Don sterile gown",
+      "Draw blood",
+      "Hang IV bag"
+    ],
+    "answer": 0,
+    "explanation_en": "Preparation B instructs standing in front of the sink and maintaining body mechanics."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why is standing in front of the sink linked to saving time and effort?",
+    "options": [
+      "Organizes workflow",
+      "Reduces water",
+      "Warms room",
+      "Shortens shift"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists 'To safe the time and effort' as a preparation rationale."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which clinical contact triggers aseptic hand hygiene according to slide 34?",
+    "options": [
+      "Mucous membrane",
+      "Bedside chair",
+      "Chart binder",
+      "Door frame"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 34 lists direct or indirect contact with mucous membrane, non-intact skin, or invasive medical device."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the ABHR gel technique distribute product across both hands?",
+    "options": [
+      "Dip fingers; rub",
+      "Pour on elbows",
+      "Wipe on towel",
+      "Spray on gloves"
+    ],
+    "answer": 0,
+    "explanation_en": "Steps 2-6 show dipping fingers of each hand into the gel palm, transferring, and rubbing all surfaces."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which difference exists between slide 29's Types list and slide 7's list?",
+    "options": [
+      "4 types vs 3",
+      "2 types vs 5",
+      "No soap listed",
+      "No ABHR listed"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 enumerates A-D (routine, ABHR, antiseptic wash, surgical), whereas slide 7 lists 1-3 plus 4 surgical."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which direction of transmission is mentioned in the slide 29 purposes?",
+    "options": [
+      "Client to nurse",
+      "Monitor to bed",
+      "Sink to towel",
+      "Lamp to floor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 lists client-to-client, nurse-to-family, and client-to-nurse transmission."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed under 2-A equipment as a container?",
+    "options": [
+      "Trash can",
+      "Bedpan",
+      "Specimen cup",
+      "Sharps bin"
+    ],
+    "answer": 0,
+    "explanation_en": "Equipment includes a trash can for discarding paper towels."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which rationale explains why rings are secured in a safe place?",
+    "options": [
+      "Facilitates cleansing",
+      "Prevents theft only",
+      "Polishes gold",
+      "Cools fingers"
+    ],
+    "answer": 0,
+    "explanation_en": "Removing jewelry facilitates proper cleansing of microbes accumulating in settings."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which water-source option is shown on the stainless sink image?",
+    "options": [
+      "Foot/knee pedals",
+      "Sensor beam",
+      "Hand crank",
+      "Bucket pour"
+    ],
+    "answer": 0,
+    "explanation_en": "The sink image displays dual pedal controls alongside faucet options."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement best describes 'Antiseptic hand wash' on slide 7?",
+    "options": [
+      "Soap or antiseptic",
+      "Dry air only",
+      "Alcohol gel only",
+      "Sterile drape"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 defines antiseptic hand wash as washing with water and soap or another antiseptic agent."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step precedes 'Dry hand thoroughly' in the Post-procedure checklist?",
+    "options": [
+      "Turn off water",
+      "Apply lotion",
+      "Put on rings",
+      "Roll sleeves down"
+    ],
+    "answer": 0,
+    "explanation_en": "Post-procedure 1 is turning off water, followed by keeping hands at/below waist and drying."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in Procedure 5 targets the wrists?",
+    "options": [
+      "5g wrist rub",
+      "5a palm rub",
+      "5b dorsum rub",
+      "5e thumb rub"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5g/e (wrist wash) instructs washing each wrist against the other hand."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body-mechanics rationale is tied to standing at the sink?",
+    "options": [
+      "Good alignment",
+      "Faster lather",
+      "Less rinsing",
+      "Dryer elbows"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping body mechanics maintains good body alignment during the procedure."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement reflects the Introduction's view of hands?",
+    "options": [
+      "Easily contaminated",
+      "Naturally sterile",
+      "Immune to germs",
+      "Rarely used"
+    ],
+    "answer": 0,
+    "explanation_en": "The Introduction notes hands are used for almost everything and are easily contaminated."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed as an organic material on slide 4?",
+    "options": [
+      "Mucus",
+      "Saline",
+      "Alcohol",
+      "Chlorine"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 lists feces, wound drainage, and mucus as organic materials."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which action is paired with 'Discard it immediately' in Post-procedure?",
+    "options": [
+      "Paper towel",
+      "Wristwatch",
+      "Nail cleaner",
+      "Soap dish"
+    ],
+    "answer": 0,
+    "explanation_en": "Dry hands thoroughly from finger to wrist with a paper towel and discard it immediately."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which feature is emphasized for ABHR speed compared with hand washing?",
+    "options": [
+      "Less time needed",
+      "Longer rinsing",
+      "More water",
+      "Extra scrubbing"
+    ],
+    "answer": 0,
+    "explanation_en": "The ABHR benefits list states alcohol-based rubs require less time than hand washing."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement accurately reflects 'resident microbes' on slide 29?",
+    "options": [
+      "Skin crease flora",
+      "Airborne dust",
+      "Toilet splash",
+      "Food crumbs"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines resident microbes as those normally found in creases of skin."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement accurately reflects 'transient microbes' on slide 29?",
+    "options": [
+      "Daily activity flora",
+      "Deep bone flora",
+      "Genetic markers",
+      "Sterile fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines transient microbes as those picked up in usual activities of daily living."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step is required after rinsing to prevent water drips from forearm to fingertips?",
+    "options": [
+      "Hands at/below waist",
+      "Shake hands high",
+      "Touch sink rim",
+      "Wipe on apron"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping hands at or below waist level prevents water drops from flowing from least clean to cleanest areas."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed on slide 7 under 'Alcohol-based hand rub'?",
+    "options": [
+      "After hand washing",
+      "Before eating",
+      "During surgery",
+      "On wet mud"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 notes rubbing with an alcohol-containing preparation (used after hand washing)."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skin-assessment sub-item is listed under 1-C?",
+    "options": [
+      "Breaks or cuts",
+      "Nail polish",
+      "Sleeve length",
+      "Ring stones"
+    ],
+    "answer": 0,
+    "explanation_en": "1-C instructs inspecting hands for breaks or cuts in skin."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is NOT listed under 2-A equipment on slide 11?",
+    "options": [
+      "Sterile gloves",
+      "Running water",
+      "Soap dispenser",
+      "Nail cleaner"
+    ],
+    "answer": 0,
+    "explanation_en": "Sterile gloves are not listed in the hand-washing equipment slide."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in the NHS diagram corresponds to 'Rub each thumb'?",
+    "options": [
+      "Step 6",
+      "Step 1",
+      "Step 2",
+      "Step 12"
+    ],
+    "answer": 0,
+    "explanation_en": "NHS step 6 is rubbing each thumb clasped in the opposite hand."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in the NHS diagram corresponds to 'Rub each wrist'?",
+    "options": [
+      "Step 9",
+      "Step 3",
+      "Step 4",
+      "Step 13"
+    ],
+    "answer": 0,
+    "explanation_en": "NHS step 9 is rubbing each wrist with the opposite hand."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The NHS poster in C4 lists 15-30 seconds, whereas the WHO poster lists 20-30 seconds.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both durations appear on their respective posters inside the PDF."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Running water rinses microorganisms and dirt into the sink.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The rationale for rinsing under running water is rinsing microbes and dirt into the sink."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Aseptic hand hygiene is indicated prior to contact with non-intact skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 34 specifies prior to direct or indirect contact with mucous membrane, non-intact skin, or invasive device."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Removing a wristwatch is part of pre-procedure wrist assessment/action.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. 1-D instructs pushing sleeves above wrists and removing the wristwatch."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Alcohol-based hand rub is more irritating to skin than soap and water according to the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 34 states alcohol-based rubs are less irritating to skin than soap and water."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Lathering soap facilitates the removal of microorganisms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Step 4 rationale states lather facilitates removal of microorganisms."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The palm and center of the back of the hand are shown as 'Most often missed' on the missed-areas graphic.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Fingertips, interdigital spaces, and thumb areas carry the highest missed shading."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Hand hygiene is indicated before and after caring for a patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Indication 2 specifies before and after caring for a patient."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Foot or knee controls are used to avoid touching a contaminated faucet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Post-procedure 1 protects clean hands from contact with a solid surface."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The lecture states that alcohol kills Clostridium difficile spores quickly.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Alcohol does not kill spore-forming pathogens like C. difficile."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student keeps hands raised above the elbows while rinsing. Which rationale from C4 is violated?",
+    "options": [
+      "Clean to dirty flow",
+      "Sleeve access",
+      "Body alignment",
+      "Soap lathering"
+    ],
+    "answer": 0,
+    "explanation_en": "Hands must stay lower than elbows so water flows from cleaner forearm to more contaminated hands."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse finishes drying fingertips to wrist and then turns off a manual faucet with bare fingers. What occurs?",
+    "options": [
+      "Surface recontact",
+      "Spore lysis",
+      "Skin oil gain",
+      "Sleeve dryness"
+    ],
+    "answer": 0,
+    "explanation_en": "Touching a solid hand faucet without a clean dry paper towel exposes clean hands to contamination."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During pre-procedure check, a nurse has a small cut on the palm and wears a wristwatch. Which two actions are needed?",
+    "options": [
+      "Plaster; remove watch",
+      "Gloves; keep watch",
+      "Gel; roll down",
+      "Lather; ignore cut"
+    ],
+    "answer": 0,
+    "explanation_en": "Open cuts require a waterproof plaster, and wristwatches must be removed for complete access."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which inconsistency is visible between the NHS slide and the WHO poster inside C4?",
+    "options": [
+      "Duration range",
+      "Palm-to-palm step",
+      "Thumb rotation",
+      "Interlaced backs"
+    ],
+    "answer": 0,
+    "explanation_en": "The NHS slide lists 15-30 seconds for hand washing while the WHO poster lists 20-30 seconds for handrub."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse just removed disposable gloves after emptying wound drainage. Which C4 indications apply?",
+    "options": [
+      "Organic; glove removal",
+      "Eating; shift start",
+      "Meds; toilet use",
+      "Admission; discharge"
+    ],
+    "answer": 0,
+    "explanation_en": "Hand hygiene is required after contact with organic material (wound drainage) and after removing disposable gloves."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why would a nurse's leaning abdomen against the sink compromise infection control in C4?",
+    "options": [
+      "Transfer and growth",
+      "Dries the faucet",
+      "Opens skin pores",
+      "Lowers water temp"
+    ],
+    "answer": 0,
+    "explanation_en": "Clothing may carry organisms from place to place, and wet clothes promote bacterial growth."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student performs 5 circular strokes palm-to-palm, rinses, and skips interlaced backs and thumbs. Which missed-area risk rises?",
+    "options": [
+      "Webs and thumbs",
+      "Mid-forearm",
+      "Elbow tips",
+      "Inner wrists"
+    ],
+    "answer": 0,
+    "explanation_en": "The missed-areas diagram highlights fingertips, interdigital spaces, and thumb areas as most often missed."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse prepares oral medications for a patient. Which C4 indication justifies hand hygiene beforehand?",
+    "options": [
+      "Indication 6",
+      "Indication 1",
+      "Indication 7",
+      "Indication 10"
+    ],
+    "answer": 0,
+    "explanation_en": "Indication 6 is before preparing and administrating medications."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which hand hygiene type is described on slide 7 as 'used after hand washing' in a somewhat atypical note?",
+    "options": [
+      "ABHR note",
+      "Surgical wash",
+      "Toilet wash",
+      "Sleeve check"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 parenthetically notes '(used after hand washing)' under alcohol-based hand rub."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse checks a patient's mucous membrane with clean-looking hands. Which benefit of aseptic hand hygiene is primary?",
+    "options": [
+      "Transient removal",
+      "Plaster adhesion",
+      "Sink drainage",
+      "Oil stripping"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 34 states aseptic hand hygiene removes transient microorganisms and inhibits resident growth."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "On the competency checklist, which item is scored under Pre-procedure 1-A?",
+    "options": [
+      "Trimmed nails",
+      "Knee pedal",
+      "Body alignment",
+      "Wrist rinse"
+    ],
+    "answer": 0,
+    "explanation_en": "1-A covers trimmed nails, removing nail polish, and removing false nails."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse uses a foot pedal to turn on water, regulates moderate warm flow, and then dips fingertips into ABHR. Which protocol is mixed?",
+    "options": [
+      "Wash vs ABHR",
+      "Nail vs wrist",
+      "Diet vs shift",
+      "Chart vs gown"
+    ],
+    "answer": 0,
+    "explanation_en": "Foot pedals and warm running water belong to hand washing, whereas dipping fingertips into gel belongs to ABHR."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error in drying would risk transferring microbes from forearm back to fingertips?",
+    "options": [
+      "Wrist to finger",
+      "Finger to wrist",
+      "Single towel",
+      "Immediate discard"
+    ],
+    "answer": 0,
+    "explanation_en": "Drying must go from cleanest (fingertips) to least clean (forearm) area."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse cares for a patient with suspected C. difficile and has no visible soil. Which action is mandatory?",
+    "options": [
+      "Mechanical wash",
+      "ABHR 20 sec",
+      "Glove swap",
+      "Air dry"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 states mechanical washing with soap and water is needed because alcohol does not kill spores."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step ordering is TRUE in Procedure 5 before rinsing under running water?",
+    "options": [
+      "Thumbs, clasped, wrist",
+      "Wrist, wet, towel",
+      "Soap, faucet, dry",
+      "Plaster, gel, sink"
+    ],
+    "answer": 0,
+    "explanation_en": "Procedure 5 proceeds through palm/dorsum/interlaced/backs/thumbs/clasped fingers/wrists before rinsing."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does slide 29 list 'A, B, C, D' types while slide 34 focuses on ABHR and aseptic hygiene?",
+    "options": [
+      "Overview vs detail",
+      "Contradiction",
+      "Billing rules",
+      "Lab values"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 summarizes four types, while slide 34 details ABHR benefits/technique and aseptic hand hygiene."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse wears a ring with a prong setting during hand washing. Which rationale explains the risk?",
+    "options": [
+      "Microbe traps",
+      "Faster lather",
+      "Lower pH",
+      "Dryer skin"
+    ],
+    "answer": 0,
+    "explanation_en": "1-B rationale notes microorganisms may accumulate in settings of jewelry."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in the ABHR gel sequence comes right after dipping left-hand fingers into the right palm?",
+    "options": [
+      "Transfer to right",
+      "Rinse with tap",
+      "Dry with towel",
+      "Turn off valve"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5 shows transferring the remaining gel into the right palm before rubbing all surfaces."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing action directly addresses 'nosocomial infection' in the Purpose slide?",
+    "options": [
+      "Minimizing microbes",
+      "Ordering X-rays",
+      "Adjusting pillows",
+      "Checking ID"
+    ],
+    "answer": 0,
+    "explanation_en": "Purpose 3 and 4 pair minimizing microorganisms with preventing cross and nosocomial infection."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student completes 1-D by pushing sleeves above wrists. What is the direct rationale?",
+    "options": [
+      "Full hand access",
+      "Keep sleeves dry",
+      "Prevent static",
+      "Warm elbows"
+    ],
+    "answer": 0,
+    "explanation_en": "1-D rationale states it provides complete access to fingers, hand, and wrists."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two items are grouped under 'organic material' in Indication 3?",
+    "options": [
+      "Feces; mucus",
+      "Soap; water",
+      "Gel; towel",
+      "Ring; watch"
+    ],
+    "answer": 0,
+    "explanation_en": "Indication 3 names feces, wound drainage, and mucus as organic materials."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "If a nurse's hands are above waist level after rinsing, what is the primary concern in C4?",
+    "options": [
+      "Downward drip",
+      "Loss of lather",
+      "Nail chipping",
+      "Ring slipping"
+    ],
+    "answer": 0,
+    "explanation_en": "Keeping hands at or below waist avoids water dropping from least clean to cleanest areas."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario exemplifies 'cross infection' prevention in the lecture's purposes?",
+    "options": [
+      "Client to client",
+      "Tap to drain",
+      "Soap to dish",
+      "Shelf to wall"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 notes preventing transmission from client to client, nurse to family, and client to nurse."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in the checklist is NOT explicitly broken into sub-letters A-D under Preparation?",
+    "options": [
+      "2-B self prep",
+      "1-A nails",
+      "1-B fingers",
+      "1-C palm"
+    ],
+    "answer": 0,
+    "explanation_en": "Pre-procedure 1 uses A-D, whereas Preparation 2 uses A (equipment) and B (prepare self)."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does the lecture emphasize 'vigorous' lathering and firm friction?",
+    "options": [
+      "Loosen organisms",
+      "Create foam art",
+      "Cool the skin",
+      "Dilute alcohol"
+    ],
+    "answer": 0,
+    "explanation_en": "Friction from firm rubbing and circular motions helps loosen dirt and organisms."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which item is missing from the NHS 13-step sequence that appears in Procedure 5?",
+    "options": [
+      "5-stroke label",
+      "Palm-to-palm",
+      "Interlaced backs",
+      "Thumb rotation"
+    ],
+    "answer": 0,
+    "explanation_en": "The NHS diagram numbers steps 1-13 without specifying '5 circular strokes'."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse prepares to insert a suction catheter. Which indication category applies?",
+    "options": [
+      "Invasive prep",
+      "Post-meal",
+      "Toilet care",
+      "Shift end"
+    ],
+    "answer": 0,
+    "explanation_en": "Indication 4 lists suction catheterization or injections as invasive procedure preparation."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which aspect of 'B- Prepare my self' links directly to posture?",
+    "options": [
+      "Body mechanics",
+      "Soap volume",
+      "Nail length",
+      "Gel squirts"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 12 instructs keeping body mechanics to maintain good body alignment."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which hand hygiene benefit is shared by ABHR and routine washing on slide 29?",
+    "options": [
+      "Reduce microbes",
+      "Kill spores",
+      "Dry faucets",
+      "Replace sleeves"
+    ],
+    "answer": 0,
+    "explanation_en": "Both aim to reduce microorganisms and prevent infection transmission, though only soap mechanically removes spores."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "When a nurse uses a hand faucet, what must happen to the paper towel right after shutting it off?",
+    "options": [
+      "Discard it",
+      "Refold it",
+      "Hang it",
+      "Dry sleeves"
+    ],
+    "answer": 0,
+    "explanation_en": "Post-procedure instructs using a clean dry paper towel on the faucet and discarding it."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of surfaces is rubbed in Procedure 5b?",
+    "options": [
+      "Palm over dorsum",
+      "Wrist to wrist",
+      "Thumb to palm",
+      "Tip to tip"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5b is right palm over left dorsum with interlaced fingers and vice versa."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of surfaces is interlocked in Procedure 5d?",
+    "options": [
+      "Backs to palms",
+      "Elbows to ribs",
+      "Thumbs to wrists",
+      "Nails to sleeves"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5d is backs of fingers to opposing palms with fingers interlocked."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best contrasts 'Hand washing' and 'Antiseptic hand wash' on slide 7?",
+    "options": [
+      "Plain vs agent",
+      "Dry vs wet",
+      "Foot vs knee",
+      "Short vs long"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 uses plain soap and water for hand washing versus soap or another antiseptic agent for antiseptic hand wash."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse inspects palms before washing and finds intact skin. What is the next logical pre-procedure action?",
+    "options": [
+      "Check wrist/sleeves",
+      "Skip rinsing",
+      "Apply plaster",
+      "Leave rings on"
+    ],
+    "answer": 0,
+    "explanation_en": "After 1-C palm inspection, 1-D addresses the wrist (push sleeves above wrists and remove wristwatch)."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which slide 34 phrase defines the clinical timing of aseptic hand hygiene?",
+    "options": [
+      "Prior to contact",
+      "After discharge",
+      "During lunch",
+      "At shift start"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 34 states it is performed prior to direct or indirect contact with mucous membrane, non-intact skin, or invasive device."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does C4 include a '1st trial / 2nd trial / 3rd trial' checklist?",
+    "options": [
+      "Repeated skill check",
+      "Billing audit",
+      "Drug log",
+      "Bed census"
+    ],
+    "answer": 0,
+    "explanation_en": "The table tracks student performance across three trials up to a total score of 20."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse uses cold water that fails to open pores comfortably?",
+    "options": [
+      "Suboptimal temp",
+      "Wrong dressing",
+      "Missing towel",
+      "Extra lather"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 2 rationale notes warm water is more comfortable and helps open pores without removing skin oils."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which item is NOT an indication listed in the 10-item Indications list?",
+    "options": [
+      "Before surgery",
+      "Visibly soiled",
+      "Before eating",
+      "Shift start/end"
+    ],
+    "answer": 0,
+    "explanation_en": "The 10-item list covers routine, medication, wound, glove, toilet, meal, and shift indications rather than surgical scrub timing."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in the WHO handrub diagram matches 'Palm to palm with fingers interlaced'?",
+    "options": [
+      "Step 4",
+      "Step 1",
+      "Step 2",
+      "Step 8"
+    ],
+    "answer": 0,
+    "explanation_en": "WHO handrub step 4 is palm to palm with fingers interlaced."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in the WHO handrub diagram matches 'Once dry, your hands are safe'?",
+    "options": [
+      "Step 8",
+      "Step 3",
+      "Step 5",
+      "Step 6"
+    ],
+    "answer": 0,
+    "explanation_en": "WHO handrub step 8 states once dry, your hands are safe."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Allowing sleeves to get wet during hand washing is acceptable if they dry before patient contact.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Wet clothes are considered a good area for bacterial growth and sleeves must be pushed above wrists."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Aseptic hand hygiene inhibits the growth of resident microorganisms in addition to removing transient ones.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 34 explicitly lists both benefits."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Turning off the water with a clean dry paper towel protects clean hands from a solid surface.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This is the stated post-procedure rationale."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In Procedure 5, rinsing proceeds from wrist to fingertips to keep forearms clean.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Rinsing runs from fingertips to wrist into the sink."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Jewelry settings can accumulate microorganisms, making removal before cleansing necessary.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. 1-B rationale notes microbes may accumulate in settings of jewelry."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The lecture lists 'before and after using the toilet' as an indication for hand hygiene.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Indication 8 explicitly states before and after using the toilet."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Using alcohol-based hand rub is recommended in C4 when hands are visibly soiled with blood.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Visibly soiled hands must be washed with soap and water."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Keeping hands at or below waist level prevents water drops from flowing from forearm to fingertips.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 23/33 gives this exact rationale."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Pre-procedure assessment in C4 includes inspecting the palm for breaks or cuts.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. 1-C instructs inspecting hands for breaks or cuts in skin."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The NHS hand-washing poster in C4 specifies a 60-90 second duration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The NHS poster specifies 15-30 seconds."
   }
 ]
