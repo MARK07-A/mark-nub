@@ -2,631 +2,1021 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "According to the lecture, how is health characterized beyond the mere absence of disease?",
+    "difficulty": "easy",
+    "question_en": "Which course title is listed on the poisoning lecture slides?",
     "options": [
-      "As a static lab value measured once at admission",
-      "As a dynamic state influenced by context that includes physical, mental, and social well-being",
-      "As strictly the absence of genetic mutations",
-      "As an administrative metric tracked only by insurers"
+      "Fundamental of Nursing I",
+      "Critical Care Nursing II",
+      "Community Health Nursing",
+      "Pediatric Nursing Practice"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture notes that health is broader than disease (physical, mental, and social well-being), dynamic over time, and influenced by context."
+    "answer": 0,
+    "explanation_en": "The lecture identifies the course as Fundamental of Nursing I."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "What is the primary nursing implication of viewing health as broader than disease?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the professor for this poisoning lecture?",
     "options": [
-      "Focus only on the primary medical diagnosis",
-      "Assess the whole person, not only the diagnosis",
-      "Defer education until discharge paperwork is signed",
-      "Limit care to acute pharmacological orders"
+      "Dr. Mona Nadr",
+      "Dr. Salma Hassan",
+      "Dr. Hoda Mansour",
+      "Dr. Nadia Kamal"
     ],
-    "answer": 1,
-    "explanation_en": "Nursing implication: assess the whole person—not only the diagnosis."
+    "answer": 0,
+    "explanation_en": "The slides list Dr. Mona Nadr, Professor of Medical Surgical Nursing."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which statement matches the WHO definition of health promotion in the lecture?",
+    "difficulty": "easy",
+    "question_en": "How is a poison defined in the lecture?",
     "options": [
-      "The process of enabling people to increase control over, and to improve, their health",
-      "The clinical diagnosis of preclinical metabolic disorders",
-      "The surgical correction of established organ failure",
-      "The mandatory quarantine of healthy communities"
+      "Any substance causing harm in sufficient dose",
+      "Only synthetic gases inhaled into the lungs",
+      "Any food item kept past its expiration date",
+      "A drug that always causes irreversible coma"
     ],
     "answer": 0,
-    "explanation_en": "WHO defines health promotion as the process of enabling people to increase control over, and to improve, their health."
+    "explanation_en": "A poison is defined as any substance capable of causing harmful effects when it enters the body in a sufficient dose."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "How does health promotion differ from disease prevention?",
+    "difficulty": "easy",
+    "question_en": "What is poisoning according to the lecture definition?",
     "options": [
-      "Health promotion is narrower and focuses only on vaccines",
-      "Health promotion has a broad focus on improving well-being and quality of life, whereas disease prevention focuses on reducing risk, early detection, or limiting impact",
-      "Disease prevention applies only to healthy infants",
-      "They are identical terms with no distinction in nursing"
+      "Harmful physiological effect from a toxin",
+      "Temporary irritation limited to fingernails",
+      "An allergic reaction strictly to pollen",
+      "A chronic deficiency of dietary vitamins"
     ],
-    "answer": 1,
-    "explanation_en": "Health promotion broadly improves well-being and quality of life; disease prevention takes focused actions to reduce risk, detect early, or limit impact."
+    "answer": 0,
+    "explanation_en": "Poisoning is the harmful physiological or medical effect when a toxic substance enters or is absorbed by the body."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which of the following is an example of health promotion rather than disease prevention?",
+    "difficulty": "easy",
+    "question_en": "How many major exposure routes for poisons are presented?",
     "options": [
-      "Blood pressure screening",
-      "Healthy eating skills and stress management",
-      "Stroke rehabilitation",
-      "Cancer screening"
+      "Four major routes",
+      "Two major routes",
+      "Six major routes",
+      "Eight major routes"
     ],
-    "answer": 1,
-    "explanation_en": "Healthy eating skills, physical activity, and stress management are examples of health promotion."
+    "answer": 0,
+    "explanation_en": "The lecture outlines four major routes: inhalation, ingestion, skin/eye contact, and injection."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which of the following is listed as a goal of health promotion?",
+    "difficulty": "easy",
+    "question_en": "Which exposure route involves breathing toxic vapors into the lungs?",
     "options": [
-      "Reduce avoidable health inequalities",
-      "Eliminate family involvement in care",
-      "Prioritize hospital admission over community care",
-      "Standardize health advice without cultural adaptation"
+      "Inhalation route",
+      "Ingestion route",
+      "Injection route",
+      "Absorption route"
     ],
     "answer": 0,
-    "explanation_en": "Goals include improving quality of life, increasing health literacy, encouraging healthy behaviors, reducing avoidable health inequalities, and strengthening capacity."
+    "explanation_en": "Inhalation occurs when toxic gases, vapors, fumes, dusts, or aerosols are breathed into the lungs."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which dimension of health encompasses safe air, water, housing, and spaces?",
+    "difficulty": "easy",
+    "question_en": "Which substance is a classic example of an inhaled poison?",
     "options": [
-      "Spiritual",
-      "Environmental",
-      "Emotional",
-      "Social"
+      "Carbon monoxide",
+      "Spoiled seafood",
+      "Poison ivy sap",
+      "Scorpion venom"
     ],
-    "answer": 1,
-    "explanation_en": "The environmental dimension covers safe air, water, housing, and spaces."
+    "answer": 0,
+    "explanation_en": "Carbon monoxide, chemical fumes, and smoke are listed as common examples of inhaled poisons."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "Thinking, coping, and learning belong to which dimension of health?",
+    "difficulty": "easy",
+    "question_en": "Which route involves absorption through the stomach or intestines?",
     "options": [
-      "Mental",
-      "Physical",
-      "Environmental",
-      "Social"
+      "Ingestion route",
+      "Inhalation route",
+      "Injection route",
+      "Ocular route"
     ],
     "answer": 0,
-    "explanation_en": "The mental dimension refers to thinking, coping, and learning."
+    "explanation_en": "Ingestion (swallowing) introduces a harmful substance to be absorbed through the stomach or intestines."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Meaning, values, and purpose describe which dimension of health?",
+    "difficulty": "easy",
+    "question_en": "Which example represents poison exposure by injection?",
     "options": [
-      "Emotional",
-      "Spiritual",
-      "Physical",
-      "Social"
+      "Animal bites and stings",
+      "Breathing factory smoke",
+      "Swallowing bleach cleaner",
+      "Splashing eye detergent"
     ],
-    "answer": 1,
-    "explanation_en": "The spiritual dimension relates to meaning, values, and purpose."
+    "answer": 0,
+    "explanation_en": "Injection bypasses the skin barrier via punctures, cuts, or wounds, including animal bites, stings, and needlesticks."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Recognizing and expressing feelings corresponds to which dimension of health?",
+    "difficulty": "easy",
+    "question_en": "Why is carbon monoxide described as especially dangerous in the lecture?",
     "options": [
-      "Emotional",
-      "Environmental",
-      "Physical",
-      "Spiritual"
+      "It cannot be seen or smelled",
+      "It forms thick colored crystals",
+      "It causes instant skin blisters",
+      "It tastes strongly of bitter almonds"
     ],
     "answer": 0,
-    "explanation_en": "The emotional dimension involves recognizing and expressing feelings."
+    "explanation_en": "Carbon monoxide is dangerous because you cannot see or smell it."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which group of factors affecting health includes age, sex, genetics, and family history?",
+    "difficulty": "easy",
+    "question_en": "Which metal is listed as a heavy metal poison in the lecture?",
     "options": [
-      "Individual characteristics",
-      "Wider conditions",
-      "Social networks",
-      "Living and working conditions"
+      "Mercury",
+      "Potassium",
+      "Magnesium",
+      "Calcium"
     ],
     "answer": 0,
-    "explanation_en": "Individual characteristics include age, sex, genetics, and family history."
+    "explanation_en": "Mercury, arsenic, and lead are given as examples of heavy metals that can cause poisoning."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Income distribution, culture, public policy, and the natural environment fall under which category of health influences?",
+    "difficulty": "easy",
+    "question_en": "Which plant is specifically named as a poisonous plant example?",
     "options": [
-      "Wider conditions",
-      "Personal lifestyle",
-      "Individual characteristics",
-      "Primary prevention"
+      "Poison ivy",
+      "Aloe vera",
+      "Peppermint",
+      "Chamomile"
     ],
     "answer": 0,
-    "explanation_en": "Wider conditions encompass income distribution, culture, public policy, and the natural environment."
+    "explanation_en": "Poison ivy is listed as an example of a poisonous plant."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "In the underlying determinants of health diagram, which element is explicitly shown alongside housing, education, and transportation?",
+    "difficulty": "easy",
+    "question_en": "What causes alcohol poisoning according to the lecture?",
     "options": [
-      "Food security and access to nutritious food",
-      "Elective cosmetic surgery rates",
-      "Private banking interest rates",
-      "Airline loyalty programs"
+      "Ethyl alcohol intake exceeding clearance",
+      "Inhaling rubbing alcohol vapor briefly",
+      "Applying ethanol to intact skin once",
+      "Mixing water with small wine amounts"
     ],
     "answer": 0,
-    "explanation_en": "Underlying determinants include food security, housing, environmental quality, transportation, education, health care, neighborhood/community, income/employment, and discrimination/stress/trauma."
+    "explanation_en": "Alcohol poisoning occurs when ethyl alcohol is consumed faster than the body can process and eliminate it."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What is the main aim of primary prevention?",
+    "difficulty": "easy",
+    "question_en": "Which organisms are cited as sources of food-contaminating toxins?",
     "options": [
-      "Prevent disease before it occurs and reduce risk",
-      "Detect asymptomatic disease via screening",
-      "Restore function after permanent disability",
-      "Manage terminal hospital complications"
+      "Bacteria, fungi, and mold",
+      "Viruses, algae, and coral",
+      "Yeasts, ferns, and mosses",
+      "Protozoa, ticks, and mites"
     ],
     "answer": 0,
-    "explanation_en": "Primary prevention acts before disease develops to reduce risk and prevent occurrence."
+    "explanation_en": "The lecture notes that toxins from bacteria, fungi, and mold can contaminate food and cause food poisoning."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "Which of the following is an example of primary prevention?",
+    "difficulty": "easy",
+    "question_en": "For how long should skin be flushed with lukewarm running water after contact?",
     "options": [
-      "Influenza vaccination and hand hygiene education",
-      "Colonoscopy screening in an asymptomatic adult",
-      "Cardiac rehabilitation after myocardial infarction",
-      "Daily foot care in established diabetes"
+      "15 to 20 minutes",
+      "2 to 5 minutes",
+      "30 to 40 seconds",
+      "60 to 90 minutes"
     ],
     "answer": 0,
-    "explanation_en": "Immunization, health education, hand hygiene, healthy eating, physical activity, and smoking prevention are primary prevention examples."
+    "explanation_en": "Skin contact care specifies rinsing under lukewarm running water for 15 to 20 minutes."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "When does secondary prevention take place?",
+    "difficulty": "easy",
+    "question_en": "What is the recommended flushing duration for chemical eye exposure?",
     "options": [
-      "At an early or preclinical stage of disease",
-      "Before any risk factors exist",
-      "Only after severe irreversible organ failure",
-      "During post-mortem auditing"
+      "15 to 20 minutes",
+      "3 to 5 minutes",
+      "1 to 2 minutes",
+      "45 to 60 minutes"
     ],
     "answer": 0,
-    "explanation_en": "Secondary prevention targets early or preclinical disease for early diagnosis and prompt treatment."
+    "explanation_en": "Eye contact care advises flushing immediately with cool or lukewarm water for 15 to 20 minutes."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which of the following is an example of secondary prevention?",
+    "difficulty": "easy",
+    "question_en": "Which medication is specified for suspected opioid overdose?",
     "options": [
-      "Blood pressure screening, blood glucose testing, cancer screening, or vision screening",
-      "Childhood measles vaccination",
-      "Stroke physical therapy",
-      "Smoking prevention in schools"
+      "Naloxone",
+      "Atropine",
+      "Flumazenil",
+      "Epinephrine"
     ],
     "answer": 0,
-    "explanation_en": "BP screening, blood glucose testing, cancer screening, and vision screening are secondary prevention examples."
+    "explanation_en": "The lecture instructs administering nasal or injectable naloxone immediately if opioid overdose is suspected."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "What is the main aim of tertiary prevention?",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian emergency number dispatches ambulances?",
     "options": [
-      "Limit complications, disability, and deterioration after disease is established",
-      "Prevent exposure to environmental hazards before birth",
-      "Conduct mass population screening",
-      "Replace medical diagnosis with herbal tea"
+      "123",
+      "122",
+      "105",
+      "16474"
     ],
     "answer": 0,
-    "explanation_en": "Tertiary prevention reduces complications, disability, and deterioration while improving function after disease is established."
+    "explanation_en": "Egyptian Ambulance (الإسعاف المصرية) is reached at 123."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Which scenario from the lecture's 'Quick practice' represents tertiary prevention?",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian hotline is listed for food poisoning services and follow-up?",
     "options": [
-      "A patient attends rehabilitation after a stroke",
-      "A nurse gives an influenza vaccine to a healthy adult",
-      "A community clinic offers blood pressure checks",
-      "A school nurse teaches handwashing to prevent infection"
+      "16474",
+      "123",
+      "122",
+      "137"
     ],
     "answer": 0,
-    "explanation_en": "Stroke rehabilitation and teaching daily foot inspection to a person with diabetes are tertiary prevention."
+    "explanation_en": "The lecture lists 16474 as the food poisoning services and follow-up center hotline."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "In the prevention timeline diagram, which level is positioned before primary prevention to prevent the development of risk factors?",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian number corresponds to emergency police services?",
     "options": [
-      "Primordial prevention",
-      "Secondary prevention",
-      "Tertiary prevention",
-      "Palliative care"
+      "122",
+      "123",
+      "105",
+      "16474"
     ],
     "answer": 0,
-    "explanation_en": "The diagram shows primordial prevention as preventing the development of risk factors prior to primary prevention."
+    "explanation_en": "Police emergency (شرطة النجدة) is listed as 122."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "How is health education defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian hotline belongs to the Ministry of Health and Population?",
     "options": [
-      "A planned learning process that develops knowledge, attitudes, and skills for informed health decisions",
-      "An unscheduled brochure handed out at exit",
-      "A diagnostic test ordered by radiology",
-      "A legal consent form for surgery"
+      "105",
+      "122",
+      "123",
+      "137"
     ],
     "answer": 0,
-    "explanation_en": "Health education is a planned learning process developing knowledge, attitudes, and skills for informed health decisions."
+    "explanation_en": "The Ministry of Health and Population hotline is listed as 105."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "Which health education method involves showing a skill and having the learner practice it?",
+    "difficulty": "easy",
+    "question_en": "What position should an unconscious, breathing poisoning victim be placed in?",
     "options": [
-      "Demonstration",
-      "Group discussion",
-      "Individual teaching",
-      "Silent reading"
+      "Recovery side position",
+      "High Fowler sitting",
+      "Flat supine position",
+      "Trendelenburg tilt"
     ],
     "answer": 0,
-    "explanation_en": "Demonstration involves showing and practicing a skill."
+    "explanation_en": "Unconscious breathing victims are placed on their side in the recovery position to maintain the airway."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "What is 'teach-back' in effective patient teaching?",
+    "difficulty": "easy",
+    "question_en": "Which bite is described as carrying a risk of rabies in the lecture?",
     "options": [
-      "Asking the patient to explain key points in their own words",
-      "Having the nurse repeat medical jargon faster",
-      "Giving a written quiz without verbal discussion",
-      "Delegating all teaching to a textbook"
+      "Bat bite",
+      "Bee sting",
+      "Jellyfish sting",
+      "Fire ant bite"
     ],
     "answer": 0,
-    "explanation_en": "Teach-back asks the patient to explain key points in their own words to confirm understanding."
+    "explanation_en": "The animal bites chart highlights rabies risk with bat bites."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Which principle of effective patient teaching helps prevent cognitive overload?",
+    "difficulty": "easy",
+    "question_en": "Which sign is characteristic of opioid overdose in the lecture table?",
     "options": [
-      "Setting one or two realistic learning objectives",
-      "Presenting twenty technical guidelines at once",
-      "Using dense Latin terminology",
-      "Skipping readiness assessment"
+      "Pinpoint pupils",
+      "Dilated fixed pupils",
+      "Severe wheezing",
+      "Dry blistering skin"
     ],
     "answer": 0,
-    "explanation_en": "Effective patient teaching sets one or two realistic learning objectives and uses clear, simple language."
+    "explanation_en": "Pinpoint pupils and extreme drowsiness are listed as common in opioid overdose."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "Which nurse's role in health promotion focuses on promoting access, dignity, and patient rights?",
+    "difficulty": "easy",
+    "question_en": "Which item should be saved for emergency responders after ingestion?",
     "options": [
-      "Advocate",
-      "Role model",
-      "Collaborator",
-      "Care provider"
+      "Container or plant sample",
+      "Used kitchen towels",
+      "Empty drinking glasses",
+      "Discarded bed linens"
     ],
     "answer": 0,
-    "explanation_en": "The advocate role promotes access, dignity, and patient rights."
+    "explanation_en": "Ingestion first aid directs saving the bottle, label, or plant sample for emergency responders."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Demonstrating safe and healthy practices represents which nurse's role in health promotion?",
+    "difficulty": "medium",
+    "question_en": "How does patient age affect poison susceptibility according to the lecture?",
     "options": [
-      "Role model",
-      "Counselor",
-      "Educator",
-      "Advocate"
+      "Children and older adults are more affected",
+      "Young adults are always most vulnerable",
+      "Age has no impact on toxic response",
+      "Only infants resist systemic toxicity"
     ],
     "answer": 0,
-    "explanation_en": "The role model demonstrates safe and healthy practices."
+    "explanation_en": "Children and older adults are more affected by poisons than young adults."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "Coordinating with families and health professionals corresponds to which role?",
+    "difficulty": "medium",
+    "question_en": "How does an empty stomach influence ingested poison absorption?",
     "options": [
-      "Collaborator",
-      "Educator",
-      "Care provider",
-      "Counselor"
+      "It speeds up absorption",
+      "It halts gastric uptake",
+      "It neutralizes all acids",
+      "It delays onset indefinitely"
     ],
     "answer": 0,
-    "explanation_en": "The collaborator role coordinates with families and health professionals."
+    "explanation_en": "The lecture states that the emptier the stomach, the quicker the absorption."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Supporting informed decisions and behavior change describes which nursing role?",
+    "difficulty": "medium",
+    "question_en": "What is the relationship between patient health status and poison effect?",
     "options": [
-      "Counselor",
-      "Care provider",
-      "Role model",
-      "Collaborator"
+      "Better health reduces poison effectiveness",
+      "Better health amplifies toxin potency",
+      "Health status only alters skin rashes",
+      "Chronic illness prevents absorption"
     ],
     "answer": 0,
-    "explanation_en": "The counselor supports informed decisions and behavior change."
+    "explanation_en": "The lecture notes that a healthier patient experiences less effectiveness from a poison."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Which of the following is a priority area for health promotion listed in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Why should vomiting NOT be induced after corrosive ingestion?",
     "options": [
-      "Nutrition, physical activity, personal hygiene, and sleep/rest",
-      "Tobacco prevention/cessation and environmental health",
-      "Mental well-being",
-      "All of the above"
+      "It causes second-degree burns on return",
+      "It forces toxins into the kidneys",
+      "It dissolves the stomach lining instantly",
+      "It blocks absorption in the colon"
     ],
-    "answer": 3,
-    "explanation_en": "All of these—nutrition, physical activity, hygiene, sleep/rest, mental well-being, tobacco prevention/cessation, and environmental health—are priority areas."
+    "answer": 0,
+    "explanation_en": "Vomiting corrosive substances causes second-degree burns on the way back up."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "Which environmental health elements are highlighted among priority areas for health promotion?",
+    "difficulty": "medium",
+    "question_en": "When is a small sip of water or milk permitted after ingestion?",
     "options": [
-      "Clean water, safe housing, air quality, and workplace safety",
-      "Only hospital cafeteria menus",
-      "Private gym memberships",
-      "Cosmetic packaging standards"
+      "Conscious, able to swallow, burning chemical",
+      "Drowsy patient with recent seizures",
+      "Any child after any pill ingestion",
+      "Unconscious patient with drooling"
     ],
     "answer": 0,
-    "explanation_en": "Environmental health includes clean water, safe housing, air quality, and workplace safety."
+    "explanation_en": "Only give a small sip of water or milk if conscious, able to swallow, and after a burning/irritating chemical."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which of the following is a barrier to health promotion mentioned in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Which precaution is required near suspected gas leaks during inhalation care?",
     "options": [
-      "Financial limitations, food insecurity, stigma, or misinformation",
-      "Interactive teach-back sessions",
-      "Culturally respectful communication",
-      "Community resource referrals"
+      "Avoid sparks, matches, and switches",
+      "Turn on exhaust fans immediately",
+      "Light a candle to check airflow",
+      "Keep all doors sealed shut"
     ],
     "answer": 0,
-    "explanation_en": "Barriers include low health literacy, financial limitations/food insecurity, cultural beliefs/stigma/misinformation, limited access, time pressures, and language/disability barriers."
+    "explanation_en": "Inhalation first aid warns to avoid sparks, matches, smoking, or electrical switches near suspected gas leaks."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "How can nurses reduce language or communication barriers in health promotion?",
+    "difficulty": "medium",
+    "question_en": "What must be done before rinsing dry chemical powders off the skin?",
     "options": [
-      "Use interpreters or accessible materials when needed",
-      "Speak louder in the same unfamiliar language",
-      "Rely exclusively on discharge summaries",
-      "Avoid involving family members"
+      "Gently brush dry powders off",
+      "Apply thick petroleum ointment",
+      "Cover with an occlusive bandage",
+      "Rub vigorously with dry gauze"
     ],
     "answer": 0,
-    "explanation_en": "Using interpreters or accessible materials and culturally respectful plain language helps reduce barriers."
+    "explanation_en": "The lecture directs gently brushing dry powders off the skin before rinsing with water."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "When helping a patient overcome time pressures and low confidence, what strategy does the lecture recommend?",
+    "difficulty": "medium",
+    "question_en": "Which personal protective action precedes touching contaminated items in skin exposure?",
     "options": [
-      "Agree on small steps that fit the person's routine and resources",
-      "Mandate an abrupt overhaul of all habits overnight",
-      "Cancel follow-up visits",
-      "Ignore the person's caregiving responsibilities"
+      "Don gloves or use a barrier",
+      "Apply alcohol gel to bare hands",
+      "Wash hands after removing clothes",
+      "Use a wet towel without gloves"
     ],
     "answer": 0,
-    "explanation_en": "Agreeing on small, realistic steps tailored to routines and resources supports sustainable behavior change."
+    "explanation_en": "Rescuers should put on gloves or use a barrier before touching contaminated items."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "When involving family or support networks in health promotion, what condition must the nurse respect?",
+    "difficulty": "medium",
+    "question_en": "Where should a venomous bite limb be positioned during immobilization?",
     "options": [
-      "With the person's permission",
-      "Regardless of patient confidentiality",
-      "Only after a formal court order",
-      "Without informing the patient"
+      "At or slightly below heart level",
+      "Elevated high above the head",
+      "Hanging vertically downward",
+      "Bent tightly against the chest"
     ],
     "answer": 0,
-    "explanation_en": "Nurses should involve family or support networks with the person's permission."
+    "explanation_en": "For venomous bites, immobilize the bitten limb at or slightly below heart level."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which action supports long-term adherence after an initial health promotion plan is set?",
+    "difficulty": "medium",
+    "question_en": "Which outdated snakebite practice is explicitly prohibited by the lecture?",
     "options": [
-      "Follow up, reinforce progress, and revise the plan together",
-      "Terminate contact after one pamphlet",
-      "Blame the patient if barriers persist",
-      "Keep the plan unchanged despite new obstacles"
+      "Applying a tight tourniquet",
+      "Keeping the victim calm",
+      "Removing tight rings early",
+      "Monitoring airway patency"
     ],
     "answer": 0,
-    "explanation_en": "Following up, reinforcing progress, and revising the plan collaboratively help sustain health promotion."
+    "explanation_en": "Cutting the wound, sucking out venom, applying ice, and using a tight tourniquet are prohibited."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "Which method of health education centers on shared learning and questions among peers?",
+    "difficulty": "medium",
+    "question_en": "Why should rings and tight clothing be removed early near a bite?",
     "options": [
-      "Group discussion",
-      "Individual teaching",
-      "Demonstration",
-      "Passive observation"
+      "Before swelling restricts circulation",
+      "To sterilize the puncture wound",
+      "To speed venom evaporation",
+      "Because metal attracts insects"
     ],
     "answer": 0,
-    "explanation_en": "Group discussion promotes shared learning and questions."
+    "explanation_en": "Removing rings or tight clothing before swelling starts prevents constriction."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Before delivering patient education, which learner factors should the nurse assess?",
+    "difficulty": "medium",
+    "question_en": "Which bite description matches a cat bite in the lecture?",
     "options": [
-      "Readiness to learn, literacy, language, and preferred learning style",
-      "Only insurance coverage and room number",
-      "Only blood pressure and height",
-      "Only family income"
+      "Deep punctures, high infection risk",
+      "Wide superficial skin abrasion",
+      "Single painless ink-dot mark",
+      "Blistering ring without punctures"
     ],
     "answer": 0,
-    "explanation_en": "Principles of effective teaching begin with assessing readiness to learn, literacy, language, and preferred learning style."
+    "explanation_en": "Cat bites cause deep punctures from sharp teeth with a high risk of infection."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "Teaching a patient with diabetes how to perform daily foot inspection is classified in the lecture's practice examples as:",
+    "difficulty": "medium",
+    "question_en": "How is a snake bite visually distinguished in the lecture chart?",
     "options": [
-      "Tertiary prevention",
-      "Primary prevention",
-      "Primordial prevention only",
-      "Administrative policy"
+      "Two puncture marks",
+      "Circular tooth arcade",
+      "Clustered scratch rows",
+      "Single raised wheal"
     ],
     "answer": 0,
-    "explanation_en": "In the lecture's quick practice, teaching daily foot inspection to a person with diabetes is an example of tertiary prevention to limit complications."
+    "explanation_en": "The lecture chart identifies snake bites by two puncture marks."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "Which Ottawa Charter pillar is explicitly listed in the lecture's health promotion graphic?",
+    "difficulty": "medium",
+    "question_en": "Which action is specified for rescue breaths if chemicals are on the mouth?",
     "options": [
-      "Building healthy public policy",
-      "Eliminating primary care clinics",
-      "Restricting health literacy programs",
-      "Privatizing all public sanitation"
+      "Use a barrier mask",
+      "Skip breaths permanently",
+      "Blow directly through nose",
+      "Perform mouth-to-mouth bare"
     ],
     "answer": 0,
-    "explanation_en": "The lecture's Ottawa Charter graphic lists building healthy public policy and creating supportive environments among its action areas."
+    "explanation_en": "When starting CPR with chemicals on the mouth, use a barrier mask for rescue breaths."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Which of the following is part of personal lifestyle factors affecting health?",
+    "difficulty": "medium",
+    "question_en": "Which group of signs belongs to ingestion poisoning in the lecture?",
     "options": [
-      "Diet, activity, tobacco use, sleep, and hygiene",
-      "Genetics and sex chromosomes",
-      "National income distribution",
-      "Hospital accreditation laws"
+      "Cramps, drooling, mouth burns",
+      "Wheezing, sparks, cyanosis",
+      "Pinpoint pupils, hives, venom",
+      "Blurred vision, tearing, lids"
     ],
     "answer": 0,
-    "explanation_en": "Personal lifestyle includes diet, activity, tobacco use, sleep, and hygiene."
+    "explanation_en": "Ingestion signs include nausea, vomiting, diarrhea, cramps, burns/swelling around lips, and drooling."
   },
   {
     "id": 41,
-    "type": "tf",
-    "question_en": "A person's health status is static and cannot change over time.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which symptom set matches inhalation poisoning in the lecture?",
     "options": [
-      "True",
-      "False"
+      "Wheezing, headache, bluish lips",
+      "Diarrhea, lip burns, drooling",
+      "Rash, dry powder, hives",
+      "Puncture pain, swelling, rash"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture explicitly states that health is dynamic and can change over time."
+    "answer": 0,
+    "explanation_en": "Inhalation signs include breathing difficulty, coughing, wheezing, headache, chest pain, and bluish skin/lips."
   },
   {
     "id": 42,
-    "type": "tf",
-    "question_en": "Health promotion aims to strengthen individual, family, and community capacity.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which resource is recommended for conscious, stable poisoning cases?",
     "options": [
-      "True",
-      "False"
+      "Regional poison control center",
+      "Routine outpatient clinic visit",
+      "Pharmacy counter consultation",
+      "Overnight observation at home"
     ],
     "answer": 0,
-    "explanation_en": "Strengthening individual, family, and community capacity is one of the stated goals of health promotion."
+    "explanation_en": "Conscious, stable cases should contact a poison control center or crisis hotline with the container."
   },
   {
     "id": 43,
-    "type": "tf",
-    "question_en": "Social networks such as family, friends, and community support influence health.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the lecture describe Ain Shams University Poison Institute contact?",
     "options": [
-      "True",
-      "False"
+      "Emergency numbers or university hospital",
+      "Toll-free SMS registration only",
+      "Direct home-visit ambulance line",
+      "Online portal upload exclusively"
     ],
     "answer": 0,
-    "explanation_en": "Social networks are listed among the factors affecting health."
+    "explanation_en": "The slide states to contact Ain Shams Poison Institute via emergency numbers or go to the nearest university hospital."
   },
   {
     "id": 44,
-    "type": "tf",
-    "question_en": "Primary prevention occurs after a disease has already caused permanent disability.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What role does the bent arm play in the recovery position diagram?",
     "options": [
-      "True",
-      "False"
+      "Prevents rolling over",
+      "Supports the lower leg",
+      "Opens the nasal passage",
+      "Compresses the carotid artery"
     ],
-    "answer": 1,
-    "explanation_en": "Primary prevention occurs before disease develops; limiting impact after established disease is tertiary prevention."
+    "answer": 0,
+    "explanation_en": "The recovery position diagram labels the bent arm as preventing rolling over."
   },
   {
     "id": 45,
-    "type": "tf",
-    "question_en": "Cancer screening and vision screening are examples of secondary prevention.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What role does the hand under the chin serve in the recovery diagram?",
     "options": [
-      "True",
-      "False"
+      "Keeps the mouth open",
+      "Stabilizes the femur",
+      "Prevents hip rotation",
+      "Warms the upper cheek"
     ],
     "answer": 0,
-    "explanation_en": "Secondary prevention includes BP screening, blood glucose testing, cancer screening, and vision screening."
+    "explanation_en": "The diagram labels the hand under the chin as keeping the mouth open."
   },
   {
     "id": 46,
-    "type": "tf",
-    "question_en": "Pressure injury prevention in an established patient is listed under tertiary prevention.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two factors directly scale poison action upward when increased?",
     "options": [
-      "True",
-      "False"
+      "Dose and concentration",
+      "Humidity and altitude",
+      "Hair color and height",
+      "Sleep debt and hydration"
     ],
     "answer": 0,
-    "explanation_en": "Cardiac/stroke rehabilitation, diabetic foot care, and pressure injury prevention are listed under tertiary prevention."
+    "explanation_en": "The lecture states that larger dose and higher concentration increase poison action."
   },
   {
     "id": 47,
-    "type": "tf",
-    "question_en": "Health education is most effective when it is interactive, relevant, and adapted to the learner.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which route is explicitly cited as having a more rapid action?",
     "options": [
-      "True",
-      "False"
+      "Inhaled poison route",
+      "Intact skin absorption",
+      "Delayed dietary intake",
+      "Subcutaneous crystallization"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that health education is most effective when interactive, relevant, and adapted to the learner."
+    "explanation_en": "Under methods of administration, the lecture notes an inhaled poison has more rapid action."
   },
   {
     "id": 48,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which Egyptian hotline is listed as the medical emergency hotline?",
+    "options": [
+      "137",
+      "105",
+      "122",
+      "16474"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists 137 as the medical emergency hotline (الخط الساخن للطوارئ الطبية)."
+  },
+  {
+    "id": 49,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which household item group becomes poisonous when combined or misused?",
+    "options": [
+      "Cleaning products",
+      "Cooking vinegars",
+      "Baking powders",
+      "Mineral salts"
+    ],
+    "answer": 0,
+    "explanation_en": "Cleaning products contain chemicals that can be poisonous when ingested, mishandled, combined, or misused."
+  },
+  {
+    "id": 50,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is removed alongside clothing during skin decontamination?",
+    "options": [
+      "Watches and jewelry",
+      "Eyeglass frames only",
+      "Dentition retainers",
+      "Earplugs and caps"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin contact care directs removing affected clothing, watches, and jewelry immediately."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A conscious adult swallows bleach and has lip redness; what is safest?",
+    "options": [
+      "Small sip of water if swallowing",
+      "Induce emesis with warm salt",
+      "Administer activated charcoal",
+      "Give large forced fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Lecture allows only a small sip of water/milk if conscious, able to swallow, and after a burning chemical; no emesis or charcoal."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A worker collapses inside a room with thick fumes; what is priority one?",
+    "options": [
+      "Ensure scene safety and protection",
+      "Sprint inside and perform CPR",
+      "Pour water over the doorway",
+      "Give oral fluids immediately"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care prioritizes scene safety; do not enter toxic fumes without proper protection."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Dry pesticide powder coats a forearm; which sequence prevents worsening?",
+    "options": [
+      "Brush powder, remove gear, flush",
+      "Flush immediately, brush, cover",
+      "Apply ice, wrap tightly, rinse",
+      "Wipe with alcohol, then brush"
+    ],
+    "answer": 0,
+    "explanation_en": "Brush dry chemicals off before rinsing, remove contaminated items/jewelry, and flush for 15-20 minutes."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has pinpoint pupils and bradypnea after injection; what is next?",
+    "options": [
+      "Give naloxone and support airway",
+      "Apply ice pack and elevate limb",
+      "Incise site and suction blood",
+      "Induce vomiting with syrup"
+    ],
+    "answer": 0,
+    "explanation_en": "Pinpoint pupils and slow/stopped breathing suggest opioid overdose, requiring immediate naloxone and airway monitoring."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An unresponsive patient is not breathing normally with chemical residue on lips.",
+    "options": [
+      "Compressions plus barrier breaths",
+      "Recovery position without CPR",
+      "Oral rinse before compressions",
+      "Wait for poison center callback"
+    ],
+    "answer": 0,
+    "explanation_en": "Unresponsive patients not breathing normally need immediate chest compressions and barrier-mask rescue breaths if chemicals are present."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Two identical doses are ingested; one patient is fasting, one just ate.",
+    "options": [
+      "Fasting patient absorbs faster",
+      "Fed patient absorbs faster",
+      "Both absorb at identical speed",
+      "Food blocks all toxicity"
+    ],
+    "answer": 0,
+    "explanation_en": "An empty stomach accelerates absorption, though food type can enhance or delay specific poisons."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A snakebite victim develops early forearm edema; which nursing mistake is worst?",
+    "options": [
+      "Applying a tight tourniquet",
+      "Keeping the patient calm",
+      "Splinting the limb neutrally",
+      "Removing a wrist watch"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly warns against tight tourniquets, cutting, suction, and ice on venomous bites."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has a seizure after ingesting pills; which universal rule applies first?",
+    "options": [
+      "Call emergency services immediately",
+      "Clear mouth with bare fingers",
+      "Offer milk to dilute tablets",
+      "Wait until postictal period"
+    ],
+    "answer": 0,
+    "explanation_en": "Universal rules require calling emergency help immediately if the person collapses, has a seizure, cannot breathe, or cannot wake."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair reflects the Cairo University Poison Institute numbers listed?",
+    "options": [
+      "02236431299 and 0223640402",
+      "02236411111 and 0223640000",
+      "02279431299 and 0227940402",
+      "02255431299 and 0225540402"
+    ],
+    "answer": 0,
+    "explanation_en": "The slide lists Cairo University Poison Institute numbers as 02236431299 and 0223640402."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates ingestion from injection in the lecture?",
+    "options": [
+      "GI absorption vs barrier bypass",
+      "Lung diffusion vs ocular splash",
+      "Intact skin vs vapor inhalation",
+      "Food mold vs metal buildup"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion absorbs through the stomach/intestines, whereas injection bypasses the skin barrier via punctures or wounds."
+  },
+  {
+    "id": 61,
     "type": "tf",
-    "question_en": "Effective patient teaching encourages unnecessary medical jargon to sound authoritative.",
+    "difficulty": "easy",
+    "question_en": "Activated charcoal should be routinely given at home for all ingestions.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Principles of effective patient teaching specify using clear, simple language and avoiding unnecessary medical jargon."
+    "explanation_en": "Ingestion first aid states not to give fluids or charcoal except the specified small sip for conscious corrosive burns."
   },
   {
-    "id": 49,
+    "id": 62,
     "type": "tf",
-    "question_en": "Evaluating understanding and documenting education are part of effective patient teaching.",
+    "difficulty": "easy",
+    "question_en": "Venom is defined in the lecture as a poison produced by animals.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The lecture lists evaluating understanding and documenting education as appropriate."
+    "explanation_en": "The lecture defines venom as a poison made by animals that enters via a wound or injury."
   },
   {
-    "id": 50,
+    "id": 63,
     "type": "tf",
-    "question_en": "Caregiving responsibilities and limited access to transport can act as barriers to health promotion.",
+    "difficulty": "easy",
+    "question_en": "Pesticides can be poisonous if consumed.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Limited access to healthcare, transport, or safe activity spaces and caregiving responsibilities are barriers to health promotion."
+    "explanation_en": "The lecture states that chemicals in most pesticides are poisonous if consumed."
+  },
+  {
+    "id": 64,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Eye flushing after chemical contact should use cool or lukewarm water.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Eye contact care specifies a gentle stream of cool or lukewarm water for 15 to 20 minutes."
+  },
+  {
+    "id": 65,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Narcotic pain medications are listed as an example of medication poisoning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture cites narcotic pain medications as a common example of medication poisoning."
+  },
+  {
+    "id": 66,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Food in the stomach can either enhance or delay absorption of certain poisons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that the type of food in the stomach may enhance or delay absorption of some poisons."
+  },
+  {
+    "id": 67,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Removing remaining pills or plant material from the mouth is part of ingestion care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion first aid begins by clearing the mouth of remaining pills, plants, or objects."
+  },
+  {
+    "id": 68,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Rat bites carry no risk of infection or disease according to the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture notes rat bites cause small punctures with risk of infection and diseases."
+  },
+  {
+    "id": 69,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Loosening tight clothing is part of immediate first aid for inhaled poisons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care includes moving to fresh air, monitoring breathing, and loosening tight clothing."
+  },
+  {
+    "id": 70,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Naloxone for suspected opioid overdose is only available in intravenous form.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture specifies giving nasal or injectable naloxone immediately if opioid overdose is suspected."
+  },
+  {
+    "id": 71,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Applying ice directly to a venomous snakebite is supported by the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture lists applying ice among outdated methods to avoid for venomous bites."
+  },
+  {
+    "id": 72,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In the recovery position, the lower leg is bent to support the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The recovery position diagram labels the bent leg as providing a support position."
+  },
+  {
+    "id": 73,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Opening windows or doors is recommended during suspected gas-leak inhalation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care directs moving the person outdoors and opening windows or doors while avoiding ignition sources."
+  },
+  {
+    "id": 74,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A conscious, stable poisoning patient should bypass poison control and never bring the container.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Universal rules instruct contacting a poison control center or crisis hotline with the substance container in hand."
+  },
+  {
+    "id": 75,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Skin contact poisoning can cause systemic signs such as dizziness or weakness.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The skin contact table lists dizziness, sweating, and systemic weakness alongside local rashes and burns."
   }
 ]
