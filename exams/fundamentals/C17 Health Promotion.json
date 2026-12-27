@@ -3,1020 +3,2040 @@
     "id": 1,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which course title is listed on the poisoning lecture slides?",
+    "question_en": "Which university and faculty authored the Health Promotion lecture?",
     "options": [
-      "Fundamental of Nursing I",
-      "Critical Care Nursing II",
-      "Community Health Nursing",
-      "Pediatric Nursing Practice"
+      "Nahda University Faculty of Nursing",
+      "Cairo University Faculty of Medicine",
+      "Alexandria University Faculty of Pharmacy",
+      "Ain Shams University Faculty of Dentistry"
     ],
     "answer": 0,
-    "explanation_en": "The lecture identifies the course as Fundamental of Nursing I."
+    "explanation_en": "The title slide identifies Nahda University in Beni Suef, Faculty of Nursing."
   },
   {
     "id": 2,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who is credited as the professor for this poisoning lecture?",
+    "question_en": "What is the course title listed for this Health Promotion lecture?",
     "options": [
-      "Dr. Mona Nadr",
-      "Dr. Salma Hassan",
-      "Dr. Hoda Mansour",
-      "Dr. Nadia Kamal"
+      "Fundamental of Nursing",
+      "Medical Surgical Nursing",
+      "Community Health Nursing",
+      "Pediatric Nursing Care"
     ],
     "answer": 0,
-    "explanation_en": "The slides list Dr. Mona Nadr, Professor of Medical Surgical Nursing."
+    "explanation_en": "Slide 1 lists the course title as Fundamental of Nursing."
   },
   {
     "id": 3,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "How is a poison defined in the lecture?",
+    "question_en": "According to the lecture, health is described as being broader than disease because it includes which three areas of well-being?",
     "options": [
-      "Any substance causing harm in sufficient dose",
-      "Only synthetic gases inhaled into the lungs",
-      "Any food item kept past its expiration date",
-      "A drug that always causes irreversible coma"
+      "Physical, mental, and social well-being",
+      "Financial, legal, and occupational well-being",
+      "Academic, political, and cultural well-being",
+      "Genetic, cellular, and molecular well-being"
     ],
     "answer": 0,
-    "explanation_en": "A poison is defined as any substance capable of causing harmful effects when it enters the body in a sufficient dose."
+    "explanation_en": "Slide 4 states that health includes physical, mental, and social well-being."
   },
   {
     "id": 4,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is poisoning according to the lecture definition?",
+    "question_en": "What is meant by stating that health is dynamic?",
     "options": [
-      "Harmful physiological effect from a toxin",
-      "Temporary irritation limited to fingernails",
-      "An allergic reaction strictly to pollen",
-      "A chronic deficiency of dietary vitamins"
+      "A person's health status can change over time",
+      "A person's health status stays fixed from birth",
+      "A person's health status depends only on genetics",
+      "A person's health status cannot be improved"
     ],
     "answer": 0,
-    "explanation_en": "Poisoning is the harmful physiological or medical effect when a toxic substance enters or is absorbed by the body."
+    "explanation_en": "Slide 4 explains that health is dynamic because a person's health status can change over time."
   },
   {
     "id": 5,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "How many major exposure routes for poisons are presented?",
+    "question_en": "According to the World Health Organization (WHO) definition in the lecture, what is health promotion?",
     "options": [
-      "Four major routes",
-      "Two major routes",
-      "Six major routes",
-      "Eight major routes"
+      "The process of enabling people to increase control over and improve their health",
+      "The process of diagnosing and curing acute infections in hospital settings",
+      "The process of prescribing medications to eliminate chronic disease symptoms",
+      "The process of restricting public access to community healthcare facilities"
     ],
     "answer": 0,
-    "explanation_en": "The lecture outlines four major routes: inhalation, ingestion, skin/eye contact, and injection."
+    "explanation_en": "Slide 5 quotes the WHO definition: enabling people to increase control over, and to improve, their health."
   },
   {
     "id": 6,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which exposure route involves breathing toxic vapors into the lungs?",
+    "question_en": "Which of the following is listed as an example of health promotion rather than disease prevention?",
     "options": [
-      "Inhalation route",
-      "Ingestion route",
-      "Injection route",
-      "Absorption route"
+      "Healthy eating skills",
+      "Routine immunization",
+      "Early cancer screening",
+      "Post-stroke rehabilitation"
     ],
     "answer": 0,
-    "explanation_en": "Inhalation occurs when toxic gases, vapors, fumes, dusts, or aerosols are breathed into the lungs."
+    "explanation_en": "Slide 6 lists healthy eating skills, physical activity, and stress management as examples of health promotion."
   },
   {
     "id": 7,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which substance is a classic example of an inhaled poison?",
+    "question_en": "Which of the following is a primary focus of disease prevention?",
     "options": [
-      "Carbon monoxide",
-      "Spoiled seafood",
-      "Poison ivy sap",
-      "Scorpion venom"
+      "Reducing risk, detecting disease early, or limiting its impact",
+      "Improving overall quality of life through broad wellness skills",
+      "Building healthy public policy for economic development",
+      "Enhancing personal spiritual meaning and life purpose"
     ],
     "answer": 0,
-    "explanation_en": "Carbon monoxide, chemical fumes, and smoke are listed as common examples of inhaled poisons."
+    "explanation_en": "Slide 6 defines disease prevention as focused actions to reduce risk, detect disease early, or limit its impact."
   },
   {
     "id": 8,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which route involves absorption through the stomach or intestines?",
+    "question_en": "Which dimension of health involves body function, fitness, and nutrition?",
     "options": [
-      "Ingestion route",
-      "Inhalation route",
-      "Injection route",
-      "Ocular route"
+      "Physical dimension",
+      "Social dimension",
+      "Spiritual dimension",
+      "Emotional dimension"
     ],
     "answer": 0,
-    "explanation_en": "Ingestion (swallowing) introduces a harmful substance to be absorbed through the stomach or intestines."
+    "explanation_en": "Slide 9 defines the physical dimension as body function, fitness, and nutrition."
   },
   {
     "id": 9,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which example represents poison exposure by injection?",
+    "question_en": "Which dimension of health focuses on relationships and support?",
     "options": [
-      "Animal bites and stings",
-      "Breathing factory smoke",
-      "Swallowing bleach cleaner",
-      "Splashing eye detergent"
+      "Social dimension",
+      "Mental dimension",
+      "Physical dimension",
+      "Environmental dimension"
     ],
     "answer": 0,
-    "explanation_en": "Injection bypasses the skin barrier via punctures, cuts, or wounds, including animal bites, stings, and needlesticks."
+    "explanation_en": "Slide 9 states that the social dimension involves relationships and support."
   },
   {
     "id": 10,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Why is carbon monoxide described as especially dangerous in the lecture?",
+    "question_en": "Which dimension of health relates to thinking, coping, and learning?",
     "options": [
-      "It cannot be seen or smelled",
-      "It forms thick colored crystals",
-      "It causes instant skin blisters",
-      "It tastes strongly of bitter almonds"
+      "Mental dimension",
+      "Physical dimension",
+      "Spiritual dimension",
+      "Environmental dimension"
     ],
     "answer": 0,
-    "explanation_en": "Carbon monoxide is dangerous because you cannot see or smell it."
+    "explanation_en": "Slide 9 defines the mental dimension as thinking, coping, and learning."
   },
   {
     "id": 11,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which metal is listed as a heavy metal poison in the lecture?",
+    "question_en": "Which dimension of health involves meaning, values, and purpose?",
     "options": [
-      "Mercury",
-      "Potassium",
-      "Magnesium",
-      "Calcium"
+      "Spiritual dimension",
+      "Emotional dimension",
+      "Social dimension",
+      "Mental dimension"
     ],
     "answer": 0,
-    "explanation_en": "Mercury, arsenic, and lead are given as examples of heavy metals that can cause poisoning."
+    "explanation_en": "Slide 9 defines the spiritual dimension as meaning, values, and purpose."
   },
   {
     "id": 12,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which plant is specifically named as a poisonous plant example?",
+    "question_en": "Which dimension of health focuses on recognizing and expressing feelings?",
     "options": [
-      "Poison ivy",
-      "Aloe vera",
-      "Peppermint",
-      "Chamomile"
+      "Emotional dimension",
+      "Mental dimension",
+      "Social dimension",
+      "Physical dimension"
     ],
     "answer": 0,
-    "explanation_en": "Poison ivy is listed as an example of a poisonous plant."
+    "explanation_en": "Slide 9 defines the emotional dimension as recognizing and expressing feelings."
   },
   {
     "id": 13,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What causes alcohol poisoning according to the lecture?",
+    "question_en": "Which dimension of health includes safe air, water, housing, and spaces?",
     "options": [
-      "Ethyl alcohol intake exceeding clearance",
-      "Inhaling rubbing alcohol vapor briefly",
-      "Applying ethanol to intact skin once",
-      "Mixing water with small wine amounts"
+      "Environmental dimension",
+      "Physical dimension",
+      "Social dimension",
+      "Spiritual dimension"
     ],
     "answer": 0,
-    "explanation_en": "Alcohol poisoning occurs when ethyl alcohol is consumed faster than the body can process and eliminate it."
+    "explanation_en": "Slide 9 defines the environmental dimension as safe air, water, housing, and spaces."
   },
   {
     "id": 14,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which organisms are cited as sources of food-contaminating toxins?",
+    "question_en": "Which of the following is an individual characteristic affecting health?",
     "options": [
-      "Bacteria, fungi, and mold",
-      "Viruses, algae, and coral",
-      "Yeasts, ferns, and mosses",
-      "Protozoa, ticks, and mites"
+      "Genetics and family history",
+      "Income distribution and policy",
+      "Neighborhood transportation",
+      "Housing and food access"
     ],
     "answer": 0,
-    "explanation_en": "The lecture notes that toxins from bacteria, fungi, and mold can contaminate food and cause food poisoning."
+    "explanation_en": "Slide 10 lists age, sex, genetics, and family history as individual characteristics affecting health."
   },
   {
     "id": 15,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "For how long should skin be flushed with lukewarm running water after contact?",
+    "question_en": "True or False: Health promotion and disease prevention are identical concepts with no difference in focus.",
     "options": [
-      "15 to 20 minutes",
-      "2 to 5 minutes",
-      "30 to 40 seconds",
-      "60 to 90 minutes"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Skin contact care specifies rinsing under lukewarm running water for 15 to 20 minutes."
+    "answer": 1,
+    "explanation_en": "False. Health promotion has a broad focus on well-being and quality of life, while disease prevention uses focused actions to reduce risk, detect disease early, or limit its impact."
   },
   {
     "id": 16,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What is the recommended flushing duration for chemical eye exposure?",
+    "question_en": "True or False: The nursing implication of understanding health broadly is to assess the whole person, not only the diagnosis.",
     "options": [
-      "15 to 20 minutes",
-      "3 to 5 minutes",
-      "1 to 2 minutes",
-      "45 to 60 minutes"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Eye contact care advises flushing immediately with cool or lukewarm water for 15 to 20 minutes."
+    "explanation_en": "True. Slide 4 states the nursing implication is to assess the whole person—not only the diagnosis."
   },
   {
     "id": 17,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which medication is specified for suspected opioid overdose?",
+    "question_en": "True or False: One goal of health promotion is to reduce avoidable health inequalities.",
     "options": [
-      "Naloxone",
-      "Atropine",
-      "Flumazenil",
-      "Epinephrine"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "The lecture instructs administering nasal or injectable naloxone immediately if opioid overdose is suspected."
+    "explanation_en": "True. Slide 7 explicitly lists reducing avoidable health inequalities as a goal of health promotion."
   },
   {
     "id": 18,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which Egyptian emergency number dispatches ambulances?",
+    "difficulty": "medium",
+    "question_en": "According to the lecture, which four contextual factors influence a person's health?",
     "options": [
-      "123",
-      "122",
-      "105",
-      "16474"
+      "Lifestyle, relationships, environment, and services",
+      "Age, gender, blood type, and hair color",
+      "Height, weight, pulse rate, and temperature",
+      "Insurance, medication, surgery, and billing"
     ],
     "answer": 0,
-    "explanation_en": "Egyptian Ambulance (الإسعاف المصرية) is reached at 123."
+    "explanation_en": "Slide 4 states that health is influenced by context: lifestyle, relationships, environment, and services matter."
   },
   {
     "id": 19,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which Egyptian hotline is listed for food poisoning services and follow-up?",
+    "difficulty": "medium",
+    "question_en": "Which of the following is the first action area visible in the health promotion graphic on Slide 5?",
     "options": [
-      "16474",
-      "123",
-      "122",
-      "137"
+      "Building healthy public policy",
+      "Developing personal surgical skills",
+      "Expanding private hospital chains",
+      "Eliminating community health clinics"
     ],
     "answer": 0,
-    "explanation_en": "The lecture lists 16474 as the food poisoning services and follow-up center hotline."
+    "explanation_en": "Slide 5 displays '1. Building healthy public policy' as the first Ottawa Charter action area."
   },
   {
     "id": 20,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which Egyptian number corresponds to emergency police services?",
+    "difficulty": "medium",
+    "question_en": "Which of the following is the second action area visible in the health promotion graphic on Slide 5?",
     "options": [
-      "122",
-      "123",
-      "105",
-      "16474"
+      "Creating supportive environments",
+      "Providing free surgical care",
+      "Mandating daily medication use",
+      "Restricting outdoor recreation"
     ],
     "answer": 0,
-    "explanation_en": "Police emergency (شرطة النجدة) is listed as 122."
+    "explanation_en": "Slide 5 shows '2. Creating supportive environments' as the second action area."
   },
   {
     "id": 21,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which Egyptian hotline belongs to the Ministry of Health and Population?",
+    "difficulty": "medium",
+    "question_en": "Which pair of goals belongs to health promotion according to Slide 7?",
     "options": [
-      "105",
-      "122",
-      "123",
-      "137"
+      "Increase health literacy and encourage healthy behaviors",
+      "Replace preventive care and limit patient participation",
+      "Increase modifiable risks and reduce community capacity",
+      "Focus solely on medication and ignore quality of life"
     ],
     "answer": 0,
-    "explanation_en": "The Ministry of Health and Population hotline is listed as 105."
+    "explanation_en": "Slide 7 lists increasing health awareness and health literacy, and encouraging healthy behaviors to reduce modifiable risks."
   },
   {
     "id": 22,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "What position should an unconscious, breathing poisoning victim be placed in?",
+    "difficulty": "medium",
+    "question_en": "How does health promotion support autonomy regarding personal health decisions?",
     "options": [
-      "Recovery side position",
-      "High Fowler sitting",
-      "Flat supine position",
-      "Trendelenburg tilt"
+      "By supporting people to participate in decisions about their health",
+      "By allowing healthcare providers to decide without consulting patients",
+      "By removing patient access to medical information and records",
+      "By requiring standardized treatments regardless of personal values"
     ],
     "answer": 0,
-    "explanation_en": "Unconscious breathing victims are placed on their side in the recovery position to maintain the airway."
+    "explanation_en": "Slide 7 states that a goal of health promotion is to support people to participate in decisions about their health."
   },
   {
     "id": 23,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which bite is described as carrying a risk of rabies in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Under factors affecting health, which category includes diet, activity, tobacco use, sleep, and hygiene?",
     "options": [
-      "Bat bite",
-      "Bee sting",
-      "Jellyfish sting",
-      "Fire ant bite"
+      "Personal lifestyle",
+      "Individual characteristics",
+      "Social networks",
+      "Wider conditions"
     ],
     "answer": 0,
-    "explanation_en": "The animal bites chart highlights rabies risk with bat bites."
+    "explanation_en": "Slide 10 classifies diet, activity, tobacco use, sleep, and hygiene under personal lifestyle."
   },
   {
     "id": 24,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which sign is characteristic of opioid overdose in the lecture table?",
+    "difficulty": "medium",
+    "question_en": "Which category of factors affecting health includes family, friends, community support, and inclusion?",
     "options": [
-      "Pinpoint pupils",
-      "Dilated fixed pupils",
-      "Severe wheezing",
-      "Dry blistering skin"
+      "Social networks",
+      "Personal lifestyle",
+      "Living and working conditions",
+      "Individual characteristics"
     ],
     "answer": 0,
-    "explanation_en": "Pinpoint pupils and extreme drowsiness are listed as common in opioid overdose."
+    "explanation_en": "Slide 10 defines social networks as family, friends, community support, and inclusion."
   },
   {
     "id": 25,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which item should be saved for emergency responders after ingestion?",
+    "difficulty": "medium",
+    "question_en": "Which category of factors affecting health includes education, employment, housing, food access, and healthcare?",
     "options": [
-      "Container or plant sample",
-      "Used kitchen towels",
-      "Empty drinking glasses",
-      "Discarded bed linens"
+      "Living and working conditions",
+      "Individual characteristics",
+      "Personal lifestyle",
+      "Social networks"
     ],
     "answer": 0,
-    "explanation_en": "Ingestion first aid directs saving the bottle, label, or plant sample for emergency responders."
+    "explanation_en": "Slide 10 groups education, employment, housing, food access, and healthcare under living and working conditions."
   },
   {
     "id": 26,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "How does patient age affect poison susceptibility according to the lecture?",
+    "question_en": "Which category of factors affecting health includes income distribution, culture, public policy, and the natural environment?",
     "options": [
-      "Children and older adults are more affected",
-      "Young adults are always most vulnerable",
-      "Age has no impact on toxic response",
-      "Only infants resist systemic toxicity"
+      "Wider conditions",
+      "Personal lifestyle",
+      "Social networks",
+      "Individual characteristics"
     ],
     "answer": 0,
-    "explanation_en": "Children and older adults are more affected by poisons than young adults."
+    "explanation_en": "Slide 10 classifies income distribution, culture, public policy, and the natural environment as wider conditions."
   },
   {
     "id": 27,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "How does an empty stomach influence ingested poison absorption?",
+    "question_en": "Which of the following is depicted in the Underlying Determinants of Health diagram on Slide 10?",
     "options": [
-      "It speeds up absorption",
-      "It halts gastric uptake",
-      "It neutralizes all acids",
-      "It delays onset indefinitely"
+      "Discrimination, stress, and trauma",
+      "Surgical recovery protocols",
+      "Genetic mutation rates",
+      "Prescription drug pricing"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that the emptier the stomach, the quicker the absorption."
+    "explanation_en": "The diagram on Slide 10 explicitly includes Discrimination, Stress & Trauma as an underlying determinant of health."
   },
   {
     "id": 28,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "What is the relationship between patient health status and poison effect?",
+    "question_en": "In the Underlying Determinants of Health diagram, which factor is paired with access to nutritious food?",
     "options": [
-      "Better health reduces poison effectiveness",
-      "Better health amplifies toxin potency",
-      "Health status only alters skin rashes",
-      "Chronic illness prevents absorption"
+      "Food security",
+      "Transportation",
+      "Environmental quality",
+      "Neighborhood safety"
     ],
     "answer": 0,
-    "explanation_en": "The lecture notes that a healthier patient experiences less effectiveness from a poison."
+    "explanation_en": "Slide 10's diagram labels that bubble 'Food Security & Access to Nutritious Food'."
   },
   {
     "id": 29,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Why should vomiting NOT be induced after corrosive ingestion?",
+    "question_en": "Which learning objective asks students to distinguish between broad wellness improvement and targeted risk reduction?",
     "options": [
-      "It causes second-degree burns on return",
-      "It forces toxins into the kidneys",
-      "It dissolves the stomach lining instantly",
-      "It blocks absorption in the colon"
+      "Differentiate health promotion from disease prevention",
+      "Describe the three levels of disease prevention",
+      "Identify dimensions and determinants of health",
+      "Explain the Ottawa Charter and health promotion models"
     ],
     "answer": 0,
-    "explanation_en": "Vomiting corrosive substances causes second-degree burns on the way back up."
+    "explanation_en": "Slide 2 lists 'Differentiate health promotion from disease prevention' as the second learning objective."
   },
   {
     "id": 30,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "When is a small sip of water or milk permitted after ingestion?",
+    "question_en": "What is the slogan printed on the cover slide of the lecture?",
     "options": [
-      "Conscious, able to swallow, burning chemical",
-      "Drowsy patient with recent seizures",
-      "Any child after any pill ingestion",
-      "Unconscious patient with drooling"
+      "Promoting Health... Empowering Communities",
+      "Treating Disease... Saving Lives Daily",
+      "Clinical Skills... Hospital Excellence",
+      "Global Medicine... Research First"
     ],
     "answer": 0,
-    "explanation_en": "Only give a small sip of water or milk if conscious, able to swallow, and after a burning/irritating chemical."
+    "explanation_en": "Slide 1 displays the slogan: 'Promoting Health... Empowering Communities'."
   },
   {
     "id": 31,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "Which precaution is required near suspected gas leaks during inhalation care?",
+    "question_en": "True or False: Health promotion aims to strengthen individual, family, and community capacity.",
     "options": [
-      "Avoid sparks, matches, and switches",
-      "Turn on exhaust fans immediately",
-      "Light a candle to check airflow",
-      "Keep all doors sealed shut"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Inhalation first aid warns to avoid sparks, matches, smoking, or electrical switches near suspected gas leaks."
+    "explanation_en": "True. Slide 7 states that strengthening individual, family, and community capacity is a goal of health promotion."
   },
   {
     "id": 32,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What must be done before rinsing dry chemical powders off the skin?",
-    "options": [
-      "Gently brush dry powders off",
-      "Apply thick petroleum ointment",
-      "Cover with an occlusive bandage",
-      "Rub vigorously with dry gauze"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture directs gently brushing dry powders off the skin before rinsing with water."
-  },
-  {
-    "id": 33,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which personal protective action precedes touching contaminated items in skin exposure?",
-    "options": [
-      "Don gloves or use a barrier",
-      "Apply alcohol gel to bare hands",
-      "Wash hands after removing clothes",
-      "Use a wet towel without gloves"
-    ],
-    "answer": 0,
-    "explanation_en": "Rescuers should put on gloves or use a barrier before touching contaminated items."
-  },
-  {
-    "id": 34,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Where should a venomous bite limb be positioned during immobilization?",
-    "options": [
-      "At or slightly below heart level",
-      "Elevated high above the head",
-      "Hanging vertically downward",
-      "Bent tightly against the chest"
-    ],
-    "answer": 0,
-    "explanation_en": "For venomous bites, immobilize the bitten limb at or slightly below heart level."
-  },
-  {
-    "id": 35,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which outdated snakebite practice is explicitly prohibited by the lecture?",
-    "options": [
-      "Applying a tight tourniquet",
-      "Keeping the victim calm",
-      "Removing tight rings early",
-      "Monitoring airway patency"
-    ],
-    "answer": 0,
-    "explanation_en": "Cutting the wound, sucking out venom, applying ice, and using a tight tourniquet are prohibited."
-  },
-  {
-    "id": 36,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why should rings and tight clothing be removed early near a bite?",
-    "options": [
-      "Before swelling restricts circulation",
-      "To sterilize the puncture wound",
-      "To speed venom evaporation",
-      "Because metal attracts insects"
-    ],
-    "answer": 0,
-    "explanation_en": "Removing rings or tight clothing before swelling starts prevents constriction."
-  },
-  {
-    "id": 37,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which bite description matches a cat bite in the lecture?",
-    "options": [
-      "Deep punctures, high infection risk",
-      "Wide superficial skin abrasion",
-      "Single painless ink-dot mark",
-      "Blistering ring without punctures"
-    ],
-    "answer": 0,
-    "explanation_en": "Cat bites cause deep punctures from sharp teeth with a high risk of infection."
-  },
-  {
-    "id": 38,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How is a snake bite visually distinguished in the lecture chart?",
-    "options": [
-      "Two puncture marks",
-      "Circular tooth arcade",
-      "Clustered scratch rows",
-      "Single raised wheal"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture chart identifies snake bites by two puncture marks."
-  },
-  {
-    "id": 39,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which action is specified for rescue breaths if chemicals are on the mouth?",
-    "options": [
-      "Use a barrier mask",
-      "Skip breaths permanently",
-      "Blow directly through nose",
-      "Perform mouth-to-mouth bare"
-    ],
-    "answer": 0,
-    "explanation_en": "When starting CPR with chemicals on the mouth, use a barrier mask for rescue breaths."
-  },
-  {
-    "id": 40,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which group of signs belongs to ingestion poisoning in the lecture?",
-    "options": [
-      "Cramps, drooling, mouth burns",
-      "Wheezing, sparks, cyanosis",
-      "Pinpoint pupils, hives, venom",
-      "Blurred vision, tearing, lids"
-    ],
-    "answer": 0,
-    "explanation_en": "Ingestion signs include nausea, vomiting, diarrhea, cramps, burns/swelling around lips, and drooling."
-  },
-  {
-    "id": 41,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which symptom set matches inhalation poisoning in the lecture?",
-    "options": [
-      "Wheezing, headache, bluish lips",
-      "Diarrhea, lip burns, drooling",
-      "Rash, dry powder, hives",
-      "Puncture pain, swelling, rash"
-    ],
-    "answer": 0,
-    "explanation_en": "Inhalation signs include breathing difficulty, coughing, wheezing, headache, chest pain, and bluish skin/lips."
-  },
-  {
-    "id": 42,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which resource is recommended for conscious, stable poisoning cases?",
-    "options": [
-      "Regional poison control center",
-      "Routine outpatient clinic visit",
-      "Pharmacy counter consultation",
-      "Overnight observation at home"
-    ],
-    "answer": 0,
-    "explanation_en": "Conscious, stable cases should contact a poison control center or crisis hotline with the container."
-  },
-  {
-    "id": 43,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How does the lecture describe Ain Shams University Poison Institute contact?",
-    "options": [
-      "Emergency numbers or university hospital",
-      "Toll-free SMS registration only",
-      "Direct home-visit ambulance line",
-      "Online portal upload exclusively"
-    ],
-    "answer": 0,
-    "explanation_en": "The slide states to contact Ain Shams Poison Institute via emergency numbers or go to the nearest university hospital."
-  },
-  {
-    "id": 44,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What role does the bent arm play in the recovery position diagram?",
-    "options": [
-      "Prevents rolling over",
-      "Supports the lower leg",
-      "Opens the nasal passage",
-      "Compresses the carotid artery"
-    ],
-    "answer": 0,
-    "explanation_en": "The recovery position diagram labels the bent arm as preventing rolling over."
-  },
-  {
-    "id": 45,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What role does the hand under the chin serve in the recovery diagram?",
-    "options": [
-      "Keeps the mouth open",
-      "Stabilizes the femur",
-      "Prevents hip rotation",
-      "Warms the upper cheek"
-    ],
-    "answer": 0,
-    "explanation_en": "The diagram labels the hand under the chin as keeping the mouth open."
-  },
-  {
-    "id": 46,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which two factors directly scale poison action upward when increased?",
-    "options": [
-      "Dose and concentration",
-      "Humidity and altitude",
-      "Hair color and height",
-      "Sleep debt and hydration"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture states that larger dose and higher concentration increase poison action."
-  },
-  {
-    "id": 47,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which route is explicitly cited as having a more rapid action?",
-    "options": [
-      "Inhaled poison route",
-      "Intact skin absorption",
-      "Delayed dietary intake",
-      "Subcutaneous crystallization"
-    ],
-    "answer": 0,
-    "explanation_en": "Under methods of administration, the lecture notes an inhaled poison has more rapid action."
-  },
-  {
-    "id": 48,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which Egyptian hotline is listed as the medical emergency hotline?",
-    "options": [
-      "137",
-      "105",
-      "122",
-      "16474"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture lists 137 as the medical emergency hotline (الخط الساخن للطوارئ الطبية)."
-  },
-  {
-    "id": 49,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which household item group becomes poisonous when combined or misused?",
-    "options": [
-      "Cleaning products",
-      "Cooking vinegars",
-      "Baking powders",
-      "Mineral salts"
-    ],
-    "answer": 0,
-    "explanation_en": "Cleaning products contain chemicals that can be poisonous when ingested, mishandled, combined, or misused."
-  },
-  {
-    "id": 50,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which item is removed alongside clothing during skin decontamination?",
-    "options": [
-      "Watches and jewelry",
-      "Eyeglass frames only",
-      "Dentition retainers",
-      "Earplugs and caps"
-    ],
-    "answer": 0,
-    "explanation_en": "Skin contact care directs removing affected clothing, watches, and jewelry immediately."
-  },
-  {
-    "id": 51,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A conscious adult swallows bleach and has lip redness; what is safest?",
-    "options": [
-      "Small sip of water if swallowing",
-      "Induce emesis with warm salt",
-      "Administer activated charcoal",
-      "Give large forced fluids"
-    ],
-    "answer": 0,
-    "explanation_en": "Lecture allows only a small sip of water/milk if conscious, able to swallow, and after a burning chemical; no emesis or charcoal."
-  },
-  {
-    "id": 52,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A worker collapses inside a room with thick fumes; what is priority one?",
-    "options": [
-      "Ensure scene safety and protection",
-      "Sprint inside and perform CPR",
-      "Pour water over the doorway",
-      "Give oral fluids immediately"
-    ],
-    "answer": 0,
-    "explanation_en": "Inhalation care prioritizes scene safety; do not enter toxic fumes without proper protection."
-  },
-  {
-    "id": 53,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Dry pesticide powder coats a forearm; which sequence prevents worsening?",
-    "options": [
-      "Brush powder, remove gear, flush",
-      "Flush immediately, brush, cover",
-      "Apply ice, wrap tightly, rinse",
-      "Wipe with alcohol, then brush"
-    ],
-    "answer": 0,
-    "explanation_en": "Brush dry chemicals off before rinsing, remove contaminated items/jewelry, and flush for 15-20 minutes."
-  },
-  {
-    "id": 54,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A patient has pinpoint pupils and bradypnea after injection; what is next?",
-    "options": [
-      "Give naloxone and support airway",
-      "Apply ice pack and elevate limb",
-      "Incise site and suction blood",
-      "Induce vomiting with syrup"
-    ],
-    "answer": 0,
-    "explanation_en": "Pinpoint pupils and slow/stopped breathing suggest opioid overdose, requiring immediate naloxone and airway monitoring."
-  },
-  {
-    "id": 55,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "An unresponsive patient is not breathing normally with chemical residue on lips.",
-    "options": [
-      "Compressions plus barrier breaths",
-      "Recovery position without CPR",
-      "Oral rinse before compressions",
-      "Wait for poison center callback"
-    ],
-    "answer": 0,
-    "explanation_en": "Unresponsive patients not breathing normally need immediate chest compressions and barrier-mask rescue breaths if chemicals are present."
-  },
-  {
-    "id": 56,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Two identical doses are ingested; one patient is fasting, one just ate.",
-    "options": [
-      "Fasting patient absorbs faster",
-      "Fed patient absorbs faster",
-      "Both absorb at identical speed",
-      "Food blocks all toxicity"
-    ],
-    "answer": 0,
-    "explanation_en": "An empty stomach accelerates absorption, though food type can enhance or delay specific poisons."
-  },
-  {
-    "id": 57,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A snakebite victim develops early forearm edema; which nursing mistake is worst?",
-    "options": [
-      "Applying a tight tourniquet",
-      "Keeping the patient calm",
-      "Splinting the limb neutrally",
-      "Removing a wrist watch"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture explicitly warns against tight tourniquets, cutting, suction, and ice on venomous bites."
-  },
-  {
-    "id": 58,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A patient has a seizure after ingesting pills; which universal rule applies first?",
-    "options": [
-      "Call emergency services immediately",
-      "Clear mouth with bare fingers",
-      "Offer milk to dilute tablets",
-      "Wait until postictal period"
-    ],
-    "answer": 0,
-    "explanation_en": "Universal rules require calling emergency help immediately if the person collapses, has a seizure, cannot breathe, or cannot wake."
-  },
-  {
-    "id": 59,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which pair reflects the Cairo University Poison Institute numbers listed?",
-    "options": [
-      "02236431299 and 0223640402",
-      "02236411111 and 0223640000",
-      "02279431299 and 0227940402",
-      "02255431299 and 0225540402"
-    ],
-    "answer": 0,
-    "explanation_en": "The slide lists Cairo University Poison Institute numbers as 02236431299 and 0223640402."
-  },
-  {
-    "id": 60,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which distinction separates ingestion from injection in the lecture?",
-    "options": [
-      "GI absorption vs barrier bypass",
-      "Lung diffusion vs ocular splash",
-      "Intact skin vs vapor inhalation",
-      "Food mold vs metal buildup"
-    ],
-    "answer": 0,
-    "explanation_en": "Ingestion absorbs through the stomach/intestines, whereas injection bypasses the skin barrier via punctures or wounds."
-  },
-  {
-    "id": 61,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Activated charcoal should be routinely given at home for all ingestions.",
+    "difficulty": "medium",
+    "question_en": "True or False: Stress management is categorized as an example of disease prevention rather than health promotion on Slide 6.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Ingestion first aid states not to give fluids or charcoal except the specified small sip for conscious corrosive burns."
+    "explanation_en": "False. Slide 6 lists stress management under Health Promotion, alongside healthy eating skills and physical activity."
+  },
+  {
+    "id": 33,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Transportation is included as an underlying determinant of health in the Slide 10 diagram.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The Underlying Determinants of Health diagram on Slide 10 includes Transportation."
+  },
+  {
+    "id": 34,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: A person's age and sex are considered personal lifestyle factors affecting health.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 10 classifies age, sex, genetics, and family history as individual characteristics, not personal lifestyle factors."
+  },
+  {
+    "id": 35,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse assesses a patient's sleep quality, emotional distress, and access to safe drinking water during an intake interview. Which principle from Slide 4 is the nurse applying?",
+    "options": [
+      "Assessing the whole person rather than only the diagnosis",
+      "Focusing solely on acute disease symptoms and vital signs",
+      "Applying secondary prevention to detect preclinical cancer",
+      "Delegating environmental safety checks to family members"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 states the nursing implication is to assess the whole person—including physical, mental, social, and contextual factors—not only the diagnosis."
+  },
+  {
+    "id": 36,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A community nurse helps residents organize a neighborhood walking group and advocates for safer sidewalks. How does this reflect the WHO definition of health promotion?",
+    "options": [
+      "It enables people to increase control over and improve their health",
+      "It focuses primarily on diagnosing established cardiovascular disease",
+      "It relies strictly on tertiary rehabilitation after injury occurs",
+      "It restricts community members from making independent choices"
+    ],
+    "answer": 0,
+    "explanation_en": "The WHO definition emphasizes enabling people to increase control over and improve their health, which includes empowering communities and supportive environments."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A clinic offers both yoga workshops for stress management and mammograms for early cancer detection. How should these two services be categorized according to Slide 6?",
+    "options": [
+      "Yoga is health promotion; mammograms are disease prevention",
+      "Yoga is disease prevention; mammograms are health promotion",
+      "Both services are exclusively forms of tertiary prevention",
+      "Both services are exclusively forms of personal lifestyle"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 classifies stress management as health promotion and screening as disease prevention."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient feels hopeless after losing a job and questions the purpose of life despite having normal vital signs. Which two dimensions of health are most affected?",
+    "options": [
+      "Emotional and spiritual dimensions",
+      "Physical and environmental dimensions",
+      "Physical and social dimensions",
+      "Environmental and mental dimensions"
+    ],
+    "answer": 0,
+    "explanation_en": "Recognizing and expressing feelings relates to the emotional dimension, while meaning, values, and purpose relate to the spiritual dimension (Slide 9)."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student lives in a polluted apartment with poor ventilation and struggles to study due to lack of peer support. Which two dimensions of health are compromised?",
+    "options": [
+      "Environmental and social dimensions",
+      "Physical and spiritual dimensions",
+      "Emotional and physical dimensions",
+      "Spiritual and mental dimensions"
+    ],
+    "answer": 0,
+    "explanation_en": "Safe air and housing fall under the environmental dimension, while relationships and support fall under the social dimension (Slide 9)."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "When designing a health program to reduce modifiable risks, which factor from Slide 10 represents a modifiable personal lifestyle choice rather than a non-modifiable individual characteristic?",
+    "options": [
+      "Tobacco use",
+      "Family history",
+      "Chronological age",
+      "Biological sex"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 classifies tobacco use as a personal lifestyle factor (modifiable), whereas age, sex, genetics, and family history are individual characteristics."
+  },
+  {
+    "id": 41,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor from the Slide 10 determinant layers operates at the 'wider conditions' level rather than the 'living and working conditions' level?",
+    "options": [
+      "Income distribution",
+      "Food access",
+      "Housing quality",
+      "Employment status"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 places income distribution, culture, public policy, and the natural environment under wider conditions, while housing, food access, and employment are living and working conditions."
+  },
+  {
+    "id": 42,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A hospital updates its patient education brochures to plain language to help adults understand medication labels. Which specific goal of health promotion does this directly address?",
+    "options": [
+      "Increase health awareness and health literacy",
+      "Reduce environmental pollution and hazards",
+      "Limit access to specialized surgical care",
+      "Standardize genetic screening requirements"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 identifies increasing health awareness and health literacy as a core goal of health promotion."
+  },
+  {
+    "id": 43,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "If a nurse focuses only on a patient's genetic predisposition to hypertension without exploring their diet, stress, or neighborhood food access, which core concept from Slide 4 is being ignored?",
+    "options": [
+      "Health is influenced by context",
+      "Health is identical to absence of disease",
+      "Health is strictly fixed over time",
+      "Health excludes social well-being"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 emphasizes that health is influenced by context—lifestyle, relationships, environment, and services all matter."
+  },
+  {
+    "id": 44,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which of the following best differentiates the mental dimension from the emotional dimension of health as defined on Slide 9?",
+    "options": [
+      "Mental covers thinking and learning; emotional covers expressing feelings",
+      "Mental covers body fitness; emotional covers spiritual life purpose",
+      "Mental covers safe housing; emotional covers social peer support",
+      "Mental covers family values; emotional covers physical nutrition"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 defines mental health as thinking, coping, and learning, whereas emotional health is recognizing and expressing feelings."
+  },
+  {
+    "id": 45,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse evaluates a patient's community environment for clean air, safe water, and accessible healthcare clinics. This assessment bridges which dimension and which determinant category?",
+    "options": [
+      "Environmental dimension and living/working conditions",
+      "Spiritual dimension and individual characteristics",
+      "Emotional dimension and personal lifestyle choices",
+      "Social dimension and non-modifiable genetic traits"
+    ],
+    "answer": 0,
+    "explanation_en": "Safe air and water are part of the environmental dimension (Slide 9), while healthcare access is part of living and working conditions (Slide 10)."
+  },
+  {
+    "id": 46,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which of the following represents a goal of health promotion focused specifically on equity across populations?",
+    "options": [
+      "Reduce avoidable health inequalities",
+      "Increase hospital bed occupancy rates",
+      "Promote exclusive private clinic access",
+      "Eliminate community support networks"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 specifies reducing avoidable health inequalities as a goal of health promotion."
+  },
+  {
+    "id": 47,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "On the cover slide, four core action verbs summarize the nursing mission in health promotion. Which set matches those four verbs?",
+    "options": [
+      "Assess, prevent, educate, and nursing care",
+      "Diagnose, prescribe, operate, and discharge",
+      "Isolate, medicate, restrict, and monitor",
+      "Audit, bill, insure, and regulate"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 1 lists: Assess Determinants, Prevent Disease, Educate Communities, and Nursing Care."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: In the Slide 10 diagram, neighborhood health and community environment are classified as underlying determinants of health.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The Underlying Determinants of Health diagram explicitly includes Neighborhood Health & Community Environment."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: Immunization and rehabilitation are both listed on Slide 6 as examples of health promotion rather than disease prevention.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 6 lists immunization, screening, and rehabilitation as examples of disease prevention."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: The WHO definition of health promotion focuses strictly on eliminating physical illness rather than enabling control over health.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The WHO definition centers on enabling people to increase control over, and to improve, their health."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the main aim of primary prevention?",
+    "options": [
+      "Prevent disease before it occurs",
+      "Detect disease at an early stage",
+      "Limit disability after diagnosis",
+      "Manage chronic organ failure"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 states primary prevention aims to prevent disease before it occurs."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the main aim of secondary prevention?",
+    "options": [
+      "Detect disease early and treat promptly",
+      "Prevent the development of risk factors",
+      "Provide long-term stroke rehabilitation",
+      "Immunize healthy infants against viruses"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 defines secondary prevention as detecting disease early and treating promptly."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the main aim of tertiary prevention?",
+    "options": [
+      "Reduce complications, disability, and impact after disease is established",
+      "Stop risk factors from ever appearing in a healthy population",
+      "Screen asymptomatic adults for high blood pressure and glucose",
+      "Administer routine childhood vaccinations before exposure"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 defines tertiary prevention as reducing complications, disability, and impact after disease is established."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "According to the diagram on Slide 13, what is the aim of primordial prevention?",
+    "options": [
+      "Prevent the development of risk factors",
+      "Provide early diagnosis and prompt treatment",
+      "Reduce complications and permanent disability",
+      "Manage acute symptoms in an emergency room"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram on Slide 13 shows primordial prevention aims to prevent the development of risk factors."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "When does primary prevention take place?",
+    "options": [
+      "Before disease develops",
+      "At an early preclinical stage",
+      "After a disability is established",
+      "During terminal palliative care"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 states primary prevention occurs before disease develops."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "When does secondary prevention take place?",
+    "options": [
+      "At an early or preclinical stage of disease",
+      "Long before any risk factors are present",
+      "After permanent complications have occurred",
+      "Only during end-of-life hospice care"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15 states secondary prevention occurs at an early or preclinical stage of disease."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "When does tertiary prevention take place?",
+    "options": [
+      "After a disease or disability is established",
+      "Before a person is exposed to any pathogen",
+      "During routine healthy child immunization",
+      "Prior to the onset of any risk factors"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 states tertiary prevention occurs after a disease or disability is established."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of primary prevention listed on Slide 14?",
+    "options": [
+      "Immunization and hand hygiene",
+      "Blood pressure and vision screening",
+      "Cardiac and stroke rehabilitation",
+      "Diabetic foot care and wound care"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 lists immunization, health education, hand hygiene, healthy eating, physical activity, and smoking prevention."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of secondary prevention listed on Slide 15?",
+    "options": [
+      "Blood glucose testing",
+      "Smoking prevention",
+      "Stroke rehabilitation",
+      "Pressure injury prevention"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 15 lists blood pressure screening, blood glucose testing, cancer screening, and vision screening."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of tertiary prevention listed on Slide 16?",
+    "options": [
+      "Cardiac rehabilitation",
+      "Cancer screening",
+      "Hand hygiene education",
+      "Healthy eating habits"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 lists cardiac rehabilitation, stroke rehabilitation, diabetic foot care, and pressure injury prevention."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "According to Slide 25, what is the definition of health education?",
+    "options": [
+      "A planned learning process that develops knowledge, attitudes, and skills",
+      "A random conversation that delivers medical diagnoses to families",
+      "A clinical procedure that screens patients for hidden infections",
+      "A legal mandate requiring patients to follow hospital routines"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 25 defines health education as a planned learning process that develops knowledge, attitudes, and skills for informed health decisions."
   },
   {
     "id": 62,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Venom is defined in the lecture as a poison produced by animals.",
+    "question_en": "Which method of health education involves one-to-one patient education?",
     "options": [
-      "True",
-      "False"
+      "Individual teaching",
+      "Group discussion",
+      "Demonstration",
+      "Mass media campaign"
     ],
     "answer": 0,
-    "explanation_en": "The lecture defines venom as a poison made by animals that enters via a wound or injury."
+    "explanation_en": "Slide 26 defines individual teaching as one-to-one patient education."
   },
   {
     "id": 63,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Pesticides can be poisonous if consumed.",
+    "question_en": "Which method of health education involves shared learning and questions?",
     "options": [
-      "True",
-      "False"
+      "Group discussion",
+      "Individual teaching",
+      "Demonstration",
+      "Written pamphlet"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that chemicals in most pesticides are poisonous if consumed."
+    "explanation_en": "Slide 26 defines group discussion as shared learning and questions."
   },
   {
     "id": 64,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Eye flushing after chemical contact should use cool or lukewarm water.",
+    "question_en": "Which method of health education is used to show and practice a skill?",
     "options": [
-      "True",
-      "False"
+      "Demonstration",
+      "Group discussion",
+      "Individual teaching",
+      "Silent reading"
     ],
     "answer": 0,
-    "explanation_en": "Eye contact care specifies a gentle stream of cool or lukewarm water for 15 to 20 minutes."
+    "explanation_en": "Slide 26 defines demonstration as showing and practicing a skill."
   },
   {
     "id": 65,
     "type": "tf",
     "difficulty": "easy",
-    "question_en": "Narcotic pain medications are listed as an example of medication poisoning.",
+    "question_en": "True or False: Vaccination is given as the summary example of primary prevention in the Slide 17 table.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The lecture cites narcotic pain medications as a common example of medication poisoning."
+    "explanation_en": "True. Slide 17 lists Vaccination as the example for Primary prevention."
   },
   {
     "id": 66,
     "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Food in the stomach can either enhance or delay absorption of certain poisons.",
+    "difficulty": "easy",
+    "question_en": "True or False: Blood pressure screening is an example of tertiary prevention.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture notes that the type of food in the stomach may enhance or delay absorption of some poisons."
+    "answer": 1,
+    "explanation_en": "False. Blood pressure screening is listed as an example of secondary prevention on Slides 15 and 17."
   },
   {
     "id": 67,
     "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Removing remaining pills or plant material from the mouth is part of ingestion care.",
+    "difficulty": "easy",
+    "question_en": "True or False: Health education is most effective when it is interactive, relevant, and adapted to the learner.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Ingestion first aid begins by clearing the mouth of remaining pills, plants, or objects."
+    "explanation_en": "True. Slide 25 explicitly states these three qualities make health education most effective."
   },
   {
     "id": 68,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Rat bites carry no risk of infection or disease according to the lecture.",
+    "question_en": "A nurse gives an influenza vaccine to a healthy adult (Quick Practice #1). Which level of prevention is this?",
     "options": [
-      "True",
-      "False"
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Primordial prevention"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture notes rat bites cause small punctures with risk of infection and diseases."
+    "answer": 0,
+    "explanation_en": "Vaccinating a healthy adult prevents disease before it occurs, which is primary prevention (Slides 14, 18)."
   },
   {
     "id": 69,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Loosening tight clothing is part of immediate first aid for inhaled poisons.",
+    "question_en": "A community clinic offers blood pressure checks (Quick Practice #2). Which level of prevention is this?",
     "options": [
-      "True",
-      "False"
+      "Secondary prevention",
+      "Primary prevention",
+      "Tertiary prevention",
+      "Primordial prevention"
     ],
     "answer": 0,
-    "explanation_en": "Inhalation care includes moving to fresh air, monitoring breathing, and loosening tight clothing."
+    "explanation_en": "Blood pressure screening detects hypertension early, which is secondary prevention (Slides 15, 18)."
   },
   {
     "id": 70,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Naloxone for suspected opioid overdose is only available in intravenous form.",
+    "question_en": "A patient attends rehabilitation after a stroke (Quick Practice #3). Which level of prevention is this?",
     "options": [
-      "True",
-      "False"
+      "Tertiary prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Primordial prevention"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture specifies giving nasal or injectable naloxone immediately if opioid overdose is suspected."
+    "answer": 0,
+    "explanation_en": "Rehabilitation after a stroke limits complications and improves function after disease is established, which is tertiary prevention (Slides 16, 18)."
   },
   {
     "id": 71,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Applying ice directly to a venomous snakebite is supported by the lecture.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "A nurse teaches a person with diabetes daily foot inspection (Quick Practice #4). Which level of prevention is this?",
     "options": [
-      "True",
-      "False"
+      "Tertiary prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Primordial prevention"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture lists applying ice among outdated methods to avoid for venomous bites."
+    "answer": 0,
+    "explanation_en": "Diabetic foot care prevents complications after diabetes is already established, which is tertiary prevention (Slides 16, 18)."
   },
   {
     "id": 72,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "In the recovery position, the lower leg is bent to support the body.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "A school nurse teaches handwashing to prevent infection (Quick Practice #5). Which level of prevention is this?",
     "options": [
-      "True",
-      "False"
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Primordial prevention"
     ],
     "answer": 0,
-    "explanation_en": "The recovery position diagram labels the bent leg as providing a support position."
+    "explanation_en": "Teaching hand hygiene prevents infection before it occurs, which is primary prevention (Slides 14, 18)."
   },
   {
     "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In the clinical course timeline on Slide 13, which stage corresponds to secondary prevention?",
+    "options": [
+      "Asymptomatic disease",
+      "No disease present",
+      "End-stage disability",
+      "Genetic predisposition"
+    ],
+    "answer": 0,
+    "explanation_en": "The Slide 13 diagram places secondary prevention at the asymptomatic disease stage (early diagnosis & prompt treatment)."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In the Slide 13 diagram, what separates primary prevention from secondary prevention?",
+    "options": [
+      "Onset of disease",
+      "Clinical diagnosis",
+      "Hospital discharge",
+      "Rehabilitation phase"
+    ],
+    "answer": 0,
+    "explanation_en": "On the Slide 13 timeline, 'Onset of disease' sits between Primary Prevention and Secondary Prevention."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In the Slide 13 diagram, what separates secondary prevention from tertiary prevention?",
+    "options": [
+      "Clinical diagnosis",
+      "Onset of disease",
+      "Risk factor exposure",
+      "Community screening"
+    ],
+    "answer": 0,
+    "explanation_en": "On the Slide 13 timeline, 'Clinical diagnosis' marks the transition to Tertiary Prevention."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Besides limiting complications, disability, and deterioration, what else does tertiary prevention aim to do according to Slide 16?",
+    "options": [
+      "Improve function",
+      "Eliminate risk factors",
+      "Prevent initial infection",
+      "Screen healthy populations"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 states the aim of tertiary prevention is to limit complications, disability, and deterioration; improve function."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is an example of tertiary prevention specifically aimed at immobilized patients?",
+    "options": [
+      "Pressure injury prevention",
+      "Vision screening",
+      "Smoking prevention",
+      "Blood glucose testing"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 explicitly lists pressure injury prevention as an example of tertiary prevention."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which three areas of the learner does health education aim to develop according to Slide 25?",
+    "options": [
+      "Knowledge, attitudes, and skills",
+      "Strength, speed, and endurance",
+      "Income, housing, and employment",
+      "Genetics, age, and family history"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 25 defines health education as developing knowledge, attitudes, and skills for informed health decisions."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which teaching method is best suited when a nurse wants a group of parents to share experiences and ask questions about child nutrition?",
+    "options": [
+      "Group discussion",
+      "Individual teaching",
+      "Silent handout reading",
+      "Solo skill demonstration"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 26 identifies group discussion as the method for shared learning and questions."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In the Slide 17 comparison table, what is the exact 'Main Aim' listed for Secondary prevention?",
+    "options": [
+      "Detect early",
+      "Prevent occurrence",
+      "Limit impact",
+      "Eliminate risk"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 summarizes the main aims as: Primary = Prevent occurrence; Secondary = Detect early; Tertiary = Limit impact."
+  },
+  {
+    "id": 81,
     "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Opening windows or doors is recommended during suspected gas-leak inhalation.",
+    "difficulty": "medium",
+    "question_en": "True or False: Cancer screening and vision screening are both examples of secondary prevention.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Inhalation care directs moving the person outdoors and opening windows or doors while avoiding ignition sources."
+    "explanation_en": "True. Slide 15 lists both cancer screening and vision screening as secondary prevention examples."
   },
   {
-    "id": 74,
+    "id": 82,
     "type": "tf",
-    "difficulty": "hard",
-    "question_en": "A conscious, stable poisoning patient should bypass poison control and never bring the container.",
+    "difficulty": "medium",
+    "question_en": "True or False: The three levels of disease prevention are used in nursing, public health, and clinical planning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 13 explicitly states these levels are commonly used in nursing, public health, and clinical planning."
+  },
+  {
+    "id": 83,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Smoking prevention is classified as a secondary prevention intervention on Slide 14.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Universal rules instruct contacting a poison control center or crisis hotline with the substance container in hand."
+    "explanation_en": "False. Smoking prevention is listed under Primary prevention on Slide 14."
   },
   {
-    "id": 75,
+    "id": 84,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Individual teaching is defined as showing and practicing a physical skill.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Showing and practicing a skill defines Demonstration; Individual teaching is one-to-one patient education (Slide 26)."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A public health nurse visits a school to educate healthy teenagers against starting vaping or smoking. Which prevention level and rationale apply?",
+    "options": [
+      "Primary prevention, because it prevents disease before it develops",
+      "Secondary prevention, because it detects lung cancer early",
+      "Tertiary prevention, because it limits existing disability",
+      "Rehabilitation, because it restores lost lung capacity"
+    ],
+    "answer": 0,
+    "explanation_en": "Smoking prevention before disease develops is primary prevention (Slide 14)."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A 52-year-old asymptomatic patient undergoes a routine colonoscopy to check for early colorectal cancer. How should the nurse document this intervention?",
+    "options": [
+      "Secondary prevention targeting early preclinical detection",
+      "Primary prevention targeting initial risk factor reduction",
+      "Tertiary prevention targeting established disease recovery",
+      "Primordial prevention targeting societal policy change"
+    ],
+    "answer": 0,
+    "explanation_en": "Cancer screening at an early or preclinical stage is secondary prevention (Slide 15)."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Following a myocardial infarction, a patient joins a supervised exercise and diet program. Why is this classified as tertiary rather than primary prevention?",
+    "options": [
+      "The heart disease is already established and the goal is to limit impact",
+      "The patient is completely healthy and has no cardiac risk factors",
+      "The program only screens for early signs of high blood pressure",
+      "The program focuses exclusively on preventing initial infection"
+    ],
+    "answer": 0,
+    "explanation_en": "Cardiac rehabilitation occurs after disease is established to limit complications and improve function, making it tertiary prevention (Slide 16)."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse turns a bedbound patient every two hours to prevent pressure injuries. How does this differ from a blood glucose screening test?",
+    "options": [
+      "Turning is tertiary prevention; glucose testing is secondary prevention",
+      "Turning is primary prevention; glucose testing is tertiary prevention",
+      "Turning is secondary prevention; glucose testing is primary prevention",
+      "Both interventions are classified as primordial prevention"
+    ],
+    "answer": 0,
+    "explanation_en": "Pressure injury prevention is listed as tertiary prevention (Slide 16), while blood glucose testing is secondary prevention (Slide 15)."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why might a nurse choose 'demonstration' rather than 'group discussion' when teaching a patient how to use an inhaler?",
+    "options": [
+      "Demonstration allows showing and practicing a practical skill",
+      "Group discussion is only allowed for healthy pediatric patients",
+      "Individual teaching cannot be used for respiratory conditions",
+      "Demonstration eliminates the need to evaluate understanding"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 26 states demonstration is for showing and practicing a skill."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What distinguishes primordial prevention from primary prevention according to the Slide 13 diagram?",
+    "options": [
+      "Primordial prevents risk factors from developing; primary manages existing risk factors",
+      "Primordial treats established disability; primary detects asymptomatic illness",
+      "Primordial uses cancer screening; primary uses cardiac rehabilitation",
+      "Primordial takes place after diagnosis; primary takes place during recovery"
+    ],
+    "answer": 0,
+    "explanation_en": "The Slide 13 diagram states primordial prevention prevents the development of risk factors, while primary prevention manages risk factors to prevent disease onset."
+  },
+  {
+    "id": 91,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse teaches a newly diagnosed diabetic patient how to perform daily foot checks. A nursing student asks why this isn't primary prevention since there is no ulcer yet. What is the best reply?",
+    "options": [
+      "The underlying disease of diabetes is already established",
+      "Foot inspection is a type of asymptomatic cancer screening",
+      "Primary prevention applies only to children under age five",
+      "Diabetes can be completely prevented by daily foot washing"
+    ],
+    "answer": 0,
+    "explanation_en": "Diabetic foot care is tertiary prevention (Slides 16, 18) because diabetes is already established, and the goal is preventing complications."
+  },
+  {
+    "id": 92,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario represents a correct pairing of prevention level and activity?",
+    "options": [
+      "Secondary prevention: vision screening in an elementary school",
+      "Primary prevention: stroke rehabilitation in an outpatient clinic",
+      "Tertiary prevention: influenza vaccination for a healthy adult",
+      "Secondary prevention: hand hygiene training for food workers"
+    ],
+    "answer": 0,
+    "explanation_en": "Vision screening is secondary prevention (Slide 15). Stroke rehab is tertiary, flu vaccination and hand hygiene are primary."
+  },
+  {
+    "id": 93,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best describes the relationship between health education and informed health decisions?",
+    "options": [
+      "Health education develops knowledge, attitudes, and skills needed for decisions",
+      "Health education replaces the need for patient participation in care",
+      "Health education forces learners to memorize medical jargon quickly",
+      "Health education is only effective when delivered as a strict lecture"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 25 defines health education as a planned learning process developing knowledge, attitudes, and skills for informed health decisions."
+  },
+  {
+    "id": 94,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "If a nurse delivers the exact same health education lecture to every patient regardless of their background or interest, which effectiveness criterion from Slide 25 is violated?",
+    "options": [
+      "Being interactive, relevant, and adapted to the learner",
+      "Providing tertiary rehabilitation after clinical diagnosis",
+      "Using blood pressure screening to detect disease early",
+      "Preventing the development of risk factors in society"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 25 states health education is most effective when it is interactive, relevant, and adapted to the learner."
+  },
+  {
+    "id": 95,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "In Quick Practice (Slide 18), how many of the five scenarios represent primary prevention?",
+    "options": [
+      "Two scenarios (influenza vaccine and handwashing)",
+      "One scenario (influenza vaccine only)",
+      "Three scenarios (vaccine, BP check, and handwashing)",
+      "Four scenarios (all except stroke rehabilitation)"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 18 has 2 primary (#1 flu vaccine, #5 handwashing), 1 secondary (#2 BP check), and 2 tertiary (#3 stroke rehab, #4 diabetic foot care)."
+  },
+  {
+    "id": 96,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "In Quick Practice (Slide 18), which two scenarios represent tertiary prevention?",
+    "options": [
+      "Stroke rehabilitation and diabetic foot inspection",
+      "Influenza vaccine and school handwashing class",
+      "Blood pressure checks and influenza vaccination",
+      "Handwashing class and blood pressure screening"
+    ],
+    "answer": 0,
+    "explanation_en": "Scenarios #3 (stroke rehab) and #4 (diabetic foot inspection) are tertiary prevention."
+  },
+  {
+    "id": 97,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with no symptoms attends a free community fair for a blood glucose finger-stick test. What is the main aim of this specific event?",
+    "options": [
+      "Identify disease early and arrange prompt care",
+      "Limit permanent complications of established ulcers",
+      "Educate children about balanced food choices",
+      "Rehabilitate patients after an acute stroke"
+    ],
+    "answer": 0,
+    "explanation_en": "Blood glucose testing is secondary prevention, aiming to identify disease early and arrange prompt care (Slide 15)."
+  },
+  {
+    "id": 98,
     "type": "tf",
     "difficulty": "hard",
-    "question_en": "Skin contact poisoning can cause systemic signs such as dizziness or weakness.",
+    "question_en": "True or False: In the Quick Practice on Slide 18, only one of the five scenarios represents secondary prevention.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The skin contact table lists dizziness, sweating, and systemic weakness alongside local rashes and burns."
+    "explanation_en": "True. Only scenario #2 (community clinic offering blood pressure checks) is secondary prevention."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: According to Slide 13, the clinical course moves from no disease, to asymptomatic disease, to clinical diagnosis.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The diagram on Slide 13 progresses from No disease -> Onset of disease -> Asymptomatic disease -> Clinical diagnosis."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: Healthy eating and physical activity are examples of tertiary prevention because they occur after disability.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Healthy eating and physical activity are examples of primary prevention (Slide 14)."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the first principle of effective patient teaching listed on Slide 27?",
+    "options": [
+      "Assess readiness to learn, literacy, language, and preferred learning style",
+      "Use complex medical terminology to sound authoritative and clear",
+      "Set ten detailed learning objectives for every short teaching session",
+      "Skip evaluating understanding if the patient nods in agreement"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 begins with assessing readiness to learn, literacy, language, and preferred learning style."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What type of language should a nurse use during patient teaching?",
+    "options": [
+      "Clear, simple language without unnecessary medical jargon",
+      "Technical Latin terms used exclusively by physicians",
+      "Abbreviated clinical shorthand from hospital charts",
+      "Lengthy academic paragraphs with complex footnotes"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 instructs nurses to use clear, simple language and avoid unnecessary medical jargon."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How many realistic learning objectives should a nurse set for a teaching session according to Slide 27?",
+    "options": [
+      "One or two",
+      "Five to six",
+      "Eight to ten",
+      "At least twelve"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 advises setting one or two realistic learning objectives."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the teach-back method described on Slide 27?",
+    "options": [
+      "Asking the patient to explain key points in their own words",
+      "Giving the patient a written exam with multiple-choice items",
+      "Having the nurse repeat the exact same instructions twice",
+      "Asking the family to sign a legal waiver after discharge"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 defines teach-back as asking the patient to explain key points in their own words."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves teaching healthy behaviors and self-care?",
+    "options": [
+      "Educator",
+      "Advocate",
+      "Collaborator",
+      "Role model"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Educator role as teaching healthy behaviors and self-care."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves delivering preventive and supportive care?",
+    "options": [
+      "Care provider",
+      "Counselor",
+      "Advocate",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Care provider role as delivering preventive and supportive care."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role focuses on supporting informed decisions and behavior change?",
+    "options": [
+      "Counselor",
+      "Care provider",
+      "Role model",
+      "Collaborator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Counselor role as supporting informed decisions and behavior change."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role promotes access, dignity, and patient rights?",
+    "options": [
+      "Advocate",
+      "Educator",
+      "Care provider",
+      "Role model"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Advocate role as promoting access, dignity, and patient rights."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves demonstrating safe and healthy practices?",
+    "options": [
+      "Role model",
+      "Counselor",
+      "Advocate",
+      "Collaborator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Role model role as demonstrating safe and healthy practices."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which nursing role coordinates with families and health professionals?",
+    "options": [
+      "Collaborator",
+      "Educator",
+      "Role model",
+      "Care provider"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 28 defines the Collaborator role as coordinating with families and health professionals."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which priority area for health promotion covers balanced food choices, food safety, and hydration?",
+    "options": [
+      "Nutrition",
+      "Personal hygiene",
+      "Sleep and rest",
+      "Environmental health"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines Nutrition as balanced food choices, food safety, and hydration."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which priority area covers hand hygiene, oral care, skin care, and sanitation?",
+    "options": [
+      "Personal hygiene",
+      "Physical activity",
+      "Mental well-being",
+      "Environmental health"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines Personal hygiene as hand hygiene, oral care, skin care, and sanitation."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is listed as a barrier to health promotion on Slide 32?",
+    "options": [
+      "Lack of knowledge or health literacy",
+      "Strong family support networks",
+      "Free local transportation access",
+      "Plain-language educational tools"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 lists lack of knowledge or health literacy as the first barrier."
+  },
+  {
+    "id": 114,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "True or False: Demonstration and return-demonstration should be used when teaching practical skills.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 27 explicitly recommends using demonstration and return-demonstration for practical skills."
+  },
+  {
+    "id": 115,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "True or False: Nurses should involve family or support networks with the person's permission to reduce barriers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 33 lists involving family or support networks with the person's permission."
+  },
+  {
+    "id": 116,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "True or False: Sleep and rest is excluded from the priority areas for health promotion on Slide 29.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Sleep and rest (healthy routines and adequate recovery) is explicitly listed on Slide 29."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which priority area for health promotion emphasizes movement suited to age, ability, and health status?",
+    "options": [
+      "Physical activity",
+      "Sleep and rest",
+      "Personal hygiene",
+      "Mental well-being"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines Physical activity as movement suited to age, ability, and health status."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which priority area includes stress management, supportive relationships, and help-seeking?",
+    "options": [
+      "Mental well-being",
+      "Environmental health",
+      "Personal hygiene",
+      "Tobacco prevention"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines Mental well-being as stress management, supportive relationships, and help-seeking."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which interventions are listed under tobacco prevention/cessation on Slide 29?",
+    "options": [
+      "Education, brief advice, and referral when needed",
+      "Surgery, inpatient isolation, and bed rest",
+      "Blood glucose screening and vision checks",
+      "Balanced hydration and daily oral hygiene"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 lists education, brief advice, and referral when needed under tobacco prevention/cessation."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which priority area covers clean water, safe housing, air quality, and workplace safety?",
+    "options": [
+      "Environmental health",
+      "Physical activity",
+      "Personal hygiene",
+      "Nutrition"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 defines Environmental health as clean water, safe housing, air quality, and workplace safety."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which final step in patient teaching is listed after evaluating understanding on Slide 27?",
+    "options": [
+      "Document education as appropriate",
+      "Prescribe a new medication regimen",
+      "Transfer the patient to another ward",
+      "Discard the patient's learning plan"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 ends with: Evaluate understanding and document education as appropriate."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is a financial or resource-related barrier to health promotion listed on Slide 32?",
+    "options": [
+      "Financial limitations and food insecurity",
+      "High health literacy and strong motivation",
+      "Accessible interpreters and visual aids",
+      "Culturally respectful communication styles"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 explicitly names financial limitations and food insecurity as barriers."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which social or belief-related barrier is listed on Slide 32?",
+    "options": [
+      "Cultural beliefs, stigma, or misinformation",
+      "Adequate sleep and daily recovery routines",
+      "Workplace safety and clean air quality",
+      "Active participation during clinic visits"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 lists cultural beliefs, stigma, or misinformation as barriers."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which access-related barrier is mentioned on Slide 32?",
+    "options": [
+      "Limited access to healthcare, transport, or safe activity spaces",
+      "Excessive community resources and free local gyms",
+      "Frequent follow-up visits with nursing educators",
+      "One-to-one teaching with return-demonstration"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 lists limited access to healthcare, transport, or safe activity spaces."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which personal circumstance barrier is listed alongside time pressures on Slide 32?",
+    "options": [
+      "Caregiving responsibilities or low confidence",
+      "Genetic mutations or blood type differences",
+      "Oral hygiene or clean drinking water",
+      "Routine immunization or cancer screening"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 groups time pressures, caregiving responsibilities, or low confidence."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which communication-related barriers are listed on Slide 32?",
+    "options": [
+      "Language, disability, or communication barriers",
+      "Age, height, or weight variations",
+      "Financial wealth or excess free time",
+      "Strong literacy or active questioning"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 32 lists language, disability, or communication barriers."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "According to Slide 33, how should nurses set goals to help reduce barriers?",
+    "options": [
+      "Agree on small steps that fit the person's routine and resources",
+      "Demand immediate major lifestyle overhauls on day one",
+      "Assign identical goals to every patient in the clinic",
+      "Ignore the patient's daily schedule and financial limits"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 instructs nurses to agree on small steps that fit the person's routine and resources."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What tool should nurses use when language or disability creates a communication barrier?",
+    "options": [
+      "Interpreters or accessible materials",
+      "Faster speech and louder volume",
+      "Complex medical jargon handouts",
+      "Written notes in English only"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 recommends using interpreters or accessible materials when needed."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What should nurses do during follow-up to help reduce barriers to health promotion?",
+    "options": [
+      "Follow up, reinforce progress, and revise the plan together",
+      "End all contact after the initial teaching session is done",
+      "Scold the patient if they failed to meet every objective",
+      "Refuse to modify the original plan under any circumstance"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 states: follow up, reinforce progress, and revise the plan together."
+  },
+  {
+    "id": 130,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Encouraging active participation and inviting questions is a principle of effective patient teaching.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 27 lists inviting questions and encouraging active participation."
+  },
+  {
+    "id": 131,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Using culturally respectful, plain-language communication is a recommended way for nurses to reduce barriers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 33 lists culturally respectful, plain-language communication as the first strategy."
+  },
+  {
+    "id": 132,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: A nurse acting as a collaborator works strictly alone without involving families or other health professionals.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 28 defines the Collaborator role as coordinating with families and health professionals."
+  },
+  {
+    "id": 133,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "True or False: Connecting people with community resources and appropriate services helps reduce barriers to health promotion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 33 explicitly recommends connecting people with community resources and appropriate services."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "After teaching a patient about low-sodium meals, the nurse asks, 'Can you tell me in your own words three foods you will avoid?' Which principle from Slide 27 is demonstrated?",
+    "options": [
+      "Using the teach-back method",
+      "Setting ten learning objectives",
+      "Using return-demonstration",
+      "Using medical jargon terms"
+    ],
+    "answer": 0,
+    "explanation_en": "Asking the patient to explain key points in their own words is the teach-back method (Slide 27)."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse shows a patient how to check their blood glucose and then watches the patient perform the finger-stick correctly. Which principle is this?",
+    "options": [
+      "Demonstration and return-demonstration",
+      "Teach-back verbal summary only",
+      "Group discussion and peer sharing",
+      "Culturally respectful advocacy"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 27 recommends demonstration and return-demonstration for practical skills."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse speaks up to ensure an uninsured patient receives equitable access to a free community vaccination clinic. Which nursing role from Slide 28 is being fulfilled?",
+    "options": [
+      "Advocate",
+      "Role model",
+      "Educator",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Promoting access, dignity, and patient rights defines the Advocate role (Slide 28)."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse consistently practices proper hand hygiene and takes healthy walking breaks in front of patients. Which nursing role is demonstrated?",
+    "options": [
+      "Role model",
+      "Advocate",
+      "Collaborator",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Demonstrating safe and healthy practices defines the Role model role (Slide 28)."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse works with a dietitian, social worker, and the patient's spouse to design a home nutrition plan. Which nursing role is this?",
+    "options": [
+      "Collaborator",
+      "Role model",
+      "Care provider",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "Coordinating with families and health professionals defines the Collaborator role (Slide 28)."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse listens empathetically as a smoker weighs the pros and cons of quitting and supports their decision to try nicotine patches. Which role is most prominent?",
+    "options": [
+      "Counselor",
+      "Advocate",
+      "Role model",
+      "Care provider"
+    ],
+    "answer": 0,
+    "explanation_en": "Supporting informed decisions and behavior change defines the Counselor role (Slide 28)."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse adminsters a routine childhood vaccine and provides gentle supportive comfort during the clinic visit. Which role is being performed?",
+    "options": [
+      "Care provider",
+      "Collaborator",
+      "Advocate",
+      "Role model"
+    ],
+    "answer": 0,
+    "explanation_en": "Delivering preventive and supportive care defines the Care provider role (Slide 28)."
+  },
+  {
+    "id": 141,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A single mother working two jobs tells the nurse she has no time to cook elaborate healthy meals. What is the best barrier-reduction approach from Slide 33?",
+    "options": [
+      "Agree on small steps that fit her routine and resources",
+      "Insist she cook three fresh meals from scratch every day",
+      "End the session because she lacks sufficient motivation",
+      "Provide a complex textbook on nutritional biochemistry"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 advises agreeing on small steps that fit the person's routine and resources."
+  },
+  {
+    "id": 142,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient who speaks a different primary language is scheduled for discharge teaching. What should the nurse do first to reduce this barrier?",
+    "options": [
+      "Arrange an interpreter or accessible translated materials",
+      "Speak English louder and point at the written brochure",
+      "Ask a random waiting-room visitor to translate verbally",
+      "Skip teaching and hope the patient reads it later"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 recommends using interpreters or accessible materials when needed."
+  },
+  {
+    "id": 143,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with food insecurity cannot afford the fresh vegetables recommended during a nutrition visit. Which strategy from Slide 33 directly addresses this barrier?",
+    "options": [
+      "Connect the patient with community resources and appropriate services",
+      "Tell the patient to work extra hours to afford groceries",
+      "Ignore the financial barrier and repeat the diet list",
+      "Document the patient as non-compliant without follow-up"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 states nurses should connect people with community resources and appropriate services."
+  },
+  {
+    "id": 144,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse wants to involve a patient's adult daughter in health promotion planning. What ethical requirement is explicitly stated on Slide 33?",
+    "options": [
+      "Obtain the person's permission first",
+      "Require the daughter to pay the clinic bill",
+      "Exclude the patient from the conversation",
+      "Only involve family if the patient is a minor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 states: involve family or support networks with the person's permission."
+  },
+  {
+    "id": 145,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An elderly patient with arthritis wants to start exercising. How should the nurse apply the Slide 29 priority area for physical activity?",
+    "options": [
+      "Recommend movement suited to age, ability, and health status",
+      "Prescribe intense daily sprinting regardless of joint pain",
+      "Advise complete bed rest to avoid any physical exertion",
+      "Ignore their arthritis and assign standard youth workouts"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 specifies movement suited to age, ability, and health status."
+  },
+  {
+    "id": 146,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient misses a scheduled follow-up goal due to caregiving responsibilities. According to Slide 33, what is the nurse's best next step?",
+    "options": [
+      "Reinforce any progress made and revise the plan together",
+      "Discharge the patient immediately from health education",
+      "Repeat the exact same unrealistic plan without changes",
+      "Blame the patient's family for causing poor outcomes"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 33 advises to follow up, reinforce progress, and revise the plan together."
+  },
+  {
+    "id": 147,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which of the following pairs correctly matches a Slide 29 priority area with its specific examples?",
+    "options": [
+      "Environmental health: clean water, safe housing, air quality, workplace safety",
+      "Personal hygiene: stress management, supportive relationships, help-seeking",
+      "Mental well-being: balanced food choices, food safety, and hydration",
+      "Nutrition: hand hygiene, oral care, skin care, and sanitation"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 29 matches Environmental health with clean water, safe housing, air quality, and workplace safety."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: Setting five to six learning objectives per session is recommended on Slide 27 to maximize information delivery.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 27 recommends setting one or two realistic learning objectives."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: A nurse should avoid unnecessary medical jargon even when teaching educated adult patients.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 27 lists using clear, simple language and avoiding unnecessary medical jargon as a core principle."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "True or False: Cultural beliefs, stigma, and misinformation are recognized as barriers to health promotion on Slide 32.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 32 explicitly lists cultural beliefs, stigma, or misinformation as barriers."
   }
 ]
