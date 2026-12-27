@@ -3,2040 +3,680 @@
     "id": 1,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the preparer credited on C10 Body Mechanics?",
+    "question_en": "Which structures are explicitly included in the lecture's definition of body mechanics?",
     "options": [
-      "Assist. lec / Asmaa Ahmed",
-      "Dr. Fady Magdy Fathy",
-      "Amira Heyday",
-      "Dr. Mona Ali"
+      "Bones, joints, muscles, and ligaments",
+      "Bones, cartilage, tendons, and nerves",
+      "Joints, fascia, arteries, and ligaments",
+      "Muscles, tendons, vertebrae, and discs"
     ],
     "answer": 0,
-    "explanation_en": "Page 1 credits Assist. lec / Asmaa Ahmed."
+    "explanation_en": "The lecture defines body mechanics as the coordinated and efficient use of bones, joints, muscles, and ligaments."
   },
   {
     "id": 2,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which structures are coordinated in Body Mechanics?",
+    "question_en": "What is the primary goal of body alignment or posture according to the lecture?",
     "options": [
-      "Bones, joints, muscles, ligaments",
-      "Nerves, arteries, veins, fascia",
-      "Cartilage, tendons, skin, enamel",
-      "Lymph, marrow, pleura, dura"
+      "Musculoskeletal balance and healthy physiology",
+      "Maximum joint hyperextension and speed",
+      "Increased thoracic flexion and resistance",
+      "Reduced oxygen demand during immobilization"
     ],
     "answer": 0,
-    "explanation_en": "Definition lists bones, joints, muscles, and ligaments."
+    "explanation_en": "Body alignment or posture permits optimal musculoskeletal balance and operation and promotes healthy physiologic functioning."
   },
   {
     "id": 3,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the approximate level of the center of gravity?",
+    "question_en": "Which item is listed as a purpose for using proper body mechanics?",
     "options": [
-      "Second sacral vertebra",
-      "First cervical vertebra",
-      "Twelfth thoracic vertebra",
-      "Fifth lumbar vertebra"
+      "Promote comfort",
+      "Increase joint laxity",
+      "Accelerate ambulation",
+      "Eliminate bed rest"
     ],
     "answer": 0,
-    "explanation_en": "Center of gravity is in the pelvis near S2."
+    "explanation_en": "Promoting comfort is explicitly listed among the purposes of proper body mechanics."
   },
   {
     "id": 4,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which line passes through center of gravity and base?",
+    "question_en": "Where is the center of gravity located in the human body?",
     "options": [
-      "Line of gravity",
-      "Axis of rotation",
-      "Midclavicular line",
-      "Sagittal plane"
+      "Pelvis near the second sacral vertebra",
+      "Thorax near the fourth thoracic vertebra",
+      "Abdomen near the third lumbar vertebra",
+      "Neck near the seventh cervical vertebra"
     ],
     "answer": 0,
-    "explanation_en": "Line of gravity is an imaginary vertical line through COG and BOS."
+    "explanation_en": "The lecture states the center of gravity is in the pelvis about the level of the second sacral vertebra."
   },
   {
     "id": 5,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which area provides stability under an object?",
+    "question_en": "Which imaginary line passes through both the center of gravity and the base of support?",
     "options": [
-      "Base of support",
-      "Center of mass",
-      "Fulcrum point",
-      "Lever arm"
+      "Line of gravity",
+      "Axis of rotation",
+      "Plane of motion",
+      "Fulcrum vector"
     ],
     "answer": 0,
-    "explanation_en": "Base of support is the area at the base of an object."
+    "explanation_en": "The line of gravity is an imaginary vertical line passing through the center of gravity and base of support."
   },
   {
     "id": 6,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which posture defect is labeled in Figure 2?",
+    "question_en": "How does a wider base of support affect an object's stability?",
     "options": [
-      "Lumbar lordosis",
-      "Cervical scoliosis",
-      "Pelvic torsion",
-      "Femoral anteversion"
+      "It increases stability",
+      "It decreases stability",
+      "It reverses balance",
+      "It leaves it unchanged"
     ],
     "answer": 0,
-    "explanation_en": "Figure 2 labels Sway Back / Lumbar Lordosis, Kyphosis, Forward Head."
+    "explanation_en": "Principle 1 states that the wider the base of support, the greater the stability of an object."
   },
   {
     "id": 7,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which thoracic curve defect is shown in Figure 2?",
+    "question_en": "How does a lower center of gravity affect an object's stability?",
     "options": [
-      "Thoracic kyphosis",
-      "Lumbar scoliosis",
-      "Sacral rotation",
-      "Coxa vara"
+      "It increases stability",
+      "It decreases stability",
+      "It shifts equilibrium",
+      "It has no effect"
     ],
     "answer": 0,
-    "explanation_en": "Figure 2 labels Thoracic Kyphosis."
+    "explanation_en": "Principle 2 states that the lower the center of gravity, the greater the stability of an object."
   },
   {
     "id": 8,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which head alignment issue is shown in Figure 2?",
+    "question_en": "Which muscle groups should provide power when lifting a load from the floor?",
     "options": [
-      "Forward head",
-      "Retroverted jaw",
-      "Lateral tilt",
-      "Elevated clavicle"
+      "Leg and hip muscles",
+      "Neck and shoulder muscles",
+      "Lumbar and thoracic muscles",
+      "Forearm and wrist muscles"
     ],
     "answer": 0,
-    "explanation_en": "Figure 2 labels Forward Head."
+    "explanation_en": "Principle 3 instructs flexing the knees, stooping down, keeping the back straight, and lifting with leg and hip muscles."
   },
   {
     "id": 9,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which muscle group powers lifting from the floor?",
+    "question_en": "Why should a carried load be kept close to the body?",
     "options": [
-      "Leg and hip muscles",
-      "Lumbar erector spinae",
-      "Deltoid and trapezius",
-      "Intercostal muscles"
+      "Reduces back muscle strain",
+      "Increases stride length",
+      "Lowers footstool height",
+      "Speeds up turning"
     ],
     "answer": 0,
-    "explanation_en": "Principle 3 states lift using leg and hip muscles for power."
+    "explanation_en": "Keeping a load close keeps the center of gravity over the base of support and reduces back muscle strain."
   },
   {
     "id": 10,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which action is easier than lifting an object?",
+    "question_en": "Which hand-related rule applies when moving a load?",
     "options": [
-      "Pulling or pushing",
-      "Twisting or jerking",
-      "Stooping or arching",
-      "Dropping or tossing"
+      "Use whole hand muscles",
+      "Grip with fingertips only",
+      "Pinch with thumb tips",
+      "Hook with index fingers"
     ],
     "answer": 0,
-    "explanation_en": "Principle 7 states it is easier to pull, push, or roll than lift."
+    "explanation_en": "Principle 5 notes that hand muscles are larger and stronger than finger muscles, so use the hand rather than fingers."
   },
   {
     "id": 11,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which hand grip is preferred over fingers alone?",
+    "question_en": "How do you prevent abnormal twisting of the spine during movement?",
     "options": [
-      "Whole hand grip",
-      "Index pinch grip",
-      "Thumb hook grip",
-      "Wrist lock grip"
+      "Face the movement direction",
+      "Rotate only the shoulders",
+      "Pivot on one heel",
+      "Keep the chin elevated"
     ],
     "answer": 0,
-    "explanation_en": "Principle 5 advises using the hand rather than just fingers."
+    "explanation_en": "Principle 6 states that facing the direction of movement prevents abnormal twisting of the spine."
   },
   {
     "id": 12,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which movement quality should replace jerky motion?",
+    "question_en": "Which action is easier than lifting an object according to the lecture?",
     "options": [
-      "Smooth and coordinated",
-      "Rapid and ballistic",
-      "Staccato and stiff",
-      "Pendular and loose"
+      "Pulling, pushing, or rolling",
+      "Swinging, tossing, or jerking",
+      "Carrying at arm's length",
+      "Pivoting at the waist"
     ],
     "answer": 0,
-    "explanation_en": "Principle 8 states movements should be smooth and coordinated."
+    "explanation_en": "Principle 7 states it is easier to pull, push, or roll an object than to lift it."
   },
   {
     "id": 13,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which standing head position promotes stability?",
+    "question_en": "How should body movements be performed during nursing care?",
     "options": [
-      "Head high, chin down",
-      "Head tilted backward",
-      "Chin tucked to chest",
-      "Ear rotated left"
+      "Smooth and coordinated",
+      "Rapid and jerky",
+      "Abrupt and locked",
+      "Uneven and forceful"
     ],
     "answer": 0,
-    "explanation_en": "Proper standing A.a: head high, chin pointed slightly downward."
+    "explanation_en": "Principle 8 states that movements should be smooth and coordinated rather than jerky."
   },
   {
     "id": 14,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which standing knee position promotes comfort?",
+    "question_en": "How does work height affect bending at the waist?",
     "options": [
-      "Straight but relaxed",
-      "Hyperextended locked",
-      "Deeply squatted",
-      "Internally rotated"
+      "Avoids excessive bending",
+      "Increases lumbar lordosis",
+      "Requires locked knees",
+      "Narrows the stance"
     ],
     "answer": 0,
-    "explanation_en": "Proper standing A.d: knees straight but relaxed."
+    "explanation_en": "Principle 11 advises keeping work at a comfortable height to avoid excessive bending at the waist."
   },
   {
     "id": 15,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which standing foot position maintains stability?",
+    "question_en": "What helps reduce fatigue during prolonged physical tasks?",
     "options": [
-      "Slightly apart, forward",
-      "Crossed at ankles",
-      "Heels touching, toes out",
-      "Wide lunge stance"
+      "Alternating rest and activity",
+      "Holding breath while lifting",
+      "Standing with locked knees",
+      "Avoiding posture changes"
     ],
     "answer": 0,
-    "explanation_en": "Proper standing A.e: feet slightly apart, toes pointed straight ahead."
+    "explanation_en": "Principle 12 states that alternating periods of rest and activity helps reduce fatigue."
   },
   {
     "id": 16,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which foot strike starts a proper walking stride?",
+    "question_en": "In proper standing, how should the knees be positioned?",
     "options": [
-      "Heel first",
-      "Big toe first",
-      "Instep flat",
-      "Medial arch"
+      "Straight but relaxed",
+      "Locked in hyperextension",
+      "Deeply flexed at ninety",
+      "Rotated inward together"
     ],
     "answer": 0,
-    "explanation_en": "Proper walking B.b: heel first, then outside sole, then forefoot."
+    "explanation_en": "Proper standing instructs keeping the knees straight but relaxed to promote comfort."
   },
   {
     "id": 17,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which arm motion occurs during proper walking?",
+    "question_en": "In proper sitting, what should be supported as far as the knee curve?",
     "options": [
-      "Swing arms easily",
-      "Clasp hands behind",
-      "Lock arms at sides",
-      "Cross arms tightly"
+      "Thighs on seat",
+      "Heels on footrest",
+      "Elbows on armrests",
+      "Calves on edge"
     ],
     "answer": 0,
-    "explanation_en": "Proper walking B.c: swing your arms easily as you walk."
+    "explanation_en": "Proper sitting requires thighs supported by the chair seat as far as the curve of the knees."
   },
   {
     "id": 18,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which surface supports reaching above shoulder level?",
+    "question_en": "Which mattress type is recommended for proper body alignment while lying down?",
     "options": [
-      "Wide-base footstool",
-      "Swivel office chair",
-      "Stacked pillows",
-      "Narrow bed rail"
+      "Firm equal-support mattress",
+      "Soft sagging mattress",
+      "Overstuffed water cushion",
+      "Inclined foam wedge"
     ],
     "answer": 0,
-    "explanation_en": "Section 3.A.b: stand with wide base of support on footstool."
+    "explanation_en": "The lecture advises sleeping on a firm mattress that supports all body parts equally."
   },
   {
     "id": 19,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which chair edge clearance protects the popliteal artery?",
+    "question_en": "Which patient/staff harm is listed under the importance of proper body mechanics?",
     "options": [
-      "Curve of the knees",
-      "Mid-calf level",
-      "Mid-gluteal fold",
-      "Ankle malleolus"
+      "Injury to the patient",
+      "Dehydration from sweating",
+      "Hypertension from exertion",
+      "Visual strain from glare"
     ],
     "answer": 0,
-    "explanation_en": "Section 4.2: thighs supported as far as curve of the knees."
+    "explanation_en": "The lecture lists preventing excessive fatigue, muscle strains/tears, skeletal injuries, and injury to the patient."
   },
   {
     "id": 20,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which feet position is part of proper sitting?",
+    "question_en": "In proper sitting, how should the feet be positioned?",
     "options": [
-      "Feet flat on floor",
-      "Legs crossed tightly",
-      "Toes hooked under",
-      "Heels suspended"
+      "Flat on the floor",
+      "Tucked under thighs",
+      "Crossed at ankles",
+      "Raised on tiptoes"
     ],
     "answer": 0,
-    "explanation_en": "Section 4.3: sit with feet flat on the floor."
+    "explanation_en": "Proper sitting includes sitting with feet flat on the floor to maintain comfort."
   },
   {
     "id": 21,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which mattress type maintains body alignment?",
+    "question_en": "Body alignment is also referred to in the lecture as posture.",
     "options": [
-      "Firm equal-support",
-      "Soft sagging foam",
-      "Overinflated air",
-      "Folded spring"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Section 5.a: sleep on a firm mattress supporting all parts equally."
+    "explanation_en": "The lecture defines 'Body alignment or posture' together as alignment permitting optimal musculoskeletal balance."
   },
   {
     "id": 22,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which complication is prevented when rising from bed?",
+    "question_en": "A base of support provides stability especially when the line of gravity passes through it.",
     "options": [
-      "Orthostatic hypotension",
-      "Deep vein thrombosis",
-      "Pulmonary edema",
-      "Hypoglycemia"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Section 5.b: rising steps prevent orthostatic hypotension."
+    "explanation_en": "The lecture defines the base of support as providing stability especially when the line of gravity passes through it."
   },
   {
     "id": 23,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which item is NOT in the 4-item importance list?",
+    "question_en": "It requires more energy to keep an object moving than to start and stop it.",
     "options": [
-      "Joint hypertrophy",
-      "Excessive fatigue",
-      "Muscle strains",
-      "Patient injury"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Importance lists fatigue, strains/tears, skeletal injuries, patient injury."
+    "answer": 1,
+    "explanation_en": "Principle 9 states that less energy or force is required to keep an object moving than to start and stop it."
   },
   {
     "id": 24,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which section covers how to sit and stand?",
+    "question_en": "When rising from bed, swinging the legs off and pushing with both arms prevents orthostatic hypotension.",
     "options": [
-      "Procedure (4)",
-      "Definition (1)",
-      "References (9)",
-      "Appendix (8)"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Outlines list steps for sitting, standing, and reaching."
+    "explanation_en": "The lecture explicitly cites preventing orthostatic hypotension as the rationale for that rising technique."
   },
   {
     "id": 25,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which quiz part in C10 contains 5 MCQs?",
+    "question_en": "A sagging mattress promotes healthy spinal alignment and prevents backache.",
     "options": [
-      "Part I",
-      "Part II",
-      "Part III",
-      "Part IV"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Page 7 titles Part I: 5 MCQs."
+    "answer": 1,
+    "explanation_en": "The lecture states that a sagging mattress causes backache and poor body alignment."
   },
   {
     "id": 26,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which quiz part in C10 contains 5 True/False items?",
+    "difficulty": "medium",
+    "question_en": "Which pair of purposes appears together in the lecture's body mechanics objectives?",
     "options": [
-      "Part II",
-      "Part I",
-      "Part III",
-      "Part IV"
+      "Save effort, time, and energy",
+      "Maximize speed and torque",
+      "Eliminate assistive devices",
+      "Strengthen ligaments only"
     ],
     "answer": 0,
-    "explanation_en": "Page 7 titles Part II: 5 True/False."
+    "explanation_en": "One stated purpose of proper body mechanics is to save effort, time, and energy."
   },
   {
     "id": 27,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which quiz part in C10 contains essay questions?",
+    "difficulty": "medium",
+    "question_en": "How does carrying a load close to the body alter mechanical equilibrium?",
     "options": [
-      "Part III",
-      "Part I",
-      "Part II",
-      "Part IV"
+      "Keeps gravity over base",
+      "Elevates sacral vertebra",
+      "Widens lumbar lordosis",
+      "Locks knee extension"
     ],
     "answer": 0,
-    "explanation_en": "Page 8 titles Part III: Essay Questions."
+    "explanation_en": "Principle 4 explains that holding a load close keeps the center of gravity over the base of support."
   },
   {
     "id": 28,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part I #2 in C10?",
+    "difficulty": "medium",
+    "question_en": "What is the rationale for tightening abdominal muscles during proper standing?",
     "options": [
-      "Pelvis near S2",
-      "In the head",
-      "In the chest",
-      "In the knee"
+      "Maintain good back posture",
+      "Increase forefoot strike",
+      "Lower stool clearance",
+      "Shorten arm swing"
     ],
     "answer": 0,
-    "explanation_en": "Part I #2 answer is c: pelvis about level of second sacral vertebra."
+    "explanation_en": "The procedure table lists tightening abdominal muscles to maintain good back posture."
   },
   {
     "id": 29,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part I #3 in C10?",
+    "difficulty": "medium",
+    "question_en": "In proper standing, how should the head and chin be positioned?",
     "options": [
-      "Greater stability",
-      "Less stability",
-      "No effect",
-      "Imbalance"
+      "Head high, chin slightly down",
+      "Head tilted, chin raised high",
+      "Chin tucked to sternum",
+      "Head rotated toward side"
     ],
     "answer": 0,
-    "explanation_en": "Part I #3 answer is b: greater the stability."
+    "explanation_en": "Proper standing directs standing erect with the head high and the chin pointed slightly downward."
   },
   {
     "id": 30,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part II #1 in C10?",
+    "difficulty": "medium",
+    "question_en": "What is the proper foot-strike sequence during a stride in proper walking?",
     "options": [
-      "True (T)",
-      "False (F)",
-      "Uncertain",
-      "Not stated"
+      "Heel, outside sole, forefoot",
+      "Forefoot, heel, inner arch",
+      "Toes, medial sole, heel",
+      "Flat sole, heel, toes"
     ],
     "answer": 0,
-    "explanation_en": "Part II #1 marks Line of gravity definition as T."
+    "explanation_en": "Proper walking describes pushing forward with the back foot: heel first, then outside of sole, then forefoot."
   },
   {
     "id": 31,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part II #2 in C10?",
+    "difficulty": "medium",
+    "question_en": "Why should a nurse swing the arms easily while walking?",
     "options": [
-      "False (F)",
-      "True (T)",
-      "Uncertain",
-      "Not stated"
+      "Maintain stability during stride",
+      "Reduce hip abduction",
+      "Prevent knee flexion",
+      "Avoid lumbar support"
     ],
     "answer": 0,
-    "explanation_en": "Part II #2 marks lifting easier than pulling as F."
+    "explanation_en": "In the proper walking table, swinging arms easily is paired with the rationale to maintain stability."
   },
   {
     "id": 32,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part II #3 in C10?",
+    "difficulty": "medium",
+    "question_en": "When lifting an object above shoulder level, what is the purpose of placing one foot forward?",
     "options": [
-      "False (F)",
-      "True (T)",
-      "Uncertain",
-      "Not stated"
+      "Maintain body stability",
+      "Shorten reach distance",
+      "Prevent footstool slip",
+      "Eliminate knee bend"
     ],
     "answer": 0,
-    "explanation_en": "Part II #3 marks carrying load far away as F."
+    "explanation_en": "Standing on a footstool decreases reach distance, while placing one foot forward maintains stability."
   },
   {
     "id": 33,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part II #4 in C10?",
+    "difficulty": "medium",
+    "question_en": "What is the stated rationale for stepping off a stool or ladder after reaching a high object?",
     "options": [
-      "False (F)",
-      "True (T)",
-      "Uncertain",
-      "Not stated"
+      "Avoid back strain",
+      "Lower center of gravity",
+      "Increase stride rhythm",
+      "Widen base of support"
     ],
     "answer": 0,
-    "explanation_en": "Part II #4 marks sagging mattress helping alignment as F."
+    "explanation_en": "Step (e) for lifting above shoulder level states stepping off the stool or ladder to avoid back strain."
   },
   {
     "id": 34,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which answer is given for Part II #5 in C10?",
+    "difficulty": "medium",
+    "question_en": "How does the lecture's low-level lift differ from the general floor-lifting principle?",
     "options": [
-      "True (T)",
-      "False (F)",
-      "Uncertain",
-      "Not stated"
+      "Allows slightly bent back",
+      "Requires locked knees",
+      "Eliminates foot spacing",
+      "Uses fingers to grasp"
     ],
     "answer": 0,
-    "explanation_en": "Part II #5 marks rising steps preventing orthostatic hypotension as T."
+    "explanation_en": "For lifting below waist level (low level), the lecture states flexing knees while keeping the back slightly bent."
   },
   {
     "id": 35,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which principle links wider base to balance?",
+    "difficulty": "medium",
+    "question_en": "What vascular risk is prevented by supporting thighs only up to the knee curve when sitting?",
     "options": [
-      "Principle 1",
-      "Principle 5",
-      "Principle 9",
-      "Principle 12"
+      "Popliteal artery pressure",
+      "Carotid sinus compression",
+      "Subclavian thrombosis",
+      "Femoral aneurysm rupture"
     ],
     "answer": 0,
-    "explanation_en": "Principle 1: wider base of support gives greater stability."
+    "explanation_en": "The sitting procedure explicitly cites preventing pressure on the popliteal artery."
   },
   {
     "id": 36,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which principle links lower COG to balance?",
+    "difficulty": "medium",
+    "question_en": "When sitting for a long time, which combined recommendation does the lecture give?",
     "options": [
-      "Principle 2",
-      "Principle 4",
-      "Principle 8",
-      "Principle 11"
+      "Firm chair, frequent shifts",
+      "Soft couch, fixed posture",
+      "High stool, crossed legs",
+      "Reclined seat, no breaks"
     ],
     "answer": 0,
-    "explanation_en": "Principle 2: lower center of gravity gives greater stability."
+    "explanation_en": "The lecture advises choosing a firm, erect chair and changing position frequently during prolonged sitting."
   },
   {
     "id": 37,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which principle addresses resting periods?",
+    "difficulty": "medium",
+    "question_en": "Which postural deviations are labeled in Figure 2 of the lecture?",
     "options": [
-      "Principle 12",
-      "Principle 3",
-      "Principle 6",
-      "Principle 10"
+      "Lordosis, kyphosis, forward head",
+      "Scoliosis, genu varum, pes planus",
+      "Kyphosis, coxa vara, torticollis",
+      "Lordosis, genu valgum, equinus"
     ],
     "answer": 0,
-    "explanation_en": "Principle 12: alternating rest and activity reduces fatigue."
+    "explanation_en": "Figure 2 displays sway back (lumbar lordosis), thoracic kyphosis, forward head, and good posture."
   },
   {
     "id": 38,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which principle addresses work height?",
+    "difficulty": "medium",
+    "question_en": "Which principle directly contrasts using arm and leg muscles against back muscles?",
     "options": [
-      "Principle 11",
-      "Principle 2",
-      "Principle 7",
-      "Principle 9"
+      "Maximize limbs, minimize back",
+      "Equalize trunk and wrist",
+      "Prioritize spine over hips",
+      "Rely on shoulder momentum"
     ],
     "answer": 0,
-    "explanation_en": "Principle 11: comfortable height avoids excessive waist bending."
+    "explanation_en": "Principle 10 states to use arm and leg muscles as much as possible and back muscles as little as possible."
   },
   {
     "id": 39,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which principle addresses facing movement?",
+    "difficulty": "medium",
+    "question_en": "In proper standing, what are the chest and shoulder cues?",
     "options": [
-      "Principle 6",
-      "Principle 1",
-      "Principle 5",
-      "Principle 12"
+      "Chest out, shoulders back",
+      "Chest sunken, shoulders rounded",
+      "Chest elevated, shoulders shrugged",
+      "Chest braced, shoulders forward"
     ],
     "answer": 0,
-    "explanation_en": "Principle 6: facing direction prevents abnormal spine twisting."
+    "explanation_en": "Proper standing instructs moving the chest out slightly and the shoulders back for more stability."
   },
   {
     "id": 40,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which term means optimal musculoskeletal balance?",
+    "difficulty": "medium",
+    "question_en": "Which rationale is given for standing on a footstool with a wide base when reaching high?",
     "options": [
-      "Body alignment",
-      "Base of support",
-      "Line of gravity",
-      "Lever momentum"
+      "Decreases reach distance",
+      "Prevents orthostasis",
+      "Relieves popliteal load",
+      "Strengthens finger grip"
     ],
     "answer": 0,
-    "explanation_en": "Definition defines body alignment/posture this way."
+    "explanation_en": "The lecture notes that standing with a wide base on a footstool decreases the distance to reach the object."
   },
   {
     "id": 41,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Body mechanics involves coordinated use of bones, joints, muscles, and ligaments.",
+    "difficulty": "medium",
+    "question_en": "In proper walking, feet should be kept parallel and close to each other to maintain balance.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Page 1 defines body mechanics this way."
+    "explanation_en": "The proper walking table lists keeping feet parallel and close to each other to maintain balance."
   },
   {
     "id": 42,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "The center of gravity is located in the skull.",
+    "difficulty": "medium",
+    "question_en": "Smooth, coordinated reaching prevents instability of the body when lifting above shoulder level.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. It is in the pelvis near the second sacral vertebra."
+    "answer": 0,
+    "explanation_en": "Step (d) of high-level lifting states that smooth movements prevent instability of the body."
   },
   {
     "id": 43,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "A wider base of support increases stability.",
+    "difficulty": "medium",
+    "question_en": "In proper standing, feet should be placed far apart with toes pointed outward.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Principle 1 confirms this."
+    "answer": 1,
+    "explanation_en": "Proper standing instructs keeping feet slightly apart with toes pointed straight ahead."
   },
   {
     "id": 44,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "A lower center of gravity decreases stability.",
+    "difficulty": "medium",
+    "question_en": "Sitting with the back straight against the chair helps prevent back strain and provides stability.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Principle 2 states it increases stability."
+    "answer": 0,
+    "explanation_en": "Step 1 of proper sitting states sitting with a straight back against the chair for those rationales."
   },
   {
     "id": 45,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "It is easier to pull, push, or roll an object than to lift it.",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse prepares to retrieve an IV supply box from a shelf above shoulder height. Which sequence best follows the lecture?",
     "options": [
-      "True",
-      "False"
+      "Use stool, step forward, reach smoothly, step off",
+      "Lock knees, tiptoe high, twist trunk, pull down",
+      "Lean back, extend elbows, jerk box, pivot",
+      "Stand narrow, reach sideways, jump down, carry"
     ],
     "answer": 0,
-    "explanation_en": "True. Principle 7 confirms this."
+    "explanation_en": "The lecture specifies standing with a wide base on a footstool, placing one foot forward, reaching smoothly, and stepping off."
   },
   {
     "id": 46,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Alternating rest and activity reduces fatigue.",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During ambulation training, a student asks why the back foot pushes off in an even, rhythmic stride. Which answer aligns with the lecture?",
     "options": [
-      "True",
-      "False"
+      "Maintains stability across stride",
+      "Eliminates arm-swing momentum",
+      "Lowers sacral vertebra height",
+      "Increases popliteal compression"
     ],
     "answer": 0,
-    "explanation_en": "True. Principle 12 confirms this."
+    "explanation_en": "The proper walking table gives 'To maintain stability' as the rationale for pushing forward in an even, rhythmic stride."
   },
   {
     "id": 47,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Proper standing requires locking the knees in hyperextension.",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has been sitting on a deep, soft chair for two hours and reports lower-leg discomfort. Which nursing action is most directly supported by the lecture?",
     "options": [
-      "True",
-      "False"
+      "Move to firm chair, shift often",
+      "Elevate heels, keep spine rounded",
+      "Lock knees, lean far forward",
+      "Add soft cushion, stay still"
     ],
-    "answer": 1,
-    "explanation_en": "False. Knees should be straight but relaxed."
+    "answer": 0,
+    "explanation_en": "The lecture recommends a firm, erect chair with frequent position changes and thigh support up to the knee curve."
   },
   {
     "id": 48,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Sagging mattresses can cause backache and poor alignment.",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario most directly violates Principle 6 and Principle 9 simultaneously?",
     "options": [
-      "True",
-      "False"
+      "Twisting spine to halt cart",
+      "Squatting to lift close box",
+      "Stepping off stool after reach",
+      "Alternating rest and charting"
     ],
     "answer": 0,
-    "explanation_en": "True. Section 5.a confirms this."
+    "explanation_en": "Twisting the spine violates facing the direction of movement (Principle 6), and repeatedly stopping/starting increases force (Principle 9)."
   },
   {
     "id": 49,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Part III Q1 asks to define base of support and line of gravity.",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction is accurate between the lecture's two lifting procedures?",
     "options": [
-      "True",
-      "False"
+      "Floor uses legs; low-level bends slightly",
+      "Floor locks knees; low-level uses fingers",
+      "Floor twists trunk; low-level uses stool",
+      "Floor uses back; low-level omits balance"
     ],
     "answer": 0,
-    "explanation_en": "True. Page 8 lists both terms."
+    "explanation_en": "General floor lifting keeps the back straight using legs/hips, whereas low-level lifting flexes knees with a slightly bent back."
   },
   {
     "id": 50,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Part III Q2 asks to list 8 general principles.",
+    "difficulty": "hard",
+    "question_en": "According to the lecture's standing procedure, keeping knees relaxed promotes comfort while keeping feet slightly apart maintains stability.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Page 8 asks for 8 principles."
-  },
-  {
-    "id": 51,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why does carrying a load close to the body reduce back strain?",
-    "options": [
-      "Keeps COG centered",
-      "Lowers room temp",
-      "Shortens stride",
-      "Locks patella"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 4: keeps center of gravity over base of support."
-  },
-  {
-    "id": 52,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why is starting/stopping a load harder than keeping it moving?",
-    "options": [
-      "More force needed",
-      "Friction vanishes",
-      "Gravity reverses",
-      "Mass decreases"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 9: less energy is required to keep an object moving."
-  },
-  {
-    "id": 53,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which muscle usage rule matches Principle 10?",
-    "options": [
-      "Arms/legs, not back",
-      "Back, not legs",
-      "Neck, not hips",
-      "Wrists, not palms"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 10: use arm and leg muscles, back muscles as little as possible."
-  },
-  {
-    "id": 54,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which standing step maintains good back posture?",
-    "options": [
-      "Tighten abdominals",
-      "Protrude abdomen",
-      "Shrug shoulders",
-      "Tilt pelvis back"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper standing A.c: tighten abdominal muscles."
-  },
-  {
-    "id": 55,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which walking foot alignment supports balance?",
-    "options": [
-      "Parallel and close",
-      "Wide and splayed",
-      "Inverted heels",
-      "Tiptracking only"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper walking B.a: feet parallel and close to each other."
-  },
-  {
-    "id": 56,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why place one foot forward on a footstool when reaching high?",
-    "options": [
-      "Maintains stability",
-      "Raises ceiling",
-      "Reduces mass",
-      "Shortens arm"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 3.A.c: place one foot forward to maintain stability."
-  },
-  {
-    "id": 57,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why step off a stool or ladder after reaching high?",
-    "options": [
-      "Avoids back strain",
-      "Saves shoe tread",
-      "Lowers blood BP",
-      "Speeds charting"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 3.A.e: step off the stool or ladder to avoid back strain."
-  },
-  {
-    "id": 58,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which step in lifting below waist level differs from floor lifting?",
-    "options": [
-      "Back slightly bent",
-      "Back hyperextended",
-      "Feet crossed",
-      "Chin on chest"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.B.b: flex knees while keeping back slightly bent."
-  },
-  {
-    "id": 59,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why choose a firm erect chair for prolonged sitting?",
-    "options": [
-      "Maintains comfort",
-      "Increases swayback",
-      "Compresses vessels",
-      "Blocks airflow"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.4: choose firm erect chair and change position frequently."
-  },
-  {
-    "id": 60,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which rising-from-bed step directly counters orthostatic drops?",
-    "options": [
-      "Swing legs, push",
-      "Vault up rapidly",
-      "Hold breath hard",
-      "Twist trunk first"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 5.b: swing legs off edge and push with both arms."
-  },
-  {
-    "id": 61,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which error is shown in Part II #3's false statement?",
-    "options": [
-      "Holding load far",
-      "Using two hands",
-      "Wearing gloves",
-      "Walking slowly"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #3 corrects holding load far away to keeping it close."
-  },
-  {
-    "id": 62,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which posture cue pairs with 'chest out slightly'?",
-    "options": [
-      "Shoulders back",
-      "Elbows flared",
-      "Chin elevated",
-      "Hips abducted"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper standing A.b: chest out slightly and shoulders back."
-  },
-  {
-    "id": 63,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which posture cue pairs with 'heel first' in walking?",
-    "options": [
-      "Outside sole next",
-      "Arch slap first",
-      "Toe drag last",
-      "Pivot on heel"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper walking B.b: heel, outside part of sole, then forefoot."
-  },
-  {
-    "id": 64,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which purpose of body mechanics relates to 'safe effort'?",
-    "options": [
-      "Time/energy save",
-      "Bone ossification",
-      "Joint fusion",
-      "Muscle atrophy"
-    ],
-    "answer": 0,
-    "explanation_en": "Purposes list saving effort, time, and energy."
-  },
-  {
-    "id": 65,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which purpose of body mechanics relates to 'accurate movement'?",
-    "options": [
-      "Demonstrate motion",
-      "Increase friction",
-      "Raise heart rate",
-      "Restrict ROM"
-    ],
-    "answer": 0,
-    "explanation_en": "Purposes list demonstrating body movement accurately."
-  },
-  {
-    "id": 66,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which lifting error appears in Part I #4 distractor a?",
-    "options": [
-      "Bent back/straight",
-      "Stooped knees",
-      "Straight back",
-      "Hip drive"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #4 distractor a describes back bent and knees straight."
-  },
-  {
-    "id": 67,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which lifting error appears in Part I #4 distractor d?",
-    "options": [
-      "Twisting spine",
-      "Stooping down",
-      "Bracing core",
-      "Stepping wide"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #4 distractor d describes twisting the spine."
-  },
-  {
-    "id": 68,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which standing defect shifts the head anteriorly?",
-    "options": [
-      "Forward head",
-      "Lumbar lordosis",
-      "Thoracic kyphosis",
-      "Pelvic tilt"
-    ],
-    "answer": 0,
-    "explanation_en": "Figure 2 labels Forward Head separately from lumbar/thoracic curves."
-  },
-  {
-    "id": 69,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which standing defect exaggerates the lower-back curve?",
-    "options": [
-      "Lumbar lordosis",
-      "Thoracic kyphosis",
-      "Forward head",
-      "Cervical tilt"
-    ],
-    "answer": 0,
-    "explanation_en": "Figure 2 labels Sway Back / Lumbar Lordosis."
-  },
-  {
-    "id": 70,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which standing defect exaggerates upper-back rounding?",
-    "options": [
-      "Thoracic kyphosis",
-      "Lumbar lordosis",
-      "Forward head",
-      "Sacral curve"
-    ],
-    "answer": 0,
-    "explanation_en": "Figure 2 labels Thoracic Kyphosis."
-  },
-  {
-    "id": 71,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which principle supports using a rolling cart over lifting?",
-    "options": [
-      "Principle 7",
-      "Principle 2",
-      "Principle 4",
-      "Principle 11"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 7 states pulling, pushing, or rolling is easier than lifting."
-  },
-  {
-    "id": 72,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which principle supports pivoting feet instead of twisting?",
-    "options": [
-      "Principle 6",
-      "Principle 3",
-      "Principle 8",
-      "Principle 12"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 6 states facing direction prevents abnormal spine twisting."
-  },
-  {
-    "id": 73,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which principle supports adjusting table height?",
-    "options": [
-      "Principle 11",
-      "Principle 1",
-      "Principle 5",
-      "Principle 10"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 11 keeps work at a comfortable height."
-  },
-  {
-    "id": 74,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which principle supports using palms to slide a box?",
-    "options": [
-      "Principle 5",
-      "Principle 2",
-      "Principle 6",
-      "Principle 9"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 5 favors hand muscles over finger muscles."
-  },
-  {
-    "id": 75,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which principle supports taking short breaks on shifts?",
-    "options": [
-      "Principle 12",
-      "Principle 3",
-      "Principle 7",
-      "Principle 10"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 12 links alternating rest and activity to less fatigue."
-  },
-  {
-    "id": 76,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which action is required before lifting from a low level?",
-    "options": [
-      "Standing position",
-      "Supine stretch",
-      "Seated twist",
-      "One-leg hop"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.B.a starts with standing position."
-  },
-  {
-    "id": 77,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which action is required before lifting from a high level?",
-    "options": [
-      "Appropriate stance",
-      "Knee hyperflex",
-      "Trunk rotation",
-      "Eye closure"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 3.A.a starts with standing in appropriate position."
-  },
-  {
-    "id": 78,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which sitting cue prevents back strain?",
-    "options": [
-      "Back straight",
-      "Slouch forward",
-      "Recline flat",
-      "Lean on elbow"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.1: sit with back straight against chair to prevent strain."
-  },
-  {
-    "id": 79,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which sitting cue prevents popliteal compression?",
-    "options": [
-      "Thigh clearance",
-      "High footrest",
-      "Narrow stool",
-      "Tilted seat"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.2: thighs supported as far as curve of knees."
-  },
-  {
-    "id": 80,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which handout feature is a known typo in C10?",
-    "options": [
-      "'cantered'/siting",
-      "No page numbers",
-      "Missing figures",
-      "No objectives"
-    ],
-    "answer": 0,
-    "explanation_en": "C10 has minor typos like 'cantered', 'musculosketal', and 'siting'."
-  },
-  {
-    "id": 81,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which anatomical landmark anchors COG in C10?",
-    "options": [
-      "S2 vertebra",
-      "L4 vertebra",
-      "C7 vertebra",
-      "T1 vertebra"
-    ],
-    "answer": 0,
-    "explanation_en": "Page 2 locates center of gravity near the second sacral vertebra."
-  },
-  {
-    "id": 82,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs smooth pacing?",
-    "options": [
-      "Principle 8",
-      "Principle 1",
-      "Principle 4",
-      "Principle 11"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 8 specifies smooth, coordinated rather than jerky movements."
-  },
-  {
-    "id": 83,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs inertia cost?",
-    "options": [
-      "Principle 9",
-      "Principle 2",
-      "Principle 5",
-      "Principle 12"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 9 notes less energy to keep moving than start/stop."
-  },
-  {
-    "id": 84,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs load distance?",
-    "options": [
-      "Principle 4",
-      "Principle 1",
-      "Principle 6",
-      "Principle 10"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 4 keeps carried loads close to the body."
-  },
-  {
-    "id": 85,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs squat lifting?",
-    "options": [
-      "Principle 3",
-      "Principle 5",
-      "Principle 8",
-      "Principle 12"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 3 describes flexing knees, stooping, straight back, leg power."
-  },
-  {
-    "id": 86,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs base width?",
-    "options": [
-      "Principle 1",
-      "Principle 3",
-      "Principle 7",
-      "Principle 11"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 1 links wider base of support to greater stability."
-  },
-  {
-    "id": 87,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which body-mechanics principle governs COG height?",
-    "options": [
-      "Principle 2",
-      "Principle 4",
-      "Principle 8",
-      "Principle 12"
-    ],
-    "answer": 0,
-    "explanation_en": "Principle 2 links lower center of gravity to greater stability."
-  },
-  {
-    "id": 88,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which figure shows lifting a box from the floor/low level?",
-    "options": [
-      "Figure 5",
-      "Figure 2",
-      "Figure 3",
-      "Figure 4"
-    ],
-    "answer": 0,
-    "explanation_en": "Page 5 labels Figure 5 as lifting from a low level."
-  },
-  {
-    "id": 89,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which figure shows standing posture defects?",
-    "options": [
-      "Figure 2",
-      "Figure 3",
-      "Figure 4",
-      "Figure 6"
-    ],
-    "answer": 0,
-    "explanation_en": "Page 3 labels Figure 2 as proper and improper standing."
-  },
-  {
-    "id": 90,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which figure shows proper and improper sitting?",
-    "options": [
-      "Figure 6",
-      "Figure 2",
-      "Figure 3",
-      "Figure 5"
-    ],
-    "answer": 0,
-    "explanation_en": "Page 6 labels Figure 6 as proper and improper sitting."
-  },
-  {
-    "id": 91,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Using only the fingers is stronger than using the whole hand.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Hand muscles are larger and stronger than finger muscles."
-  },
-  {
-    "id": 92,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Facing the direction of movement prevents abnormal spine twisting.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Principle 6 confirms this."
-  },
-  {
-    "id": 93,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "More energy is required to keep an object moving than to start it.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Principle 9 states less energy is required to keep moving."
-  },
-  {
-    "id": 94,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Standing on a footstool with a wide base maintains balance.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Section 3.A.b confirms this."
-  },
-  {
-    "id": 95,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Thighs should press tightly into the front edge of a chair to compress vessels.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Support ends at the curve of the knees to protect the popliteal artery."
-  },
-  {
-    "id": 96,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Proper body mechanics helps prevent injury to the patient.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Importance item 4 lists injury to the patient."
-  },
-  {
-    "id": 97,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Jerky movements are preferred over smooth coordinated movements.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Principle 8 advises smooth, coordinated movements."
-  },
-  {
-    "id": 98,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Tightening abdominal muscles helps maintain good back posture.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Proper standing A.c confirms this."
-  },
-  {
-    "id": 99,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Rising rapidly without pushing with the arms prevents orthostatic hypotension.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Swing legs off edge and push with both arms."
-  },
-  {
-    "id": 100,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "C10 includes a 3-part review section on pages 7-8.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Parts I, II, and III appear on pages 7-8."
-  },
-  {
-    "id": 101,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse lifts a 15-kg supply box from the floor. Which action best protects the spine?",
-    "options": [
-      "Squat/leg lift",
-      "Bend/back lift",
-      "Twist/jerk up",
-      "Pinch/pull far"
-    ],
-    "answer": 0,
-    "explanation_en": "Flex knees, keep back straight, lift with leg and hip muscles."
-  },
-  {
-    "id": 102,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse must move a heavy linen cart down a corridor. Which choice fits C10?",
-    "options": [
-      "Push/roll cart",
-      "Lift/carry solo",
-      "Stop/start fast",
-      "Drag by cord"
-    ],
-    "answer": 0,
-    "explanation_en": "Pulling, pushing, or rolling is easier; keeping motion saves energy."
-  },
-  {
-    "id": 103,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse reaches a sterile pack on a top shelf. Which precaution prevents falls?",
-    "options": [
-      "Wide-base stool",
-      "Tip-toe reach",
-      "Chair balance",
-      "Trunk hyperext"
-    ],
-    "answer": 0,
-    "explanation_en": "Use a footstool with wide base, one foot forward, step off safely."
-  },
-  {
-    "id": 104,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A patient feels dizzy when getting out of bed after rest. Which C10 step helps?",
-    "options": [
-      "Legs out, push",
-      "Stand straight",
-      "Hold breath",
-      "Twist to side"
-    ],
-    "answer": 0,
-    "explanation_en": "Swing legs off the edge and push with both arms to sit first."
-  },
-  {
-    "id": 105,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse sits charting for 3 hours. Which setup prevents popliteal pressure?",
-    "options": [
-      "Knee clearance",
-      "High narrow lip",
-      "Crossed thighs",
-      "Slouched spine"
-    ],
-    "answer": 0,
-    "explanation_en": "Support thighs as far as the curve of the knees with feet flat."
-  },
-  {
-    "id": 106,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Why is 'Promoting comfort' the EXCEPT choice in C10 Part I #5?",
-    "options": [
-      "It is a purpose",
-      "It is an injury",
-      "It is a strain",
-      "It is fatigue"
-    ],
-    "answer": 0,
-    "explanation_en": "Importance lists preventions (fatigue, strains, skeletal/patient injury); comfort is a purpose."
-  },
-  {
-    "id": 107,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which error combines spinal shear and loss of COG alignment?",
-    "options": [
-      "Waist bend/twst",
-      "Knee bend/core",
-      "Step turn/walk",
-      "Close carry"
-    ],
-    "answer": 0,
-    "explanation_en": "Bending at the waist and twisting the trunk disrupt alignment and strain back."
-  },
-  {
-    "id": 108,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which gait sequence matches C10 Section B.b most accurately?",
-    "options": [
-      "Heel-sole-toe",
-      "Toe-arch-heel",
-      "Sole-heel-toe",
-      "Flat-pivot-hop"
-    ],
-    "answer": 0,
-    "explanation_en": "Heel first, then outside part of sole, then forefoot."
-  },
-  {
-    "id": 109,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which pair maps C10's two equilibrium landmarks accurately?",
-    "options": [
-      "S2 / vertical",
-      "L4 / diagonal",
-      "C7 / horizontal",
-      "T12 / lateral"
-    ],
-    "answer": 0,
-    "explanation_en": "Center of gravity is near S2; line of gravity is imaginary vertical."
-  },
-  {
-    "id": 110,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which scenario best reflects Principle 4 + Principle 6 together?",
-    "options": [
-      "Hug/pivot walk",
-      "Reach/twist lift",
-      "Pinch/back pull",
-      "Lock/jerk load"
-    ],
-    "answer": 0,
-    "explanation_en": "Carry close to body (P4) and face direction of movement (P6)."
-  },
-  {
-    "id": 111,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which scenario best reflects Principle 1 + Principle 2 together?",
-    "options": [
-      "Wide/low stance",
-      "Narrow/hi lean",
-      "One-toe stand",
-      "Arched back"
-    ],
-    "answer": 0,
-    "explanation_en": "Wider base (P1) and lower COG (P2) maximize stability."
-  },
-  {
-    "id": 112,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which scenario best reflects Principle 10 + Principle 11 together?",
-    "options": [
-      "Leg lift/waist",
-      "Back lift/low",
-      "Wrist lift/high",
-      "Neck lift/flat"
-    ],
-    "answer": 0,
-    "explanation_en": "Use leg/arm muscles (P10) at a comfortable work height (P11)."
-  },
-  {
-    "id": 113,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which finding suggests a poor mattress in C10 Section 5.a?",
-    "options": [
-      "Sagging center",
-      "Even support",
-      "Firm surface",
-      "Flat profile"
-    ],
-    "answer": 0,
-    "explanation_en": "Sagging mattresses cause backache and poor body alignment."
-  },
-  {
-    "id": 114,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which distinction separates body mechanics from body alignment?",
-    "options": [
-      "Motion vs poise",
-      "Bone vs joint",
-      "Rest vs fatigue",
-      "Pull vs push"
-    ],
-    "answer": 0,
-    "explanation_en": "Body mechanics is coordinated use for movement/balance; alignment is posture for balance."
-  },
-  {
-    "id": 115,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which flaw in Part I #4 distractor b causes back strain?",
-    "options": [
-      "Knees straight",
-      "Knees flexed",
-      "Back straight",
-      "Hip power"
-    ],
-    "answer": 0,
-    "explanation_en": "Keeping knees straight while bending the back shifts load onto lumbar spine."
-  },
-  {
-    "id": 116,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which flaw in Part II #2's original statement is corrected?",
-    "options": [
-      "Lift > pull",
-      "Pull > lift",
-      "Roll > lift",
-      "Push > lift"
-    ],
-    "answer": 0,
-    "explanation_en": "Original false statement claimed lifting is easier than pulling/pushing/rolling."
-  },
-  {
-    "id": 117,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which flaw in Part II #4's original statement is corrected?",
-    "options": [
-      "Sag aligns",
-      "Firm aligns",
-      "Sag aches",
-      "Firm supports"
-    ],
-    "answer": 0,
-    "explanation_en": "Original false statement claimed sagging mattresses help alignment."
-  },
-  {
-    "id": 118,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which Figure 4 step directly precedes stepping off the stool?",
-    "options": [
-      "Smooth reach",
-      "Lock knees",
-      "Twist torso",
-      "Drop box"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 3.A.d-e: reach smoothly, then step off the stool or ladder."
-  },
-  {
-    "id": 119,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which Figure 5 step matches 'maintain correct body alignment'?",
-    "options": [
-      "Slight back bend",
-      "Full lumbar arch",
-      "Seated slump",
-      "Neck rotation"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4.B.b: flex knees with back slightly bent."
-  },
-  {
-    "id": 120,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 section omits a numbered table for sitting/standing?",
-    "options": [
-      "Section 4",
-      "Section 1",
-      "Section 2",
-      "Section 3"
-    ],
-    "answer": 0,
-    "explanation_en": "Section 4 lists sitting steps 1-4 without a side-by-side rationale column."
-  },
-  {
-    "id": 121,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which defect in Figure 2 is cervical rather than thoracolumbar?",
-    "options": [
-      "Forward head",
-      "Lumbar lordosis",
-      "Thoracic kyphosis",
-      "Sway back"
-    ],
-    "answer": 0,
-    "explanation_en": "Forward head is cervical posture; lordosis/kyphosis are lumbar/thoracic."
-  },
-  {
-    "id": 122,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which standing instruction links directly to 'good back posture'?",
-    "options": [
-      "Tighten abs",
-      "Lock knees",
-      "Chin down",
-      "Feet apart"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper standing A.c explicitly cites maintaining good back posture."
-  },
-  {
-    "id": 123,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which standing instruction links directly to 'comfort'?",
-    "options": [
-      "Relaxed knees",
-      "Tight abs",
-      "Chin down",
-      "Chest out"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper standing A.d explicitly cites promoting comfort."
-  },
-  {
-    "id": 124,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which walking instruction links directly to 'further movements'?",
-    "options": [
-      "Aligned stance",
-      "Swing arms",
-      "Heel strike",
-      "Toe point"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper walking B.a cites alignment and balance for further movements."
-  },
-  {
-    "id": 125,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which walking instruction links directly to 'balance'?",
-    "options": [
-      "Parallel feet",
-      "Heel strike",
-      "Swing arms",
-      "Chin down"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper walking B.a sub-item cites maintaining balance."
-  },
-  {
-    "id": 126,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which walking instruction links directly to 'stability'?",
-    "options": [
-      "Stride roll",
-      "Parallel feet",
-      "Swing arms",
-      "Chest out"
-    ],
-    "answer": 0,
-    "explanation_en": "Proper walking B.b cites maintaining stability."
-  },
-  {
-    "id": 127,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which error in C10 is most likely to cause a nurse fall on a stool?",
-    "options": [
-      "Overreaching",
-      "Wide base",
-      "One foot fwd",
-      "Stepping off"
-    ],
-    "answer": 0,
-    "explanation_en": "Reaching off-balance or without a wide base/smooth motion risks instability."
-  },
-  {
-    "id": 128,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which error in C10 is most likely to cause a nurse disc strain?",
-    "options": [
-      "Stoop/twist",
-      "Squat/core",
-      "Table height",
-      "Cart push"
-    ],
-    "answer": 0,
-    "explanation_en": "Bending at the waist and twisting the trunk overload lumbar structures."
-  },
-  {
-    "id": 129,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which phrase best summarizes C10's core equilibrium rule?",
-    "options": [
-      "COG over BOS",
-      "BOS above COG",
-      "No COG line",
-      "Wide COG only"
-    ],
-    "answer": 0,
-    "explanation_en": "Stability is greatest when the line of gravity passes through the base of support."
-  },
-  {
-    "id": 130,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests lifting technique directly?",
-    "options": [
-      "Part I #4",
-      "Part I #1",
-      "Part I #2",
-      "Part I #3"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #4 asks for the correct technique when lifting from the floor."
-  },
-  {
-    "id": 131,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests COG location directly?",
-    "options": [
-      "Part I #2",
-      "Part I #1",
-      "Part I #3",
-      "Part I #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #2 asks where the center of gravity is located."
-  },
-  {
-    "id": 132,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests BOS stability directly?",
-    "options": [
-      "Part I #3",
-      "Part I #1",
-      "Part I #2",
-      "Part I #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #3 asks about wider base of support and stability."
-  },
-  {
-    "id": 133,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests definition directly?",
-    "options": [
-      "Part I #1",
-      "Part I #2",
-      "Part I #3",
-      "Part I #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #1 asks for the definition of body mechanics."
-  },
-  {
-    "id": 134,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests exceptions directly?",
-    "options": [
-      "Part I #5",
-      "Part I #1",
-      "Part I #2",
-      "Part I #3"
-    ],
-    "answer": 0,
-    "explanation_en": "Part I #5 is an EXCEPT question on importance of body mechanics."
-  },
-  {
-    "id": 135,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests line of gravity directly?",
-    "options": [
-      "Part II #1",
-      "Part II #2",
-      "Part II #3",
-      "Part II #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #1 defines line of gravity as True."
-  },
-  {
-    "id": 136,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests pulling vs lifting directly?",
-    "options": [
-      "Part II #2",
-      "Part II #1",
-      "Part II #3",
-      "Part II #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #2 corrects lifting vs pulling/pushing/rolling."
-  },
-  {
-    "id": 137,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests load distance directly?",
-    "options": [
-      "Part II #3",
-      "Part II #1",
-      "Part II #2",
-      "Part II #4"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #3 corrects carrying load far away."
-  },
-  {
-    "id": 138,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests mattress firmness directly?",
-    "options": [
-      "Part II #4",
-      "Part II #1",
-      "Part II #2",
-      "Part II #3"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #4 corrects sagging mattress alignment."
-  },
-  {
-    "id": 139,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 review item tests rising from bed directly?",
-    "options": [
-      "Part II #5",
-      "Part II #1",
-      "Part II #2",
-      "Part II #3"
-    ],
-    "answer": 0,
-    "explanation_en": "Part II #5 confirms rising steps prevent orthostatic hypotension."
-  },
-  {
-    "id": 140,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which C10 essay item tests 8 principles and 2 explanations?",
-    "options": [
-      "Part III Q2",
-      "Part III Q1",
-      "Part I #5",
-      "Part II #5"
-    ],
-    "answer": 0,
-    "explanation_en": "Part III Q2 asks to list 8 principles and explain 2 in detail."
-  },
-  {
-    "id": 141,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Body alignment refers only to static sitting and has no link to physiological function.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Definition states it promotes healthy physiologic functioning."
-  },
-  {
-    "id": 142,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "In C10, internal and external forces both factor into body mechanics.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Definition explicitly mentions internal and external forces."
-  },
-  {
-    "id": 143,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "The line of gravity is a physical steel rod inside the spine.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. It is an imaginary vertical line."
-  },
-  {
-    "id": 144,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Carrying a load close to the body keeps COG over the base of support.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Principle 4 confirms this."
-  },
-  {
-    "id": 145,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "When lifting from a low level below waist height, flexing the knees is advised.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Section 4.B.b confirms this."
-  },
-  {
-    "id": 146,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Sitting with legs crossed tightly is recommended to protect the popliteal artery.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Support ends at the curve of the knees with feet flat on the floor."
-  },
-  {
-    "id": 147,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "C10 Part I #5 asks for the correct definition of lumbar lordosis.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Part I #5 is an EXCEPT question on importance."
-  },
-  {
-    "id": 148,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "C10 Part III Q1 includes body mechanics and body alignment/posture.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Page 8 lists both in Q1."
-  },
-  {
-    "id": 149,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "A firm mattress should support all parts of the body equally.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Section 5.a confirms this."
-  },
-  {
-    "id": 150,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Smooth coordinated movements prevent body instability when reaching.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Section 3.A.d confirms this."
+    "explanation_en": "The procedure table pairs relaxed knees with comfort and feet slightly apart with maintaining stability."
   }
 ]
