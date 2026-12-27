@@ -2,631 +2,664 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "How is a fracture defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Who is listed as the lecturer for the Fracture presentation?",
     "options": [
-      "A partial or complete break in the continuity of a bone, usually caused by trauma, repetitive stress, or disease that weakens the bone",
-      "A chronic inflammation limited to the articular cartilage without bone involvement",
-      "A temporary stretching of a ligament around a joint",
-      "An autoimmune disorder affecting only the skin over a joint"
+      "Dr. Rasha Mohamed",
+      "Dr. Manal Salah Hassan",
+      "Dr. Mona Nadr",
+      "Dr. Yosreah Mohamed"
     ],
     "answer": 0,
-    "explanation_en": "The lecture defines a fracture as a partial or complete break in the continuity of a bone, usually caused by trauma, repetitive stress, or bone-weakening disease."
+    "explanation_en": "The title slide identifies the lecture author as Dr. Rasha Mohamed."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which of the following is an example of direct trauma causing a fracture?",
+    "difficulty": "easy",
+    "question_en": "Which category of fracture causes includes osteoporosis and bone tumors?",
     "options": [
-      "A direct blow to the bone or a heavy object falling on a limb",
-      "Long-distance running over several months",
-      "Osteoporosis weakening the bone",
-      "A bone tumor invading the cortex"
+      "Pathological causes",
+      "Direct trauma",
+      "Indirect trauma",
+      "Repetitive stress"
     ],
     "answer": 0,
-    "explanation_en": "Direct trauma includes a direct blow to the bone, road traffic accidents, sports injuries, and heavy objects falling on a limb."
+    "explanation_en": "Osteoporosis, bone tumors, and bone infections are listed under pathological causes."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which mechanism is classified as indirect trauma causing a fracture?",
+    "difficulty": "easy",
+    "question_en": "Which trauma mechanism involves a direct blow or heavy object falling on a limb?",
     "options": [
-      "Twisting or bending forces, such as falling on an outstretched hand",
-      "A heavy metal beam striking the shin directly",
-      "Bone infection (osteomyelitis)",
-      "Repeated jogging on a hard surface"
+      "Direct trauma",
+      "Indirect trauma",
+      "Repetitive stress",
+      "Pathological cause"
     ],
     "answer": 0,
-    "explanation_en": "Indirect trauma includes twisting or bending forces, falling on an outstretched hand, and sudden muscle contraction."
+    "explanation_en": "Direct trauma includes direct blows, road traffic accidents, sports injuries, and falling objects."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "Which activities are listed as repetitive stress causes of fractures?",
+    "difficulty": "easy",
+    "question_en": "Which cause is associated with falling on an outstretched hand or twisting forces?",
     "options": [
-      "Repeated physical activity, long-distance running, and excessive exercise",
-      "Direct blow from a baseball bat",
-      "Pathological bone cyst only",
-      "Sudden electrical shock"
+      "Indirect trauma",
+      "Direct trauma",
+      "Pathological cause",
+      "Repetitive stress"
     ],
     "answer": 0,
-    "explanation_en": "Repetitive stress causes include repeated physical activity, long-distance running, and excessive exercise."
+    "explanation_en": "Indirect trauma includes twisting/bending forces, falling on an outstretched hand, and sudden muscle contraction."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which three pathological causes of fractures are listed in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which term is synonymous with a closed fracture?",
     "options": [
-      "Osteoporosis, bone tumors, and bone infections",
-      "Asthma, hypertension, and diabetes",
-      "Anemia, jaundice, and dehydration",
-      "Arthritis, bursitis, and tendinitis"
+      "Simple fracture",
+      "Compound fracture",
+      "Comminuted fracture",
+      "Avulsion fracture"
     ],
     "answer": 0,
-    "explanation_en": "Pathological causes weaken the bone and include osteoporosis, bone tumors, and bone infections."
+    "explanation_en": "A closed fracture is also called a simple fracture with intact overlying skin."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "What characterizes a closed (simple) fracture?",
+    "difficulty": "easy",
+    "question_en": "Which term is synonymous with an open fracture?",
     "options": [
-      "The bone is broken, but the skin remains intact with no communication to the external environment",
-      "The bone protrudes through an open skin wound",
-      "The bone is crushed into more than three pieces with a large skin tear",
-      "There is always a high risk of immediate external contamination"
+      "Compound fracture",
+      "Simple fracture",
+      "Impacted fracture",
+      "Greenstick fracture"
     ],
     "answer": 0,
-    "explanation_en": "In a closed (simple) fracture, the skin remains intact and there is no communication between the fracture site and the external environment."
+    "explanation_en": "An open fracture is also called a compound fracture communicating with the external environment."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which statement correctly describes an open (compound) fracture?",
+    "difficulty": "easy",
+    "question_en": "Which fracture type is commonly seen in children as an incomplete break?",
     "options": [
-      "A wound in the skin communicates with the fracture site, carrying a high risk of infection",
-      "The skin over the fracture is always completely unbroken",
-      "The bone is only slightly bruised without breaking",
-      "Bone must always be visibly sticking out to be classified as open"
+      "Greenstick fracture",
+      "Compression fracture",
+      "Depressed fracture",
+      "Spiral fracture"
     ],
     "answer": 0,
-    "explanation_en": "An open fracture involves a skin wound communicating with the fracture site; bone may or may not be visible, and infection risk is high."
+    "explanation_en": "The lecture defines a greenstick fracture as an incomplete fracture commonly seen in children."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "How is a complete fracture distinguished from an incomplete fracture?",
+    "difficulty": "easy",
+    "question_en": "Which fracture type commonly affects vertebrae by compressing the bone?",
     "options": [
-      "In a complete fracture, the bone breaks completely into two or more pieces; in an incomplete fracture, some continuity remains",
-      "In a complete fracture, only the skin breaks",
-      "In an incomplete fracture, the bone shatters completely into fragments",
-      "There is no difference between the two"
+      "Compression fracture",
+      "Oblique fracture",
+      "Transverse fracture",
+      "Avulsion fracture"
     ],
     "answer": 0,
-    "explanation_en": "Complete fractures break the bone completely into two or more pieces, whereas incomplete fractures break only partially with some continuity remaining."
+    "explanation_en": "A compression fracture occurs when bone is compressed, commonly affecting vertebrae."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which fracture pattern occurs straight across the bone?",
+    "difficulty": "easy",
+    "question_en": "Which fracture involves a portion of bone pushed inward, commonly in the skull?",
     "options": [
-      "Transverse fracture",
-      "Oblique fracture",
+      "Depressed fracture",
       "Spiral fracture",
-      "Compression fracture"
+      "Impacted fracture",
+      "Transverse fracture"
     ],
     "answer": 0,
-    "explanation_en": "A transverse fracture break occurs straight across the bone."
+    "explanation_en": "A depressed fracture occurs when a bone fragment is pushed inward, commonly involving the skull."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Which fracture pattern has a fracture line that runs diagonally across the bone?",
+    "difficulty": "easy",
+    "question_en": "Which fracture occurs when a ligament or tendon pulls off a small bone fragment?",
     "options": [
-      "Oblique fracture",
-      "Transverse fracture",
-      "Depressed fracture",
-      "Greenstick fracture"
+      "Avulsion fracture",
+      "Comminuted fracture",
+      "Stress fracture",
+      "Oblique fracture"
     ],
     "answer": 0,
-    "explanation_en": "An oblique fracture runs diagonally across the bone."
+    "explanation_en": "An avulsion fracture is caused by a ligament or tendon pulling off a small bone fragment."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which fracture pattern twists around the bone?",
+    "difficulty": "easy",
+    "question_en": "What is the grating sensation caused by bone fragments moving against each other?",
     "options": [
-      "Spiral fracture",
-      "Transverse fracture",
-      "Impacted fracture",
-      "Compression fracture"
+      "Crepitus",
+      "Ecchymosis",
+      "Atrophy",
+      "Necrosis"
     ],
     "answer": 0,
-    "explanation_en": "In a spiral fracture, the fracture line twists around the bone."
+    "explanation_en": "Crepitus is the grating sensation from bone fragments moving against each other; never test for it deliberately."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "How is a comminuted fracture defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "What is the emergency ambulance telephone number in Egypt noted in the slides?",
     "options": [
-      "The bone breaks into three or more fragments",
-      "One bone fragment is driven into another",
-      "A small crack caused by repeated loading",
-      "A partial break seen only in children"
+      "123",
+      "911",
+      "112",
+      "999"
     ],
     "answer": 0,
-    "explanation_en": "A comminuted fracture breaks the bone into three or more fragments."
+    "explanation_en": "The lecture states that in Egypt, the ambulance emergency number is 123."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "In which fracture pattern is one bone fragment driven into another?",
+    "difficulty": "easy",
+    "question_en": "Which splint uses another body part, such as securing an injured finger to an adjacent one?",
     "options": [
-      "Impacted fracture",
-      "Spiral fracture",
-      "Greenstick fracture",
-      "Avulsion fracture"
+      "Anatomical splint",
+      "Traction splint",
+      "Rigid splint",
+      "Pneumatic splint"
     ],
     "answer": 0,
-    "explanation_en": "An impacted fracture occurs when one bone fragment is driven into another."
+    "explanation_en": "Anatomical splints secure an injured limb or digit to an adjacent body part."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "Which bones are most commonly affected by a compression fracture?",
+    "difficulty": "easy",
+    "question_en": "Which splints are made from pillows, folded blankets, or towels?",
     "options": [
-      "Vertebrae",
-      "Skull bones",
-      "Phalanges",
-      "Clavicle"
+      "Soft splints",
+      "Rigid splints",
+      "Traction splints",
+      "Anatomical splints"
     ],
     "answer": 0,
-    "explanation_en": "A compression fracture occurs when bone is compressed, commonly affecting the vertebrae."
+    "explanation_en": "Soft splints are constructed from pillows, folded blankets, or towels."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "Which incomplete fracture is commonly seen in children?",
+    "difficulty": "easy",
+    "question_en": "Which late fracture complication describes infection involving bone tissue?",
     "options": [
-      "Greenstick fracture",
-      "Depressed skull fracture",
-      "Comminuted pelvic fracture",
-      "Vertebral compression fracture"
+      "Osteomyelitis",
+      "Malunion",
+      "Nonunion",
+      "Atrophy"
     ],
     "answer": 0,
-    "explanation_en": "A greenstick fracture is an incomplete fracture commonly seen in children."
+    "explanation_en": "Osteomyelitis is listed among late complications as infection involving bone tissue."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "What is a depressed fracture?",
+    "difficulty": "easy",
+    "question_en": "Which late complication occurs when bone tissue dies due to inadequate blood supply?",
     "options": [
-      "A portion of bone pushed inward, commonly involving the skull",
-      "A tendon pulling off a small bone fragment",
-      "A small hairline crack from running",
-      "A fracture twisting around the humerus"
-    ],
-    "answer": 0,
-    "explanation_en": "A depressed fracture occurs when a portion of bone is pushed inward, commonly involving the skull."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "What causes an avulsion fracture?",
-    "options": [
-      "A tendon or ligament pulling off a small fragment of bone",
-      "Vertical crushing of a vertebra",
-      "Direct blunt trauma to the skull",
-      "Bone marrow fat entering the bloodstream"
-    ],
-    "answer": 0,
-    "explanation_en": "An avulsion fracture happens when a tendon or ligament pulls off a small fragment of bone."
-  },
-  {
-    "id": 18,
-    "type": "mcq",
-    "question_en": "What is crepitus in the context of a fracture?",
-    "options": [
-      "A grating or crumbling sensation caused by bone fragments moving against each other",
-      "Discoloration of skin under a bruise",
-      "Abnormal lengthening of the limb",
-      "A rapid weak radial pulse"
-    ],
-    "answer": 0,
-    "explanation_en": "Crepitus is a grating sensation caused by bone fragments rubbing together; the lecture warns never to test for it deliberately."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "question_en": "Which of the following is a general (systemic) sign or symptom that may occur in severe fractures?",
-    "options": [
-      "Pallor, cold clammy skin, rapid weak pulse, hypotension, and signs of hypovolemic shock",
-      "Isolated mild itching over the wound",
-      "Increased appetite and weight gain",
-      "Slow bounding pulse with warm dry skin"
-    ],
-    "answer": 0,
-    "explanation_en": "Severe fractures with major bleeding may cause pallor, cold clammy skin, rapid weak pulse, rapid breathing, dizziness, hypotension, and hypovolemic shock."
-  },
-  {
-    "id": 20,
-    "type": "mcq",
-    "question_en": "In the ABCDE approach for fracture first aid, what must be protected under 'A' (Airway) if trauma is suspected?",
-    "options": [
-      "The cervical spine",
-      "The ankle joint",
-      "The distal phalanges",
-      "The scapular border"
-    ],
-    "answer": 0,
-    "explanation_en": "Under Airway, ensure the airway is open and protect the cervical spine if trauma is suspected."
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "What is assessed under 'D' (Disability) in the ABCDE approach for fractures?",
-    "options": [
-      "Consciousness, neurological status, and sensation and movement in the injured limb",
-      "Dietary intake over the past 24 hours",
-      "Degree of bone callus on X-ray",
-      "Duration of hospital stay"
-    ],
-    "answer": 0,
-    "explanation_en": "Disability involves assessing consciousness, neurological status, and sensation/movement in the injured limb."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "What is the ambulance emergency phone number in Egypt cited in the lecture?",
-    "options": [
-      "123",
-      "911",
-      "999",
-      "112"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture specifically states that in Egypt, the ambulance emergency number is 123."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "How should bleeding be controlled in a fracture with an open wound or protruding bone?",
-    "options": [
-      "Apply gentle pressure around the wound using sterile gauze without pressing directly on protruding bone",
-      "Push the exposed bone back inside the wound first",
-      "Apply forceful direct pressure directly on top of the protruding bone",
-      "Leave the wound uncovered and apply ice directly to the bone"
-    ],
-    "answer": 0,
-    "explanation_en": "Apply gentle pressure around the wound with sterile gauze; avoid direct pressure on protruding bone or embedded objects and never push bone back in."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "How should a suspected fracture be immobilized during first aid?",
-    "options": [
-      "Support it in the position found and immobilize the joints above and below the fracture",
-      "Straighten the bone forcefully before applying a splint",
-      "Immobilize only the fracture site itself without the joints",
-      "Encourage the patient to move the joint to test strength"
-    ],
-    "answer": 0,
-    "explanation_en": "Immobilize the injured area in the position found, supporting the joints above and below the fracture without straightening or realigning it."
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "For how long should a towel-wrapped cold pack (ice pack) be applied to a fracture?",
-    "options": [
-      "Approximately 15–20 minutes",
-      "2 to 3 hours continuously",
-      "Less than 1 minute",
-      "Overnight while sleeping"
-    ],
-    "answer": 0,
-    "explanation_en": "Apply an ice pack wrapped in a towel for approximately 15–20 minutes; never place ice directly on the skin or delay transport."
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "Which materials are examples of rigid splints?",
-    "options": [
-      "Wood, plastic, or metal",
-      "Pillows, folded blankets, or towels",
-      "An adjacent healthy finger",
-      "Elastic crepe bandages only"
-    ],
-    "answer": 0,
-    "explanation_en": "Rigid splints are made from firm materials such as wood, plastic, or metal."
-  },
-  {
-    "id": 27,
-    "type": "mcq",
-    "question_en": "Which of the following describes an anatomical splint?",
-    "options": [
-      "Securing the injured limb to another body part, such as taping an injured finger to an adjacent finger",
-      "Using a metal traction device on a femur",
-      "Wrapping a folded blanket around an ankle",
-      "Placing a wooden board along the thigh"
-    ],
-    "answer": 0,
-    "explanation_en": "An anatomical splint secures an injured part to an uninjured adjacent body part, like buddy-taping a finger."
-  },
-  {
-    "id": 28,
-    "type": "mcq",
-    "question_en": "Which statement is true regarding traction splints in the lecture?",
-    "options": [
-      "They are specialized devices used for selected femoral shaft fractures by trained personnel, not routine first-aid devices",
-      "They should be used by untrained bystanders on all arm fractures",
-      "They are made from soft pillows and towels",
-      "They are used exclusively for skull fractures"
-    ],
-    "answer": 0,
-    "explanation_en": "Traction splints are specialized devices for selected femoral shaft fractures applied by trained personnel following protocols."
-  },
-  {
-    "id": 29,
-    "type": "mcq",
-    "question_en": "Which fractures can cause significant internal bleeding leading to hemorrhage and hypovolemic shock?",
-    "options": [
-      "Femoral and pelvic fractures",
-      "Hairline fingertip fractures",
-      "Toe phalanx fractures",
-      "Isolated nasal bone bruises"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture highlights that femoral and pelvic fractures can cause significant internal bleeding."
-  },
-  {
-    "id": 30,
-    "type": "mcq",
-    "question_en": "What causes compartment syndrome as an early complication of fractures?",
-    "options": [
-      "Increased pressure within a closed muscle compartment reducing blood flow and damaging nerves and muscles",
-      "Fat droplets from bone marrow entering the lungs",
-      "Slow bone healing taking longer than expected",
-      "Bacterial infection inside the bone tissue"
-    ],
-    "answer": 0,
-    "explanation_en": "Compartment syndrome is caused by increased pressure inside a closed muscle compartment, compromising circulation, nerves, and muscles."
-  },
-  {
-    "id": 31,
-    "type": "mcq",
-    "question_en": "When does fat embolism syndrome commonly develop after a long-bone fracture?",
-    "options": [
-      "Within 24–72 hours after injury",
-      "Immediately within 5 seconds",
-      "6 to 12 months after healing",
-      "Only after 5 years"
-    ],
-    "answer": 0,
-    "explanation_en": "Fat embolism syndrome commonly develops within 24–72 hours after long-bone fractures when marrow fat droplets enter the circulation."
-  },
-  {
-    "id": 32,
-    "type": "mcq",
-    "question_en": "What is the late complication called when a fractured bone completely fails to unite?",
-    "options": [
-      "Nonunion",
-      "Delayed union",
-      "Malunion",
-      "Osteomyelitis"
-    ],
-    "answer": 0,
-    "explanation_en": "Nonunion means the fractured bone fails to unite."
-  },
-  {
-    "id": 33,
-    "type": "mcq",
-    "question_en": "What is malunion?",
-    "options": [
-      "The bone heals in an abnormal position",
-      "The fracture takes longer than expected to heal",
-      "Bone tissue dies due to inadequate blood supply",
-      "Loss of muscle mass from prolonged immobility"
-    ],
-    "answer": 0,
-    "explanation_en": "Malunion occurs when a fractured bone heals in an abnormal position."
-  },
-  {
-    "id": 34,
-    "type": "mcq",
-    "question_en": "Which late complication is defined as an infection involving bone tissue?",
-    "options": [
-      "Osteomyelitis",
       "Avascular necrosis",
+      "Delayed union",
       "Joint stiffness",
       "Muscle atrophy"
     ],
     "answer": 0,
-    "explanation_en": "Osteomyelitis is a late complication involving infection of bone tissue."
+    "explanation_en": "Avascular necrosis occurs when bone tissue dies from inadequate blood supply."
   },
   {
-    "id": 35,
+    "id": 17,
     "type": "mcq",
-    "question_en": "What causes avascular necrosis as a late fracture complication?",
+    "difficulty": "easy",
+    "question_en": "How long should a towel-wrapped ice pack be applied during fracture first aid?",
     "options": [
-      "Bone tissue dies because of inadequate blood supply",
-      "Excessive calcium supplementation",
-      "Overuse of cold packs",
-      "Too much early physical therapy"
+      "About 15 to 20 minutes",
+      "About 2 to 3 minutes",
+      "About 45 to 60 minutes",
+      "Continuous 4 hours"
     ],
     "answer": 0,
-    "explanation_en": "Avascular necrosis occurs when bone tissue dies due to inadequate blood supply."
+    "explanation_en": "Step 7 instructs applying an ice pack wrapped in a towel for approximately 15-20 minutes."
   },
   {
-    "id": 36,
+    "id": 18,
     "type": "mcq",
-    "question_en": "When should distal circulation (pulse, color, temperature, sensation, movement) be checked during splinting?",
+    "difficulty": "easy",
+    "question_en": "What is the first nursing priority when managing a suspected fracture?",
     "options": [
-      "Both before and after splinting",
-      "Only before splinting",
-      "Only 24 hours after hospital admission",
-      "Never if a rigid splint is used"
+      "Assess airway, breathing, circulation",
+      "Apply a rigid splint",
+      "Administer oral analgesics",
+      "Apply cold compresses"
     ],
     "answer": 0,
-    "explanation_en": "First aid procedures specify assessing distal pulse, skin color, temperature, sensation, and movement before and after splinting."
+    "explanation_en": "Initial assessment begins with the ABCDE approach (airway, breathing, circulation, disability, exposure)."
   },
   {
-    "id": 37,
+    "id": 19,
     "type": "mcq",
-    "question_en": "Which of the following is listed as a nursing responsibility in fracture management?",
-    "options": [
-      "Assess pain and vital signs, maintain immobilization, monitor neurovascular status, administer prescribed analgesics, observe for complications, and educate the patient",
-      "Perform open surgical reduction independently without a physician",
-      "Test deliberately for crepitus every hour",
-      "Push protruding bone fragments back into place"
-    ],
-    "answer": 0,
-    "explanation_en": "Nursing responsibilities include assessing pain/vital signs, maintaining immobilization, neurovascular monitoring, giving prescribed analgesics, watching for complications, and patient education."
-  },
-  {
-    "id": 38,
-    "type": "mcq",
-    "question_en": "What is the first priority when managing a patient with a suspected fracture according to the lecture's MCQ?",
-    "options": [
-      "Assess airway, breathing, and circulation",
-      "Apply a splint immediately",
-      "Give analgesics first",
-      "Apply cold compresses first"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture's own MCQ confirms that assessing airway, breathing, and circulation is the first priority."
-  },
-  {
-    "id": 39,
-    "type": "mcq",
+    "difficulty": "easy",
     "question_en": "What is the main purpose of immobilizing a fractured bone?",
     "options": [
-      "To prevent further injury",
-      "To increase joint movement",
-      "To strengthen surrounding muscles",
-      "To deliberately produce crepitus"
+      "Prevent further injury",
+      "Increase joint movement",
+      "Accelerate bone growth",
+      "Strengthen limb muscles"
     ],
     "answer": 0,
     "explanation_en": "Immobilization restricts movement of the injured bone and surrounding joints to prevent further injury."
   },
   {
-    "id": 40,
+    "id": 20,
     "type": "mcq",
-    "question_en": "Which action should be avoided in fracture first aid according to the lecture's MCQ?",
+    "difficulty": "easy",
+    "question_en": "Which joints should be immobilized when splinting a suspected fracture?",
     "options": [
-      "Straightening the fractured bone",
-      "Immobilizing the limb",
-      "Assessing distal circulation",
-      "Controlling bleeding"
+      "Joints above and below",
+      "Fracture site only",
+      "Joint above only",
+      "Joint below only"
     ],
     "answer": 0,
-    "explanation_en": "Never attempt to straighten, reposition, or realign a fractured bone during first aid."
+    "explanation_en": "Proper splinting immobilizes the joints above and below the suspected fracture when possible."
+  },
+  {
+    "id": 21,
+    "type": "medium",
+    "question_en": "Which pattern describes a fracture line running diagonally across the bone?",
+    "options": [
+      "Oblique fracture",
+      "Transverse fracture",
+      "Impacted fracture",
+      "Compression fracture"
+    ],
+    "answer": 0,
+    "explanation_en": "An oblique fracture has a diagonal line, whereas transverse runs straight across."
+  },
+  {
+    "id": 22,
+    "type": "medium",
+    "question_en": "Which pattern occurs when a fracture line twists around the bone?",
+    "options": [
+      "Spiral fracture",
+      "Transverse fracture",
+      "Compression fracture",
+      "Depressed fracture"
+    ],
+    "answer": 0,
+    "explanation_en": "A spiral fracture has a fracture line that twists around the bone."
+  },
+  {
+    "id": 23,
+    "type": "medium",
+    "question_en": "Which pattern breaks the bone into three or more fragments?",
+    "options": [
+      "Comminuted fracture",
+      "Impacted fracture",
+      "Greenstick fracture",
+      "Avulsion fracture"
+    ],
+    "answer": 0,
+    "explanation_en": "A comminuted fracture breaks the bone into three or more fragments."
+  },
+  {
+    "id": 24,
+    "type": "medium",
+    "question_en": "Which fracture occurs when one bone fragment is driven into another?",
+    "options": [
+      "Impacted fracture",
+      "Spiral fracture",
+      "Stress fracture",
+      "Oblique fracture"
+    ],
+    "answer": 0,
+    "explanation_en": "An impacted fracture occurs when one bone fragment is driven into another."
+  },
+  {
+    "id": 25,
+    "type": "medium",
+    "question_en": "How do delayed union, nonunion, and malunion differ as late complications?",
+    "options": [
+      "Slow, failed, or abnormal healing",
+      "Infection, atrophy, or stiffness",
+      "Bleeding, shock, or embolism",
+      "Swelling, bruising, or pain"
+    ],
+    "answer": 0,
+    "explanation_en": "Delayed union takes longer than expected, nonunion fails to unite, and malunion heals in an abnormal position."
+  },
+  {
+    "id": 26,
+    "type": "medium",
+    "question_en": "Which early complication is especially associated with open fractures?",
+    "options": [
+      "Infection",
+      "Muscle atrophy",
+      "Joint stiffness",
+      "Malunion"
+    ],
+    "answer": 0,
+    "explanation_en": "Open fractures communicate with the external environment, creating a high risk of infection."
+  },
+  {
+    "id": 27,
+    "type": "medium",
+    "question_en": "Within what timeframe does fat embolism syndrome commonly develop after injury?",
+    "options": [
+      "24 to 72 hours",
+      "1 to 2 minutes",
+      "3 to 5 weeks",
+      "6 to 12 months"
+    ],
+    "answer": 0,
+    "explanation_en": "Fat embolism syndrome commonly develops within 24-72 hours after injury, especially long-bone fractures."
+  },
+  {
+    "id": 28,
+    "type": "medium",
+    "question_en": "Which action should be avoided when controlling bleeding in an open fracture?",
+    "options": [
+      "Direct pressure on exposed bone",
+      "Gentle pressure around wound",
+      "Covering with sterile gauze",
+      "Immobilizing the limb"
+    ],
+    "answer": 0,
+    "explanation_en": "Avoid direct pressure over protruding bone or embedded objects, and do not push bone back in."
+  },
+  {
+    "id": 29,
+    "type": "medium",
+    "question_en": "Why are traction splints not considered routine first-aid devices in the lecture?",
+    "options": [
+      "Specialized use by trained staff",
+      "Too flexible for lower limbs",
+      "Only for finger fractures",
+      "Made from household pillows"
+    ],
+    "answer": 0,
+    "explanation_en": "Traction splints are specialized devices for selected femoral shaft fractures used by trained personnel."
+  },
+  {
+    "id": 30,
+    "type": "medium",
+    "question_en": "Which assessment items belong under Circulation (C) in the ABCDE fracture approach?",
+    "options": [
+      "Pulse, skin color, capillary refill",
+      "Cervical spine and airway",
+      "Consciousness and speech",
+      "Joint stiffness and atrophy"
+    ],
+    "answer": 0,
+    "explanation_en": "Circulation assesses pulse, skin color, capillary refill, external bleeding, and signs of shock."
+  },
+  {
+    "id": 31,
+    "type": "medium",
+    "question_en": "Which assessment items belong under Disability (D) in the ABCDE fracture approach?",
+    "options": [
+      "Consciousness, sensation, movement",
+      "Bleeding, pulse, refills",
+      "Airway patency and oxygen",
+      "Warmth and dignity checks"
+    ],
+    "answer": 0,
+    "explanation_en": "Disability assesses consciousness, neurological status, and sensation and movement in the injured limb."
+  },
+  {
+    "id": 32,
+    "type": "medium",
+    "question_en": "Which two late complications result from reduced motion or prolonged immobilization?",
+    "options": [
+      "Joint stiffness and muscle atrophy",
+      "Malunion and nonunion",
+      "Osteomyelitis and necrosis",
+      "Delayed union and edema"
+    ],
+    "answer": 0,
+    "explanation_en": "Joint stiffness follows immobilization, and muscle atrophy reflects loss of muscle mass from prolonged immobility."
+  },
+  {
+    "id": 33,
+    "type": "medium",
+    "question_en": "Which local fracture sign refers to pain when the injured area is touched?",
+    "options": [
+      "Tenderness",
+      "Crepitus",
+      "Deformity",
+      "Shortening"
+    ],
+    "answer": 0,
+    "explanation_en": "Tenderness is pain elicited when touching the injured area."
+  },
+  {
+    "id": 34,
+    "type": "medium",
+    "question_en": "Which nursing responsibility directly supports comfort and complication surveillance?",
+    "options": [
+      "Monitor neurovascular status",
+      "Deliberately test crepitus",
+      "Reposition exposed bone",
+      "Delay vital sign checks"
+    ],
+    "answer": 0,
+    "explanation_en": "Nursing responsibilities include assessing pain/vitals, maintaining immobilization, monitoring neurovascular status, and patient education."
+  },
+  {
+    "id": 35,
+    "type": "medium",
+    "question_en": "Which fractures are specifically noted for potential significant internal bleeding?",
+    "options": [
+      "Femoral and pelvic fractures",
+      "Phalangeal and nasal fractures",
+      "Clavicular and rib fractures",
+      "Carpal and tarsal fractures"
+    ],
+    "answer": 0,
+    "explanation_en": "The early complications slide notes femoral and pelvic fractures can cause significant internal bleeding."
+  },
+  {
+    "id": 36,
+    "type": "hard",
+    "question_en": "A patient with a closed muscle compartment has rising pressure risking nerve damage; condition?",
+    "options": [
+      "Compartment syndrome",
+      "Avascular necrosis",
+      "Malunion",
+      "Delayed union"
+    ],
+    "answer": 0,
+    "explanation_en": "Compartment syndrome is increased pressure within a closed muscle compartment reducing blood flow and risking nerves/muscles."
+  },
+  {
+    "id": 37,
+    "type": "hard",
+    "question_en": "An open tibial fracture shows protruding bone; which first-aid step is contraindicated?",
+    "options": [
+      "Pushing bone back inside",
+      "Covering with sterile dressing",
+      "Immobilizing above and below",
+      "Calling ambulance 123"
+    ],
+    "answer": 0,
+    "explanation_en": "Open fracture care explicitly prohibits pushing exposed bone back into the wound."
+  },
+  {
+    "id": 38,
+    "type": "hard",
+    "question_en": "During fracture first aid, which sequence correctly pairs Step 5 and Step 6?",
+    "options": [
+      "Immobilize, then check distal neurovascular",
+      "Apply ice, then test crepitus",
+      "Straighten limb, then apply bandage",
+      "Transfer first, then control bleeding"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5 immobilizes the injured part in position found, and Step 6 checks distal pulse, color, temperature, sensation, and movement."
+  },
+  {
+    "id": 39,
+    "type": "hard",
+    "question_en": "A major trauma patient has pallor, cold clammy skin, rapid weak pulse, and hypotension; cause?",
+    "options": [
+      "Hypovolemic shock from bleeding",
+      "Isolated greenstick healing",
+      "Simple joint stiffness",
+      "Superficial ecchymosis"
+    ],
+    "answer": 0,
+    "explanation_en": "General signs of severe fractures include pallor, cold clammy skin, tachycardia, weak pulse, and hypotension from hypovolemic shock."
+  },
+  {
+    "id": 40,
+    "type": "hard",
+    "question_en": "Which contrast accurately distinguishes complete from incomplete fractures?",
+    "options": [
+      "Full break vs partial continuity",
+      "Open wound vs intact skin",
+      "Skull break vs spine break",
+      "Late union vs early bleed"
+    ],
+    "answer": 0,
+    "explanation_en": "Complete fractures break into two or more pieces; incomplete fractures break partially with some continuity remaining."
   },
   {
     "id": 41,
-    "type": "tf",
-    "question_en": "You should deliberately move a broken limb to test for crepitus.",
+    "type": "hard",
+    "question_en": "Which statement best reflects the lecture's rule on realigning a deformed fracture?",
     "options": [
-      "True",
-      "False"
+      "Support as found; never straighten",
+      "Pull gently to restore length",
+      "Rotate until crepitus stops",
+      "Remove splint to inspect bone"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture explicitly warns never to test deliberately for crepitus."
+    "answer": 0,
+    "explanation_en": "Both general steps and first aid procedures state never to attempt to straighten or realign the fractured bone."
   },
   {
     "id": 42,
-    "type": "tf",
-    "question_en": "An open (compound) fracture carries a high risk of infection.",
+    "type": "hard",
+    "question_en": "Why should emergency transport never be delayed to apply a cold pack?",
     "options": [
-      "True",
-      "False"
+      "Definitive care takes priority",
+      "Cold packs worsen hemorrhage",
+      "Ice melts before splinting",
+      "Transport stops swelling"
     ],
     "answer": 0,
-    "explanation_en": "Because a skin wound communicates with the fracture site, open fractures have a high risk of infection."
+    "explanation_en": "Step 7 advises applying a towel-wrapped ice pack for 15-20 minutes without delaying emergency transport."
   },
   {
     "id": 43,
-    "type": "tf",
-    "question_en": "If bone is exposed through a wound, you should gently push it back into place before dressing.",
+    "type": "hard",
+    "question_en": "A runner develops a small crack from repeated loading; which classification fits best?",
     "options": [
-      "True",
-      "False"
+      "Stress fracture",
+      "Avulsion fracture",
+      "Depressed fracture",
+      "Impacted fracture"
     ],
-    "answer": 1,
-    "explanation_en": "Never push exposed bone back into the wound."
+    "answer": 0,
+    "explanation_en": "A stress fracture is a small crack caused by repeated loading, such as long-distance running."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Ice packs should be wrapped in a towel and never placed directly on the skin.",
+    "difficulty": "easy",
+    "question_en": "In a closed fracture, the skin remains intact with no external communication.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Always wrap ice packs in a towel and apply for 15–20 minutes; never place ice directly on the skin."
+    "explanation_en": "Closed (simple) fractures have intact skin without communication to the external environment."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "A stress fracture is a small crack caused by repeated loading.",
+    "difficulty": "easy",
+    "question_en": "Straightening a fractured bone during first aid is recommended to reduce pain.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture defines a stress fracture as a small crack caused by repeated loading."
+    "answer": 1,
+    "explanation_en": "The lecture states never to attempt to straighten or realign a fractured bone."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "Soft splints can be made from pillows, folded blankets, or towels.",
+    "difficulty": "medium",
+    "question_en": "Bone may or may not be visible in an open fracture.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Pillows, folded blankets, and towels are listed as examples of soft splints."
+    "explanation_en": "The open fracture slide notes that a wound communicates with the fracture site and bone may or may not be visible."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "Delayed union means the fracture heals faster than expected.",
+    "difficulty": "medium",
+    "question_en": "Responders should deliberately test for crepitus to confirm a fracture.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Delayed union means the fracture takes longer to heal than expected."
+    "explanation_en": "The signs slide explicitly warns: never deliberately test for crepitus."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Joint stiffness and muscle atrophy are listed as late complications of fractures.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Both joint stiffness (reduced movement following immobilization) and muscle atrophy (loss of muscle mass from prolonged immobility) are late complications."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "In a fracture first-aid scenario, you should delay emergency transport to apply ice.",
+    "difficulty": "hard",
+    "question_en": "Ice should be placed directly on the skin to maximize swelling reduction.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "The lecture explicitly states not to delay emergency transport to apply ice."
+    "explanation_en": "The lecture specifies wrapping an ice pack in a towel and never placing ice directly on the skin."
   },
   {
-    "id": 50,
+    "id": 49,
     "type": "tf",
-    "question_en": "Under 'E' (Exposure) in ABCDE, you examine for other injuries while maintaining body warmth and dignity.",
+    "difficulty": "hard",
+    "question_en": "Distal circulation and nerve function should be assessed both before and after splinting.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Exposure includes examining for additional injuries while keeping the patient warm and preserving dignity."
+    "explanation_en": "First aid procedures specify assessing distal pulse, skin color, temperature, and sensation before and after splinting."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Nonunion means a fractured bone heals more slowly than expected.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Delayed union takes longer than expected; nonunion means the fractured bone fails to unite."
   }
 ]
