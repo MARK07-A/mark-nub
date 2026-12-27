@@ -2,537 +2,567 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which department prepared the 'Hand Hygiene' lecture at Nahda University (2026-2027)?",
+    "difficulty": "easy",
+    "question_en": "Which department prepared the 'Hand Hygiene' lecture at Nahda University?",
     "options": [
-      "Adult Health Nursing department",
-      "Pediatric Nursing department",
-      "Psychiatric Nursing department",
-      "Obstetric Nursing department"
+      "Adult Health Nursing",
+      "Pediatric Nursing",
+      "Mental Health Nursing",
+      "Community Nursing"
     ],
     "answer": 0,
-    "explanation_en": "The lecture was prepared by Dr. Sahar Ahmed, Lecturer in the Adult Health Nursing department."
+    "explanation_en": "The lecture was prepared by Dr. Sahar Ahmed in the Adult Health Nursing department."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "What is the single most effective measure to interrupt the transmission of pathogens in clinical and community settings?",
+    "difficulty": "easy",
+    "question_en": "What is the single most effective measure to interrupt pathogen transmission in clinical settings?",
     "options": [
       "Hand hygiene",
-      "Taking prophylactic antibiotics",
-      "Wearing a surgical mask at all times",
-      "Increasing room temperature"
+      "Isolation gowns",
+      "Antibiotic therapy",
+      "Air filtration"
     ],
     "answer": 0,
-    "explanation_en": "Hand hygiene is the single most effective measure to interrupt the transmission of pathogens in clinical and community settings."
+    "explanation_en": "Hand hygiene is the single most effective measure to interrupt pathogen transmission."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a body surface or area where microorganisms naturally exist?",
+    "difficulty": "easy",
+    "question_en": "Which term denotes infections acquired in healthcare settings in the lecture objectives?",
     "options": [
-      "Skin",
-      "Intestinal tract",
-      "Mouth and upper respiratory tract",
-      "Sterile cerebrospinal fluid"
+      "HAIs",
+      "URIs",
+      "STIs",
+      "UTIs"
     ],
-    "answer": 3,
-    "explanation_en": "Microorganisms exist in water, soil, and on body surfaces such as skin, intestinal tract, mouth, upper respiratory tract, vagina, and lower urinary tract."
+    "answer": 0,
+    "explanation_en": "Specific objective 1 explicitly refers to Healthcare-Associated Infections (HAIs)."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "In the Chain of Infection, how many elements must be present for an infection to occur?",
+    "difficulty": "easy",
+    "question_en": "Which of the following is NOT listed as a pathogen type in the chain of infection?",
     "options": [
-      "4",
-      "5",
-      "6",
-      "8"
+      "Bacteria",
+      "Viruses",
+      "Fungi",
+      "Prions"
     ],
-    "answer": 2,
-    "explanation_en": "Infection depends on 6 elements: pathogen, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host."
+    "answer": 3,
+    "explanation_en": "The chain of infection diagram lists bacteria, viruses, fungi, and parasites."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which of the following are examples of pathogens (infectious agents) in the chain of infection?",
+    "difficulty": "easy",
+    "question_en": "Which item is listed as a reservoir in the chain of infection?",
     "options": [
-      "Bacteria, virus, fungi, parasite",
-      "Soil, food, water, animals",
-      "Elderly, infants, immunocompromised",
-      "Mouth, nose, eyes, cuts in skin"
+      "People",
+      "Syringes",
+      "Masks",
+      "Monitors"
     ],
     "answer": 0,
-    "explanation_en": "Pathogens include bacteria, viruses, fungi, and parasites."
+    "explanation_en": "Reservoirs listed include people, animals, soil, food, and water."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which of the following is an example of a 'Reservoir' in the chain of infection?",
+    "difficulty": "easy",
+    "question_en": "Which of the following is listed as a portal of exit?",
     "options": [
-      "People, animals, soil, food, and water",
-      "Coughing and sneezing",
-      "Direct contact and vectors",
-      "Cuts in the skin"
+      "Feces",
+      "Cuts",
+      "Eyes",
+      "Nose"
     ],
     "answer": 0,
-    "explanation_en": "A reservoir is the source for pathogen growth, including people, animals, soil, food, and water."
+    "explanation_en": "Portals of exit include coughing/sneezing, bodily secretions, and feces."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which of the following represents a 'Portal of Exit' from the reservoir?",
+    "difficulty": "easy",
+    "question_en": "Which of the following is listed as a portal of entry?",
     "options": [
-      "Coughing/sneezing, bodily secretions, and feces",
-      "Direct and indirect contact",
-      "Mouth, nose, and eyes",
-      "Elderly and infants"
+      "Cuts in skin",
+      "Feces",
+      "Secretions",
+      "Coughing"
     ],
     "answer": 0,
-    "explanation_en": "Portals of exit listed in the diagram are coughing/sneezing, bodily secretions, and feces."
+    "explanation_en": "Portals of entry include the mouth, nose, eyes, and cuts in skin."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "Which of the following lists the modes of transmission shown in the chain of infection?",
+    "difficulty": "easy",
+    "question_en": "Which group is explicitly listed as a susceptible host in the chain of infection?",
     "options": [
-      "Direct contact, indirect contact, and vectors",
-      "Bacteria, fungi, and parasites",
-      "People, soil, and water",
-      "Skin cuts, mouth, and nose"
+      "Infants",
+      "Surgeons",
+      "Pharmacists",
+      "Visitors"
     ],
     "answer": 0,
-    "explanation_en": "Modes of transmission include direct contact, indirect contact, and vectors."
+    "explanation_en": "Susceptible hosts listed include the elderly, infants, immunocompromised persons, and anyone."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which of the following is an example of a 'Portal of Entry' into a host?",
+    "difficulty": "easy",
+    "question_en": "Which mode of transmission is listed in the lecture's chain of infection?",
     "options": [
-      "Mouth, nose, eyes, and cuts in skin",
-      "Soil, food, and water",
-      "Feces and coughing",
-      "Vectors"
+      "Vectors",
+      "Radiation",
+      "Osmosis",
+      "Diffusion"
     ],
     "answer": 0,
-    "explanation_en": "Portals of entry include the mouth, nose, eyes, and cuts in the skin."
+    "explanation_en": "Modes of transmission listed are direct contact, indirect contact, and vectors."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Who is considered a 'Susceptible Host' in the chain of infection?",
+    "difficulty": "easy",
+    "question_en": "How does the lecture define hand hygiene?",
     "options": [
-      "Elderly, infants, immunocompromised individuals, and anyone",
-      "Only hospitalized surgical patients",
-      "Only newborn infants",
-      "Only healthcare workers"
+      "Cleaning hands of dirt",
+      "Sterilizing surgical tools",
+      "Applying sterile gloves",
+      "Sanitizing bed linens"
     ],
     "answer": 0,
-    "explanation_en": "The diagram lists elderly, infants, immunocompromised individuals, and ANYONE as susceptible hosts."
+    "explanation_en": "Hand hygiene is the act of cleaning and removing dirt and microorganisms from hands."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "How is hand hygiene defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "What are resident microbes according to the lecture?",
     "options": [
-      "The act of cleaning and removing dirt and microorganisms from hands",
-      "The process of sterilizing surgical instruments with steam",
-      "Wearing sterile gloves during all patient interactions",
-      "Applying moisturizing lotion to dry skin"
+      "Skin crease flora",
+      "Airborne spores",
+      "Waterborne toxins",
+      "Surgical debris"
     ],
     "answer": 0,
-    "explanation_en": "Hand hygiene is defined as the act of cleaning and removing dirt and microorganisms from hands."
+    "explanation_en": "Resident microbes are those normally found in creases of the skin."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Which microbes are normally found in the creases of the skin and are reduced by hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "What are transient microbes according to the lecture?",
     "options": [
-      "Resident microbes",
-      "Transient microbes",
-      "Spore-forming fungi only",
-      "Airborne viruses"
+      "Daily contact microbes",
+      "Deep bone pathogens",
+      "Inherited antibodies",
+      "Sterile tissue cells"
     ],
     "answer": 0,
-    "explanation_en": "Resident microbes are normally found in the creases of skin, whereas transient microbes are picked up during usual daily activities."
+    "explanation_en": "Transient microbes are picked up by the hands during usual activities of daily living."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "Which microbes are normally picked up by the hands in the usual activities of daily living?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment occurs before touching a patient?",
     "options": [
-      "Transient microbes",
-      "Resident microbes",
-      "Deep tissue flora",
-      "Bloodborne parasites"
+      "Moment 1",
+      "Moment 2",
+      "Moment 3",
+      "Moment 4"
     ],
     "answer": 0,
-    "explanation_en": "Transient microbes are normally picked up by the hands during usual activities of daily living and removed by hand hygiene."
+    "explanation_en": "Moment 1 is before touching a patient."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a purpose of hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment occurs before a clean or aseptic procedure?",
     "options": [
-      "Remove natural body oil and dirt from the skin",
-      "Reduce the spread of antimicrobial-resistant microorganisms",
-      "Improve patient safety and quality of care",
-      "Permanently sterilize the deeper layers of the epidermis"
+      "Moment 1",
+      "Moment 2",
+      "Moment 3",
+      "Moment 5"
     ],
-    "answer": 3,
-    "explanation_en": "Hand hygiene reduces resident microbes and removes transient microbes; it does not permanently sterilize deep skin layers."
+    "answer": 1,
+    "explanation_en": "Moment 2 is before a clean/aseptic procedure."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "What is the main goal of WHO Moment 1 (Before touching a patient)?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment occurs after body fluid exposure risk?",
     "options": [
-      "To protect the patient from harmful microorganisms carried on the healthcare worker's hands",
-      "To protect the healthcare worker from blood exposure",
-      "To protect the hospital environment after discharge",
-      "To sterilize bedside equipment"
+      "Moment 2",
+      "Moment 3",
+      "Moment 4",
+      "Moment 5"
     ],
-    "answer": 0,
-    "explanation_en": "Moment 1 (before touching a patient) protects the patient from harmful microorganisms carried on the healthcare worker's hands."
+    "answer": 1,
+    "explanation_en": "Moment 3 is after body fluid exposure risk."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "What is the main goal of WHO Moment 2 (Before a clean/aseptic procedure)?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment occurs after touching a patient?",
     "options": [
-      "To prevent microorganisms from entering a vulnerable body site",
-      "To protect the nurse's uniform from stains",
-      "To clean visible dirt after using the bathroom",
-      "To remove soap residue after eating"
+      "Moment 1",
+      "Moment 3",
+      "Moment 4",
+      "Moment 5"
     ],
-    "answer": 0,
-    "explanation_en": "Moment 2 prevents microorganisms from entering a vulnerable body site during clean/aseptic procedures."
+    "answer": 2,
+    "explanation_en": "Moment 4 is after touching a patient."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which of the following is an example of WHO Moment 2 (Before a clean/aseptic procedure)?",
+    "difficulty": "easy",
+    "question_en": "Which WHO Moment occurs after touching patient surroundings?",
     "options": [
-      "Inserting a urinary catheter, dressing a wound, or preparing an injection",
-      "Moving a patient's bedside chair",
-      "Adjusting the IV stand after leaving the room",
-      "After contact with urine"
+      "Moment 2",
+      "Moment 3",
+      "Moment 4",
+      "Moment 5"
     ],
-    "answer": 0,
-    "explanation_en": "Examples of Moment 2 include inserting a urinary catheter, dressing a wound, preparing an injection, and handling an invasive device."
+    "answer": 3,
+    "explanation_en": "Moment 5 is after touching patient surroundings."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "What is the main purpose of WHO Moment 3 (After body fluid exposure risk)?",
+    "difficulty": "easy",
+    "question_en": "Which example is listed under WHO Moment 2?",
     "options": [
-      "To protect the healthcare worker and the healthcare environment",
-      "To protect the patient from transient skin flora before greeting them",
-      "To disinfect the patient's food tray",
-      "To prepare the nurse for surgical scrubbing"
+      "Dressing a wound",
+      "Touching bed rails",
+      "Handling IV stands",
+      "Wiping monitors"
     ],
     "answer": 0,
-    "explanation_en": "Moment 3 (after body fluid exposure risk) protects the healthcare worker and the healthcare environment."
+    "explanation_en": "Examples for Moment 2 include inserting a urinary catheter, dressing a wound, preparing an injection, and handling an invasive device."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Which of the following is an example of WHO Moment 3 (After body fluid exposure risk)?",
+    "difficulty": "easy",
+    "question_en": "Which example is listed under WHO Moment 3?",
     "options": [
-      "After contact with blood, urine, secretions, or contaminated materials",
-      "Before touching a patient's shoulder",
-      "Before preparing an injection",
-      "After touching an unoccupied bed rail"
+      "Contact with urine",
+      "Preparing injections",
+      "Touching chairs",
+      "Adjusting bed rails"
     ],
     "answer": 0,
-    "explanation_en": "Moment 3 examples include contact with blood, urine, secretions, and handling contaminated materials."
+    "explanation_en": "Moment 3 examples include contact with blood, urine, secretions, and contaminated materials."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "What is the main purpose of WHO Moment 4 (After touching a patient)?",
+    "difficulty": "easy",
+    "question_en": "Which example is listed under WHO Moment 5?",
     "options": [
-      "To protect the healthcare worker and prevent transmission of microorganisms to other patients",
-      "To prevent microorganisms from entering a sterile catheter",
-      "To remove nail polish before duty",
-      "To replace wearing gloves"
+      "Bed rails",
+      "Urine bags",
+      "Wound beds",
+      "IV catheters"
     ],
     "answer": 0,
-    "explanation_en": "Moment 4 protects the healthcare worker and prevents transmission of microorganisms to other patients."
+    "explanation_en": "Moment 5 examples include bed rails, bedside table, patient monitor, IV stand, and chair."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "According to WHO Moment 5 (After touching patient surroundings), when is hand hygiene required?",
-    "options": [
-      "Even when the healthcare worker has not directly touched the patient",
-      "Only if the patient was infectious",
-      "Only if the surroundings were visibly wet",
-      "Only when the nurse did not wear gloves"
-    ],
-    "answer": 0,
-    "explanation_en": "Moment 5 requires hand hygiene after touching patient surroundings even if the healthcare worker has not directly touched the patient."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "Which of the following is an example of 'patient surroundings' under WHO Moment 5?",
-    "options": [
-      "Bed rails, bedside table, patient's monitor, IV stand, and patient's chair",
-      "Nursing station computer only",
-      "Hospital cafeteria tables",
-      "Public elevator buttons"
-    ],
-    "answer": 0,
-    "explanation_en": "Examples of patient surroundings include bed rails, bedside table, patient's monitor, IV stand, and patient's chair."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "What are the three types of hand hygiene described in the lecture?",
-    "options": [
-      "Routine hand washing, antiseptic hand rubs, and surgical hand washing",
-      "Cold washing, hot washing, and steam washing",
-      "Dry wiping, gloved wiping, and UV light exposure",
-      "Basic scrubbing, bleach soaking, and alcohol spraying"
-    ],
-    "answer": 0,
-    "explanation_en": "The three types are hand washing with water and soap (routine), antiseptic hand rubs (alcohol-based), and surgical hand washing."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
+    "difficulty": "easy",
     "question_en": "What is the recommended duration for routine hand washing with soap and water?",
     "options": [
       "40-60 seconds",
       "10-15 seconds",
-      "20-30 seconds",
+      "5-10 seconds",
       "2-5 minutes"
     ],
     "answer": 0,
-    "explanation_en": "Routine hand washing with soap and water should last 40-60 seconds."
+    "explanation_en": "Routine hand washing with soap and water lasts 40-60 seconds."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the recommended duration for alcohol-based hand rub?",
+    "options": [
+      "20-30 seconds",
+      "5-10 seconds",
+      "40-60 seconds",
+      "3-5 minutes"
+    ],
+    "answer": 0,
+    "explanation_en": "Alcohol-based hand rub is used for 20-30 seconds until dry."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What minimum alcohol concentration is recommended for hand sanitizers in the lecture?",
+    "options": [
+      "60% alcohol",
+      "20% alcohol",
+      "40% alcohol",
+      "95% alcohol"
+    ],
+    "answer": 0,
+    "explanation_en": "Products should generally contain at least 60% alcohol (60-80% shown in the diagram)."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which alcohol types are named on the alcohol hand rub diagram?",
+    "options": [
+      "Ethanol or isopropanol",
+      "Methanol or acetone",
+      "Butanol or ether",
+      "Glycerol or iodine"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram specifies 60-80% alcohol content (ethanol or isopropanol)."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "Which method is required after caring for a patient with known or suspected Clostridium difficile?",
+    "difficulty": "easy",
+    "question_en": "What is the typical volume of alcohol hand rub recommended per application?",
     "options": [
-      "Mechanical hand washing with soap and water",
-      "Alcohol-based hand rub for 20 seconds",
-      "Wearing gloves without washing hands",
-      "Wiping hands with a dry paper towel"
+      "3-5 mL",
+      "0.5-1 mL",
+      "10-15 mL",
+      "20-30 mL"
     ],
     "answer": 0,
-    "explanation_en": "Alcohol does not kill Clostridium difficile spores; mechanical washing with soap and water is needed to remove them."
+    "explanation_en": "The lecture states to apply an adequate volume, typically 3-5 mL."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Which of the following is NOT an indication for routine hand washing with soap and water?",
+    "difficulty": "easy",
+    "question_en": "What is the duration for antimicrobial surgical soap and water hand washing?",
     "options": [
-      "Hands are visibly dirty or soiled with blood/body fluids",
-      "After using the bathroom",
-      "Before eating",
-      "When hands are clean and not visibly soiled during routine care where ABHR is preferred"
+      "2-5 minutes",
+      "10-20 seconds",
+      "30-40 seconds",
+      "10-15 minutes"
     ],
-    "answer": 3,
-    "explanation_en": "When hands are not visibly soiled, alcohol-based hand rub is the gold standard for routine hand hygiene."
+    "answer": 0,
+    "explanation_en": "Antimicrobial surgical soap with water is performed for 2-5 minutes."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "In the WHO routine hand washing steps, how should you turn off the faucet after drying your hands?",
+    "difficulty": "easy",
+    "question_en": "What is the common duration range for alcohol-based surgical hand rub?",
     "options": [
-      "Use the single-use towel to turn off the faucet",
-      "Use your bare wet hand",
-      "Leave the faucet running continuously",
-      "Use your forearm after applying alcohol"
+      "1.5-3 minutes",
+      "15-30 seconds",
+      "5-8 minutes",
+      "10-12 minutes"
     ],
     "answer": 0,
-    "explanation_en": "Step 10 of routine hand washing instructs you to use the towel to turn off the faucet."
+    "explanation_en": "Alcohol-based surgical hand rub is commonly around 1.5-3 minutes depending on product."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "What is described as the 'GOLD STANDARD' for routine hand hygiene when hands are NOT visibly soiled?",
+    "difficulty": "easy",
+    "question_en": "Which water temperature is recommended for routine hand washing?",
     "options": [
-      "Alcohol-based hand rub (ABHR)",
-      "Surgical scrub with antimicrobial soap",
-      "Plain water rinse only",
-      "Wearing double gloves"
+      "Warm or lukewarm",
+      "Boiling hot",
+      "Ice cold",
+      "Steam heated"
     ],
     "answer": 0,
-    "explanation_en": "Alcohol-based hand rub is the gold standard for routine hand hygiene if hands are not visibly soiled."
+    "explanation_en": "Use warm or lukewarm water and avoid hot water."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "What minimum percentage of alcohol should an alcohol-based hand rub generally contain?",
+    "difficulty": "easy",
+    "question_en": "Which tool is used to dry hands after routine soap-and-water washing?",
     "options": [
-      "60%",
-      "20%",
-      "40%",
-      "95%"
+      "Single-use towel",
+      "Shared cloth",
+      "Patient gown",
+      "Sterile glove"
     ],
     "answer": 0,
-    "explanation_en": "The product should generally contain at least 60% alcohol (60-80% ethanol or isopropanol shown on the chart)."
+    "explanation_en": "Dry thoroughly with a single-use towel."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "How long should you rub your hands when using an alcohol-based hand rub?",
+    "difficulty": "easy",
+    "question_en": "Which spore-forming pathogen is highlighted as requiring mechanical washing?",
     "options": [
-      "20-30 seconds until hands are completely dry",
-      "5-10 seconds",
-      "40-60 seconds",
-      "2-5 minutes"
+      "Clostridium difficile",
+      "Candida albicans",
+      "Rhinovirus",
+      "Giardia lamblia"
     ],
     "answer": 0,
-    "explanation_en": "Use alcohol-based hand rub for 20-30 seconds, rubbing until hands are completely dry."
+    "explanation_en": "After caring for a patient with known or suspected Clostridium difficile, mechanical washing is needed."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "What is the typical adequate volume of alcohol-based hand rub recommended to cover all hand surfaces?",
+    "difficulty": "easy",
+    "question_en": "Which organism is given as an example harbored by artificial nails?",
     "options": [
-      "3-5 mL",
-      "0.5-1 mL",
-      "15-20 mL",
-      "30 mL"
+      "Pseudomonas aeruginosa",
+      "Mycobacterium leprae",
+      "Treponema pallidum",
+      "Plasmodium falciparum"
     ],
     "answer": 0,
-    "explanation_en": "Apply an adequate volume of alcohol hand rub (typically 3-5 mL) to cover all surfaces."
+    "explanation_en": "Artificial nails harbor Gram-negative bacilli such as Pseudomonas aeruginosa and fungi."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "What is the purpose (effect) of surgical hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which item should be used to turn off the faucet after washing?",
     "options": [
-      "Eliminating transient microorganisms and substantially reducing resident microorganisms on the hands",
-      "Removing only visible soil from fingertips",
-      "Replacing sterile surgical gloves",
-      "Softening skin before a shift"
+      "Paper towel",
+      "Bare elbow",
+      "Gloved finger",
+      "Shirt sleeve"
     ],
     "answer": 0,
-    "explanation_en": "Surgical hand hygiene eliminates transient microorganisms and substantially reduces resident microorganisms."
+    "explanation_en": "The routine handwashing diagram instructs using a towel to turn off the faucet."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "What is the recommended duration for surgical hand washing using antimicrobial surgical soap and water?",
+    "difficulty": "easy",
+    "question_en": "Which of the following is NOT one of the three main types of hand hygiene in the lecture?",
     "options": [
-      "2-5 minutes",
-      "20-30 seconds",
-      "40-60 seconds",
-      "10-15 minutes"
+      "Routine washing",
+      "Antiseptic rub",
+      "Surgical hygiene",
+      "Steam fumigation"
     ],
-    "answer": 0,
-    "explanation_en": "Antimicrobial surgical soap + water is performed for 2-5 minutes before surgical procedures."
+    "answer": 3,
+    "explanation_en": "The three types are routine hand washing, antiseptic hand rubs, and surgical hand washing."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "What is the common duration for an alcohol-based surgical handrub (ABHR) depending on the product?",
+    "difficulty": "easy",
+    "question_en": "Which routine indication is explicitly listed for soap and water washing?",
     "options": [
-      "1.5-3 minutes",
-      "10-15 seconds",
-      "20-30 seconds",
-      "10 minutes"
+      "Before eating",
+      "Before surgery",
+      "During intubation",
+      "After sterilization"
     ],
     "answer": 0,
-    "explanation_en": "Alcohol-based surgical handrub (ABHR) commonly takes around 1.5-3 minutes, depending on the product."
+    "explanation_en": "Indications include visibly dirty hands, before/after noninvasive care, after bathroom use, before eating, and C. difficile."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which microorganisms are specifically mentioned as being harbored by artificial nails and extensions?",
+    "difficulty": "easy",
+    "question_en": "Which skin condition requires covering with waterproof dressings prior to clinical duty?",
     "options": [
-      "Gram-negative bacilli (e.g., Pseudomonas aeruginosa) and fungi",
-      "Only benign skin flora",
-      "Malaria parasites",
-      "Clostridium difficile spores only"
+      "Open wounds",
+      "Dry knuckles",
+      "Normal calluses",
+      "Freckles"
     ],
     "answer": 0,
-    "explanation_en": "Artificial nails and extensions harbor Gram-negative bacilli (e.g., Pseudomonas aeruginosa) and fungi."
+    "explanation_en": "Cover open wounds or lesions with waterproof dressings prior to clinical duty."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "Why is nail polish discouraged during clinical practice?",
+    "difficulty": "easy",
+    "question_en": "Which nail feature is prohibited in clinical settings during hand hygiene?",
     "options": [
-      "Polish traps pathogens",
-      "Polish dissolves alcohol-based hand rubs",
-      "Polish causes immediate allergic shock",
-      "Polish increases water temperature"
+      "Nail polish",
+      "Short edges",
+      "Clean cuticles",
+      "Natural length"
     ],
     "answer": 0,
-    "explanation_en": "No nail polish is allowed because polish traps pathogens."
+    "explanation_en": "Nail polish is prohibited because it traps pathogens."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Why must rings (especially stone-set rings), wristwatches, and bracelets be removed during hand hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which accessory should be removed before hand hygiene?",
     "options": [
-      "Jewelry hinders complete friction and traps skin moisture, leading to pathogen proliferation",
-      "Jewelry interferes with patient monitors",
-      "Jewelry makes hands dry too fast",
-      "Jewelry removes resident flora completely"
+      "Stone-set rings",
+      "Medical badges",
+      "Stethoscopes",
+      "Name tags"
     ],
     "answer": 0,
-    "explanation_en": "Jewelry hinders complete friction and traps skin moisture, leading to pathogen proliferation."
+    "explanation_en": "Remove all rings (especially stone-set rings) and wristwatches/bracelets."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "How should a nurse manage open wounds or lesions on their hands prior to clinical duty?",
+    "difficulty": "easy",
+    "question_en": "What is the academic year printed on the lecture title slide?",
     "options": [
-      "Cover open wounds or lesions with waterproof dressings prior to clinical duty",
-      "Leave them uncovered so alcohol can burn them",
-      "Cover them with dry cotton gauze only",
-      "Apply nail polish over them"
+      "2026-2027",
+      "2024-2025",
+      "2025-2026",
+      "2027-2028"
     ],
     "answer": 0,
-    "explanation_en": "Broken skin increases susceptibility to colonization; open wounds or lesions must be covered with waterproof dressings prior to clinical duty."
+    "explanation_en": "The title slide lists academic year 2026-2027."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "What water temperature is recommended for routine hand washing with soap and water?",
+    "difficulty": "easy",
+    "question_en": "Which body site is mentioned as an area open to the outside harboring microbes?",
     "options": [
-      "Warm or lukewarm water",
-      "Very hot water",
-      "Ice-cold water",
-      "Boiling water"
+      "Upper respiratory tract",
+      "Cerebrospinal fluid",
+      "Healthy bone marrow",
+      "Pleural cavity"
     ],
     "answer": 0,
-    "explanation_en": "Use warm or lukewarm water; avoid hot water because it promotes irritant contact dermatitis."
+    "explanation_en": "The introduction lists mouth, upper respiratory tract, vagina, and lower urinary tract."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "According to the lecture, why should hot water be avoided during hand washing?",
+    "difficulty": "easy",
+    "question_en": "Which step immediately follows rubbing hands palm to palm in the WHO routine steps?",
     "options": [
-      "It promotes irritant contact dermatitis",
-      "It makes soap insoluble",
-      "It immediately destroys skin cells",
-      "It prevents towels from drying"
+      "Palm over dorsum",
+      "Rinsing faucet",
+      "Drying hands",
+      "Closing soap"
     ],
     "answer": 0,
-    "explanation_en": "Hot water promotes irritant contact dermatitis, so warm or lukewarm water is recommended."
+    "explanation_en": "Step 3 is right palm over left dorsum with interlaced fingers and vice versa."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "The mere presence of a pathogen guarantees that an infection will occur.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. The presence of a pathogen does not mean an infection will occur; infection depends on all 6 elements of the chain of infection being present."
-  },
-  {
-    "id": 42,
-    "type": "tf",
+    "difficulty": "easy",
     "question_en": "Wearing gloves replaces the need for hand hygiene.",
     "options": [
       "True",
@@ -542,75 +572,1406 @@
     "explanation_en": "False. Gloves do NOT replace hand hygiene."
   },
   {
-    "id": 43,
+    "id": 42,
     "type": "tf",
-    "question_en": "Artificial nails and extensions are discouraged in clinical settings because they can harbor Gram-negative bacilli and fungi.",
+    "difficulty": "easy",
+    "question_en": "Artificial nails and extensions are discouraged because they can harbor fungi.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Artificial nails and extensions can harbor Gram-negative bacilli (such as Pseudomonas aeruginosa) and fungi."
+    "explanation_en": "True. Artificial nails harbor Gram-negative bacilli and fungi."
+  },
+  {
+    "id": 43,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Moment 5 requires hand hygiene even if the nurse did not directly touch the patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Moment 5 applies after touching patient surroundings without direct patient contact."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Alcohol-based hand rub effectively kills Clostridium difficile spores.",
+    "difficulty": "easy",
+    "question_en": "Alcohol-based hand rub kills Clostridium difficile spores effectively.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Alcohol does not kill these spores; mechanical washing with soap and water is required."
+    "explanation_en": "False. Alcohol does not kill spore-forming pathogens like Clostridium difficile."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "Hand hygiene is required after touching a patient's surroundings even if you did not directly touch the patient.",
+    "difficulty": "easy",
+    "question_en": "Natural fingernails should be kept short, clean, and neatly trimmed.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. This is WHO Moment 5 for Hand Hygiene."
+    "explanation_en": "True. The lecture specifies keeping natural fingernails short, clean, and neatly trimmed."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "Routine hand washing with soap and water should be performed for 20-30 seconds.",
+    "difficulty": "easy",
+    "question_en": "Hot water is recommended during routine hand washing to increase microbial kill.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Routine hand washing with soap and water takes 40-60 seconds; alcohol-based hand rub takes 20-30 seconds."
+    "explanation_en": "False. Avoid hot water because it promotes irritant contact dermatitis."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "The steps for rubbing hands with an alcohol-based hand rub are the same as the steps of routine hand hygiene.",
+    "difficulty": "easy",
+    "question_en": "Presence of a pathogen guarantees that an infection will develop.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Slide 9 states that the steps of hand rubbing are the same steps as routine hand hygiene."
+    "answer": 1,
+    "explanation_en": "False. Presence of a pathogen does not mean infection will occur; all chain links must remain uninterrupted."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Broken skin such as cuts, abrasions, or active dermatitis increases susceptibility to colonization and risk of transmitting pathogens.",
+    "difficulty": "easy",
+    "question_en": "Surgical hand hygiene is performed immediately before surgical procedures.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Broken skin increases susceptibility to colonization and risk of transmitting pathogens to patients."
+    "explanation_en": "True. Its indication is immediately before surgical procedures."
   },
   {
     "id": 49,
     "type": "tf",
-    "question_en": "Using hot water for hand washing is recommended because it prevents irritant contact dermatitis.",
+    "difficulty": "easy",
+    "question_en": "Hand hygiene helps reduce the spread of antimicrobial-resistant microorganisms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This is explicitly listed among the purposes of hand hygiene."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Resident microbes are normally picked up during everyday activities outside the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Transient microbes are picked up during daily activities; resident microbes reside in skin creases."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why is alcohol-based hand rub considered the gold standard for routine care when hands are clean?",
+    "options": [
+      "Rapid transient kill",
+      "Removes visible soil",
+      "Destroys C. difficile",
+      "Replaces sterile gloves"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR removes/destroys transient microbes and reduces resident flora in 20-30 seconds when hands are not visibly soiled."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which hand hygiene type is required when hands are visibly soiled with blood or body fluids?",
+    "options": [
+      "Routine soap washing",
+      "Alcohol gel rub",
+      "Dry air wiping",
+      "Glove changing only"
+    ],
+    "answer": 0,
+    "explanation_en": "Routine handwashing with soap and water (40-60 sec) is indicated when hands are visibly dirty or soiled."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does surgical hand hygiene differ in microbiological effect from routine hand washing?",
+    "options": [
+      "Substantially reduces residents",
+      "Leaves residents unchanged",
+      "Targets only dirt film",
+      "Avoids antimicrobials"
+    ],
+    "answer": 0,
+    "explanation_en": "Surgical hand hygiene eliminates transient microbes and substantially reduces resident microorganisms."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary purpose of Moment 1 in the WHO 5 Moments?",
+    "options": [
+      "Protect the patient",
+      "Protect the faucet",
+      "Clean the chart",
+      "Dry the gloves"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 1 (before touching a patient) protects the patient from harmful microbes on the worker's hands."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary purpose of Moment 2 in the WHO 5 Moments?",
+    "options": [
+      "Guard vulnerable sites",
+      "Remove bed dust",
+      "Dispose of sharps",
+      "Document vitals"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 2 prevents microorganisms from entering a vulnerable body site before clean/aseptic procedures."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary purpose of Moment 3 in the WHO 5 Moments?",
+    "options": [
+      "Protect worker and area",
+      "Prepare sterile packs",
+      "Calibrate monitors",
+      "Check ID bands"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 3 (after body fluid exposure risk) protects the healthcare worker and healthcare environment."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary purpose of Moment 4 in the WHO 5 Moments?",
+    "options": [
+      "Prevent cross-spread",
+      "Warm the hands",
+      "Moisturize nails",
+      "Inspect dressings"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 4 protects the healthcare worker and prevents transmission to other patients."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does jewelry interfere with effective hand hygiene?",
+    "options": [
+      "Blocks friction; traps moisture",
+      "Dissolves soap film",
+      "Neutralizes alcohol",
+      "Shortens drying time"
+    ],
+    "answer": 0,
+    "explanation_en": "Jewelry hinders complete friction and traps skin moisture, promoting pathogen proliferation."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why must broken skin or lesions be covered with waterproof dressings before clinical duty?",
+    "options": [
+      "Reduces colonization risk",
+      "Increases glove grip",
+      "Speeds soap foaming",
+      "Eliminates friction"
+    ],
+    "answer": 0,
+    "explanation_en": "Broken skin increases susceptibility to colonization and risk of transmitting pathogens to patients."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which hand hygiene purpose addresses natural skin secretions specifically?",
+    "options": [
+      "Remove body oil",
+      "Sterilize catheters",
+      "Cool skin tissue",
+      "Seal minor cuts"
+    ],
+    "answer": 0,
+    "explanation_en": "One listed purpose is to remove natural body oil and dirt from the skin."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step in routine hand washing involves rotational rubbing of the left thumb clasped in the right palm?",
+    "options": [
+      "Thumb friction step",
+      "Initial wetting step",
+      "Final rinsing step",
+      "Towel drying step"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 6 in the WHO routine diagram is rotational rubbing of the left thumb clasped in the right palm and vice versa."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What distinguishes the final safety endpoint of ABHR from soap-and-water washing?",
+    "options": [
+      "Complete dryness",
+      "Faucet closure",
+      "Soap rinsing",
+      "Paper toweling"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR requires rubbing until hands are completely dry (20-30 seconds), whereas soap washing includes rinsing and drying."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which transmission route involves living carriers rather than direct or indirect touch?",
+    "options": [
+      "Vectors",
+      "Skin creases",
+      "Soap friction",
+      "Lukewarm water"
+    ],
+    "answer": 0,
+    "explanation_en": "Vectors are listed alongside direct and indirect contact as modes of transmission."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which scenario correctly pairs with Routine Hand Washing rather than ABHR?",
+    "options": [
+      "After bathroom use",
+      "Before routine check",
+      "Before IV prep",
+      "Clean hand contact"
+    ],
+    "answer": 0,
+    "explanation_en": "Indications for routine hand washing include after using the bathroom, visible soil, before eating, and C. difficile."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which scenario is explicitly listed as an indication for ABHR?",
+    "options": [
+      "Before invasive care",
+      "Visibly soiled hands",
+      "C. difficile care",
+      "Heavy blood spill"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists ABHR before and after routine procedures and before invasive procedures when hands are not visibly soiled."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What mechanism is used in surgical hand washing to destroy and remove microbes?",
+    "options": [
+      "Chemical and mechanical",
+      "Thermal radiation",
+      "Magnetic suction",
+      "Ultrasonic mist"
+    ],
+    "answer": 0,
+    "explanation_en": "Surgical hand washing removes and destroys microbes by chemical action and mechanical friction."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which direction of transmission is explicitly named in the lecture's purposes?",
+    "options": [
+      "Nurse to family",
+      "Chart to monitor",
+      "Lamp to curtain",
+      "Sink to drain"
+    ],
+    "answer": 0,
+    "explanation_en": "Purposes include preventing transmission from client to client, nurse to family, and client to nurse."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which adverse skin effect is linked to using hot water during hand washing?",
+    "options": [
+      "Irritant dermatitis",
+      "Fungal spores",
+      "Nail splitting",
+      "Ring corrosion"
+    ],
+    "answer": 0,
+    "explanation_en": "Hot water promotes irritant contact dermatitis."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which WHO Moment aligns with 'Before performing cleaning and aseptic procedure'?",
+    "options": [
+      "Moment 2",
+      "Moment 1",
+      "Moment 4",
+      "Moment 5"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 2 corresponds to before a clean/aseptic procedure."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which WHO Moment aligns with 'After contact with blood, body fluids, or contaminated surfaces'?",
+    "options": [
+      "Moment 3",
+      "Moment 1",
+      "Moment 2",
+      "Moment 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 3 corresponds to after body fluid exposure risk."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which interlocking hand position appears in the routine hand washing diagram?",
+    "options": [
+      "Backs to palms",
+      "Elbows locked",
+      "Wrists crossed",
+      "Fists stacked"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5 shows backs of fingers to opposing palms with fingers interlocked."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement accurately summarizes the comparison table for Surgical Hand Antisepsis?",
+    "options": [
+      "Per product timing",
+      "Always 20 seconds",
+      "Plain soap only",
+      "Post-op only"
+    ],
+    "answer": 0,
+    "explanation_en": "The table lists antimicrobial soap or surgical ABHR before surgical procedures/sterile gloves per product instructions."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does knowledge of the infectious process help healthcare workers protect themselves?",
+    "options": [
+      "Guides barrier use",
+      "Eliminates microbes",
+      "Replaces hygiene",
+      "Cancels isolation"
+    ],
+    "answer": 0,
+    "explanation_en": "Knowledge of the infectious process and appropriate barrier protection helps workers protect themselves."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed under 'Before a clean/aseptic procedure' examples?",
+    "options": [
+      "Urinary catheter",
+      "Bedside table",
+      "Patient chair",
+      "Door handle"
+    ],
+    "answer": 0,
+    "explanation_en": "Examples include inserting a urinary catheter, dressing a wound, preparing an injection, and handling an invasive device."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed under 'After body fluid exposure risk' examples?",
+    "options": [
+      "Contaminated items",
+      "IV stand",
+      "Bed rails",
+      "Monitors"
+    ],
+    "answer": 0,
+    "explanation_en": "Examples include blood, urine, secretions, and handling contaminated materials."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed under 'After touching patient surroundings' examples?",
+    "options": [
+      "Patient monitor",
+      "Wound dressing",
+      "Urine sample",
+      "Blood tube"
+    ],
+    "answer": 0,
+    "explanation_en": "Examples include bed rails, bedside table, patient monitor, IV stand, and patient chair."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the main risk of applying too little alcohol hand rub?",
+    "options": [
+      "Incomplete coverage",
+      "Excessive drying",
+      "Spore rupture",
+      "Glove tearing"
+    ],
+    "answer": 0,
+    "explanation_en": "An adequate volume (typically 3-5 mL) is needed to cover all hand surfaces."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which group of microorganisms is NOT among the resident vs. transient focus of hand hygiene?",
+    "options": [
+      "Skin flora",
+      "Daily microbes",
+      "Gram-negative rods",
+      "Macrophage cells"
+    ],
+    "answer": 3,
+    "explanation_en": "Hand hygiene targets resident and transient microbes, including pathogens like Gram-negative bacilli."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which sequence reflects the lecture's conclusion on correct hand hygiene?",
+    "options": [
+      "Less spread; safer care",
+      "More rubs; fewer gloves",
+      "Hotter water; faster",
+      "Longer nails; tighter"
+    ],
+    "answer": 0,
+    "explanation_en": "Correct hand hygiene reduces transmission, prevents infection, protects patients/workers, and improves safety."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step precedes 'Rinse hands with water' in the WHO routine washing sequence?",
+    "options": [
+      "Clasped finger rub",
+      "Towel drying",
+      "Faucet closure",
+      "Initial wetting"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 7 (rotational rubbing with clasped fingers) precedes Step 8 (rinse hands with water)."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why should stone-set rings in particular be removed before hand hygiene?",
+    "options": [
+      "Trap moisture; block rub",
+      "Conduct electricity",
+      "Dissolve in water",
+      "Tear latex cuffs"
+    ],
+    "answer": 0,
+    "explanation_en": "Rings—especially stone-set rings—hinder complete friction and trap moisture."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which aspect of hand hygiene is shared between routine soap washing and alcohol rub?",
+    "options": [
+      "Surface friction steps",
+      "Running water rinse",
+      "Paper towel drying",
+      "Faucet shutoff"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states that hand rubbing uses the same steps as routine hand hygiene."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which environmental source is listed as a reservoir alongside people and animals?",
+    "options": [
+      "Soil and water",
+      "Glass and steel",
+      "Plastic and foam",
+      "Paper and ink"
+    ],
+    "answer": 0,
+    "explanation_en": "Reservoirs listed include people, animals, soil, food, and water."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which body fluid or output is explicitly listed as a portal of exit?",
+    "options": [
+      "Bodily secretions",
+      "Intact epidermis",
+      "Corneal tissue",
+      "Articular cartilage"
+    ],
+    "answer": 0,
+    "explanation_en": "Portals of exit include coughing/sneezing, bodily secretions, and feces."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement best describes the relationship between hand hygiene and quality of care?",
+    "options": [
+      "Directly improves safety",
+      "Has no measurable link",
+      "Delays bedside care",
+      "Replaces audits"
+    ],
+    "answer": 0,
+    "explanation_en": "Improving patient safety and quality of care is an explicit purpose of hand hygiene."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "When is routine soap-and-water washing preferred over a 60% alcohol rub?",
+    "options": [
+      "Suspected C. difficile",
+      "Before routine vitals",
+      "Before clean exam",
+      "Clean hand touch"
+    ],
+    "answer": 0,
+    "explanation_en": "Mechanical washing with soap and water is required after caring for C. difficile or other spore-formers."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which requirement applies to surgical hand rub duration according to the lecture?",
+    "options": [
+      "Product-dependent time",
+      "Fixed 10 seconds",
+      "Optional drying",
+      "No alcohol allowed"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR surgical duration is commonly around 1.5-3 minutes depending on the product."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which phrase describes the lecture's first general objective?",
+    "options": [
+      "Knowledge, attitude, skills",
+      "Billing, coding, audits",
+      "Surgery, sutures, casts",
+      "Imaging, labs, triage"
+    ],
+    "answer": 0,
+    "explanation_en": "The general objective states students will acquire necessary knowledge, attitude, and skills toward hand hygiene."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which category of microorganisms is NOT a normal site listed in the introduction?",
+    "options": [
+      "Intestinal tract",
+      "Skin surface",
+      "Lower urinary tract",
+      "Sterile blood"
+    ],
+    "answer": 3,
+    "explanation_en": "The introduction lists skin, intestinal tract, mouth, upper respiratory tract, vagina, and lower urinary tract."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which element is required for an infection cycle to remain uninterrupted?",
+    "options": [
+      "All six chain links",
+      "Only a pathogen",
+      "Only a reservoir",
+      "Only a vector"
+    ],
+    "answer": 0,
+    "explanation_en": "Infection depends on all elements of the chain remaining uninterrupted."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Alcohol-based hand rub is the gold standard for routine hand hygiene when hands are visibly soiled.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. ABHR is the gold standard when hands are NOT visibly soiled."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Moment 4 protects the healthcare worker and prevents transmission to other patients.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Moment 4 (after touching a patient) serves both functions."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Surgical hand hygiene aims to eliminate transient microbes and substantially reduce resident flora.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This is stated under C. Surgical hand hygiene."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Using a single-use towel to turn off the faucet is part of routine hand washing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Step 10 of the routine handwashing diagram instructs using a towel to turn off the faucet."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Broken skin poses no extra risk of pathogen transmission if covered with regular gauze.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Open wounds or lesions must be covered with waterproof dressings prior to clinical duty."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Wristwatches and bracelets should be removed because they hinder friction and trap moisture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture instructs removing all rings and wristwatches/bracelets."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Moment 2 examples include handling an invasive device and preparing an injection.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both are listed under Moment 2."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Moment 3 applies only after visible blood spills and never after handling contaminated materials.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Moment 3 includes after contact with blood, urine, secretions, and handling contaminated materials."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The lecture lists both ethanol and isopropanol as alcohol options for hand sanitizers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The diagram notes 60-80% alcohol content (ethanol or isopropanol)."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Routine hand washing with soap and water is shorter than alcohol-based hand rub.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Routine hand washing takes 40-60 seconds, whereas ABHR takes 20-30 seconds."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse finishes adjusting an IV stand and checking a bedside monitor without touching the patient. Which WHO Moment applies?",
+    "options": [
+      "Moment 5",
+      "Moment 1",
+      "Moment 2",
+      "Moment 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 5 applies after touching patient surroundings even without direct patient contact."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "After removing gloves following care of a patient with suspected Clostridium difficile, what is the nurse's priority action?",
+    "options": [
+      "Wash with soap/water",
+      "Apply 70% alcohol gel",
+      "Air-dry bare hands",
+      "Put on new gloves"
+    ],
+    "answer": 0,
+    "explanation_en": "Mechanical washing with soap and water is required after C. difficile because alcohol does not kill spores."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse has a small abrasion on the dorsal hand before an ICU shift. Which action aligns with the lecture?",
+    "options": [
+      "Waterproof dressing",
+      "Plain fabric bandaid",
+      "Extra alcohol rub",
+      "Double gloves only"
+    ],
+    "answer": 0,
+    "explanation_en": "Cover open wounds or lesions with waterproof dressings prior to clinical duty."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During routine hand washing, a nurse uses very hot water to compensate for a 25-second scrub. Which error occurred?",
+    "options": [
+      "Wrong temp/duration",
+      "Wrong soap type",
+      "Missing drying",
+      "Wrong faucet use"
+    ],
+    "answer": 0,
+    "explanation_en": "Routine washing requires warm/lukewarm water and 40-60 seconds; hot water causes irritant dermatitis."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse prepares an injection on a clean tray after touching a patient's shoulder. Which WHO Moment is most immediately at stake?",
+    "options": [
+      "Moment 2",
+      "Moment 3",
+      "Moment 5",
+      "None listed"
+    ],
+    "answer": 0,
+    "explanation_en": "Before a clean/aseptic procedure (such as preparing an injection) is Moment 2."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse wears a stone-set ring and gel extensions on a surgical ward. Which combined risk is explicitly described?",
+    "options": [
+      "Trapped flora/fungi",
+      "Reduced glove tear",
+      "Faster ABHR drying",
+      "Lower skin pH"
+    ],
+    "answer": 0,
+    "explanation_en": "Rings trap moisture/hinder friction, and artificial nails harbor Gram-negative bacilli and fungi."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which hand hygiene choice is MOST appropriate before inserting a urinary catheter if hands are clean and dry?",
+    "options": [
+      "ABHR then gloves",
+      "Hot water scrub",
+      "Gloves without rub",
+      "Towel wipe only"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR is indicated before invasive/aseptic procedures when hands are not visibly soiled; gloves do not replace hygiene."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse rubs 1 mL of alcohol gel for 10 seconds until dry. Which procedural consideration was violated?",
+    "options": [
+      "Volume and duration",
+      "Water temperature",
+      "Faucet closure",
+      "Soap rinsing"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR typically requires 3-5 mL and 20-30 seconds of continuous rubbing until dry."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which chain-of-infection link is most directly interrupted by cleansing a wound and applying ABHR before dressing?",
+    "options": [
+      "Transmission/entry",
+      "Reservoir soil",
+      "Host age",
+      "Vector flight"
+    ],
+    "answer": 0,
+    "explanation_en": "Hand hygiene interrupts pathogen transmission and prevents entry into vulnerable sites."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student asks whether wearing sterile gloves after touching urine lets them skip Moment 3. What is the correct response?",
+    "options": [
+      "No; perform hygiene",
+      "Yes; if sterile",
+      "Only if dry",
+      "Only at shift end"
+    ],
+    "answer": 0,
+    "explanation_en": "Gloves do not replace hand hygiene; Moment 3 requires hand hygiene after body fluid exposure risk."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates Moment 3 from Moment 4 in clinical practice?",
+    "options": [
+      "Fluid risk vs contact",
+      "Clean site vs chair",
+      "Soil vs dryness",
+      "Ward vs clinic"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 3 follows body fluid exposure risk, whereas Moment 4 follows touching a patient."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step in the WHO routine diagram specifically targets the fingertips and nail folds via clasped rotation?",
+    "options": [
+      "Step 7",
+      "Step 1",
+      "Step 2",
+      "Step 8"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 7 is rotational rubbing backwards and forwards with clasped fingers of the right hand in the left palm and vice versa."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse finishes a 45-second soap wash, rinses, dries with a single-use towel, and touches the bare faucet handle. What happened?",
+    "options": [
+      "Recontamination risk",
+      "Surgical antisepsis",
+      "Spore eradication",
+      "Complete compliance"
+    ],
+    "answer": 0,
+    "explanation_en": "The routine diagram instructs using the towel to turn off the faucet to avoid recontaminating clean hands."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario demonstrates the difference between 'resident' and 'transient' microbes during a routine shift?",
+    "options": [
+      "Crease flora vs touch",
+      "Spores vs water",
+      "Viruses vs worms",
+      "Soap vs alcohol"
+    ],
+    "answer": 0,
+    "explanation_en": "Resident microbes live in skin creases; transient microbes are picked up during daily activities."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which surgical hand hygiene option requires 2-5 minutes in the lecture?",
+    "options": [
+      "Antimicrobial soap",
+      "Alcohol surgical rub",
+      "Plain bar soap",
+      "Dry wipe cloth"
+    ],
+    "answer": 0,
+    "explanation_en": "Antimicrobial surgical soap + water takes 2-5 minutes; surgical ABHR is commonly 1.5-3 minutes."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why would a nurse choose soap and water over ABHR after emptying a bedpan with visible feces?",
+    "options": [
+      "Soil and spore risk",
+      "Faster drying time",
+      "Lower cost only",
+      "No friction needed"
+    ],
+    "answer": 0,
+    "explanation_en": "Visible soiling and potential spore-forming pathogens require mechanical washing with soap and water."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "In a high-acuity unit, which moment is missed if a nurse enters, checks a monitor, and exits without touching the patient?",
+    "options": [
+      "Moment 5",
+      "Moment 2",
+      "Moment 3",
+      "Moment 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 5 requires hand hygiene after touching patient surroundings even without direct patient contact."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which look-alike pair is most likely to cause confusion on an exam about hand hygiene types?",
+    "options": [
+      "ABHR vs surgical rub",
+      "Vector vs reservoir",
+      "Feces vs urine",
+      "Ring vs watch"
+    ],
+    "answer": 0,
+    "explanation_en": "Routine ABHR (20-30 sec) differs in indication and duration from surgical ABHR (commonly 1.5-3 min)."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse has active dermatitis on both hands. According to the lecture's considerations, what is the concern?",
+    "options": [
+      "Colonization/spread",
+      "Excessive lather",
+      "Faster drying",
+      "Nail polish lift"
+    ],
+    "answer": 0,
+    "explanation_en": "Broken skin or active dermatitis increases susceptibility to colonization and risk of transmitting pathogens."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best reflects why hand hygiene protects the nurse's family?",
+    "options": [
+      "Prevents home carry",
+      "Boosts immunity",
+      "Replaces vaccines",
+      "Sterilizes clothes"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly lists preventing transmission from nurse to family among its purposes."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which hand hygiene action is NOT sufficient on its own before donning sterile gloves for surgery?",
+    "options": [
+      "Plain soap 10 sec",
+      "Surgical scrub",
+      "Surgical ABHR",
+      "Antimicrobial wash"
+    ],
+    "answer": 0,
+    "explanation_en": "Surgical hand antisepsis uses antimicrobial soap or surgical ABHR per product instructions before surgical procedures and sterile gloves."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse applies alcohol gel to hands visibly wet from rinsing. What is the main flaw?",
+    "options": [
+      "Wrong indication/dry",
+      "Too much friction",
+      "Missing gloves",
+      "Wrong ring size"
+    ],
+    "answer": 0,
+    "explanation_en": "ABHR is for routine care when hands are not visibly soiled/wet and must be rubbed until dry."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of WHO Moments focuses primarily on protecting the patient from external microbes?",
+    "options": [
+      "Moments 1 and 2",
+      "Moments 3 and 4",
+      "Moments 4 and 5",
+      "Moments 3 and 5"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 1 protects the patient before contact; Moment 2 prevents entry into vulnerable sites before aseptic procedures."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of WHO Moments focuses primarily on protecting the worker and environment after exposure?",
+    "options": [
+      "Moments 3 and 4",
+      "Moments 1 and 2",
+      "Moments 1 and 5",
+      "Moments 2 and 5"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 3 follows body fluid exposure risk; Moment 4 follows touching a patient."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which element is missing from the lecture's 'Comparison of the Three Types' table for surgical timing?",
+    "options": [
+      "Exact fixed seconds",
+      "Method column",
+      "Main use column",
+      "Table header"
+    ],
+    "answer": 0,
+    "explanation_en": "The table lists 'According to product instructions' rather than a single fixed second count."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse finishes palm-to-palm rubbing (Step 2) and moves to Step 3. Which surfaces are being rubbed?",
+    "options": [
+      "Palm over dorsum",
+      "Thumbs in palms",
+      "Fingertips clasped",
+      "Wrists under tap"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 3 is right palm over left dorsum with interlaced fingers and vice versa."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does the lecture emphasize 'natural body oil' under purposes of hand hygiene?",
+    "options": [
+      "Removes soil/microbes",
+      "Prevents dryness",
+      "Replaces lotion",
+      "Seals skin pores"
+    ],
+    "answer": 0,
+    "explanation_en": "Removing natural body oil and dirt helps clear microbes adhering to the skin."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical error occurs when a nurse uses a 50% alcohol sanitizer for routine care?",
+    "options": [
+      "Below 60% threshold",
+      "Too high alcohol",
+      "Wrong fragrance",
+      "Excessive foam"
+    ],
+    "answer": 0,
+    "explanation_en": "Products should generally contain at least 60% alcohol for hand sanitizing."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the difference between 'Moment 1' and 'Routine before noninvasive procedure'?",
+    "options": [
+      "WHO frame vs general",
+      "Sterile vs dirty",
+      "Spore vs viral",
+      "Gloved vs bare"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 1 is the WHO before-touching-patient rule; routine washing also notes before/after noninvasive procedures."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse removes a wristwatch before scrubbing. Which secondary benefit matches the lecture?",
+    "options": [
+      "Full wrist friction",
+      "Faster glove fit",
+      "Lower soap cost",
+      "Less water flow"
+    ],
+    "answer": 0,
+    "explanation_en": "Removing wristwatches and bracelets prevents them from hindering complete friction and trapping moisture."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which host factor in the chain of infection is notable for spanning beyond age or illness?",
+    "options": [
+      "Anyone can be host",
+      "Only elderly host",
+      "Only infants host",
+      "Only ICU host"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram lists elderly, infants, immunocompromised, and 'ANYONE!' under susceptible host."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which action represents a break in the chain of infection via hand hygiene after touching a chair?",
+    "options": [
+      "Moment 5 hygiene",
+      "Closing curtains",
+      "Changing linens",
+      "Checking pulse"
+    ],
+    "answer": 0,
+    "explanation_en": "Performing hand hygiene after touching patient surroundings (such as a chair) interrupts transmission."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which discrepancy exists in the lecture PDF regarding the word 'Clostridium'?",
+    "options": [
+      "Spelled Collistridium",
+      "Omitted from slide",
+      "Listed as virus",
+      "Paired with alcohol"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 contains a typo ('Collistridium difficile') while the exercise spells it 'Clostridium difficile.'"
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which aspect of hand hygiene is evaluated by the multi-center study in the lecture's references?",
+    "options": [
+      "Compliance/technique",
+      "Drug dosing",
+      "X-ray accuracy",
+      "Bed pricing"
+    ],
+    "answer": 0,
+    "explanation_en": "The 2025 reference evaluates hand hygiene compliance and technique among nursing staff."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best contrasts 'routine hand washing' with 'surgical hand washing' on resident flora?",
+    "options": [
+      "Surgical reduces more",
+      "Routine reduces more",
+      "Both eliminate 100%",
+      "Neither affects flora"
+    ],
+    "answer": 0,
+    "explanation_en": "Routine washing minimizes microbes, whereas surgical hand hygiene substantially reduces resident microorganisms."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "When caring for an immunocompromised patient, why is Moment 2 especially critical?",
+    "options": [
+      "Blocks site entry",
+      "Cleans bed rails",
+      "Dries gloves",
+      "Lowers room temp"
+    ],
+    "answer": 0,
+    "explanation_en": "Moment 2 prevents microorganisms from entering a vulnerable body site during clean/aseptic procedures."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which step order is TRUE in the WHO routine handwashing sequence?",
+    "options": [
+      "Palm, dorsum, lace",
+      "Rinse, wet, soap",
+      "Dry, lace, rinse",
+      "Faucet, soap, dry"
+    ],
+    "answer": 0,
+    "explanation_en": "After wetting and applying soap, the steps proceed palm-to-palm, palm over dorsum, then palm-to-palm interlaced."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse handles contaminated materials during a dressing change. Which WHO Moment is triggered afterward?",
+    "options": [
+      "Moment 3",
+      "Moment 1",
+      "Moment 2",
+      "Moment 5"
+    ],
+    "answer": 0,
+    "explanation_en": "Handling contaminated materials is explicitly listed under Moment 3 (after body fluid exposure risk)."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement about 'antiseptic hand rubs' in the lecture is most accurate?",
+    "options": [
+      "Foam or gel alcohol",
+      "Boiling water only",
+      "Chlorine bleach",
+      "Sterile gauze"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture defines antiseptic hand rubs using solutions such as alcohol-based foam or gel hand sanitizer."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does the lecture warn against wearing bracelets during hand hygiene?",
+    "options": [
+      "Traps moisture/blocks",
+      "Causes static shock",
+      "Dissolves gloves",
+      "Blocks UV light"
+    ],
+    "answer": 0,
+    "explanation_en": "Wristwatches and bracelets hinder complete friction and trap skin moisture."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "If a nurse wears clean gloves while touching bed rails, Moment 5 hand hygiene is no longer necessary.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Gloves do not replace hand hygiene, and Moment 5 requires hand hygiene after touching patient surroundings."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A 20-second alcohol-based hand rub is sufficient for routine care after caring for a patient with suspected C. difficile.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Alcohol does not kill spore-forming pathogens like C. difficile; mechanical washing with soap and water is required."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Surgical hand hygiene using antimicrobial soap and water is recommended for 2-5 minutes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 10 specifies antimicrobial surgical soap + water for 2-5 minutes."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In the WHO routine washing sequence, rotating the left thumb clasped in the right palm occurs before rinsing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Thumb rotation (Step 6) and clasped finger rotation (Step 7) precede rinsing (Step 8)."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Using hot water during routine hand washing reduces the risk of irritant contact dermatitis.",
     "options": [
       "True",
       "False"
@@ -619,14 +1980,63 @@
     "explanation_en": "False. Hot water promotes irritant contact dermatitis; warm or lukewarm water should be used."
   },
   {
-    "id": 50,
+    "id": 146,
     "type": "tf",
-    "question_en": "Hand hygiene helps prevent the transmission of microorganisms from client to client, nurse to family, and client to nurse.",
+    "difficulty": "hard",
+    "question_en": "Active dermatitis on a nurse's hands can both increase colonization susceptibility and raise pathogen transmission risk.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. This is explicitly listed under the purposes of hand hygiene on slide 5."
+    "explanation_en": "True. The lecture states broken skin or active dermatitis increases both susceptibility and transmission risk."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Moment 1 is intended primarily to protect the healthcare worker from the patient's surroundings.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Moment 1 protects the patient from harmful microorganisms carried on the healthcare worker's hands."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Routine hand washing with soap and water typically requires 40-60 seconds of total procedure time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both the routine washing slide and technique notes specify 40-60 seconds."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A single-use towel is recommended for drying hands after routine soap-and-water washing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 8 and the routine diagram specify drying thoroughly with a single-use towel."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Alcohol-based hand rub for routine care generally requires at least 60% alcohol.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. The lecture states the product should generally contain at least 60% alcohol."
   }
 ]
