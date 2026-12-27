@@ -2,397 +2,22 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "How soon after cessation of breathing and/or circulation can irreversible brain damage or death occur without effective CPR?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer for the CPR presentation?",
     "options": [
-      "Within 4 to 6 minutes",
-      "Within 30 to 45 minutes",
-      "Within 1 to 2 hours",
-      "Only after 24 hours"
+      "Dr. Rasha Mohamed",
+      "Dr. Mona Nadr",
+      "Dr. Naguib Nagy",
+      "Dr. Hoda Kamal"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that irreversible and permanent brain damage or death can occur within 4 to 6 minutes without CPR."
+    "explanation_en": "The title slide credits Dr. Rasha Mohamed for the Cardiopulmonary Resuscitation (CPR) lecture."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "After how many minutes without CPR is brain damage considered certain according to the lecture?",
-    "options": [
-      "10 minutes",
-      "1 minute",
-      "30 minutes",
-      "60 minutes"
-    ],
-    "answer": 0,
-    "explanation_en": "The introduction notes that brain damage is certain after 10 minutes without CPR."
-  },
-  {
-    "id": 3,
-    "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a symptom of cardiac arrest?",
-    "options": [
-      "Sudden collapse",
-      "Unconsciousness",
-      "No pulse or agonal breathing",
-      "Persistent unilateral earache"
-    ],
-    "answer": 3,
-    "explanation_en": "Cardiac arrest manifestations include sudden collapse, unconsciousness, no pulse, and no breathing or agonal gasping."
-  },
-  {
-    "id": 4,
-    "type": "mcq",
-    "question_en": "How is cardiopulmonary resuscitation (CPR) defined in the lecture?",
-    "options": [
-      "A series of life-saving actions combining rescue breathing and chest compressions after cardiac arrest",
-      "A surgical procedure to replace heart valves",
-      "An outpatient blood pressure screening test",
-      "A sedative medication used for chest pain"
-    ],
-    "answer": 0,
-    "explanation_en": "CPR combines rescue breathing (oxygen to lungs) and chest compressions (circulating blood) to improve survival after cardiac arrest."
-  },
-  {
-    "id": 5,
-    "type": "mcq",
-    "question_en": "Which of the following is listed as a cardiac cause of cardiac arrest?",
-    "options": [
-      "Coronary Artery Disease (CAD)",
-      "Hypothermia",
-      "Drowning",
-      "Dehydration"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiac causes include CAD, cardiomyopathy, heart failure, and valvular heart disease."
-  },
-  {
-    "id": 6,
-    "type": "mcq",
-    "question_en": "Fluid building up in the sac around the heart and crushing it is known as:",
-    "options": [
-      "Tamponade",
-      "Hypokalemia",
-      "Hypovolemia",
-      "Gastric distention"
-    ],
-    "answer": 0,
-    "explanation_en": "Cardiac tamponade is fluid building up in the pericardial sac around the heart."
-  },
-  {
-    "id": 7,
-    "type": "mcq",
-    "question_en": "Which of the following is a non-cardiac cause of cardiac arrest listed in the lecture?",
-    "options": [
-      "Tension pneumothorax",
-      "Valvular heart disease",
-      "Cardiomyopathy",
-      "Coronary artery disease"
-    ],
-    "answer": 0,
-    "explanation_en": "Non-cardiac causes include hypoxia, hypovolemia, hyper/hypokalemia, hypothermia, tamponade, tension pneumothorax, and pulmonary embolism."
-  },
-  {
-    "id": 8,
-    "type": "mcq",
-    "question_en": "Approximately what fraction of normal blood flow does effective CPR provide?",
-    "options": [
-      "1/4 to 1/3",
-      "3/4 to 4/5",
-      "1/20 to 1/10",
-      "100% of normal flow"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture states effective CPR provides 1/4 to 1/3 of normal blood flow."
-  },
-  {
-    "id": 9,
-    "type": "mcq",
-    "question_en": "What oxygen percentage is noted for rescue breaths in the lecture facts?",
-    "options": [
-      "16%",
-      "5%",
-      "50%",
-      "100%"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture lists rescue breaths as containing 16% oxygen."
-  },
-  {
-    "id": 10,
-    "type": "mcq",
-    "question_en": "What is the emergency medical hotline number mentioned in the lecture's first aid slide?",
-    "options": [
-      "123",
-      "999",
-      "411",
-      "777"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture directs sending someone to call 123 for emergency help."
-  },
-  {
-    "id": 11,
-    "type": "mcq",
-    "question_en": "What is the correct sequence of the C-A-B basic rescue skills?",
-    "options": [
-      "Compressions, Airway, Breathing",
-      "Airway, Breathing, Compressions",
-      "Breathing, Compressions, Airway",
-      "Circulation, Breathing, Assessment"
-    ],
-    "answer": 0,
-    "explanation_en": "C-A-B stands for Compressions, Airway, and Breathing."
-  },
-  {
-    "id": 12,
-    "type": "mcq",
-    "question_en": "Which step is described as the most important step in CPR?",
-    "options": [
-      "Chest compressions",
-      "Checking pupil size",
-      "Documenting medications",
-      "Applying cold packs"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture explicitly states that compressions are the most important step in CPR."
-  },
-  {
-    "id": 13,
-    "type": "mcq",
-    "question_en": "For how long should you check for a carotid pulse before starting compressions?",
-    "options": [
-      "5 to 10 seconds (no more than 10 seconds)",
-      "30 to 45 seconds",
-      "1 to 2 minutes",
-      "At least 20 seconds"
-    ],
-    "answer": 0,
-    "explanation_en": "Check the carotid pulse for 5-10 seconds and do not exceed 10 seconds."
-  },
-  {
-    "id": 14,
-    "type": "mcq",
-    "question_en": "Where should the heel of the first hand be placed during chest compressions?",
-    "options": [
-      "On the sternum (between the nipples)",
-      "Over the xiphoid tip and umbilicus",
-      "On the left clavicle",
-      "Over the lower ribs"
-    ],
-    "answer": 0,
-    "explanation_en": "Place the heel of one hand on the center of the chest/sternum between the nipples, with the other hand on top."
-  },
-  {
-    "id": 15,
-    "type": "mcq",
-    "question_en": "How deep should chest compressions be in adults?",
-    "options": [
-      "At least 2 inches (approximately 5 cm)",
-      "1 cm",
-      "2 cm",
-      "10 cm"
-    ],
-    "answer": 0,
-    "explanation_en": "Push straight down at least 2 inches (approximately 5 cm)."
-  },
-  {
-    "id": 16,
-    "type": "mcq",
-    "question_en": "What is the recommended chest compression rate in the lecture?",
-    "options": [
-      "About 100 compressions per minute (or more)",
-      "40 per minute",
-      "60 per minute",
-      "80 per minute"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture specifies about 100 compressions/minute (and the MCQ slide lists 100/min or more)."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "What is the correct compression-to-breath ratio in one CPR cycle?",
-    "options": [
-      "30:2",
-      "15:2",
-      "20:2",
-      "10:1"
-    ],
-    "answer": 0,
-    "explanation_en": "One cycle consists of 30 chest compressions followed by 2 rescue breaths."
-  },
-  {
-    "id": 18,
-    "type": "mcq",
-    "question_en": "Which body weight should be used when performing chest compressions?",
-    "options": [
-      "Upper body weight, not just the arms",
-      "Only the thumb and index finger",
-      "Lean backward away from the chest",
-      "Only the knees"
-    ],
-    "answer": 0,
-    "explanation_en": "Use upper body weight rather than just arm strength to push straight down."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "question_en": "How long should interruptions in chest compressions generally be limited to?",
-    "options": [
-      "10 seconds unless necessary for specific reasons",
-      "60 seconds per cycle",
-      "3 minutes between sets",
-      "No limit is needed"
-    ],
-    "answer": 0,
-    "explanation_en": "Limit interruptions to 10 seconds unless necessary for specific reasons."
-  },
-  {
-    "id": 20,
-    "type": "mcq",
-    "question_en": "Which maneuver is used to open the airway if a cervical spine fracture is suspected?",
-    "options": [
-      "Jaw thrust",
-      "Vigorous head shake",
-      "Trendelenburg tilt",
-      "Abdominal thrust"
-    ],
-    "answer": 0,
-    "explanation_en": "Use head tilt-chin lift normally, and jaw thrust if a cervical spine fracture is suspected."
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "How do you check for normal breathing during airway assessment?",
-    "options": [
-      "Look for chest motion, listen for breath sounds, and feel for breath on cheek/ear",
-      "Measure capillary refill in the toes",
-      "Auscultate the femoral artery",
-      "Check blood glucose"
-    ],
-    "answer": 0,
-    "explanation_en": "Look, listen, and feel for breathing for no more than 5 to 10 seconds."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "Approximately how long should each rescue breath take?",
-    "options": [
-      "About 1 second, making the chest rise",
-      "8 to 10 seconds",
-      "0.1 seconds",
-      "30 seconds"
-    ],
-    "answer": 0,
-    "explanation_en": "Each rescue breath should take about 1 second and produce visible chest rise."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "If there is no visible chest rise after attempting rescue breaths, what should you do?",
-    "options": [
-      "Check the mouth for visible obstruction and recheck head tilt-chin lift",
-      "Stop all CPR immediately",
-      "Deliver 50 rapid abdominal thrusts",
-      "Place the victim prone"
-    ],
-    "answer": 0,
-    "explanation_en": "Inspect the mouth, remove any visible obstruction, and recheck head tilt-chin lift."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "What feature of a mouth-to-mask barrier device protects the rescuer from bodily fluids and exhaled air?",
-    "options": [
-      "A one-way valve",
-      "An adhesive heating pad",
-      "A metal tourniquet",
-      "A suction catheter"
-    ],
-    "answer": 0,
-    "explanation_en": "A barrier mask contains a one-way valve to limit rescuer exposure to exhaled air, bodily fluids, and disease."
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "After how many cycles (approximately 2 minutes) of CPR should you recheck the pulse?",
-    "options": [
-      "5 cycles",
-      "1 cycle",
-      "20 cycles",
-      "50 cycles"
-    ],
-    "answer": 0,
-    "explanation_en": "Recheck pulse after 5 cycles (about 2 minutes) of CPR."
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "If the person starts breathing again after recovery, what position should they be placed in?",
-    "options": [
-      "Recovery position",
-      "High Fowler's sitting position",
-      "Prone position",
-      "Inverted position"
-    ],
-    "answer": 0,
-    "explanation_en": "Place a recovering, breathing victim in the recovery position."
-  },
-  {
-    "id": 27,
-    "type": "mcq",
-    "question_en": "After an AED delivers one shock, how should you resume CPR?",
-    "options": [
-      "Start with chest compressions for two more minutes before a second shock",
-      "Wait 15 minutes without compressions",
-      "Give 10 rescue breaths and no compressions",
-      "Remove the AED pads permanently"
-    ],
-    "answer": 0,
-    "explanation_en": "Deliver one shock, then resume CPR starting with chest compressions for 2 more minutes."
-  },
-  {
-    "id": 28,
-    "type": "mcq",
-    "question_en": "Which of the following is a valid reason to stop or pause CPR?",
-    "options": [
-      "Qualified help arrives and takes over",
-      "A bystander asks you to pause for a photo",
-      "The victim's shoes are untied",
-      "1 minute has elapsed"
-    ],
-    "answer": 0,
-    "explanation_en": "Stop/pause for normal breathing/signs of life, qualified takeover, AED use, or rescuer exhaustion."
-  },
-  {
-    "id": 29,
-    "type": "mcq",
-    "question_en": "Which complication of CPR creates pressure against the lungs?",
-    "options": [
-      "Gastric distention",
-      "Conjunctivitis",
-      "Otitis media",
-      "Ingrown nail"
-    ],
-    "answer": 0,
-    "explanation_en": "Gastric distention is listed as a CPR complication that creates pressure against the lungs."
-  },
-  {
-    "id": 30,
-    "type": "mcq",
-    "question_en": "Which of the following is a thoracic/organ complication listed for CPR?",
-    "options": [
-      "Fractured rib, hemothorax, or pneumothorax",
-      "Carpal tunnel syndrome",
-      "Cataracts",
-      "Plantar fasciitis"
-    ],
-    "answer": 0,
-    "explanation_en": "Listed complications include fractured rib, hemothorax, pneumothorax, internal organ laceration, fat embolism, and aspiration pneumonia."
-  },
-  {
-    "id": 31,
-    "type": "mcq",
-    "question_en": "What does 'CPR' stand for?",
+    "difficulty": "easy",
+    "question_en": "What does the acronym CPR stand for?",
     "options": [
       "Cardiopulmonary Resuscitation",
       "Cardiac Pulse Recovery",
@@ -403,159 +28,800 @@
     "explanation_en": "CPR stands for Cardiopulmonary Resuscitation."
   },
   {
-    "id": 32,
+    "id": 3,
     "type": "mcq",
-    "question_en": "What is the primary purpose of chest compressions?",
+    "difficulty": "easy",
+    "question_en": "How is cardiac arrest defined in the lecture?",
     "options": [
-      "Restore blood circulation",
-      "Provide oxygen directly to alveoli",
-      "Open the airway",
-      "Reduce pain"
+      "Sudden cessation of cardiac activity",
+      "Gradual narrowing of coronary arteries",
+      "Temporary drop in systolic pressure",
+      "Mild shortness of breath on exertion"
     ],
     "answer": 0,
-    "explanation_en": "Chest compressions keep blood circulating to vital organs."
+    "explanation_en": "Cardiac arrest is defined as the sudden cessation of a person's cardiac activity."
+  },
+  {
+    "id": 4,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which sequence represents the basic CPR rescue skills taught in this lecture?",
+    "options": [
+      "C-A-B sequence",
+      "A-C-B sequence",
+      "B-A-C sequence",
+      "D-C-A sequence"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture emphasizes C-A-B: Compressions, Airway, and Breathing."
+  },
+  {
+    "id": 5,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does the 'C' stand for in the C-A-B CPR sequence?",
+    "options": [
+      "Compressions",
+      "Circulation check",
+      "Capnography",
+      "Cooling"
+    ],
+    "answer": 0,
+    "explanation_en": "In C-A-B, C stands for Compressions to restore blood flow."
+  },
+  {
+    "id": 6,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the primary purpose of chest compressions during CPR?",
+    "options": [
+      "Restore blood circulation",
+      "Deliver supplemental oxygen",
+      "Clear gastric secretions",
+      "Lower core temperature"
+    ],
+    "answer": 0,
+    "explanation_en": "Chest compressions keep blood circulating and restore blood flow."
+  },
+  {
+    "id": 7,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the correct compression-to-breath ratio for one CPR cycle?",
+    "options": [
+      "30:2 ratio",
+      "15:2 ratio",
+      "20:2 ratio",
+      "10:1 ratio"
+    ],
+    "answer": 0,
+    "explanation_en": "One CPR cycle consists of 30 chest compressions followed by 2 rescue breaths."
+  },
+  {
+    "id": 8,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How deep should adult chest compressions be in centimeters?",
+    "options": [
+      "At least 5 cm",
+      "About 1 cm",
+      "About 2 cm",
+      "About 10 cm"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture specifies pushing straight down at least 2 inches (approximately 5 cm)."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the recommended minimum chest compression rate in the lecture?",
+    "options": [
+      "100/min or more",
+      "40/min rate",
+      "60/min rate",
+      "80/min rate"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture specifies at least 100 compressions per minute (and shows 100-120/min in a graphic)."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Where should the heel of the hand be placed for chest compressions?",
+    "options": [
+      "Sternum between nipples",
+      "Left upper clavicle",
+      "Right lower ribs",
+      "Epigastric xiphoid tip"
+    ],
+    "answer": 0,
+    "explanation_en": "Compressions are performed on the center of the chest/sternum between the nipples."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which emergency number is named in the CPR first-aid slide?",
+    "options": [
+      "123 ambulance line",
+      "122 police line",
+      "105 health line",
+      "16474 food line"
+    ],
+    "answer": 0,
+    "explanation_en": "The slide instructs shouting for help and sending someone to call 123."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What does AED stand for in resuscitation care?",
+    "options": [
+      "Automated External Defibrillator",
+      "Airway Endotracheal Device",
+      "Arterial Ejection Detector",
+      "Acute Emergency Dispatcher"
+    ],
+    "answer": 0,
+    "explanation_en": "AED stands for Automated External Defibrillator."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which pulse is checked during adult CPR assessment?",
+    "options": [
+      "Carotid pulse",
+      "Dorsalis pedis pulse",
+      "Temporal pulse",
+      "Popliteal pulse"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture instructs checking the carotid pulse for 5-10 seconds."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What maneuver is standard to open the airway without suspected neck trauma?",
+    "options": [
+      "Head tilt, chin lift",
+      "Modified Trendelenburg",
+      "Prone neck extension",
+      "Abdominal thrust"
+    ],
+    "answer": 0,
+    "explanation_en": "The airway is opened using the head tilt, chin lift maneuver."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which cardiac condition is listed as a cardiac cause of arrest?",
+    "options": [
+      "Coronary Artery Disease",
+      "Tension pneumothorax",
+      "Severe hypothermia",
+      "Massive hypovolemia"
+    ],
+    "answer": 0,
+    "explanation_en": "Coronary Artery Disease (CAD), cardiomyopathy, heart failure, and valvular heart disease are cardiac causes."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which condition is listed as a non-cardiac cause of cardiac arrest?",
+    "options": [
+      "Pulmonary embolism",
+      "Valvular heart disease",
+      "Cardiomyopathy",
+      "Coronary artery disease"
+    ],
+    "answer": 0,
+    "explanation_en": "Non-cardiac causes include hypoxia, hypovolemia, hyper/hypokalemia, hypothermia, tamponade, pneumothorax, and PE."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What fraction of normal blood flow does effective CPR provide?",
+    "options": [
+      "1/4 to 1/3 normal",
+      "3/4 to 4/5 normal",
+      "1/10 to 1/8 normal",
+      "Equal to full normal"
+    ],
+    "answer": 0,
+    "explanation_en": "The facts slide states effective CPR provides 1/4 to 1/3 of normal blood flow."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Approximately what oxygen percentage is in rescue breaths per the lecture?",
+    "options": [
+      "16% oxygen",
+      "5% oxygen",
+      "50% oxygen",
+      "100% oxygen"
+    ],
+    "answer": 0,
+    "explanation_en": "The facts slide notes that rescue breaths contain 16% oxygen."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which complication of CPR involves broken chest bones?",
+    "options": [
+      "Fractured rib",
+      "Cervical scoliosis",
+      "Carpal tunnel",
+      "Calcified valve"
+    ],
+    "answer": 0,
+    "explanation_en": "Fractured rib is explicitly listed among CPR complications."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which breathing pattern is mentioned as a symptom of cardiac arrest?",
+    "options": [
+      "Agonal gasping",
+      "Bradypnea with wheeze",
+      "Kussmaul deep sighs",
+      "Cheyne-Stokes cycles"
+    ],
+    "answer": 0,
+    "explanation_en": "Symptoms include no breathing or only gasping/gurgling sounds (agonal breathing)."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How long can irreversible brain damage or death occur without CPR?",
+    "options": [
+      "Within 4 to 6 minutes",
+      "Within 25 to 30 minutes",
+      "Within 45 to 60 minutes",
+      "After 2 hours only"
+    ],
+    "answer": 0,
+    "explanation_en": "The introduction states irreversible brain damage or death can occur within 4 to 6 minutes."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "After how many minutes without CPR is brain damage certain in the lecture?",
+    "options": [
+      "After 10 minutes",
+      "After 2 minutes",
+      "After 30 minutes",
+      "After 60 minutes"
+    ],
+    "answer": 0,
+    "explanation_en": "The introduction states brain damage is certain after 10 minutes without CPR."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What should a rescuer check first before starting CPR?",
+    "options": [
+      "Scene safety and risk",
+      "Blood glucose level",
+      "Pupil light reflex",
+      "Oxygen tank pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Before beginning CPR, evaluate the scene to ensure there is no risk to you."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How are victims placed before initiating chest compressions?",
+    "options": [
+      "Supine on firm surface",
+      "Prone on soft mattress",
+      "Seated upright in chair",
+      "Side-lying on pillow"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 1 directs placing the person on their back on a firm surface."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How many cycles represent approximately 2 minutes of CPR before rechecking?",
+    "options": [
+      "5 cycles",
+      "2 cycles",
+      "10 cycles",
+      "15 cycles"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture states to recheck pulse after 5 cycles (about 2 minutes)."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the maximum time limit for checking the carotid pulse during CPR?",
+    "options": [
+      "No more than 10 seconds",
+      "Up to 20 seconds",
+      "At least 30 seconds",
+      "Exactly 1 minute"
+    ],
+    "answer": 0,
+    "explanation_en": "Check the carotid pulse for 5-10 seconds and do not check for more than 10 seconds."
+  },
+  {
+    "id": 27,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which chest compression principle prevents ineffective pumping and fatigue?",
+    "options": [
+      "Allow full chest recoil",
+      "Keep elbows flexed",
+      "Bounce off the ribs",
+      "Pause 15s per 10 beats"
+    ],
+    "answer": 0,
+    "explanation_en": "Each compression must allow the chest to rise completely (full chest recoil)."
+  },
+  {
+    "id": 28,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the target maximum duration for interruptions in chest compressions?",
+    "options": [
+      "Limit to 10 seconds",
+      "Limit to 30 seconds",
+      "Limit to 45 seconds",
+      "No limit if talking"
+    ],
+    "answer": 0,
+    "explanation_en": "Principles specify limiting interruptions to 10 seconds unless necessary for specific reasons."
+  },
+  {
+    "id": 29,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which airway maneuver is indicated if cervical spine fracture is suspected?",
+    "options": [
+      "Jaw thrust maneuver",
+      "Hyperextended head tilt",
+      "Rapid neck rotation",
+      "Chin-to-chest flexion"
+    ],
+    "answer": 0,
+    "explanation_en": "If a cervical spine fracture is suspected, use the jaw thrust maneuver."
+  },
+  {
+    "id": 30,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How long should each rescue breath take during mouth-to-mouth ventilation?",
+    "options": [
+      "About 1 second",
+      "About 4 seconds",
+      "About 6 seconds",
+      "About 10 seconds"
+    ],
+    "answer": 0,
+    "explanation_en": "Each of the 2 rescue breaths should take about 1 second and make the chest rise."
+  },
+  {
+    "id": 31,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What feature protects rescuers on a mouth-to-mask barrier device?",
+    "options": [
+      "One-way valve",
+      "Dual heating coils",
+      "Manual suction bulb",
+      "Built-in pulse oximeter"
+    ],
+    "answer": 0,
+    "explanation_en": "A barrier mask contains a one-way valve to limit rescuer exposure to exhaled air and fluids."
+  },
+  {
+    "id": 32,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which step is required after delivering one AED shock during CPR?",
+    "options": [
+      "Resume CPR compressions",
+      "Stop all resuscitation",
+      "Check blood pressure",
+      "Give oral glucose"
+    ],
+    "answer": 0,
+    "explanation_en": "After one AED shock, resume CPR starting with chest compressions for 2 more minutes."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Which lifestyle modification helps prevent cardiac arrest according to the lecture?",
+    "difficulty": "medium",
+    "question_en": "Which situation is a valid reason to stop or pause CPR?",
     "options": [
-      "Controlling blood pressure and blood sugar, exercising, and avoiding smoking/illegal drugs",
-      "Increasing daily cigarette smoking",
-      "Skipping all medical checkups",
-      "Avoiding physical activity completely"
+      "Rescuer becomes exhausted",
+      "Family requests a break",
+      "Pulse is uncertain at 2s",
+      "Ambulance siren is heard"
     ],
     "answer": 0,
-    "explanation_en": "Prevention includes controlling BP and blood sugar, managing stress, exercising, avoiding smoking/alcohol/drugs, and regular checkups."
+    "explanation_en": "CPR may stop/pause for normal breathing, qualified takeover, AED use, or rescuer exhaustion."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Where should the victim be placed before starting CPR compressions?",
+    "difficulty": "medium",
+    "question_en": "How does gastric distention affect the lungs during resuscitation?",
     "options": [
-      "On their back on a firm surface",
-      "On a soft waterbed",
-      "Seated upright in a recliner",
-      "Side-lying on a couch"
+      "Creates pressure against lungs",
+      "Increases surfactant secretion",
+      "Dilates bronchial cartilage",
+      "Prevents rib fractures"
     ],
     "answer": 0,
-    "explanation_en": "Put the person supine on a firm surface so compressions effectively compress the heart."
+    "explanation_en": "The complications slide notes gastric distention creates pressure against the lungs."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which principle of chest compressions prevents impaired venous return to the heart?",
+    "difficulty": "medium",
+    "question_en": "Which complication refers to fluid building up in the sac around the heart?",
     "options": [
-      "Allowing for full chest recoil following each compression",
-      "Leaning continuously on the sternum",
-      "Compressing only 1 cm deep",
-      "Pausing 30 seconds between every 5 compressions"
+      "Cardiac tamponade",
+      "Fat embolism",
+      "Hemothorax",
+      "Aspiration pneumonia"
     ],
     "answer": 0,
-    "explanation_en": "Each time, let the chest rise completely (full chest recoil)."
+    "explanation_en": "Cardiac tamponade is fluid around the heart (also listed among non-cardiac arrest causes)."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "Which cardiovascular complication of CPR is listed in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Which body mechanics rule applies during chest compressions?",
     "options": [
-      "Arrhythmias, low blood pressure, or cardiac tamponade",
-      "Varicose veins in the calves",
-      "Raynaud's phenomenon",
-      "Temporal arteritis"
+      "Use upper body weight",
+      "Push with fingertips only",
+      "Lean laterally to side",
+      "Lift chest with elbows"
+    ],
+    "answer": 0,
+    "explanation_en": "Step 5 specifies using upper body weight (not just arms) to push straight down."
+  },
+  {
+    "id": 37,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which components belong to 'look, listen, and feel' for breathing?",
+    "options": [
+      "Chest motion, sounds, breath",
+      "Pupils, nailbeds, reflexes",
+      "Bowel sounds, skin turgor",
+      "Capillary refill, warmth"
+    ],
+    "answer": 0,
+    "explanation_en": "Look for chest motion, listen for normal breath sounds, and feel breath on cheek and ear."
+  },
+  {
+    "id": 38,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "If the person resumes breathing after 5 cycles, what should you do?",
+    "options": [
+      "Place in recovery position",
+      "Continue 30:2 compressions",
+      "Deliver a second AED shock",
+      "Sit them upright immediately"
+    ],
+    "answer": 0,
+    "explanation_en": "If the person starts breathing again, place them in the recovery position."
+  },
+  {
+    "id": 39,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which lifestyle measure is listed to prevent cardiac arrest?",
+    "options": [
+      "Avoid alcohol and drugs",
+      "Skip regular checkups",
+      "Increase dietary sodium",
+      "Avoid physical activity"
+    ],
+    "answer": 0,
+    "explanation_en": "Prevention includes avoiding illegal drugs and alcohol, controlling BP/sugar, exercise, and screening."
+  },
+  {
+    "id": 40,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which electrolyte disturbances are listed as non-cardiac causes of arrest?",
+    "options": [
+      "Hyper/hypokalemia",
+      "Hyper/hyponatremia",
+      "Hyper/hypocalcemia",
+      "Hyper/hypomagnesemia"
+    ],
+    "answer": 0,
+    "explanation_en": "The non-cardiac causes slide explicitly lists hyper/hypokalemia."
+  },
+  {
+    "id": 41,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which internal organs are named under CPR organ laceration complications?",
+    "options": [
+      "Lung, spleen, liver",
+      "Kidney, stomach, colon",
+      "Pancreas, thyroid, uterus",
+      "Bladder, thymus, aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "The complications slide specifies laceration of abdominal/thoracic organs: lung, spleen, and liver."
+  },
+  {
+    "id": 42,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the newest emphasis in CPR techniques per the introduction?",
+    "options": [
+      "Compression over airway/breathing",
+      "Rescue breaths before scene check",
+      "Pulse check before shouting",
+      "Defibrillation before safety"
+    ],
+    "answer": 0,
+    "explanation_en": "Newest CPR techniques emphasize compressions over rescue breathing and airway."
+  },
+  {
+    "id": 43,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two cardiovascular complications appear on the CPR complications slide?",
+    "options": [
+      "Arrhythmias and hypotension",
+      "Varicose veins and claudication",
+      "Endocarditis and murmur",
+      "Raynaud and phlebitis"
     ],
     "answer": 0,
     "explanation_en": "Cardiovascular complications listed include arrhythmias, low blood pressure, and cardiac tamponade."
   },
   {
-    "id": 37,
+    "id": 44,
     "type": "mcq",
-    "question_en": "Which pulmonary/airway complication of CPR is explicitly mentioned?",
+    "difficulty": "medium",
+    "question_en": "How should a rescuer check responsiveness initially?",
+    "options": [
+      "Tap/shake and shout 'Are you OK?'",
+      "Administer two rescue breaths",
+      "Apply AED pads immediately",
+      "Palpate femoral pulse 30s"
+    ],
+    "answer": 0,
+    "explanation_en": "Check responsiveness by gently shaking or tapping and shouting, 'Are you OK?'"
+  },
+  {
+    "id": 45,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which condition is described as a collapsed lung pressing on the heart?",
+    "options": [
+      "Tension pneumothorax",
+      "Fat embolism",
+      "Hypovolemia",
+      "Hypoxia"
+    ],
+    "answer": 0,
+    "explanation_en": "Tension pneumothorax is defined as a collapsed lung that puts pressure on the heart."
+  },
+  {
+    "id": 46,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "After 2 rescue breaths, the chest does not rise; what is the next action?",
+    "options": [
+      "Check mouth, clear, re-tilt",
+      "Skip to 5 AED shocks",
+      "Turn patient prone immediately",
+      "Terminate CPR after 1 cycle"
+    ],
+    "answer": 0,
+    "explanation_en": "If no visible chest rise occurs, check/remove visible obstruction and recheck head tilt-chin lift."
+  },
+  {
+    "id": 47,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A trauma victim collapses with suspected cervical fracture and absent pulse.",
+    "options": [
+      "Compressions, jaw thrust, breaths",
+      "Head tilt-chin lift, no compressions",
+      "Recovery position before pulse check",
+      "Wait for cervical collar first"
+    ],
+    "answer": 0,
+    "explanation_en": "Follow C-A-B with chest compressions, use jaw thrust for suspected C-spine injury, and ventilate."
+  },
+  {
+    "id": 48,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pairing correctly contrasts hypoxia and hypovolemia as arrest causes?",
+    "options": [
+      "Oxygen deficit vs fluid/blood loss",
+      "Potassium excess vs valve stenosis",
+      "Lung collapse vs cold metabolism",
+      "Tamponade vs coronary plaque"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypoxia is severe lack of oxygen (choking/drowning); hypovolemia is massive blood loss or dehydration."
+  },
+  {
+    "id": 49,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During solo CPR, an AED arrives on scene and the victim is unresponsive.",
+    "options": [
+      "Apply AED, one shock, compressions",
+      "Delay AED until 10 cycles finish",
+      "Give 5 breaths, remove AED",
+      "Check pulse for 20s before AED"
+    ],
+    "answer": 0,
+    "explanation_en": "Apply AED, administer one shock, and resume CPR starting with chest compressions for 2 minutes."
+  },
+  {
+    "id": 50,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A rescuer presses with bent elbows at 3 cm depth without full recoil.",
+    "options": [
+      "Suboptimal depth, recoil, leverage",
+      "Excessive depth causing tamponade",
+      "Correct C-A-B high-quality form",
+      "Adequate cerebral perfusion flow"
+    ],
+    "answer": 0,
+    "explanation_en": "High-quality compressions require at least 5 cm depth, full chest recoil, and upper-body weight."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which complication is most directly tied to airway regurgitation during CPR?",
     "options": [
       "Aspiration pneumonia",
-      "Asthma triggered by pollen",
-      "Nasal polyps",
-      "Tonsillitis"
+      "Tension pneumothorax",
+      "Fat embolism",
+      "Valvular stenosis"
     ],
     "answer": 0,
-    "explanation_en": "Aspiration pneumonia is listed among the complications of CPR."
+    "explanation_en": "Aspiration pneumonia is listed among CPR complications alongside gastric distention."
   },
   {
-    "id": 38,
+    "id": 52,
     "type": "mcq",
-    "question_en": "What is the very first action before beginning CPR on a collapsed person?",
+    "difficulty": "hard",
+    "question_en": "Why does CPR on a soft mattress reduce compression effectiveness?",
     "options": [
-      "Evaluate the scene to make sure there is no risk to you",
-      "Deliver two rescue breaths immediately",
-      "Check the femoral pulse for 1 minute",
-      "Apply a tourniquet"
+      "Surface absorbs downward force",
+      "Carotid pulse disappears supine",
+      "Oxygen drops below 16%",
+      "Ribs recoil faster on foam"
     ],
     "answer": 0,
-    "explanation_en": "Scene safety is evaluated first before checking responsiveness and calling for help."
+    "explanation_en": "Step 1 specifies a firm surface so compression force transfers to the heart rather than bedding."
   },
   {
-    "id": 39,
+    "id": 53,
     "type": "mcq",
-    "question_en": "How do you check responsiveness in the lecture's first aid steps?",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates cardiac tamponade from cardiomyopathy in this lecture?",
     "options": [
-      "Shake or tap gently and shout, 'Are you OK?'",
-      "Shine a bright light in the eyes for 30 seconds",
-      "Administer an AED shock first",
-      "Place the victim in the recovery position"
+      "Pericardial fluid vs heart muscle",
+      "Lung collapse vs blood loss",
+      "Low potassium vs high oxygen",
+      "Rib fracture vs gasping breath"
     ],
     "answer": 0,
-    "explanation_en": "Shake or tap the person gently and shout, 'Are you OK?'"
+    "explanation_en": "Tamponade is fluid in the sac crushing the heart; cardiomyopathy is a primary cardiac disease."
   },
   {
-    "id": 40,
+    "id": 54,
     "type": "mcq",
-    "question_en": "Which organs are explicitly mentioned under internal organ laceration complications of CPR?",
+    "difficulty": "hard",
+    "question_en": "A patient has agonal gasping and no carotid pulse after collapse.",
     "options": [
-      "Lung, spleen, and liver",
-      "Kidneys and bladder",
-      "Thyroid and pancreas",
-      "Stomach and colon"
+      "Treat as arrest; start CPR",
+      "Observe only; no compressions",
+      "Give oral water to clear throat",
+      "Delay CPR for 5 minutes"
     ],
     "answer": 0,
-    "explanation_en": "The lecture lists laceration of abdominal/thoracic organs such as the lung, spleen, and liver."
+    "explanation_en": "Gasping/agonal breathing with no pulse is a sign of cardiac arrest requiring immediate CPR."
   },
   {
-    "id": 41,
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which non-cardiac cause impairs cardiac activity via extreme cold?",
+    "options": [
+      "Hypothermia",
+      "Hypovolemia",
+      "Hypoxia",
+      "Pulmonary embolism"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypothermia is extreme cold that stops the heart's metabolic processes."
+  },
+  {
+    "id": 56,
     "type": "tf",
-    "question_en": "Cardiac arrest is the sudden cessation of cardiac activity and is often fatal without rapid lifesaving intervention.",
+    "difficulty": "easy",
+    "question_en": "Chest compressions are described as the most important step in CPR.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "This matches the lecture's definition of cardiac arrest."
+    "explanation_en": "The lecture explicitly states that compressions are the most important step in CPR."
   },
   {
-    "id": 42,
+    "id": 57,
     "type": "tf",
-    "question_en": "Agonal breathing (gasping or gurgling sounds) can be a sign of cardiac arrest.",
+    "difficulty": "easy",
+    "question_en": "Effective CPR restores 100% of normal blood flow to the brain.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Effective CPR provides only 1/4 to 1/3 of normal blood flow."
+  },
+  {
+    "id": 58,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Hemothorax and pneumothorax are listed as complications of CPR.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The lecture lists stopping breathing or only gasping/gurgling as a symptom of arrest."
+    "explanation_en": "Both hemothorax and pneumothorax appear on the CPR complications slide."
   },
   {
-    "id": 43,
+    "id": 59,
     "type": "tf",
-    "question_en": "Newest CPR techniques emphasize chest compressions over rescue breathing and airway.",
+    "difficulty": "easy",
+    "question_en": "During mouth-to-mouth rescue breathing, the rescuer pinches the victim's nose closed.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The introduction states that newer CPR techniques emphasize compression over rescue breathing and airway."
+    "explanation_en": "The breathing slide instructs pinching the nose closed and covering the mouth tightly."
   },
   {
-    "id": 44,
+    "id": 60,
     "type": "tf",
-    "question_en": "You should check the carotid pulse for more than 20 seconds before starting compressions.",
+    "difficulty": "medium",
+    "question_en": "Checking the carotid pulse for 25 seconds is recommended before starting compressions.",
     "options": [
       "True",
       "False"
@@ -564,69 +830,63 @@
     "explanation_en": "Pulse checks should take 5-10 seconds and never exceed 10 seconds."
   },
   {
-    "id": 45,
+    "id": 61,
     "type": "tf",
-    "question_en": "Head tilt-chin lift is used to open the airway in standard CPR.",
+    "difficulty": "medium",
+    "question_en": "A barrier mask helps limit rescuer exposure to exhaled air and bodily fluids.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Head tilt-chin lift opens the airway unless cervical spine fracture is suspected."
+    "explanation_en": "The mouth-to-mask slide states its one-way valve limits exposure to exhaled air, fluids, and disease."
   },
   {
-    "id": 46,
+    "id": 62,
     "type": "tf",
-    "question_en": "A barrier mask should be used when available to protect the rescuer from bodily fluids.",
+    "difficulty": "medium",
+    "question_en": "Fat embolism is included among the complications of CPR in the lecture.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Barrier masks with a one-way valve limit rescuer exposure."
+    "explanation_en": "Fat embolism is explicitly listed on the complications slide."
   },
   {
-    "id": 47,
+    "id": 63,
     "type": "tf",
-    "question_en": "Rescuer exhaustion is one of the criteria for stopping or pausing CPR.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture lists exhaustion as a valid reason to stop or pause CPR."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "question_en": "Fat embolism is listed as a complication of CPR.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Fat embolism appears in the lecture's list of CPR complications."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "Screening-especially when there is a family history-is part of preventing cardiac arrest.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "The prevention slides include regular checkups and screening, especially with family history."
-  },
-  {
-    "id": 50,
-    "type": "tf",
-    "question_en": "CPR restores 100% of normal blood flow to the brain and heart.",
+    "difficulty": "medium",
+    "question_en": "Regular screening is unnecessary for people with a family history of heart disease.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Effective CPR provides only about 1/4 to 1/3 of normal blood flow."
+    "explanation_en": "The prevention slides recommend screening, especially with a family history."
+  },
+  {
+    "id": 64,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Starting CPR before emergency help arrives increases the patient's chance of survival.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The introduction states early CPR before emergency support gives a much greater chance of survival."
+  },
+  {
+    "id": 65,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "After delivering an AED shock, you should wait 10 minutes before resuming chest compressions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Resume CPR immediately starting with chest compressions for 2 more minutes after one shock."
   }
 ]
