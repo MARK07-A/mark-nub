@@ -2,615 +2,592 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Who is credited as the lecturer on the title slide of 'C5 Body Temperature'?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on the Body Temperature slide?",
     "options": [
       "Dr. Yosreah Mohamed",
       "Dr. Sahar Ahmed",
-      "Assist. Lect/ Fady Magdy",
-      "Dr. Mona Hassan"
+      "Fady Magdy",
+      "Dr. Omar Hassan"
     ],
     "answer": 0,
-    "explanation_en": "The title slide lists Dr. Yosreah Mohamed, Prof. Dr. of Medical-Surgical Nursing Department."
+    "explanation_en": "The title slide credits Dr. Yosreah Mohamed of the Medical-Surgical Nursing Department."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed among the vital signs on slide 7?",
+    "difficulty": "easy",
+    "question_en": "Which items are listed as vital signs in the lecture?",
     "options": [
-      "Body temperature",
-      "Pulse",
-      "Blood glucose",
-      "Pain"
+      "Temp, pulse, BP, pain",
+      "Temp, weight, BMI, lab",
+      "Pulse, pupils, gait, urine",
+      "BP, oxygen, ECG, edema"
     ],
-    "answer": 2,
-    "explanation_en": "Slide 7 lists body temperature, pulse, respiration, blood pressure, and pain as vital signs."
+    "answer": 0,
+    "explanation_en": "The lecture lists body temperature, pulse, respiration, blood pressure, and pain."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "How is body temperature defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "How does the lecture define body temperature?",
     "options": [
-      "The balance between heat produced by the body and heat lost from the body",
-      "The pressure exerted by blood against arterial walls",
-      "The rate of oxygen exchange in the alveoli",
-      "The electrical activity of the myocardium"
+      "Heat balance balance",
+      "Skin blood flow",
+      "Sweat evaporation",
+      "Muscle tone only"
     ],
     "answer": 0,
-    "explanation_en": "Slide 8 defines body temperature as the balance between the heat produced by the body and the heat lost from the body."
+    "explanation_en": "Body temperature is the balance between heat produced by the body and heat lost from the body."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "In what units is body temperature measured according to slide 9?",
+    "difficulty": "easy",
+    "question_en": "What is the normal average body temperature stated in the lecture?",
     "options": [
-      "Degrees (Fahrenheit or Centigrade)",
-      "Millimeters of mercury",
-      "Beats per minute",
-      "Kilocalories per hour"
+      "37 C",
+      "35 C",
+      "38.5 C",
+      "39 C"
     ],
     "answer": 0,
-    "explanation_en": "Slide 9 states that body temperature is measured in degrees (Fahrenheit or Centigrade)."
+    "explanation_en": "The lecture states the normal average body temperature is 37 C."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "What is the normal average body temperature stated on slide 9?",
+    "difficulty": "easy",
+    "question_en": "What is the normal oral temperature range listed in the lecture?",
     "options": [
-      "37 C",
-      "35.5 C",
-      "38.2 C",
-      "36.0 C"
+      "36 to 37.4 C",
+      "34 to 35.5 C",
+      "37.5 to 39 C",
+      "35 to 36 C"
     ],
     "answer": 0,
-    "explanation_en": "Slide 9 states that the normal average body temperature is 37 C."
+    "explanation_en": "The normal range for oral body temperature is 36 C to 37.4 C."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "What is the normal oral range of body temperature given on slide 9?",
+    "difficulty": "easy",
+    "question_en": "Which units are named for measuring body temperature?",
     "options": [
-      "36 C to 37.4 C",
-      "34 C to 35.5 C",
-      "37.5 C to 39.0 C",
-      "35.0 C to 36.2 C"
+      "Fahrenheit; Centigrade",
+      "Kelvin; Pascal",
+      "Joules; Watts",
+      "Meters; Liters"
     ],
     "answer": 0,
-    "explanation_en": "Slide 9 lists the normal oral range of body temperature as 36 C to 37.4 C."
+    "explanation_en": "Body temperature is measured in degrees, such as Fahrenheit or Centigrade."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which of the following best describes core body temperature?",
+    "difficulty": "easy",
+    "question_en": "Which cavities are given as examples of core temperature sites?",
     "options": [
-      "Temperature of deep tissues such as thorax and abdominal cavity, remaining relatively constant around 37 C",
-      "Temperature of the skin and subcutaneous fat only",
-      "Temperature measured solely on the forehead",
-      "Temperature that fluctuates rapidly with room air"
+      "Thorax and abdomen",
+      "Hands and feet",
+      "Ears and lips",
+      "Scalp and shins"
     ],
     "answer": 0,
-    "explanation_en": "Slide 10 defines core temperature as the temperature of deep tissues (e.g., thorax, abdominal cavity), remaining about 37 C."
+    "explanation_en": "Core temperature is the temperature of deep tissues such as the thorax and abdominal cavity."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "How does surface body temperature behave compared to core temperature?",
+    "difficulty": "easy",
+    "question_en": "What is the approximate constant value of core temperature listed?",
     "options": [
-      "It rises and falls in response to the environment",
-      "It remains strictly fixed at 37.0 C",
-      "It is unaffected by subcutaneous fat",
-      "It is always higher than thoracic temperature"
+      "About 37 C",
+      "About 34 C",
+      "About 39.5 C",
+      "About 32 C"
     ],
     "answer": 0,
-    "explanation_en": "Slide 11 states that surface temperature (skin, subcutaneous tissues, and fats) rises and falls in response to the environment."
+    "explanation_en": "Core temperature remains relatively constant at about 37 C."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a factor affecting body heat production on slide 12?",
+    "difficulty": "easy",
+    "question_en": "Which tissues make up surface temperature?",
     "options": [
-      "Basal metabolic rate (BMR)",
-      "Muscular activity",
-      "Thyroxin output",
-      "Glomerular filtration rate"
+      "Skin, subcutis, fat",
+      "Heart, lungs, liver",
+      "Kidneys, spleen, gut",
+      "Brain, cord, nerves"
     ],
-    "answer": 3,
-    "explanation_en": "Slide 12 lists BMR, muscular activity, epinephrine/norepinephrine, thyroxin output, and fever as factors affecting heat production."
+    "answer": 0,
+    "explanation_en": "Surface temperature is the temperature of the skin, subcutaneous tissues, and fats."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Which hormones are shown on slide 12 alongside preganglionic sympathetic nerve fibers and the adrenal medulla?",
+    "difficulty": "easy",
+    "question_en": "Which factor is NOT listed under heat production?",
     "options": [
-      "Epinephrine and norepinephrine",
-      "Insulin and glucagon",
-      "Oxytocin and prolactin",
-      "Estrogen and progesterone"
+      "BMR",
+      "Muscular activity",
+      "Thyroxin output",
+      "Hair color"
     ],
-    "answer": 0,
-    "explanation_en": "The diagram on slide 12 associates the adrenal medulla with epinephrine and norepinephrine."
+    "answer": 3,
+    "explanation_en": "Heat production factors listed are BMR, muscular activity, epinephrine/norepinephrine, thyroxin output, and fever."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which four mechanisms of heat loss are listed on slide 13?",
+    "difficulty": "easy",
+    "question_en": "Which hormone pair is listed with the adrenal medulla diagram?",
     "options": [
-      "Radiation, conduction, convection, and vaporization",
-      "Filtration, diffusion, osmosis, and active transport",
-      "Shivering, sweating, panting, and vasodilation",
-      "Conduction, sublimation, condensation, and absorption"
+      "Epinephrine; norepi",
+      "Insulin; glucagon",
+      "Estrogen; progestin",
+      "GH; prolactin"
     ],
     "answer": 0,
-    "explanation_en": "Slide 13 lists radiation, conduction, convection, and vaporization (evaporation/perspiration) as heat loss mechanisms."
+    "explanation_en": "The diagram shows epinephrine and norepinephrine from the adrenal medulla."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "What are the two categories of body temperature regulation shown on slide 14?",
+    "difficulty": "easy",
+    "question_en": "Which hormone class is shown under the adrenal cortex diagram?",
     "options": [
-      "Physiological control and behavioral control",
-      "Chemical control and mechanical control",
-      "Voluntary control and reflex control",
-      "Hormonal control and vascular control"
+      "Glucocorticoids",
+      "Melatonin",
+      "Oxytocin",
+      "Calcitonin"
     ],
     "answer": 0,
-    "explanation_en": "Slide 14 divides regulation of body temperature into physiological control and behavioral control."
+    "explanation_en": "The diagram labels glucocorticoids under the adrenal cortex."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "Which brain structure contains the thermoregulatory center acting like a thermostat?",
+    "difficulty": "easy",
+    "question_en": "Which mechanism is NOT listed among the four heat-loss mechanisms?",
     "options": [
-      "Hypothalamus",
-      "Cerebellum",
-      "Medulla oblongata",
-      "Corpus callosum"
+      "Radiation",
+      "Conduction",
+      "Convection",
+      "Filtration"
     ],
-    "answer": 0,
-    "explanation_en": "Slide 15 states that temperature is regulated by the thermoregulatory center of the hypothalamus."
+    "answer": 3,
+    "explanation_en": "Heat loss occurs through radiation, conduction, convection, and vaporization (evaporation/perspiration)."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What do neurons in the hypothalamus do in response to temperature changes?",
+    "difficulty": "easy",
+    "question_en": "Which two terms appear under vaporization in the heat-loss slide?",
     "options": [
-      "Send impulses to conserve body heat or increase heat loss",
-      "Produce red blood cells in the bone marrow",
-      "Secrete digestive enzymes into the duodenum",
-      "Stop all sympathetic nerve activity"
+      "Evaporation; perspir",
+      "Sublimation; fusion",
+      "Diffusion; osmosis",
+      "Condensation; boil"
     ],
     "answer": 0,
-    "explanation_en": "Slide 15 explains that hypothalamic neurons function like a thermostat, sending impulses to conserve heat or increase heat loss."
+    "explanation_en": "The slide lists evaporation and perspiration under vaporization."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "What daily fluid intake is given as an example for a client with fever on slide 16?",
+    "difficulty": "easy",
+    "question_en": "Which brain structure houses the thermoregulatory center?",
     "options": [
-      "2500-3000 mL per day",
-      "500-750 mL per day",
-      "800-1000 mL per day",
-      "5000-6000 mL per day"
+      "Hypothalamus",
+      "Cerebellum",
+      "Medulla",
+      "Pons"
     ],
     "answer": 0,
-    "explanation_en": "Slide 16 recommends providing adequate food and fluids (e.g., 2500-3000 mL per day)."
+    "explanation_en": "Temperature is regulated by the thermoregulatory center of the hypothalamus."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "When caring for a client with fever, how should blanket use be adjusted?",
+    "difficulty": "easy",
+    "question_en": "Which daily fluid intake range is suggested for clients with fever?",
     "options": [
-      "Remove excess blankets when warm, and provide extra warmth when chilled",
-      "Keep heavy blankets on continuously regardless of symptoms",
-      "Remove all blankets even during severe chills",
-      "Cover the face with a damp towel"
+      "2500-3000 mL/day",
+      "500-800 mL/day",
+      "1000-1200 mL/day",
+      "5000-6000 mL/day"
     ],
     "answer": 0,
-    "explanation_en": "Slide 16 instructs removing excess blankets when warm and providing extra warmth when chilled."
+    "explanation_en": "The fever intervention slide recommends adequate fluids, e.g., 2500-3000 mL per day."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which laboratory value is explicitly mentioned to monitor in a client with fever on slide 16?",
+    "difficulty": "easy",
+    "question_en": "Which cooling bath is listed for clients with fever?",
     "options": [
-      "White blood cell count",
-      "Serum potassium only",
-      "Platelet aggregation time",
-      "Prothrombin time"
+      "Tepid bath",
+      "Ice-water soak",
+      "Steam bath",
+      "Dry sauna"
     ],
     "answer": 0,
-    "explanation_en": "Slide 16 lists monitoring white blood cell count along with vital signs and skin assessment."
+    "explanation_en": "The fever interventions slide includes providing a tepid bath."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Which of the following is a nursing intervention for fever listed on slide 17?",
+    "difficulty": "easy",
+    "question_en": "How is hypothermia defined in the lecture?",
     "options": [
-      "Measure intake and output and administer antipyretics as ordered",
-      "Encourage strenuous aerobic exercise",
-      "Restrict all oral fluids",
-      "Apply ice directly to bare skin for 2 hours"
+      "Below normal range",
+      "Above 40 C only",
+      "Equal to 37 C",
+      "Fluctuating pulse"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 includes measuring intake and output, reducing physical activity, administering antipyretics as ordered, oral hygiene, tepid bath, and dry clothing/linens."
+    "explanation_en": "Hypothermia is a decrease in body temperature below the normal range, usually from cold exposure."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Why is oral hygiene included in nursing interventions for clients with fever on slide 17?",
+    "difficulty": "easy",
+    "question_en": "Which site adjustment is specified for rectal temperature readings?",
     "options": [
-      "To keep the mucous membrane moist",
-      "To lower the patient's blood pressure",
-      "To replace antipyretic medications",
-      "To measure core temperature"
+      "Decrease 0.5 C",
+      "Increase 0.5 C",
+      "Decrease 2.0 C",
+      "No adjustment"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 specifies providing oral hygiene to keep the mucous membrane moist."
+    "explanation_en": "The lecture instructs decreasing 0.5 C from a rectal reading."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "How is hypothermia defined on slide 19?",
+    "difficulty": "easy",
+    "question_en": "Which site adjustment is specified for axillary temperature readings?",
     "options": [
-      "Decrease in body temperature below the normal range, usually developing gradually after cold exposure",
-      "A sudden spike in body temperature above 41 C",
-      "Equalization of oral and axillary readings",
-      "Temporary elevation of pulse during exercise"
+      "Increase 0.5 C",
+      "Decrease 0.5 C",
+      "Increase 1.5 C",
+      "No adjustment"
     ],
     "answer": 0,
-    "explanation_en": "Slide 19 defines hypothermia as a decrease in body temperature below normal range, usually developing gradually when exposed to cold."
+    "explanation_en": "The lecture instructs increasing 0.5 C from an axillary reading."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which sites for measuring body temperature are listed on slide 21?",
+    "difficulty": "easy",
+    "question_en": "Which measuring site is listed as #4 in the sites slide?",
     "options": [
-      "Oral, rectal, axillary, and aural",
-      "Temporal, carotid, popliteal, and radial",
-      "Gastric, hepatic, renal, and femoral",
-      "Sublingual, buccal, nasal, and pedal"
+      "Aural temperature",
+      "Temporal artery",
+      "Forehead strip",
+      "Bladder probe"
     ],
     "answer": 0,
-    "explanation_en": "Slide 21 lists oral, rectal, axillary, and aural temperature sites."
+    "explanation_en": "The four sites listed are oral, rectal, axillary, and aural temperature."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "According to slide 21, what adjustment is noted for a rectal temperature reading?",
+    "difficulty": "easy",
+    "question_en": "Which thermometer type is shown on the Types of thermometers slide?",
     "options": [
-      "Decrease 0.5 C from the reading",
-      "Increase 0.5 C from the reading",
-      "Decrease 1.5 C from the reading",
-      "No adjustment is ever noted"
+      "Mercury glass",
+      "Laser Doppler",
+      "Pulse oximeter",
+      "Glucometer"
     ],
     "answer": 0,
-    "explanation_en": "Slide 21 notes: 'Rectal decrease 0.5 C from reading.'"
+    "explanation_en": "Listed types are electronic, mercury glass, tympanic membrane, and chemical thermometers."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "According to slide 21, what adjustment is noted for an axillary temperature reading?",
+    "difficulty": "easy",
+    "question_en": "Which thermometer type corresponds to the ear canal in the slide?",
     "options": [
-      "Increase 0.5 C from the reading",
-      "Decrease 0.5 C from the reading",
-      "Increase 1.5 C from the reading",
-      "Subtract 1.0 C from the reading"
+      "Tympanic membrane",
+      "Mercury glass",
+      "Chemical strip",
+      "Glass bulb"
     ],
     "answer": 0,
-    "explanation_en": "Slide 21 notes: 'Axillary increase 0.5 C from reading.'"
+    "explanation_en": "Tympanic membrane thermometers are listed among the four thermometer types."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "Which of the following is listed among the types of thermometers on slide 23?",
+    "difficulty": "easy",
+    "question_en": "Which lab value is explicitly mentioned to monitor in fever interventions?",
     "options": [
-      "Electronic, mercury glass, tympanic membrane, and chemical",
-      "Infrared laser, barometric, and Doppler",
-      "Capacitive, piezoelectric, and ultrasonic",
-      "Galvanic, manometric, and optical"
+      "White blood cell",
+      "Serum potassium",
+      "Platelet count",
+      "INR ratio"
     ],
     "answer": 0,
-    "explanation_en": "Slide 23 lists electronic, mercury glass, tympanic membrane, and chemical thermometers."
+    "explanation_en": "Slide 16 lists monitoring white blood cell count."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "Why is accurate assessment and management of body temperature vital in nursing?",
+    "difficulty": "easy",
+    "question_en": "Which medication class is listed for fever management as ordered?",
     "options": [
-      "It supports patient safety and effective care while maintaining physiological functions",
-      "It eliminates the need to assess other vital signs",
-      "It replaces infection control protocols",
-      "It prevents all chronic illnesses"
+      "Antipyretics",
+      "Diuretics",
+      "Anticoagulants",
+      "Bronchodilators"
     ],
     "answer": 0,
-    "explanation_en": "Slide 6 states that normal body temperature is essential for physiological functions and accurate assessment/management supports patient safety."
+    "explanation_en": "Slide 17 lists administering antipyretics as ordered."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Which of the following is an example of vaporization shown on slide 13?",
+    "difficulty": "easy",
+    "question_en": "Which two categories divide the regulation of body temperature?",
     "options": [
-      "Evaporation and perspiration",
-      "Radiation and convection",
-      "Vasoconstriction and shivering",
-      "Conduction and insulation"
+      "Physio; behavioral",
+      "Acute; chronic",
+      "Central; peripheral",
+      "Motor; sensory"
     ],
     "answer": 0,
-    "explanation_en": "Slide 13 groups evaporation and perspiration under vaporization."
+    "explanation_en": "Regulation is divided into A. Physiological control and B. Behavioral control."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "Which cooling intervention is listed on slide 17 for a client with fever?",
+    "difficulty": "easy",
+    "question_en": "Which physical activity directive is given for fever?",
     "options": [
-      "Provide a tepid bath",
-      "Administer hypertonic saline",
-      "Perform gastric lavage",
-      "Apply a tourniquet"
+      "Reduce activity",
+      "Run sprints",
+      "Lift weights",
+      "Do isometric"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 lists providing a tepid bath and dry clothing and bed linens."
+    "explanation_en": "Slide 17 lists reducing physical activity."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Which activity level adjustment is recommended for a client with fever on slide 17?",
+    "difficulty": "easy",
+    "question_en": "Which oral care purpose is listed for fever?",
     "options": [
-      "Reduce physical activity",
-      "Increase isometric workouts",
-      "Maintain full ambulation hourly",
-      "Encourage cold-water swimming"
+      "Moist mucosa",
+      "Whiten enamel",
+      "Remove tartar",
+      "Numb gums"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 lists reducing physical activity as a nursing intervention for fever."
+    "explanation_en": "Provide oral hygiene to keep the mucous membrane moist."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Which gland/hormone factor on slide 12 directly influences metabolic heat production?",
+    "difficulty": "easy",
+    "question_en": "Which clothing/linen directive is listed for fever?",
     "options": [
-      "Thyroxin output",
-      "Melatonin secretion",
-      "Calcitonin suppression",
-      "Parathyroid hormone only"
+      "Dry clothes/linens",
+      "Heavy wool wraps",
+      "Damp towels",
+      "Tight corsets"
     ],
     "answer": 0,
-    "explanation_en": "Slide 12 includes thyroxin output among the factors affecting heat production."
+    "explanation_en": "Provide dry clothing and bed linens."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "Which deep anatomical regions are given as examples of core temperature sites on slide 10?",
+    "difficulty": "easy",
+    "question_en": "Which fluid-balance measurement is listed for fever?",
     "options": [
-      "Thorax and abdominal cavity",
-      "Fingertips and earlobes",
-      "Forehead and palms",
-      "Calves and shins"
+      "Intake and output",
+      "Capillary refill",
+      "Cranial girth",
+      "Peak flow"
     ],
     "answer": 0,
-    "explanation_en": "Slide 10 cites the thorax and abdominal cavity as examples of deep tissues reflecting core temperature."
+    "explanation_en": "Measure intake and output is listed on slide 17."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which skin/tissue layers are mentioned for surface temperature on slide 11?",
+    "difficulty": "easy",
+    "question_en": "Which heat-production factor is itself a temperature alteration?",
     "options": [
-      "Skin, subcutaneous tissues, and fats",
-      "Periosteum and bone marrow",
-      "Myocardium and pericardium",
-      "Meninx and dura mater"
+      "Fever",
+      "BMR",
+      "Thyroxin",
+      "Epinephrine"
     ],
     "answer": 0,
-    "explanation_en": "Slide 11 defines surface temperature as the temperature of the skin, subcutaneous tissues, and fats."
+    "explanation_en": "Slide 12 lists BMR, muscular activity, epinephrine/norepinephrine, thyroxin output, and fever."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "Which structures are labeled in the brain diagram on slide 15 alongside the hypothalamus?",
+    "difficulty": "easy",
+    "question_en": "Which value is printed next to the definition slide graphic?",
     "options": [
-      "Cerebral cortex, hippocampus, and amygdala",
-      "Pons, trachea, and pituitary stalk",
-      "Cochlea, optic chiasm, and pineal gland",
-      "Thalamus, caudate nucleus, and vermis"
+      "36.6",
+      "39.2",
+      "35.0",
+      "40.1"
     ],
     "answer": 0,
-    "explanation_en": "The diagram on slide 15 labels the cerebral cortex, hippocampus, hypothalamus, and amygdala."
+    "explanation_en": "Slide 8 displays 36.6 alongside the temperature definition."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Which medication class is listed for fever management on slide 17?",
+    "difficulty": "easy",
+    "question_en": "Which skin assessment is paired with color in fever interventions?",
     "options": [
-      "Antipyretics as ordered",
-      "Anticoagulants as ordered",
-      "Bronchodilators as ordered",
-      "Diuretics as ordered"
+      "Temperature",
+      "Elasticity",
+      "Thickness",
+      "Pigmentation"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 instructs administering antipyretics as ordered."
+    "explanation_en": "Assess skin color and temperature is listed on slide 16."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Which temperature-taking route is also referred to as ear-related in slide 21's list?",
+    "difficulty": "easy",
+    "question_en": "Which blanket action is listed when a febrile client feels warm?",
     "options": [
-      "Aural temperature",
-      "Rectal temperature",
-      "Axillary temperature",
-      "Oral temperature"
+      "Remove excess",
+      "Add three more",
+      "Heat with lamp",
+      "Seal windows"
     ],
     "answer": 0,
-    "explanation_en": "Slide 21 includes aural temperature as the fourth site listed."
+    "explanation_en": "Remove excess blankets when warm, and provide extra warmth when chilled."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which thermometer type uses a membrane inside the ear canal according to slide 23?",
+    "difficulty": "easy",
+    "question_en": "Which blanket action is listed when a febrile client feels chilled?",
     "options": [
-      "Tympanic membrane thermometer",
-      "Mercury glass thermometer",
-      "Chemical thermometer",
-      "Rectal probe only"
+      "Extra warmth",
+      "Cold pack wrap",
+      "Fan directly",
+      "Strip sheets"
     ],
     "answer": 0,
-    "explanation_en": "Slide 23 lists tympanic membrane as one of the thermometer types."
+    "explanation_en": "Provide extra warmth when the client feels chilled."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "What assessment of the skin is explicitly listed on slide 16 for a client with fever?",
+    "difficulty": "easy",
+    "question_en": "Which brain structure is labeled 'Amygdala' on the hypothalamus diagram?",
     "options": [
-      "Assess skin color and temperature",
-      "Measure skin thickness with calipers",
-      "Perform a skin biopsy",
-      "Apply topical steroids"
+      "Temporal lobe part",
+      "Cerebellar lobe",
+      "Spinal tract",
+      "Pituitary stalk"
     ],
     "answer": 0,
-    "explanation_en": "Slide 16 specifies assessing skin color and temperature."
+    "explanation_en": "The diagram labels cerebral cortex, hippocampus, hypothalamus, and amygdala."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Which of the following is an example of a heat-production factor tied to physical movement on slide 12?",
+    "difficulty": "easy",
+    "question_en": "Which brain structure is labeled 'Hippocampus' on the regulation diagram?",
     "options": [
-      "Muscular activity",
-      "Vaporization",
-      "Radiation",
-      "Conduction"
+      "Limbic structure",
+      "Brainstem core",
+      "Occipital pole",
+      "Optic chiasm"
     ],
     "answer": 0,
-    "explanation_en": "Slide 12 lists muscular activity as a factor increasing heat production."
+    "explanation_en": "The diagram labels the hippocampus alongside the hypothalamus and amygdala."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "Which garment/linen intervention is included on slide 17 for fever care?",
+    "difficulty": "easy",
+    "question_en": "Which site is listed as #1 for measuring body temperature?",
     "options": [
-      "Provide dry clothing and bed linens",
-      "Use damp cold sheets continuously",
-      "Apply wool wraps during high fever",
-      "Keep clothing unchanged until discharge"
+      "Oral temperature",
+      "Rectal temp",
+      "Axillary temp",
+      "Aural temp"
     ],
     "answer": 0,
-    "explanation_en": "Slide 17 lists providing dry clothing and bed linens."
+    "explanation_en": "Slide 21 lists 1-Oral temperature first."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "In the outlines on slides 2-3, which topic comes immediately before 'Assessment of body temperature'?",
+    "difficulty": "easy",
+    "question_en": "Which thermometer type is listed as a disposable/strip option in the slide?",
     "options": [
-      "Factors affecting body temperature / Alteration of body temperature",
-      "Introduction",
-      "Vital signs include",
-      "Thank You"
+      "Chemical",
+      "Mercury glass",
+      "Electronic",
+      "Tympanic"
     ],
     "answer": 0,
-    "explanation_en": "Both outline slides place factors affecting temperature and alterations before assessment of body temperature."
+    "explanation_en": "Chemical thermometers are one of the four listed types."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Which of the following is a primary objective stated on slide 4?",
+    "difficulty": "easy",
+    "question_en": "How does hypothermia typically develop according to slide 19?",
     "options": [
-      "Describe the types of thermometers and identify sites for taking body temperature",
-      "Perform cardiac catheterization independently",
-      "Prescribe antibiotics for nosocomial sepsis",
-      "Interpret cranial CT angiography"
+      "Gradually",
+      "Instantly",
+      "Only at night",
+      "Via rash"
     ],
     "answer": 0,
-    "explanation_en": "Slide 4 lists identifying sites for taking body temperature and describing types of thermometers among the learning objectives."
+    "explanation_en": "Slide 19 states hypothermia usually develops gradually."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Body temperature is the balance between heat produced and heat lost by the body.",
+    "difficulty": "easy",
+    "question_en": "Surface temperature rises and falls in response to the environment.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Slide 8 states this exact definition of body temperature."
+    "explanation_en": "True. Slide 11 states surface temperature rises and falls in response to the environment."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "The normal oral range of body temperature stated in the lecture is 36 C to 37.4 C.",
+    "difficulty": "easy",
+    "question_en": "Core temperature fluctuates widely with room temperature.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. Slide 9 gives 36 C to 37.4 C as the normal oral range."
+    "answer": 1,
+    "explanation_en": "False. Core temperature remains relatively constant at about 37 C."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "Core body temperature fluctuates dramatically with every change in ambient room temperature.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Slide 10 states core temperature remains relatively constant at about 37 C; surface temperature responds to the environment."
-  },
-  {
-    "id": 44,
-    "type": "tf",
-    "question_en": "Radiation, conduction, convection, and vaporization are all mechanisms of heat loss.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Slide 13 lists all four as mechanisms of heat loss."
-  },
-  {
-    "id": 45,
-    "type": "tf",
-    "question_en": "The thermoregulatory center is located in the hypothalamus.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Slide 15 states that temperature is regulated by the thermoregulatory center of the hypothalamus."
-  },
-  {
-    "id": 46,
-    "type": "tf",
-    "question_en": "Clients with fever should be encouraged to maintain heavy physical activity to sweat out the fever.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 1,
-    "explanation_en": "False. Slide 17 recommends reducing physical activity in clients with fever."
-  },
-  {
-    "id": 47,
-    "type": "tf",
-    "question_en": "Hypothermia usually develops gradually when the body is exposed to cold.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Slide 19 defines hypothermia as a decrease below normal range that usually develops gradually with cold exposure."
-  },
-  {
-    "id": 48,
-    "type": "tf",
-    "question_en": "Slide 21 notes decreasing 0.5 C from a rectal reading and increasing 0.5 C for an axillary reading.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Slide 21 specifies those exact adjustments for rectal and axillary readings."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "Pain is included among the vital signs listed on slide 7.",
+    "difficulty": "easy",
+    "question_en": "Pain is included among the vital signs listed in the lecture.",
     "options": [
       "True",
       "False"
@@ -619,14 +596,1447 @@
     "explanation_en": "True. Slide 7 lists body temperature, pulse, respiration, blood pressure, and pain."
   },
   {
-    "id": 50,
+    "id": 44,
     "type": "tf",
-    "question_en": "Mercury glass thermometers are not mentioned among the types of thermometers on slide 23.",
+    "difficulty": "easy",
+    "question_en": "Rectal temperature readings are adjusted by increasing 0.5 C.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Slide 23 explicitly lists mercury glass thermometers alongside electronic, tympanic membrane, and chemical types."
+    "explanation_en": "False. Rectal readings are decreased by 0.5 C."
+  },
+  {
+    "id": 45,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Axillary temperature readings are adjusted by increasing 0.5 C.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 21 instructs increasing 0.5 C from an axillary reading."
+  },
+  {
+    "id": 46,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Neurons in the hypothalamus act like a thermostat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 15 states neurons in the hypothalamus function like a thermostat."
+  },
+  {
+    "id": 47,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Hypothermia occurs when body temperature rises above the normal range.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hypothermia is a decrease below the normal range."
+  },
+  {
+    "id": 48,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Electronic thermometers are included among the listed thermometer types.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 23 lists electronic thermometers."
+  },
+  {
+    "id": 49,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Thyroxin output affects heat production.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 lists thyroxin output under heat production."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Monitoring vital signs is part of nursing care for clients with fever.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 16 lists monitoring vital signs first."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does the lecture decrease a rectal reading by 0.5 C to compare with oral baseline?",
+    "options": [
+      "Core site higher",
+      "Probe reads low",
+      "Air cools rectum",
+      "Skin blocks heat"
+    ],
+    "answer": 0,
+    "explanation_en": "Rectal readings are decreased by 0.5 C per the lecture's site-adjustment rule."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does the lecture increase an axillary reading by 0.5 C?",
+    "options": [
+      "Surface site lower",
+      "Sensor overheats",
+      "Sweat warms bulb",
+      "Cloth traps heat"
+    ],
+    "answer": 0,
+    "explanation_en": "Axillary readings are increased by 0.5 C per the lecture's site-adjustment rule."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How do core and surface temperatures differ in stability?",
+    "options": [
+      "Core stable; surf var",
+      "Surf stable; core var",
+      "Both fluctuate",
+      "Both fixed 37"
+    ],
+    "answer": 0,
+    "explanation_en": "Core temperature stays relatively constant (~37 C), whereas surface temperature responds to the environment."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which physiological response does the hypothalamus trigger when heat loss is needed?",
+    "options": [
+      "Impulses to cool",
+      "Shivering surge",
+      "Thyroid block",
+      "Cutaneous clamp"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypothalamic neurons send impulses to either conserve body heat or increase heat loss."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which paired intervention matches the shifting symptoms of fever?",
+    "options": [
+      "Strip warm; cover chill",
+      "Cover warm; strip chill",
+      "Ice both times",
+      "Blankets both times"
+    ],
+    "answer": 0,
+    "explanation_en": "Remove excess blankets when warm; provide extra warmth when chilled."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which endocrine/metabolic factor increases heat production via sympathetic stimulation?",
+    "options": [
+      "Epinephrine/norepi",
+      "Melatonin release",
+      "Calciferol uptake",
+      "Aldosterone drop"
+    ],
+    "answer": 0,
+    "explanation_en": "Epinephrine and norepinephrine are listed among heat production factors."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two heat-loss mechanisms are most distinct from direct fluid evaporation?",
+    "options": [
+      "Radiation; conduct",
+      "Evap; perspir",
+      "Sweat; vapor",
+      "Vapor; mist"
+    ],
+    "answer": 0,
+    "explanation_en": "Radiation, conduction, and convection differ from vaporization (evaporation/perspiration)."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why is oral hygiene included in fever nursing care?",
+    "options": [
+      "Keep mucosa moist",
+      "Lower WBC count",
+      "Calibrate probe",
+      "Stop shivering"
+    ],
+    "answer": 0,
+    "explanation_en": "Oral hygiene keeps the mucous membrane moist during fever."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why is intake and output measured alongside 2500-3000 mL fluid guidance?",
+    "options": [
+      "Track fluid balance",
+      "Measure BMR",
+      "Check ear wax",
+      "Count breaths"
+    ],
+    "answer": 0,
+    "explanation_en": "Measuring intake and output tracks hydration and fluid balance during fever."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which thermometer list in C5 has four items?",
+    "options": [
+      "Elec, merc, tymp, chem",
+      "Oral, rect, axil, aur",
+      "Rad, cond, conv, vap",
+      "BMR, musc, epi, thyr"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 23 lists electronic, mercury glass, tympanic membrane, and chemical thermometers."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which site list in C5 has four items?",
+    "options": [
+      "Oral, rect, axil, aur",
+      "Elec, merc, tymp, chem",
+      "Temp, pulse, BP, pain",
+      "Cortex, hippo, hypo, amyg"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 21 lists oral, rectal, axillary, and aural temperature."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which anatomical pairing matches the adrenal gland diagram?",
+    "options": [
+      "Cortex/medulla",
+      "Pons/cerebellum",
+      "Atria/ventricles",
+      "Iliac/femoral"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram shows adrenal cortex (glucocorticoids) and adrenal medulla (epinephrine/norepinephrine)."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which change in the outlines between slide 2 and slide 3 is notable?",
+    "options": [
+      "Normal range added",
+      "Vital signs removed",
+      "Thermometers cut",
+      "Hypothermia cut"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 explicitly adds 'Normal range of body temperature' to the outline."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which clinical goal ties together slides 16 and 17 for fever?",
+    "options": [
+      "Safety and comfort",
+      "Surgical prep",
+      "Bone healing",
+      "Vision testing"
+    ],
+    "answer": 0,
+    "explanation_en": "Fever interventions monitor status, support hydration/nutrition, manage warmth, and administer ordered antipyretics."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which environmental trigger is specifically named for hypothermia?",
+    "options": [
+      "Exposure to cold",
+      "High humidity",
+      "Loud noise",
+      "Bright light"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 19 states hypothermia occurs when the body is exposed to cold."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing intervention addresses diaphoresis or dampness in fever?",
+    "options": [
+      "Dry clothes/linens",
+      "Warm IV bolus",
+      "Tight bandages",
+      "Darkened room"
+    ],
+    "answer": 0,
+    "explanation_en": "Providing dry clothing and bed linens maintains comfort and hygiene."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which objective in slide 4 is NOT yet covered by explicit text slides in the PDF?",
+    "options": [
+      "Describe devices",
+      "Define key terms",
+      "Normal range",
+      "Sites list"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 23 names four thermometer types without detailed text descriptions of each."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which role does accurate temperature assessment play in the introduction?",
+    "options": [
+      "Safety; effective care",
+      "Billing accuracy",
+      "Ward scheduling",
+      "Drug inventory"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 states accurate assessment and appropriate management play a vital role in patient safety and effective care."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which value is slightly outside the 36-37.4 C oral range?",
+    "options": [
+      "37.8 C",
+      "36.5 C",
+      "37.0 C",
+      "37.2 C"
+    ],
+    "answer": 0,
+    "explanation_en": "37.8 C exceeds the stated normal oral range of 36 C to 37.4 C."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which value falls inside the stated normal oral range?",
+    "options": [
+      "36.8 C",
+      "35.2 C",
+      "38.1 C",
+      "39.0 C"
+    ],
+    "answer": 0,
+    "explanation_en": "36.8 C lies between 36 C and 37.4 C."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which heat-production factor involves voluntary or involuntary skeletal work?",
+    "options": [
+      "Muscular activity",
+      "Glucocorticoids",
+      "Vaporization",
+      "Radiation"
+    ],
+    "answer": 0,
+    "explanation_en": "Muscular activity is listed among factors increasing heat production."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nerve fibers are depicted entering the adrenal gland diagram?",
+    "options": [
+      "Preganglionic symp",
+      "Vagus sensory",
+      "Optic motor",
+      "Phrenic somatic"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram labels preganglionic sympathetic nerve fibers."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cooling measure is NOT listed on the fever intervention slides?",
+    "options": [
+      "Alcohol sponging",
+      "Tepid bath",
+      "Antipyretics",
+      "Remove blankets"
+    ],
+    "answer": 0,
+    "explanation_en": "Alcohol sponging is not listed in the lecture's fever interventions."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nutrition directive is paired with fluids in slide 16?",
+    "options": [
+      "Adequate food",
+      "Strict NPO",
+      "High sodium",
+      "Zero protein"
+    ],
+    "answer": 0,
+    "explanation_en": "Provide adequate food and fluids (e.g., 2500-3000 mL per day)."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which temperature unit typo appears on slide 9?",
+    "options": [
+      "37 Co",
+      "37 F",
+      "37 K",
+      "37 R"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 prints '37 Co' alongside '36 Co -> 37.4 Co'."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which measurement concept links heat production and heat loss?",
+    "options": [
+      "Balance state",
+      "Pulse pressure",
+      "Osmotic gradient",
+      "Vital capacity"
+    ],
+    "answer": 0,
+    "explanation_en": "Body temperature is defined as the balance between heat produced and heat lost."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nervous-system label is NOT on the slide 15 brain diagram?",
+    "options": [
+      "Cerebellum",
+      "Hypothalamus",
+      "Amygdala",
+      "Hippocampus"
+    ],
+    "answer": 0,
+    "explanation_en": "The labeled callouts on the upper diagram are cerebral cortex, hippocampus, hypothalamus, and amygdala."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which clinical check pairs with skin temperature in fever?",
+    "options": [
+      "Skin color",
+      "Nail bed angle",
+      "Pupil size",
+      "Tendon reflex"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 specifies assessing skin color and temperature."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which alteration is shown with a bundled-up figure in cold snow?",
+    "options": [
+      "Hypothermia",
+      "Hyperthermia",
+      "Heat stroke",
+      "Euthermia"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 18-19 pair the bundled winter illustration with hypothermia."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which site requires NO adjustment formula printed on slide 21?",
+    "options": [
+      "Oral and aural",
+      "Rectal only",
+      "Axillary only",
+      "Both A and R"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 21 specifies adjustment notes only for rectal (-0.5 C) and axillary (+0.5 C)."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does the lecture emphasize reducing physical activity during fever?",
+    "options": [
+      "Limit heat/demand",
+      "Speed sweating",
+      "Raise BP",
+      "Dry mucosa"
+    ],
+    "answer": 0,
+    "explanation_en": "Reducing physical activity limits additional muscular heat production and metabolic demand."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pairing matches the lecture's two main temperature categories?",
+    "options": [
+      "Core and surface",
+      "Oral and rectal",
+      "Hot and cold",
+      "Active and rest"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 10-11 classify body temperature into core temperature and surface temperature."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which physiological function depends on normal body temperature?",
+    "options": [
+      "Normal physiology",
+      "Bone growth only",
+      "Hair pigment",
+      "Hearing acuity"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 states normal body temperature is essential for maintaining normal physiological functions."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which term is paired with 'vaporization' in the heat-loss diagram?",
+    "options": [
+      "Evaporation",
+      "Conduction",
+      "Radiation",
+      "Insulation"
+    ],
+    "answer": 0,
+    "explanation_en": "The diagram groups evaporation and perspiration under vaporization."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is listed on slide 12 as a metabolic baseline?",
+    "options": [
+      "BMR",
+      "WBC",
+      "BP",
+      "RR"
+    ],
+    "answer": 0,
+    "explanation_en": "Basal metabolic rate (BMR) is factor 1 under heat production."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which intervention requires a provider order in fever care?",
+    "options": [
+      "Antipyretics",
+      "Dry linens",
+      "Oral hygiene",
+      "Blanket check"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 specifies administering antipyretics as ordered."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two terms describe the site-adjustment math on slide 21?",
+    "options": [
+      "Minus 0.5; plus 0.5",
+      "Plus 0.5; minus 0.5",
+      "Times 2; divide 2",
+      "Plus 1; minus 1"
+    ],
+    "answer": 0,
+    "explanation_en": "Rectal decreases 0.5 C; axillary increases 0.5 C."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which statement best reflects the slide 8 thermometer image?",
+    "options": [
+      "Scale near 37 C",
+      "Scale near 42 C",
+      "Scale near 30 C",
+      "Scale near 20 C"
+    ],
+    "answer": 0,
+    "explanation_en": "The thermometer scale highlights 36, 37, and 38 C with a marker near 37 C."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which aspect of 'Regulation of body temperature' is only named without sub-bullets?",
+    "options": [
+      "Behavioral control",
+      "Hypothalamus",
+      "Thermostat",
+      "Heat loss"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 14 names both physiological and behavioral control, while slide 15 details physiological control."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which slide number jump occurs at the end of the PDF?",
+    "options": [
+      "23 to 24",
+      "10 to 15",
+      "5 to 12",
+      "18 to 24"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 23 shows thermometer types and slide 24 is 'Thank You!'."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A rectal reading of 38.0 C converts to 37.5 C using the lecture's adjustment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Decreasing 0.5 C from 38.0 C yields 37.5 C."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "An axillary reading of 36.5 C converts to 36.0 C using the lecture's adjustment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Axillary readings are increased by 0.5 C (37.0 C)."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The lecture lists both physiological and behavioral control under temperature regulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 14 lists both A. Physiological control and B. Behavioral control."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Epinephrine and norepinephrine are produced by the adrenal cortex in the lecture diagram.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The diagram shows epinephrine and norepinephrine from the adrenal medulla."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Vaporization in the lecture includes evaporation and perspiration.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 13 groups evaporation and perspiration under vaporization."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Clients with fever should be kept on strict fluid restriction of 500 mL/day.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The lecture recommends adequate fluids, e.g., 2500-3000 mL per day."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Measuring intake and output is listed among fever nursing interventions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 17 lists measuring intake and output."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Skin and subcutaneous tissues represent core temperature.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Skin, subcutaneous tissues, and fats represent surface temperature."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "BMR is listed among factors affecting body heat production.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 lists BMR first under heat production."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Aural temperature is one of the four measuring sites listed on slide 21.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 21 lists oral, rectal, axillary, and aural temperature."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client's axillary temperature is 36.8 C. Applying the lecture's adjustment, what equivalent value is recorded?",
+    "options": [
+      "37.3 C",
+      "36.3 C",
+      "36.8 C",
+      "37.8 C"
+    ],
+    "answer": 0,
+    "explanation_en": "Axillary readings are increased by 0.5 C (36.8 + 0.5 = 37.3 C)."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client's rectal temperature is 37.9 C. Applying the lecture's adjustment, what equivalent value is recorded?",
+    "options": [
+      "37.4 C",
+      "38.4 C",
+      "37.9 C",
+      "36.9 C"
+    ],
+    "answer": 0,
+    "explanation_en": "Rectal readings are decreased by 0.5 C (37.9 - 0.5 = 37.4 C)."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A febrile client is shivering and feels cold, then later feels flushed and hot. Which nursing response matches C5?",
+    "options": [
+      "Warm then strip",
+      "Strip then warm",
+      "Ice both phases",
+      "Keep heavy wraps"
+    ],
+    "answer": 0,
+    "explanation_en": "Provide extra warmth when chilled, and remove excess blankets when feeling warm."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of adjustments would cause opposite errors if swapped on an exam?",
+    "options": [
+      "Rectal vs axillary",
+      "Oral vs aural",
+      "Core vs surface",
+      "Evap vs rad"
+    ],
+    "answer": 0,
+    "explanation_en": "Rectal decreases 0.5 C whereas axillary increases 0.5 C."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client with fever has dry oral mucosa and intake of 1800 mL. Which C5 interventions are most directly indicated?",
+    "options": [
+      "Fluids; oral care",
+      "Cold soak; run",
+      "Blankets; fasting",
+      "Diuretic; walk"
+    ],
+    "answer": 0,
+    "explanation_en": "Provide adequate fluids (e.g., 2500-3000 mL/day) and oral hygiene to keep mucous membranes moist."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which physiological concept explains why a patient's skin feels cooler in a cold room while deep organs stay near 37 C?",
+    "options": [
+      "Core vs surface",
+      "BMR vs WBC",
+      "I&O vs BP",
+      "Oral vs aural"
+    ],
+    "answer": 0,
+    "explanation_en": "Core temperature stays relatively constant (~37 C), whereas surface temperature responds to the environment."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student confuses the adrenal medulla and adrenal cortex on slide 12. Which hormones belong to each?",
+    "options": [
+      "Epi/NE; gluco",
+      "Gluco; epi/NE",
+      "TSH; insulin",
+      "T4; calcitonin"
+    ],
+    "answer": 0,
+    "explanation_en": "Adrenal medulla releases epinephrine and norepinephrine; adrenal cortex releases glucocorticoids."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During a fever spike, a nurse checks WBCs, vitals, and skin. Which additional step requires an order?",
+    "options": [
+      "Antipyretics",
+      "Tepid bath",
+      "Dry linens",
+      "I&O tracking"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 explicitly specifies administering antipyretics as ordered."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which mechanism is most accurately classified as a subset of vaporization in C5?",
+    "options": [
+      "Perspiration",
+      "Radiation",
+      "Conduction",
+      "Convection"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists evaporation and perspiration under vaporization."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client has an oral temperature of 37.2 C. According to slide 9, how is this interpreted?",
+    "options": [
+      "Within normal",
+      "Hypothermic",
+      "Febrile",
+      "Invalid site"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal oral temperature range is 36 C to 37.4 C."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing priority is violated if a nurse leaves a client in sweat-soaked pajamas during fever?",
+    "options": [
+      "Dry clothes/linens",
+      "WBC monitoring",
+      "Aural check",
+      "Glucocorticoid"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 instructs providing dry clothing and bed linens."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse compares a client's axillary reading (36.0 C) to the oral normal range after adjustment. What is the adjusted value?",
+    "options": [
+      "36.5 C",
+      "35.5 C",
+      "36.0 C",
+      "37.0 C"
+    ],
+    "answer": 0,
+    "explanation_en": "Increase axillary reading by 0.5 C: 36.0 + 0.5 = 36.5 C."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario best illustrates the lecture's definition of body temperature?",
+    "options": [
+      "Prod equals loss",
+      "Prod exceeds loss",
+      "No heat exists",
+      "Only skin warms"
+    ],
+    "answer": 0,
+    "explanation_en": "Body temperature is defined as the balance between heat produced and heat lost."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why is hypothermia described as usually developing gradually after cold exposure?",
+    "options": [
+      "Progressive drop",
+      "Sudden spike",
+      "Acute rash",
+      "Rapid diuresis"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 19 states hypothermia occurs on cold exposure and usually develops gradually."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of items on slide 7 represents subjective/symptom plus objective vital signs?",
+    "options": [
+      "Pain and temp",
+      "Core and surf",
+      "Oral and rect",
+      "Evap and conv"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists body temperature, pulse, respiration, blood pressure, and pain as vital signs."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse records a client's rectal reading as 36.5 C. After applying the lecture's adjustment, what is it?",
+    "options": [
+      "36.0 C",
+      "37.0 C",
+      "36.5 C",
+      "35.5 C"
+    ],
+    "answer": 0,
+    "explanation_en": "Decrease rectal reading by 0.5 C: 36.5 - 0.5 = 36.0 C."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor on slide 12 is a hormone from the thyroid rather than the adrenal gland?",
+    "options": [
+      "Thyroxin output",
+      "Glucocorticoids",
+      "Epinephrine",
+      "Norepinephrine"
+    ],
+    "answer": 0,
+    "explanation_en": "Thyroxin output is listed alongside BMR, muscular activity, catecholamines, and fever."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the thermostat metaphor on slide 15?",
+    "options": [
+      "Conserve or lose",
+      "Measure or print",
+      "Store or freeze",
+      "Pump or filter"
+    ],
+    "answer": 0,
+    "explanation_en": "Hypothalamic neurons act like a thermostat, sending impulses to conserve heat or increase heat loss."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical check would be omitted if a nurse only measured temperature and ignored WBCs and I&O in fever?",
+    "options": [
+      "Lab and balance",
+      "Thermometer type",
+      "Slide outline",
+      "Degree unit"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 16-17 include monitoring WBC count and measuring intake and output."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which thermometer category in C5 is NOT an electronic or digital probe?",
+    "options": [
+      "Mercury glass",
+      "Electronic",
+      "Tympanic",
+      "Digital probe"
+    ],
+    "answer": 0,
+    "explanation_en": "Mercury glass and chemical thermometers are listed alongside electronic and tympanic membrane types."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A client has fever and is doing vigorous bedside exercises. Which C5 intervention directly addresses this?",
+    "options": [
+      "Reduce activity",
+      "Tepid bath",
+      "Oral hygiene",
+      "Dry linens"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 17 explicitly advises reducing physical activity."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which detail is consistent across both outline slides (slides 2 and 3)?",
+    "options": [
+      "Sites; alterations",
+      "Normal range",
+      "Fluid volume",
+      "WBC monitoring"
+    ],
+    "answer": 0,
+    "explanation_en": "Both outlines include definitions, kinds, heat production/loss, factors, alterations, and assessment."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing action during fever combines skin assessment with comfort?",
+    "options": [
+      "Color/temp; tepid",
+      "I&O; antipyretic",
+      "WBC; activity",
+      "Diet; linens"
+    ],
+    "answer": 0,
+    "explanation_en": "Assessing skin color and temperature informs comfort measures such as blanket adjustments and a tepid bath."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement about the C5 PDF's site adjustments is most precise?",
+    "options": [
+      "Rect -0.5; Ax +0.5",
+      "Rect +0.5; Ax -0.5",
+      "Aur -0.5; Or +0.5",
+      "Or -0.5; Rect +0.5"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 21 specifies decreasing 0.5 C for rectal and increasing 0.5 C for axillary."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which fluid target is explicitly given as an example on slide 16?",
+    "options": [
+      "2500-3000 mL/day",
+      "1500-2000 mL/day",
+      "3500-4000 mL/day",
+      "1000-1500 mL/day"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 cites 2500-3000 mL per day as an example of adequate fluids."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two terms describe the core-temperature examples on slide 10?",
+    "options": [
+      "Thorax; abdomen",
+      "Skin; subcutis",
+      "Ear; axilla",
+      "Mouth; rectum"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 names deep tissues such as the thorax and abdominal cavity."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two terms describe the surface-temperature components on slide 11?",
+    "options": [
+      "Skin; subcut/fat",
+      "Thorax; abdomen",
+      "Heart; lungs",
+      "Kidneys; liver"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 lists skin, subcutaneous tissues, and fats."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical note is true about slide 13's heat-loss diagram?",
+    "options": [
+      "4 main modes",
+      "2 main modes",
+      "6 main modes",
+      "No vaporization"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 13 lists radiation, conduction, convection, and vaporization."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best contrasts 'oral range' with 'average' on slide 9?",
+    "options": [
+      "36-37.4 vs 37 C",
+      "35-36 vs 36 C",
+      "37-39 vs 38 C",
+      "36-38 vs 36.5 C"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 gives 37 C as normal average and 36 C to 37.4 C as normal oral range."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing intervention in C5 directly targets dehydration risk during fever?",
+    "options": [
+      "Fluids and I&O",
+      "Blankets and cap",
+      "WBC and color",
+      "Positioning"
+    ],
+    "answer": 0,
+    "explanation_en": "Providing adequate fluids (2500-3000 mL/day) and measuring intake and output address hydration."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which brain structure is NOT part of the hypothalamus yet appears in the slide 15 callouts?",
+    "options": [
+      "Amygdala",
+      "Thermostat",
+      "Heat-loss center",
+      "Heat-gain center"
+    ],
+    "answer": 0,
+    "explanation_en": "The callout diagram also labels cerebral cortex, hippocampus, and amygdala."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best reflects the role of 'degrees' on slide 9?",
+    "options": [
+      "Measurement unit",
+      "Heat-loss mode",
+      "Fever drug",
+      "Site formula"
+    ],
+    "answer": 0,
+    "explanation_en": "Body temperature is measured in units called degrees (Fahrenheit or Centigrade)."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse adds 0.5 C to a rectal temperature of 37.5 C?",
+    "options": [
+      "Overestimates core",
+      "Underestimates core",
+      "Matches oral norm",
+      "Fixes calibration"
+    ],
+    "answer": 0,
+    "explanation_en": "Rectal readings must be decreased by 0.5 C, not increased."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse subtracts 0.5 C from an axillary temperature of 36.5 C?",
+    "options": [
+      "Underestimates",
+      "Overestimates",
+      "Matches oral norm",
+      "No error occurs"
+    ],
+    "answer": 0,
+    "explanation_en": "Axillary readings must be increased by 0.5 C, so subtracting lowers it further."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which intervention on slide 17 supports both comfort and infection workup?",
+    "options": [
+      "Vitals and antipyret",
+      "Skin and linen",
+      "Diet and I&O",
+      "Rest and bath"
+    ],
+    "answer": 0,
+    "explanation_en": "Monitoring vital signs and administering ordered antipyretics are core fever interventions."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which aspect of hypothermia is explicitly noted on slide 19?",
+    "options": [
+      "Cold exposure",
+      "High BMR",
+      "Excess sweat",
+      "Rapid pulse"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 19 states hypothermia occurs when the body is exposed to cold."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of terms matches the 'Types of thermometers' slide?",
+    "options": [
+      "Chemical; tympanic",
+      "Oral; axillary",
+      "Radiation; conduct",
+      "BMR; thyroxin"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 23 lists electronic, mercury glass, tympanic membrane, and chemical thermometers."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best describes the slide 5 title image?",
+    "options": [
+      "Thermometer bulb",
+      "Adrenal gland",
+      "Brain slice",
+      "Winter coat"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 shows a person holding a thermometer."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing check is listed on slide 16 right after vital signs?",
+    "options": [
+      "Skin color/temp",
+      "Tepid bath",
+      "Dry linens",
+      "Oral hygiene"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 lists monitoring vital signs, then assessing skin color and temperature."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing check is listed on slide 16 right after skin assessment?",
+    "options": [
+      "WBC count",
+      "Tepid bath",
+      "Antipyretics",
+      "I&O measure"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 16 lists monitoring white blood cell count after skin color and temperature."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A client with an axillary reading of 36.2 C has an adjusted equivalent of 36.7 C per slide 21.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Increasing 0.5 C from 36.2 C gives 36.7 C."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A client with a rectal reading of 38.2 C has an adjusted equivalent of 38.7 C per slide 21.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Rectal readings are decreased by 0.5 C (37.7 C)."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Keeping extra blankets on a client who feels hot is recommended in C5.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Remove excess blankets when the client feels warm."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Oral hygiene during fever helps keep the mucous membrane moist.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 17 states this exact rationale."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The hypothalamus sends impulses only to conserve body heat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It sends impulses to either conserve body heat or increase heat loss."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Conduction, convection, radiation, and vaporization are all listed as heat-loss mechanisms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 13 lists all four."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Normal oral temperature range in C5 is 36 C to 37.4 C.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 9 states this range."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Muscular activity and fever are both listed under heat production.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 12 includes both."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Hypothermia is typically an acute, instantaneous rise above 37 C.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Hypothermia is a decrease below normal that usually develops gradually."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Tympanic membrane and chemical thermometers are both listed on slide 23.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both appear on slide 23."
   }
 ]
