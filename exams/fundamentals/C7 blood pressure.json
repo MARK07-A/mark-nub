@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "What is the definition of blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as preparing the Blood Pressure lecture PDF?",
     "options": [
-      "The volume of blood pumped by each ventricle per minute",
-      "The force exerted by circulating blood against the walls of the arteries",
-      "The amount of blood ejected in one heartbeat",
-      "The percentage of red blood cells in the blood"
+      "Amira Heyday",
+      "Dr. Rasha Mohamed",
+      "Manal Salah",
+      "Fady Magdy"
     ],
-    "answer": 1,
-    "explanation_en": "Blood pressure is defined as the force exerted by circulating blood against the walls of the arteries."
+    "answer": 0,
+    "explanation_en": "The cover slide credits Amira Heyday."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Systolic blood pressure (SBP) is the highest arterial pressure during:",
+    "difficulty": "easy",
+    "question_en": "What is the standard unit of measurement for blood pressure?",
     "options": [
-      "Ventricular contraction (systole)",
-      "Ventricular relaxation (diastole)",
-      "Atrial relaxation only",
-      "Ventricular filling only"
+      "mmHg",
+      "bpm",
+      "cc/min",
+      "mEq/L"
     ],
     "answer": 0,
-    "explanation_en": "Systolic blood pressure is the maximum pressure exerted against the walls of the arteries when the heart ventricles contract and pump blood into the arteries."
+    "explanation_en": "Slide 201 states millimeters of mercury (mmHg) is the standard unit."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Diastolic blood pressure (DBP) is the lowest arterial pressure during:",
+    "difficulty": "easy",
+    "question_en": "What is the normal adult systolic blood pressure threshold on slide 189?",
     "options": [
-      "Ventricular ejection",
-      "Peak ventricular contraction",
-      "Ventricular relaxation (diastole)",
-      "Aortic valve opening"
+      "< 120 mmHg",
+      "< 80 mmHg",
+      "120-129 mmHg",
+      ">= 140 mmHg"
     ],
-    "answer": 2,
-    "explanation_en": "Diastolic blood pressure is the minimum pressure exerted against the walls of the arteries when the heart ventricles relax between contractions."
+    "answer": 0,
+    "explanation_en": "Slide 189 lists normal adult systolic blood pressure as less than 120 mmHg."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "In a blood pressure reading of 118/76 mmHg, which value represents diastolic pressure?",
+    "difficulty": "easy",
+    "question_en": "Which formula defines cardiac output in the lecture?",
     "options": [
-      "118 mmHg",
-      "42 mmHg",
-      "194 mmHg",
-      "76 mmHg"
+      "CO = HR x SV",
+      "CO = BP x R",
+      "CO = SV / HR",
+      "CO = MAP + DBP"
     ],
-    "answer": 3,
-    "explanation_en": "The bottom number (76 mmHg) represents the diastolic blood pressure, while the top number (118 mmHg) represents systolic pressure."
+    "answer": 0,
+    "explanation_en": "Cardiac output equals heart rate multiplied by stroke volume."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "What is the normal adult systolic blood pressure value according to the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which term is the blood volume ejected per single heartbeat?",
     "options": [
-      "Less than 120 mmHg",
-      "120 to 129 mmHg",
-      "130 to 139 mmHg",
-      "140 mmHg or higher"
+      "Stroke volume",
+      "Cardiac output",
+      "Viscosity",
+      "Compliance"
     ],
     "answer": 0,
-    "explanation_en": "Normal systolic blood pressure in adults is less than 120 mmHg (and normal diastolic is less than 80 mmHg)."
+    "explanation_en": "Stroke volume is the amount of blood ejected by each ventricle in one contraction."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Why does arterial pressure NOT fall to zero during diastole?",
+    "difficulty": "easy",
+    "question_en": "Which formula relates blood pressure to CO and SVR on slide 201?",
     "options": [
-      "The heart continues to contract continuously",
-      "The elastic recoil of the arteries helps maintain blood flow",
-      "Blood viscosity becomes zero during relaxation",
-      "The veins push blood directly back into the aorta"
+      "BP ~ CO x SVR",
+      "BP = CO + SVR",
+      "BP = SVR / CO",
+      "BP = HR - SV"
     ],
-    "answer": 1,
-    "explanation_en": "During diastole, arterial pressure does not fall to zero because the elastic recoil of the arteries helps maintain blood flow."
+    "answer": 0,
+    "explanation_en": "Slide 201 gives BP approximately equal to CO x SVR."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "What is the standard unit used for measuring blood pressure?",
+    "difficulty": "easy",
+    "question_en": "What is the AHA normal systolic range on slide 202?",
     "options": [
-      "Beats per minute (bpm)",
-      "Milliliters per minute (mL/min)",
-      "Millimeters of mercury (mmHg)",
-      "Breaths per minute"
+      "< 120 mmHg",
+      "120-129 mmHg",
+      "130-139 mmHg",
+      ">= 140 mmHg"
     ],
-    "answer": 2,
-    "explanation_en": "The standard unit of measuring blood pressure is millimeters of mercury (mmHg)."
+    "answer": 0,
+    "explanation_en": "AHA Normal is systolic < 120 mmHg and diastolic < 80 mmHg."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "What is cardiac output (CO)?",
+    "difficulty": "easy",
+    "question_en": "What is the AHA Elevated systolic range on slide 202?",
     "options": [
-      "The amount of blood ejected by each ventricle in one heartbeat",
-      "The volume of blood pumped by each ventricle of the heart per minute",
-      "The resistance of the arteries to blood flow",
-      "The percentage of red blood cells in circulation"
+      "120-129 mmHg",
+      "< 120 mmHg",
+      "130-139 mmHg",
+      "> 180 mmHg"
     ],
-    "answer": 1,
-    "explanation_en": "Cardiac output is the volume of blood pumped by each ventricle of the heart per minute."
+    "answer": 0,
+    "explanation_en": "AHA Elevated is systolic 120-129 mmHg and diastolic < 80 mmHg."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which formula correctly calculates cardiac output (CO)?",
+    "difficulty": "easy",
+    "question_en": "What is the AHA Stage 1 hypertension systolic range?",
     "options": [
-      "CO = HR + SV",
-      "CO = HR / SV",
-      "CO = HR x SV",
-      "CO = BP x SVR"
+      "130-139 mmHg",
+      "120-129 mmHg",
+      ">= 140 mmHg",
+      "> 180 mmHg"
     ],
-    "answer": 2,
-    "explanation_en": "Cardiac Output (CO) = Heart Rate (HR) x Stroke Volume (SV)."
+    "answer": 0,
+    "explanation_en": "Stage 1 hypertension is systolic 130-139 or diastolic 80-89 mmHg."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Stroke volume (SV) is the volume of blood ejected by the left ventricle:",
+    "difficulty": "easy",
+    "question_en": "What is the AHA Stage 2 hypertension systolic threshold?",
     "options": [
-      "In one minute",
-      "In one heartbeat (one contraction)",
-      "In one hour",
-      "In one respiratory cycle"
+      ">= 140 mmHg",
+      "120-129 mmHg",
+      "130-139 mmHg",
+      "> 180 mmHg"
     ],
-    "answer": 1,
-    "explanation_en": "Stroke volume is the amount of blood ejected by each ventricle of the heart during one contraction (one heartbeat)."
+    "answer": 0,
+    "explanation_en": "Stage 2 hypertension is systolic >= 140 or diastolic >= 90 mmHg."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which equation expresses the basic relationship that determines blood pressure (BP)?",
+    "difficulty": "easy",
+    "question_en": "Which AHA thresholds define severe hypertension / emergency?",
     "options": [
-      "BP = HR x SV",
-      "BP = CO x SVR (or R)",
-      "BP = CO / R",
-      "BP = SV x Viscosity"
+      ">180 and/or >120",
+      "140/90 exact",
+      "120/80 exact",
+      "<100 and <60"
     ],
-    "answer": 1,
-    "explanation_en": "Blood pressure is the product of cardiac output (CO) and systemic/peripheral vascular resistance (SVR or R)."
+    "answer": 0,
+    "explanation_en": "Slide 202 lists higher than 180 systolic and/or higher than 120 diastolic."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "According to the American Heart Association chart in the lecture, what category is a BP of 124/76 mmHg?",
+    "difficulty": "easy",
+    "question_en": "What is the typical circulating blood volume in most adults?",
     "options": [
-      "Normal",
-      "Elevated",
-      "Stage 1 Hypertension",
-      "Stage 2 Hypertension"
+      "5000 mL",
+      "2500 mL",
+      "8000 mL",
+      "1000 mL"
     ],
-    "answer": 1,
-    "explanation_en": "Elevated blood pressure is defined as systolic 120\u2013129 mmHg and diastolic less than 80 mmHg."
+    "answer": 0,
+    "explanation_en": "Slide 205 states most adults have a circulating blood volume of 5000 mL."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "What blood pressure range defines Stage 1 Hypertension?",
+    "difficulty": "easy",
+    "question_en": "Which lab value determines blood viscosity on slide 205?",
     "options": [
-      "Systolic less than 120 and diastolic less than 80",
-      "Systolic 120\u2013129 and diastolic less than 80",
-      "Systolic 130\u2013139 or diastolic 80\u201389",
-      "Systolic 140 or higher or diastolic 90 or higher"
+      "Hematocrit",
+      "Creatinine",
+      "Troponin",
+      "Amylase"
     ],
-    "answer": 2,
-    "explanation_en": "Stage 1 Hypertension is defined as systolic 130\u2013139 mmHg or diastolic 80\u201389 mmHg."
+    "answer": 0,
+    "explanation_en": "Hematocrit is the percentage of RBCs and determines blood viscosity."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What blood pressure reading defines Stage 2 Hypertension?",
+    "difficulty": "easy",
+    "question_en": "Which instrument measures blood pressure using an inflatable cuff?",
     "options": [
-      "120\u2013129 / <80 mmHg",
-      "130\u2013139 / 80\u201389 mmHg",
-      "140 or higher / 90 or higher mmHg",
-      "Higher than 180 / higher than 120 mmHg"
+      "Sphygmomanom",
+      "Otoscope",
+      "Ophthalmoscope",
+      "Laryngoscope"
     ],
-    "answer": 2,
-    "explanation_en": "Stage 2 Hypertension is defined as systolic 140 mmHg or higher, or diastolic 90 mmHg or higher."
+    "answer": 0,
+    "explanation_en": "Equipment includes a sphygmomanometer and stethoscope."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "When is a blood pressure higher than 180/120 mmHg classified as a Hypertensive Emergency?",
+    "difficulty": "easy",
+    "question_en": "Which device uses a mercury column and has restricted use?",
     "options": [
-      "Whenever the patient has no symptoms",
-      "When the patient has symptoms such as chest pain, shortness of breath, back pain, numbness, weakness, vision change, or difficulty speaking",
-      "Only if measured with a wrist monitor",
-      "Only during sleep"
+      "Mercury BP",
+      "Aneroid BP",
+      "Wrist BP",
+      "Doppler"
     ],
-    "answer": 1,
-    "explanation_en": "BP higher than 180 and/or higher than 120 with symptoms (chest pain, shortness of breath, back pain, numbness, weakness, change in vision, difficulty speaking) is a hypertensive emergency."
+    "answer": 0,
+    "explanation_en": "Mercury sphygmomanometer use is restricted because of mercury hazards."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "What is the normal circulating blood volume for most adults?",
+    "difficulty": "easy",
+    "question_en": "Which device uses a mechanical dial and requires calibration?",
     "options": [
-      "1000 mL",
-      "2500 mL",
-      "5000 mL",
-      "10000 mL"
+      "Aneroid BP",
+      "Mercury BP",
+      "Wrist BP",
+      "Capnograph"
     ],
-    "answer": 2,
-    "explanation_en": "Most adults have a circulating blood volume of about 5000 mL, which normally remains constant."
+    "answer": 0,
+    "explanation_en": "Aneroid sphygmomanometers use a mechanical dial and need regular calibration."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "What determines blood viscosity (thickness)?",
+    "difficulty": "easy",
+    "question_en": "Which home monitor is generally preferred over a wrist monitor?",
     "options": [
-      "The elasticity of the veins",
-      "The hematocrit (percentage of red blood cells in the blood)",
-      "The heart rate alone",
-      "The size of the blood pressure cuff"
+      "Upper-arm BP",
+      "Wrist BP",
+      "Finger clip",
+      "Neck band"
     ],
-    "answer": 1,
-    "explanation_en": "Hematocrit, the percentage of red blood cells in the blood, determines blood viscosity."
+    "answer": 0,
+    "explanation_en": "Validated upper-arm devices are preferred for home use."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Which hemodynamic change causes an INCREASE in blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which sound label is given for systolic BP on slide 218?",
     "options": [
-      "Decreased cardiac output",
-      "Decreased peripheral vascular resistance",
-      "Decreased arterial elasticity",
-      "Decreased blood volume"
+      "Korotkoff",
+      "Muffled",
+      "Murmur",
+      "Gallop"
     ],
-    "answer": 2,
-    "explanation_en": "Increased blood pressure is caused by increased CO, increased PVR, increased blood volume, increased viscosity, and decreased arterial elasticity."
+    "answer": 0,
+    "explanation_en": "Slide 218 calls systolic sound Korotkoff sound and diastolic muffled sound."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Which hemodynamic change causes a DECREASE in blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which sound label is given for diastolic BP on slide 218?",
     "options": [
-      "Increased cardiac output",
-      "Increased blood viscosity",
-      "Increased arterial elasticity",
-      "Increased peripheral vascular resistance"
+      "Muffled",
+      "Korotkoff",
+      "Crackles",
+      "Wheeze"
     ],
-    "answer": 2,
-    "explanation_en": "Decreased blood pressure is caused by decreased CO, decreased PVR, decreased blood volume, decreased viscosity, and increased arterial elasticity."
+    "answer": 0,
+    "explanation_en": "Slide 218 labels diastolic sound as muffled sound."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "Which of the following is classified as a NON-modifiable factor influencing blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which vital sign range for oxygen saturation is on slide 186?",
     "options": [
-      "Body weight (obesity)",
-      "Diet and sodium intake",
-      "Age",
-      "Smoking and caffeine"
+      "96-100%",
+      "80-88%",
+      "70-80%",
+      "50-65%"
     ],
-    "answer": 2,
-    "explanation_en": "Age, sex, genetic factors, and cardiac output are listed as non-modifiable factors in the lecture."
+    "answer": 0,
+    "explanation_en": "Slide 186 lists oxygen saturation as 96-100%."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Why does advancing age tend to increase systolic blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which vital sign range for temperature (F) is on slide 186?",
     "options": [
-      "Aging causes arteries to become less elastic and stiffer",
-      "Aging causes blood volume to double",
-      "Aging stops the kidneys from working completely",
-      "Aging increases artery elasticity"
+      "97-99.6 F",
+      "95-96 F",
+      "100-102 F",
+      "92-94 F"
     ],
     "answer": 0,
-    "explanation_en": "Aging causes arteries to become less elastic and stiffer, contributing to increased systolic blood pressure."
+    "explanation_en": "Slide 186 lists temperature as 97 F - 99.6 F."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "How does sex influence blood pressure patterns?",
+    "difficulty": "easy",
+    "question_en": "Which pain scale range is listed on slide 186?",
     "options": [
-      "Women always have higher blood pressure than men at all ages",
-      "Before menopause, women generally have lower BP than men of similar age; after menopause, it often increases",
-      "Men always have lower blood pressure after age 50",
-      "Sex has no effect on blood pressure"
+      "0-10",
+      "1-5",
+      "0-100",
+      "1-20"
     ],
-    "answer": 1,
-    "explanation_en": "Before menopause, women generally have lower BP than men of similar age; after menopause, BP often increases in women."
+    "answer": 0,
+    "explanation_en": "Slide 186 lists pain as 0-10."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "Which of the following is a MODIFIABLE factor that affects blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which cardiac phase corresponds to contraction and pumping?",
     "options": [
-      "Genetic factors",
-      "Age",
-      "Sex",
-      "Diet and sodium intake"
+      "Systole",
+      "Diastole",
+      "Refractory",
+      "Apnea"
     ],
-    "answer": 3,
-    "explanation_en": "Diet and sodium intake, body weight, smoking/caffeine, body position, kidney function, and pain are listed as modifiable factors."
+    "answer": 0,
+    "explanation_en": "Systole is contraction; diastole is relaxation."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "How does excessive sodium intake affect blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which cardiac phase corresponds to relaxation between beats?",
     "options": [
-      "It increases fluid retention and blood pressure",
-      "It decreases blood volume and lowers blood pressure",
-      "It increases arterial elasticity",
-      "It has no effect on blood pressure"
+      "Diastole",
+      "Systole",
+      "Ejection",
+      "Depolar"
     ],
     "answer": 0,
-    "explanation_en": "Excessive sodium intake may increase fluid retention and blood pressure."
+    "explanation_en": "Diastole is the period of heart muscle relaxation."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "What happens if baroreceptor reflexes fail to compensate when a person stands up?",
+    "difficulty": "easy",
+    "question_en": "Which factor is classified as non-modifiable on slide 208?",
     "options": [
-      "Hypertensive emergency",
-      "Orthostatic hypotension",
-      "Increased arterial viscosity",
-      "Stage 2 hypertension"
+      "Age",
+      "Obesity",
+      "Smoking",
+      "Sodium"
     ],
-    "answer": 1,
-    "explanation_en": "Standing causes temporary pooling of blood in the lower extremities; failure of baroreceptor reflex compensation may cause orthostatic hypotension."
+    "answer": 0,
+    "explanation_en": "Age and sex (before/after menopause) are non-modifiable factors."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "How do the kidneys help regulate blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which factor is classified as modifiable on slide 210?",
     "options": [
-      "By controlling sodium and water excretion and through the renin-angiotensin-aldosterone system",
-      "By pumping blood into the aorta",
-      "By producing red blood cells only",
-      "By stiffening the arteries"
+      "Body weight",
+      "Age",
+      "Sex",
+      "Family hx"
     ],
     "answer": 0,
-    "explanation_en": "The kidneys regulate BP by controlling sodium and water excretion and through the renin-angiotensin-aldosterone system."
+    "explanation_en": "Body weight/obesity is a modifiable factor."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "How does acute pain affect heart rate and blood pressure?",
+    "difficulty": "easy",
+    "question_en": "Which diet mineral helps control blood pressure on slide 210?",
     "options": [
-      "It activates the parasympathetic system and lowers BP",
-      "It activates the sympathetic nervous system and may temporarily increase HR and BP",
-      "It causes permanent hypotension",
-      "It has no effect on vital signs"
+      "Potassium",
+      "Excess Na",
+      "Alcohol",
+      "Trans fat"
     ],
-    "answer": 1,
-    "explanation_en": "Acute pain activates the sympathetic nervous system, which may temporarily increase heart rate and blood pressure."
+    "answer": 0,
+    "explanation_en": "Fruits, vegetables, and adequate potassium help control blood pressure."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Which of the following is NOT a component of a sphygmomanometer?",
+    "difficulty": "easy",
+    "question_en": "Which hormone system is named under kidney function on slide 212?",
     "options": [
-      "Pressure manometer",
-      "Occlusive cloth cuff enclosing an inflatable rubber bladder",
-      "Pressure bulb with a release valve",
-      "Digital thermometer"
+      "RAAS",
+      "HPA axis",
+      "GH axis",
+      "Calcitonin"
     ],
-    "answer": 3,
-    "explanation_en": "A sphygmomanometer consists of a pressure manometer, an occlusive cloth cuff with an inflatable rubber bladder, and a pressure bulb with a release valve."
+    "answer": 0,
+    "explanation_en": "Slide 212 mentions the renin-angiotensin-aldosterone system."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Why is the use of a mercury sphygmomanometer restricted?",
+    "difficulty": "easy",
+    "question_en": "Which cuff component encloses the inflatable rubber bladder?",
     "options": [
-      "It does not require a stethoscope",
-      "Because of mercury hazards",
-      "It only measures diastolic pressure",
-      "It is only designed for home use"
+      "Cloth cuff",
+      "Manometer",
+      "Bulb valve",
+      "Diaphragm"
     ],
-    "answer": 1,
-    "explanation_en": "The use of mercury sphygmomanometers is restricted because of mercury hazards."
+    "answer": 0,
+    "explanation_en": "An occlusive cloth cuff encloses an inflatable rubber bladder."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "Which type of blood pressure device uses a mechanical dial, requires a stethoscope, and needs regular calibration?",
+    "difficulty": "easy",
+    "question_en": "In a reading of 118/76 mmHg, what is the diastolic pressure?",
     "options": [
-      "Mercury sphygmomanometer",
-      "Aneroid sphygmomanometer",
-      "Digital upper-arm BP monitor",
-      "Digital wrist BP monitor"
+      "76 mmHg",
+      "118 mmHg",
+      "42 mmHg",
+      "194 mmHg"
     ],
-    "answer": 1,
-    "explanation_en": "An aneroid sphygmomanometer uses a mechanical dial and an inflatable cuff, and requires a stethoscope and regular calibration."
+    "answer": 0,
+    "explanation_en": "Question 3 on slide 223 identifies 76 mmHg as diastolic pressure."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which digital BP monitor is preferred for home use?",
+    "difficulty": "easy",
+    "question_en": "Which preparation is recommended before resting BP measurement?",
     "options": [
-      "Digital wrist BP monitor",
-      "Validated digital upper-arm BP monitor",
-      "Mercury sphygmomanometer",
-      "Finger cuff monitor"
+      "Empty bladder",
+      "Drink coffee",
+      "Smoke first",
+      "Sprint first"
     ],
-    "answer": 1,
-    "explanation_en": "Validated digital upper-arm BP monitors are preferred for home use, while wrist monitors are generally less preferred."
+    "answer": 0,
+    "explanation_en": "Question 6 on slide 225 recommends emptying the bladder."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "According to the lecture's note, what is the systolic sound called?",
+    "difficulty": "easy",
+    "question_en": "How long should smoking, caffeine, and exercise be avoided before BP?",
     "options": [
-      "Muffled sound",
-      "Korotkoff sound",
-      "Stertorous sound",
-      "Murmur"
+      "30 minutes",
+      "2 minutes",
+      "5 minutes",
+      "5 hours"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture notes that the systolic sound is called the Korotkoff sound, and the diastolic sound is called the muffled sound."
+    "answer": 0,
+    "explanation_en": "Question 7 on slide 226 specifies at least 30 minutes."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Using a cuff that is too SMALL for the patient's arm tends to produce a reading that is:",
+    "difficulty": "easy",
+    "question_en": "Which BP range appears on slide 186's vital signs summary?",
     "options": [
-      "Falsely low",
-      "Unaffected by cuff size",
-      "Falsely high",
-      "Exactly equal to pulse pressure"
+      "100/80-120/80",
+      "140/90-160/100",
+      "80/50-90/60",
+      "130/85-150/95"
     ],
-    "answer": 2,
-    "explanation_en": "Using a cuff that is too small produces a falsely high blood pressure reading."
+    "answer": 0,
+    "explanation_en": "Slide 186 prints 100/80-120/80 mmHg."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Which of the following causes a FALSELY LOW blood pressure reading?",
+    "difficulty": "easy",
+    "question_en": "Which neurotransmitter/system does nicotine activate on slide 211?",
     "options": [
-      "Positioning the arm below heart level",
-      "Crossing the legs during measurement",
-      "Using an excessively large cuff",
-      "Full urinary bladder"
+      "Sympathetic",
+      "Parasymp",
+      "Enteric",
+      "Vagal only"
     ],
-    "answer": 2,
-    "explanation_en": "Using an excessively large cuff, positioning the arm above heart level, rapid cuff deflation, and excessive pressure on the stethoscope cause falsely low readings."
+    "answer": 0,
+    "explanation_en": "Nicotine activates the sympathetic nervous system."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "How does positioning the arm ABOVE heart level affect a blood pressure reading?",
+    "difficulty": "easy",
+    "question_en": "Which sensory symptom is NOT listed under hypertensive emergency?",
     "options": [
-      "It causes a falsely low reading",
-      "It causes a falsely high reading",
-      "It causes no change in the reading",
-      "It prevents cuff inflation"
+      "Earwax",
+      "Chest pain",
+      "Numbness",
+      "Vision chg"
     ],
     "answer": 0,
-    "explanation_en": "Positioning the arm above heart level causes a falsely low BP reading, while positioning it below heart level causes a falsely high reading."
+    "explanation_en": "Slide 202 lists chest pain, SOB, back pain, numbness, weakness, vision change, or speech difficulty."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "How does rapid cuff deflation affect a manual blood pressure reading?",
+    "difficulty": "easy",
+    "question_en": "Which three components are illustrated in the Arabic BP analogy?",
     "options": [
-      "Falsely low reading",
-      "Falsely high reading",
-      "No effect",
-      "Hypertensive emergency"
+      "Heart/blood/ves",
+      "Lung/rib/pleura",
+      "Brain/cord/nerve",
+      "Bone/joint/tend"
     ],
     "answer": 0,
-    "explanation_en": "Rapid cuff deflation is listed as a cause of falsely low blood pressure readings."
+    "explanation_en": "Slide 191 describes the heart (pump), blood (fluid), and blood vessels (tubes)."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Which of the following causes a FALSELY HIGH blood pressure reading?",
+    "difficulty": "easy",
+    "question_en": "Which factor is listed first in 'Factors That Affect Blood Pressure'?",
     "options": [
-      "Arm positioned above heart level",
-      "Excessive pressure on the stethoscope",
-      "Rapid cuff deflation",
-      "Placing the cuff over thick clothing"
+      "Cardiac output",
+      "Viscosity",
+      "Elasticity",
+      "Blood volume"
     ],
-    "answer": 3,
-    "explanation_en": "Placing the cuff over thick clothing, talking, crossing legs, full bladder, and unsupported back/feet/arm cause falsely high readings."
+    "answer": 0,
+    "explanation_en": "Slide 203 starts with cardiac output."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "Deflating the cuff too SLOWLY during manual measurement causes:",
+    "difficulty": "easy",
+    "question_en": "Which valve is shown in the systole/diastole question 2 on slide 222?",
     "options": [
-      "A falsely high blood pressure reading",
-      "A falsely low blood pressure reading",
-      "Orthostatic hypotension",
-      "A completely accurate reading"
+      "Aortic valve",
+      "Mitral valve",
+      "Tricuspid",
+      "Pulmonary"
     ],
     "answer": 0,
-    "explanation_en": "Deflating the cuff too slowly during manual measurement is listed as a cause of falsely high blood pressure readings."
+    "explanation_en": "Slide 222 includes aortic valve opening as a distractor for lowest arterial pressure."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "Which preparation is recommended before measuring resting blood pressure?",
+    "difficulty": "easy",
+    "question_en": "What is the 6th outline topic on slide 187?",
     "options": [
-      "Empty the bladder",
-      "Drink strong coffee immediately beforehand",
-      "Smoke immediately beforehand",
-      "Perform vigorous exercise immediately beforehand"
+      "Measuring BP",
+      "Definitions",
+      "Physiology",
+      "Equipment"
     ],
     "answer": 0,
-    "explanation_en": "Emptying the bladder is recommended before measuring resting BP because a full urinary bladder causes falsely high readings."
+    "explanation_en": "Slide 187 lists measuring blood pressure as item 6."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Smoking, caffeinated drinks, and exercise should generally be avoided for at least how long before a resting blood pressure measurement?",
+    "difficulty": "easy",
+    "question_en": "Which monitor type requires keeping the wrist at heart level?",
     "options": [
-      "2 minutes",
-      "5 minutes",
-      "30 minutes",
-      "5 hours"
+      "Wrist BP",
+      "Mercury BP",
+      "Aneroid BP",
+      "Doppler"
     ],
-    "answer": 2,
-    "explanation_en": "Smoking, caffeinated drinks, and exercise should generally be avoided for at least 30 minutes before a resting blood pressure measurement."
+    "answer": 0,
+    "explanation_en": "Slide 218 states the wrist must be kept at heart level for digital wrist BP monitors."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "Cardiac output is equal to heart rate multiplied by stroke volume (CO = HR x SV).",
+    "difficulty": "easy",
+    "question_en": "Systolic blood pressure is the maximum pressure during ventricular contraction.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Cardiac output is the volume of blood pumped by each ventricle per minute, calculated as HR x SV."
+    "explanation_en": "True. Slide 189 defines SBP this way."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "During diastole, arterial blood pressure drops all the way to zero.",
+    "difficulty": "easy",
+    "question_en": "Diastolic blood pressure is the maximum pressure during ventricular systole.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Arterial pressure does not fall to zero during diastole because the elastic recoil of the arteries helps maintain blood flow."
+    "explanation_en": "False. DBP is the minimum pressure during ventricular relaxation (diastole)."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "A blood pressure reading of 135/85 mmHg is classified as Stage 1 Hypertension.",
+    "difficulty": "easy",
+    "question_en": "Arterial pressure drops completely to zero during diastole.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "True. According to the AHA table in the lecture, Stage 1 Hypertension is systolic 130\u2013139 or diastolic 80\u201389 mmHg."
+    "answer": 1,
+    "explanation_en": "False. Slide 197 notes elastic recoil of arteries helps maintain blood flow."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Decreased arterial elasticity leads to decreased blood pressure.",
+    "difficulty": "easy",
+    "question_en": "Excessive sodium intake may increase fluid retention and blood pressure.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "False. Decreased arterial elasticity (stiffer arteries) leads to increased blood pressure."
+    "answer": 0,
+    "explanation_en": "True. Slide 210 states this."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "The hematocrit determines blood viscosity.",
+    "difficulty": "easy",
+    "question_en": "Crossing the legs during measurement can cause a falsely high BP reading.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Hematocrit is the percentage of red blood cells in the blood, and it determines blood viscosity."
+    "explanation_en": "True. Slide 220 lists crossing the legs under causes of falsely high BP."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "A full urinary bladder can cause a falsely low blood pressure reading.",
+    "difficulty": "easy",
+    "question_en": "Using an excessively large cuff causes a falsely high BP reading.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. A full urinary bladder is a cause of a falsely high blood pressure reading."
+    "explanation_en": "False. Slide 219 lists an excessively large cuff under causes of falsely low BP."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "When using a digital wrist BP monitor, the wrist must be kept at heart level.",
+    "difficulty": "easy",
+    "question_en": "Acute pain may temporarily increase heart rate and blood pressure.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. The wrist must be kept at heart level when using a digital wrist BP monitor, though upper-arm devices are preferred."
+    "explanation_en": "True. Slide 212 states acute pain activates the sympathetic nervous system."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Crossing the legs during blood pressure measurement can cause a falsely high reading.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "True. Crossing the legs during measurement is listed as a cause of falsely high blood pressure readings."
-  },
-  {
-    "id": 49,
-    "type": "tf",
-    "question_en": "Applying excessive pressure on the stethoscope during measurement causes a falsely high blood pressure reading.",
+    "difficulty": "easy",
+    "question_en": "Aneroid sphygmomanometers do not require calibration.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Excessive pressure on the stethoscope is listed as a cause of a falsely low blood pressure reading."
+    "explanation_en": "False. Slide 215 states aneroid devices require regular calibration."
   },
   {
-    "id": 50,
+    "id": 49,
     "type": "tf",
-    "question_en": "Nicotine activates the sympathetic nervous system and temporarily increases blood pressure.",
+    "difficulty": "easy",
+    "question_en": "Talking during BP measurement can produce a falsely high reading.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Nicotine activates the sympathetic nervous system, temporarily raising blood pressure and increasing cardiovascular disease risk."
+    "explanation_en": "True. Slide 220 lists talking during measurement."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Stroke volume is the volume of blood ejected in one heartbeat.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 190 and slide 223 confirm this."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which hemodynamic change decreases arterial blood pressure on slide 207?",
+    "options": [
+      "Lower SVR",
+      "Higher CO",
+      "Higher Hct",
+      "Stiff walls"
+    ],
+    "answer": 0,
+    "explanation_en": "Decreased CO, SVR, blood volume, viscosity, or increased elasticity lower BP."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which hemodynamic change increases arterial blood pressure on slide 206?",
+    "options": [
+      "Less elastic",
+      "Lower volume",
+      "Lower SVR",
+      "Lower Hct"
+    ],
+    "answer": 0,
+    "explanation_en": "Decreased arterial elasticity raises BP alongside higher CO, SVR, volume, and viscosity."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does aging typically alter systolic blood pressure on slide 208?",
+    "options": [
+      "Increases SBP",
+      "Drops SBP",
+      "No effect",
+      "Halves DBP"
+    ],
+    "answer": 0,
+    "explanation_en": "Arteries become stiffer and less elastic with age, increasing SBP."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does sex affect BP before vs after menopause on slide 208?",
+    "options": [
+      "Lower then up",
+      "Higher then dn",
+      "Always equal",
+      "Zero post"
+    ],
+    "answer": 0,
+    "explanation_en": "Before menopause women generally have lower BP than men; after menopause it often increases."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cause of falsely low BP is on slide 219?",
+    "options": [
+      "Arm above hrt",
+      "Full bladder",
+      "Crossed legs",
+      "Thick cloth"
+    ],
+    "answer": 0,
+    "explanation_en": "Positioning the arm above heart level causes falsely low BP."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cause of falsely low BP relates to deflation speed?",
+    "options": [
+      "Rapid deflat",
+      "Slow deflat",
+      "Double pump",
+      "Warm cuff"
+    ],
+    "answer": 0,
+    "explanation_en": "Rapid cuff deflation causes falsely low BP; slow deflation causes falsely high BP."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cause of falsely high BP relates to deflation speed?",
+    "options": [
+      "Slow deflat",
+      "Rapid deflat",
+      "No valve",
+      "Zero start"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 221 lists deflating the cuff too slowly during manual measurement."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which error produces a falsely low reading via stethoscope technique?",
+    "options": [
+      "Excessive pres",
+      "Empty bladder",
+      "Rest 30 min",
+      "Arm support"
+    ],
+    "answer": 0,
+    "explanation_en": "Excessive pressure on the stethoscope is listed on slide 219."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which error produces a falsely high reading via arm support?",
+    "options": [
+      "Unsupport arm",
+      "Arm at heart",
+      "Bare upper arm",
+      "Seated rest"
+    ],
+    "answer": 0,
+    "explanation_en": "Unsupported arm during measurement is listed on slide 221."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which error produces a falsely high reading via clothing?",
+    "options": [
+      "Thick cloth",
+      "Bare skin",
+      "Light sleeve",
+      "Cotton wrap"
+    ],
+    "answer": 0,
+    "explanation_en": "Placing the cuff over thick clothing causes falsely high BP."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does standing cause orthostatic hypotension if compensation fails?",
+    "options": [
+      "Leg pooling",
+      "High Hct",
+      "Wide cuff",
+      "Cold room"
+    ],
+    "answer": 0,
+    "explanation_en": "Standing causes temporary pooling of blood in lower extremities; baroreceptor failure causes orthostatic hypotension."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How do arterioles adjust local blood flow on slide 204?",
+    "options": [
+      "Smooth muscle",
+      "Valve flaps",
+      "Bone marrow",
+      "Lymph nodes"
+    ],
+    "answer": 0,
+    "explanation_en": "Smooth muscle contracts or relaxes to change lumen size."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the role of arterial distensibility on slide 205?",
+    "options": [
+      "Limits swings",
+      "Blocks flow",
+      "Adds RBCs",
+      "Stops recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "Arterial distensibility prevents wide fluctuations in blood pressure."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which genetic-factor mechanism is listed on slide 209?",
+    "options": [
+      "Na balance",
+      "Hair color",
+      "Bone density",
+      "Eye pigment"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 209 notes genetic factors may affect kidney function, sodium balance, and vascular resistance."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which obesity mechanism is listed on slide 210?",
+    "options": [
+      "Na retention",
+      "Low HR only",
+      "Dry skin",
+      "Fast recoil"
+    ],
+    "answer": 0,
+    "explanation_en": "Obesity is associated with increased sympathetic activity, sodium retention, and hormonal changes."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which alcohol effect is noted on slide 210?",
+    "options": [
+      "Raises BP",
+      "Lowers BP",
+      "Fixes Hct",
+      "No effect"
+    ],
+    "answer": 0,
+    "explanation_en": "Excessive alcohol intake may increase blood pressure."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which automatic-monitor limitation appears on slide 219?",
+    "options": [
+      "Irreg rhythm",
+      "High O2 sat",
+      "Low pain",
+      "Normal temp"
+    ],
+    "answer": 0,
+    "explanation_en": "Irregular heart rhythm can affect automatic BP measurement, causing falsely low readings."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cuff error appears in BOTH falsely low and falsely high lists?",
+    "options": [
+      "Bad calibrat",
+      "Small cuff",
+      "Large cuff",
+      "Full bladder"
+    ],
+    "answer": 0,
+    "explanation_en": "Faulty or improperly calibrated equipment appears on both slides 219 and 221."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which AHA category uses 'or' between SBP and DBP thresholds?",
+    "options": [
+      "Stage 1/Stage 2",
+      "Normal only",
+      "Elevated only",
+      "None"
+    ],
+    "answer": 0,
+    "explanation_en": "Stage 1 (130-139 or 80-89) and Stage 2 (>=140 or >=90) use 'or'."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which AHA category uses 'and' between SBP and DBP thresholds?",
+    "options": [
+      "Normal/Elev",
+      "Stage 1 only",
+      "Stage 2 only",
+      "Emergency"
+    ],
+    "answer": 0,
+    "explanation_en": "Normal (<120 and <80) and Elevated (120-129 and <80) use 'and'."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which classification error appears on slide 209?",
+    "options": [
+      "CO as non-mod",
+      "Age as non-mod",
+      "Sex as non-mod",
+      "Gen as non-mod"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 209 labels Cardiac Output as a non-modifiable factor, contrasting with physiology."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which measurement-error pair has opposite arm-height effects?",
+    "options": [
+      "Up low; dn hi",
+      "Up hi; dn low",
+      "Both low",
+      "Both high"
+    ],
+    "answer": 0,
+    "explanation_en": "Arm above heart causes falsely low BP; arm below heart causes falsely high BP."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which measurement-error pair has opposite cuff-size effects?",
+    "options": [
+      "Big lo; sm hi",
+      "Big hi; sm lo",
+      "Both low",
+      "Both high"
+    ],
+    "answer": 0,
+    "explanation_en": "Excessively large cuff gives falsely low BP; too small cuff gives falsely high BP."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which post-activity mistake causes a falsely high BP?",
+    "options": [
+      "Post exercise",
+      "30m rest",
+      "Empty void",
+      "Seated feet"
+    ],
+    "answer": 0,
+    "explanation_en": "Measuring BP immediately after exercise causes falsely high readings."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which posture mistake causes a falsely high BP?",
+    "options": [
+      "No back/feet",
+      "Feet flat",
+      "Back support",
+      "Heart level"
+    ],
+    "answer": 0,
+    "explanation_en": "Unsupported back or feet is listed on slide 220."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which bladder status causes a falsely high BP?",
+    "options": [
+      "Full bladder",
+      "Empty bladder",
+      "Catheterized",
+      "Hydrated"
+    ],
+    "answer": 0,
+    "explanation_en": "Full urinary bladder is listed on slide 220."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which emotional state causes a falsely high BP?",
+    "options": [
+      "Anxiety/stress",
+      "Calm rest",
+      "Deep sleep",
+      "Meditation"
+    ],
+    "answer": 0,
+    "explanation_en": "Anxiety or emotional stress is listed on slide 221."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which sound-detection failure causes a falsely low reading?",
+    "options": [
+      "Miss 1st K",
+      "Hear 5th K",
+      "Slow bulb",
+      "Wide cuff"
+    ],
+    "answer": 0,
+    "explanation_en": "Failure to detect the first Korotkoff sound is listed on slide 219."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which cuff-placement fault is listed on slide 219?",
+    "options": [
+      "Wrong posit",
+      "Bare arm",
+      "Heart level",
+      "Snug fit"
+    ],
+    "answer": 0,
+    "explanation_en": "Incorrect cuff positioning is listed on slide 219."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which digital upper-arm display items are shown on slide 217?",
+    "options": [
+      "SBP, DBP, HR",
+      "SBP only",
+      "SpO2, RR",
+      "Temp, pH"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 217 notes digital upper-arm monitors display systolic, diastolic, and pulse."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which phrase describes the bulb assembly on slide 213?",
+    "options": [
+      "Release valve",
+      "Mercury tube",
+      "Dial needle",
+      "Oscillometer"
+    ],
+    "answer": 0,
+    "explanation_en": "A pressure bulb with a release valve inflates the cuff."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which equation pairs correctly on slide 204?",
+    "options": [
+      "BP=COxR; CO=HRxSV",
+      "BP=HRxR; CO=BPxSV",
+      "BP=SVxR; CO=BP/HR",
+      "BP=CO/R; CO=HR/SV"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 204 states CO = HR x SV and BP = CO x R."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears in the Arabic intro on slide 191?",
+    "options": [
+      "Missing paren",
+      "Wrong unit",
+      "Zero value",
+      "No heart"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 191 has unclosed/missing parenthesis formatting around blood vessels."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 192's diagram label?",
+    "options": [
+      "Capillares",
+      "Ventricles",
+      "Atria",
+      "Aorta"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 192 spells capillaries as 'capillares'."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 206's heading?",
+    "options": [
+      "Homodynamic",
+      "Hemoglobin",
+      "Hypertens",
+      "Hypovol"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 206 spells hemodynamic as 'Homodynamic'."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which typo appears on slide 205's elasticity note?",
+    "options": [
+      "Dispensabil",
+      "Distensibil",
+      "Viscosity",
+      "Hematocrit"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 205 writes 'dispensability' for distensibility."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which symptom is NOT an AHA emergency warning sign?",
+    "options": [
+      "Dry cough",
+      "Chest pain",
+      "Back pain",
+      "Weakness"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 202 lists chest pain, SOB, back pain, numbness, weakness, vision change, and speech difficulty."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does kidney dysfunction raise BP on slide 212?",
+    "options": [
+      "Fluid retain",
+      "Low Na only",
+      "Fast recoil",
+      "High O2"
+    ],
+    "answer": 0,
+    "explanation_en": "Kidney dysfunction may lead to fluid retention and hypertension."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor acts transiently via sympathetic activation on slide 211?",
+    "options": [
+      "Nicotine",
+      "Menopause",
+      "Aging",
+      "Genetics"
+    ],
+    "answer": 0,
+    "explanation_en": "Nicotine activates the sympathetic nervous system and temporarily increases BP."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which baroreceptor role is described on slide 211?",
+    "options": [
+      "Maintain BP",
+      "Make RBCs",
+      "Filter urine",
+      "Close valves"
+    ],
+    "answer": 0,
+    "explanation_en": "Baroreceptor reflexes help maintain blood pressure during position changes."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Increased arterial elasticity generally increases blood pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Decreased arterial elasticity raises BP; increased elasticity lowers it."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Faulty calibration can cause either a falsely low or falsely high BP reading.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Both slides 219 and 221 list faulty or improperly calibrated equipment."
+  },
+  {
+    "id": 93,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A cuff that is too small tends to produce a falsely high BP reading.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slides 220 and 224 confirm this."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A full urinary bladder tends to lower the blood pressure reading.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. A full urinary bladder causes a falsely high BP reading."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Before menopause, women generally have lower BP than men of similar age.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 208 states this."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Caffeine can cause a temporary rise in blood pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 211 states this."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Deflating the cuff too slowly during manual measurement causes a falsely low BP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slow deflation causes a falsely high BP; rapid deflation causes a falsely low BP."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Validated upper-arm monitors are generally preferred over wrist monitors at home.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slides 217-218 state this."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "AHA Stage 1 hypertension is defined as 130-139 mmHg systolic or 80-89 mmHg diastolic.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 202 lists this."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Hematocrit is unrelated to blood viscosity on slide 205.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 205 states hematocrit determines blood viscosity."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has HR 75 bpm and SV 70 mL. Using C7's formula, what is CO?",
+    "options": [
+      "5250 mL/min",
+      "145 mL/min",
+      "1.07 mL/min",
+      "5000 mL/min"
+    ],
+    "answer": 0,
+    "explanation_en": "CO = HR x SV = 75 x 70 = 5250 mL/min."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient's BP is 124/76 mmHg. Which AHA category applies on slide 202?",
+    "options": [
+      "Elevated",
+      "Normal",
+      "Stage 1",
+      "Stage 2"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP 120-129 and DBP < 80 corresponds to Elevated."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient's BP is 132/78 mmHg. Which AHA category applies on slide 202?",
+    "options": [
+      "Stage 1",
+      "Normal",
+      "Elevated",
+      "Stage 2"
+    ],
+    "answer": 0,
+    "explanation_en": "Stage 1 uses 'or': SBP 130-139 or DBP 80-89."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient's BP is 118/84 mmHg. Which AHA category applies on slide 202?",
+    "options": [
+      "Stage 1",
+      "Normal",
+      "Elevated",
+      "Emergency"
+    ],
+    "answer": 0,
+    "explanation_en": "DBP 80-89 meets Stage 1 hypertension criteria ('or')."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient's BP is 188/124 mmHg with chest pain. Which AHA action applies?",
+    "options": [
+      "Call 911",
+      "Recheck 1yr",
+      "Wait 30m",
+      "Lower arm"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 202 advises calling 911 for >180 and/or >120 with emergency symptoms."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse wraps an oversized cuff on an obese arm. Which error direction results?",
+    "options": [
+      "Falsely low",
+      "Falsely high",
+      "No bias",
+      "Double DBP"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 219 lists an excessively large cuff under causes of falsely low BP."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse holds the patient's arm below heart level during manual BP. Expected bias?",
+    "options": [
+      "Falsely high",
+      "Falsely low",
+      "Zero DBP",
+      "Lower SBP"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 220 lists positioning the arm below heart level under falsely high BP."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has atrial fibrillation and an automatic BP reads low. Which C7 note fits?",
+    "options": [
+      "Irreg rhythm",
+      "Wide bulb",
+      "High O2",
+      "Empty void"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 219 notes irregular heart rhythm can affect automatic BP measurement."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient drank espresso 10 minutes ago and crossed their legs. Expected BP effect?",
+    "options": [
+      "Falsely high",
+      "Falsely low",
+      "Unchanged",
+      "Zero SBP"
+    ],
+    "answer": 0,
+    "explanation_en": "Recent caffeine and crossing legs both cause falsely high readings."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair of factors both act via sympathetic nervous system activation?",
+    "options": [
+      "Nicotine/pain",
+      "Age/menop",
+      "Deflat/cuff",
+      "Bell/diaph"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 211 and 212 state both nicotine and acute pain activate the sympathetic nervous system."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates CO from SV on slide 190?",
+    "options": [
+      "Min vs beat",
+      "R vs L side",
+      "Sys vs dias",
+      "Cuff vs bulb"
+    ],
+    "answer": 0,
+    "explanation_en": "CO is volume pumped per minute; SV is volume ejected in one heartbeat."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates SBP from DBP on slide 189?",
+    "options": [
+      "Peak vs min",
+      "Min vs peak",
+      "Vein vs art",
+      "Bell vs cuff"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP is maximum pressure during systole; DBP is minimum pressure during diastole."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "If CO increases while SVR stays unchanged, what happens to BP on slide 209?",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Becomes 0",
+      "Unchanged"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 209 states increased CO tends to increase arterial BP if vascular resistance is unchanged."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse misses the first Korotkoff sound?",
+    "options": [
+      "Falsely low",
+      "Falsely high",
+      "Normal read",
+      "High DBP"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 219 lists failure to detect the first Korotkoff sound under falsely low BP."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse deflates the cuff too rapidly?",
+    "options": [
+      "Falsely low",
+      "Falsely high",
+      "True SBP",
+      "High Hct"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 219 lists rapid cuff deflation under falsely low BP."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error occurs if a nurse deflates the cuff too slowly?",
+    "options": [
+      "Falsely high",
+      "Falsely low",
+      "Zero pulse",
+      "Low SVR"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 221 lists deflating the cuff too slowly under falsely high BP."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing intervention prevents falsely high BP from posture?",
+    "options": [
+      "Support back",
+      "Cross legs",
+      "Dangle arm",
+      "Stand 1m"
+    ],
+    "answer": 0,
+    "explanation_en": "Unsupported back or feet and crossed legs cause falsely high BP."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nursing intervention prevents falsely high BP from clothing?",
+    "options": [
+      "Bare/thin",
+      "Thick cloth",
+      "Over coat",
+      "Double cuff"
+    ],
+    "answer": 0,
+    "explanation_en": "Placing the cuff over thick clothing causes falsely high BP."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor links aging to higher SBP on slide 208?",
+    "options": [
+      "Stiff arter",
+      "Low Na",
+      "High H2O",
+      "Fast vagus"
+    ],
+    "answer": 0,
+    "explanation_en": "Aging causes arteries to become less elastic and stiffer, raising SBP."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which device note distinguishes mercury from aneroid on slides 214-215?",
+    "options": [
+      "Haz/calib",
+      "Both digital",
+      "No cuff",
+      "No scope"
+    ],
+    "answer": 0,
+    "explanation_en": "Mercury has hazard restrictions; aneroid uses a mechanical dial and requires calibration."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which monitor requires heart-level wrist alignment on slide 218?",
+    "options": [
+      "Wrist BP",
+      "Mercury BP",
+      "Aneroid BP",
+      "Arm BP"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 218 specifies keeping the wrist at heart level."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which AHA category applies to 142/92 mmHg?",
+    "options": [
+      "Stage 2",
+      "Normal",
+      "Elevated",
+      "Stage 1"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP >= 140 or DBP >= 90 is Stage 2 hypertension."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which AHA category applies to 112/74 mmHg?",
+    "options": [
+      "Normal",
+      "Elevated",
+      "Stage 1",
+      "Stage 2"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP < 120 and DBP < 80 is Normal."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which AHA category applies to 126/78 mmHg?",
+    "options": [
+      "Elevated",
+      "Normal",
+      "Stage 1",
+      "Stage 2"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP 120-129 and DBP < 80 is Elevated."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two factors appear in the hemodynamic 'increased BP' list?",
+    "options": [
+      "Hi SV; lo E",
+      "Lo SV; hi E",
+      "Lo V; lo R",
+      "Lo Hct; lo R"
+    ],
+    "answer": 0,
+    "explanation_en": "Higher CO/SV and decreased arterial elasticity increase BP."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two factors appear in the hemodynamic 'decreased BP' list?",
+    "options": [
+      "Lo V; hi E",
+      "Hi V; lo E",
+      "Hi R; hi Hct",
+      "Hi CO; lo E"
+    ],
+    "answer": 0,
+    "explanation_en": "Lower blood volume and increased arterial elasticity decrease BP."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which physiological flaw appears in C7's factor classification?",
+    "options": [
+      "CO non-mod",
+      "Diet mod",
+      "Pain mod",
+      "Smoke mod"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 209 lists Cardiac Output under non-modifiable factors."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which timing mistake causes falsely high BP right after clinic arrival?",
+    "options": [
+      "No rest",
+      "30m wait",
+      "Void first",
+      "Quiet room"
+    ],
+    "answer": 0,
+    "explanation_en": "Failure to allow adequate rest before measurement causes falsely high BP."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which sound-label note on slide 218 is clinically informal?",
+    "options": [
+      "Muffled DBP",
+      "Korotkoff",
+      "mmHg unit",
+      "Arm cuff"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 218 writes 'Diastolic sound called: Muffled sound.'"
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which anatomical pairing matches slide 192's circulation diagram?",
+    "options": [
+      "Lungs/heart",
+      "Liver/gut",
+      "Brain/skin",
+      "Bone/joint"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 192 shows lungs, heart, and arterioles/capillaries."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement describes blood pressure's relationship to vessel walls?",
+    "options": [
+      "Force inside",
+      "Wall weight",
+      "Valve tone",
+      "Lymph flow"
+    ],
+    "answer": 0,
+    "explanation_en": "BP is the force exerted by circulating blood against arterial walls."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which renal mechanism is paired with Na/H2O control on slide 212?",
+    "options": [
+      "Aldosterone",
+      "Insulin",
+      "Melatonin",
+      "Cortisol"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 212 names the renin-angiotensin-aldosterone system."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which mistake is NOT listed on slide 220's falsely high list?",
+    "options": [
+      "Large cuff",
+      "Small cuff",
+      "Cross legs",
+      "Talking"
+    ],
+    "answer": 0,
+    "explanation_en": "An excessively large cuff is on slide 219 (falsely low), not slide 220."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which mistake is NOT listed on slide 219's falsely low list?",
+    "options": [
+      "Full void",
+      "Large cuff",
+      "Arm up",
+      "Rapid defl"
+    ],
+    "answer": 0,
+    "explanation_en": "Full urinary bladder is on slide 220 (falsely high), not slide 219."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which dietary pairing is contrasted on slide 210?",
+    "options": [
+      "Na vs K/veg",
+      "Water vs O2",
+      "Milk vs egg",
+      "Rice vs oat"
+    ],
+    "answer": 0,
+    "explanation_en": "Excess sodium raises BP; fruits, vegetables, and potassium help control it."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which clinical cue separates severe HTN from hypertensive emergency?",
+    "options": [
+      "Symptoms",
+      "Cuff size",
+      "Age group",
+      "Scope bell"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 202 uses presence of symptoms (chest pain, SOB, etc.) to distinguish emergency."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 1 on slide 222?",
+    "options": [
+      "Ventricular c",
+      "Ventricular r",
+      "Atrial rel",
+      "Filling"
+    ],
+    "answer": 0,
+    "explanation_en": "SBP is highest arterial pressure during ventricular contraction."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 2 on slide 222?",
+    "options": [
+      "Ventricular r",
+      "Ejection",
+      "Peak contr",
+      "Valve open"
+    ],
+    "answer": 0,
+    "explanation_en": "DBP is lowest arterial pressure during ventricular relaxation."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which MCQ answer matches Question 5 on slide 224?",
+    "options": [
+      "Falsely high",
+      "Falsely low",
+      "Unaffected",
+      "Pulse press"
+    ],
+    "answer": 0,
+    "explanation_en": "A cuff that is too small produces a falsely high reading."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which valve-free concept keeps blood moving in arteries during diastole?",
+    "options": [
+      "Elastic rec",
+      "Bulb pump",
+      "Bell seal",
+      "Voiding"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 197 states elastic recoil of arteries helps maintain blood flow."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A BP of 124/76 mmHg falls in the AHA Elevated category.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. SBP 120-129 and DBP < 80 is Elevated."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A BP of 132/78 mmHg falls in the AHA Normal category.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. SBP 130-139 is Stage 1 hypertension."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "If HR is 80 bpm and SV is 60 mL, cardiac output is 4800 mL/min.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. 80 x 60 = 4800 mL/min."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Standing causes temporary blood pooling in the lower extremities.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 211 states this."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Excessive alcohol intake may help lower blood pressure.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 210 states excessive alcohol may increase blood pressure."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Rapid cuff deflation can cause a falsely low BP reading.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 219 lists rapid cuff deflation."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Placing the cuff over thick clothing can cause a falsely low reading.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 220 lists it under falsely high BP readings."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Smoking, caffeine, and exercise should be avoided for at least 30 minutes before BP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 226 confirms this."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Mercury sphygmomanometer use is unrestricted in C7.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Slide 214 states use is restricted due to mercury hazards."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Hematocrit determines blood viscosity on slide 205.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Slide 205 states this."
   }
 ]
