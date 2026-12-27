@@ -3,57 +3,57 @@
     "id": 1,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who is credited as the lecturer for the Bleeding/Haemorrhage slides?",
+    "question_en": "How much blood does the average adult body contain?",
     "options": [
-      "Dr. Yosreah Mohamed",
-      "Dr. Mona Nadr",
-      "Dr. Rasha Mohamed",
-      "Dr. Naguib Nagy"
+      "2 to 3 liters",
+      "3 to 4 liters",
+      "5 to 6 liters",
+      "8 to 9 liters"
     ],
-    "answer": 0,
-    "explanation_en": "The title slide credits Dr. Yosreah Mohamed for the haemorrhage/bleeding lecture."
+    "answer": 2,
+    "explanation_en": "The average adult body contains 5 to 6 liters of blood."
   },
   {
     "id": 2,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the average blood volume in an adult body according to the lecture?",
+    "question_en": "What volume of blood loss is considered very dangerous in an adult?",
     "options": [
-      "5 to 6 liters",
-      "2 to 3 liters",
-      "8 to 9 liters",
-      "1 to 2 liters"
+      "250 milliliters",
+      "500 milliliters",
+      "One liter",
+      "Three liters"
     ],
-    "answer": 0,
-    "explanation_en": "The introduction states that the average adult body contains 5 to 6 liters of blood."
+    "answer": 2,
+    "explanation_en": "The loss of one liter of blood in an adult is considered very dangerous."
   },
   {
     "id": 3,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which blood loss volume is cited as very dangerous in an adult?",
+    "question_en": "What volume of blood loss is considered very dangerous in a child?",
     "options": [
-      "One liter",
-      "250 milliliters",
       "100 milliliters",
-      "Three liters"
+      "250 milliliters",
+      "500 milliliters",
+      "One liter"
     ],
-    "answer": 0,
-    "explanation_en": "Loss of one liter of blood in an adult (and 500 mL in a child) is described as very dangerous."
+    "answer": 2,
+    "explanation_en": "The loss of 500 milliliters of blood in a child is very dangerous."
   },
   {
     "id": 4,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which blood loss volume is cited as very dangerous in a child?",
+    "question_en": "What is the definition of bleeding according to the lecture?",
     "options": [
-      "500 milliliters",
-      "50 milliliters",
-      "1.5 liters",
-      "2 liters"
+      "Clotting of blood inside intact vessels",
+      "Leakage of blood outside the vessels",
+      "Pooling of plasma in joint spaces",
+      "Blockage of blood flow to tissues"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture notes that losing 500 milliliters of blood in a child is very dangerous."
+    "answer": 1,
+    "explanation_en": "Bleeding is defined as the leakage or flow of blood outside the blood vessels."
   },
   {
     "id": 5,
@@ -61,832 +61,1982 @@
     "difficulty": "easy",
     "question_en": "How is haemorrhage defined in the lecture?",
     "options": [
-      "Large bleeding in short time",
-      "Slow oozing from a scratch",
-      "Temporary rise in hematocrit",
-      "Clotting inside a deep vein"
+      "Slow oozing from a minor scratch",
+      "A large amount of bleeding quickly",
+      "Bruising beneath the skin surface",
+      "Rupture of tiny nasal capillaries"
     ],
-    "answer": 0,
-    "explanation_en": "Haemorrhage refers to a large amount of bleeding in a short time."
+    "answer": 1,
+    "explanation_en": "Haemorrhage refers to a large amount of bleeding occurring in a short time."
   },
   {
     "id": 6,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which two broad categories of bleeding are listed first?",
+    "question_en": "What are the two main types of bleeding?",
     "options": [
-      "Internal and external bleeding",
-      "Acute and chronic bleeding",
-      "Primary and secondary bleeding",
-      "Local and systemic bleeding"
+      "Acute bleeding and chronic bleeding",
+      "Internal bleeding and external bleeding",
+      "Primary bleeding and secondary bleeding",
+      "Rapid bleeding and slow bleeding"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture classifies bleeding into internal bleeding and external bleeding."
+    "answer": 1,
+    "explanation_en": "The two main types of bleeding are internal bleeding and external bleeding."
   },
   {
     "id": 7,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which three vessel types define external bleeding subtypes?",
+    "question_en": "Which term describes the vomiting of blood?",
     "options": [
-      "Arterial, venous, capillary",
-      "Aortic, portal, lymphatic",
-      "Coronary, renal, sinusoid",
-      "Pulmonary, dural, dermal"
+      "Hematuria",
+      "Hemoptysis",
+      "Hematemesis",
+      "Melena"
     ],
-    "answer": 0,
-    "explanation_en": "Types of external bleeding are arterial, venous, and capillary."
+    "answer": 2,
+    "explanation_en": "Hematemesis is defined as the vomiting of blood."
   },
   {
     "id": 8,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which term denotes vomiting of blood in the internal bleeding slide?",
+    "question_en": "Which term describes blood present in the urine?",
     "options": [
-      "Hematemesis",
       "Hematuria",
       "Hemoptysis",
-      "Melena"
+      "Hematemesis",
+      "Epistaxis"
     ],
     "answer": 0,
-    "explanation_en": "The slide defines hematemesis as vomiting of blood."
+    "explanation_en": "Hematuria refers to urine that contains blood."
   },
   {
     "id": 9,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which term denotes blood in the urine in the lecture?",
+    "question_en": "Which term describes blood present in the stool?",
     "options": [
-      "Hematuria",
+      "Hemoptysis",
+      "Hematemesis",
       "Melena",
-      "Epistaxis",
-      "Hematemesis"
+      "Epistaxis"
     ],
-    "answer": 0,
-    "explanation_en": "Hematuria is defined as urine with blood."
+    "answer": 2,
+    "explanation_en": "Melena refers to stool that contains blood."
   },
   {
     "id": 10,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which term denotes stool containing blood in the lecture?",
+    "question_en": "Which term describes the coughing up of blood?",
     "options": [
-      "Melena",
-      "Hemoptysis",
       "Hematuria",
-      "Epistaxis"
+      "Hemoptysis",
+      "Hematemesis",
+      "Melena"
     ],
-    "answer": 0,
-    "explanation_en": "Melena is defined as stool with blood."
+    "answer": 1,
+    "explanation_en": "Hemoptysis is defined as the coughing up of blood."
   },
   {
     "id": 11,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which term denotes coughing up blood in the lecture?",
+    "question_en": "Which term refers to bleeding from the nose?",
     "options": [
       "Hemoptysis",
-      "Hematemesis",
+      "Melena",
       "Epistaxis",
-      "Melena"
+      "Hematuria"
     ],
-    "answer": 0,
-    "explanation_en": "Hemoptysis is defined as coughing of blood."
+    "answer": 2,
+    "explanation_en": "Epistaxis is the medical term for blood coming from the nose."
   },
   {
     "id": 12,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What is the medical term for nosebleed in the lecture?",
+    "question_en": "What is external bleeding?",
     "options": [
-      "Epistaxis",
-      "Hematuria",
-      "Melena",
-      "Hemoptysis"
+      "Bleeding hidden inside a body cavity",
+      "Bleeding seen coming from a wound",
+      "Bleeding trapped between muscle tissues",
+      "Bleeding inside an internal organ"
     ],
-    "answer": 0,
-    "explanation_en": "Epistaxis is listed as blood from the nose."
+    "answer": 1,
+    "explanation_en": "External bleeding is obvious bleeding that can be seen coming from a wound."
   },
   {
     "id": 13,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which type of external bleeding is the most serious?",
+    "question_en": "Which type of external bleeding is considered the most serious?",
     "options": [
-      "Arterial bleeding",
-      "Venous bleeding",
       "Capillary bleeding",
-      "Subcutaneous oozing"
+      "Venous bleeding",
+      "Arterial bleeding",
+      "Superficial bruising"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture states that arterial bleeding is the most serious type of external bleeding."
+    "answer": 2,
+    "explanation_en": "Arterial bleeding is the most serious type of external bleeding."
   },
   {
     "id": 14,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What color is arterial blood described as in the lecture?",
+    "question_en": "The bloodstream supplies body cells with both oxygen and nutrients.",
     "options": [
-      "Bright red color",
-      "Dark blue color",
-      "Brownish black",
-      "Pale straw color"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Arterial blood is bright red because it carries oxygenated blood."
+    "explanation_en": "Body cells are supplied with oxygen and nutrients via the bloodstream."
   },
   {
     "id": 15,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "How is venous bleeding characterized in the lecture?",
+    "question_en": "Internal bleeding is always obvious and visible from outside the body.",
     "options": [
-      "Steady, dark flow",
-      "Spurting, bright flow",
-      "Pulsatile, frothy spray",
-      "Dry, pinpoint crusting"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Venous bleeding is characterized by a steady flow of dark blood."
+    "answer": 1,
+    "explanation_en": "Internal bleeding flows into a cavity, organ, or between tissues and is not obvious blood flow."
   },
   {
     "id": 16,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Which bleeding type is described as oozing from minor cuts and scratches?",
+    "question_en": "Internal bleeding is associated with higher morbidity and mortality than external bleeding.",
     "options": [
-      "Capillary bleeding",
-      "Arterial bleeding",
-      "Venous bleeding",
-      "Cavitary bleeding"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Capillary bleeding is oozing of blood in minor cuts, abrasions, and scratches."
+    "explanation_en": "The lecture notes that internal bleeding carries higher morbidity and mortality than external bleeding."
   },
   {
     "id": 17,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What are the three main aims of first aid for bleeding?",
+    "question_en": "Arteries carry blood toward the heart.",
     "options": [
-      "Stop, infect, shock",
-      "Cool, splint, suture",
-      "Warm, drain, irrigate",
-      "Elevate, cast, sedate"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "First aid for bleeding aims to stop the bleeding, prevent infection, and prevent shock."
+    "answer": 1,
+    "explanation_en": "Arteries carry oxygenated blood away from the heart."
   },
   {
     "id": 18,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which four external bleeding control methods are in the lecture outline?",
+    "difficulty": "medium",
+    "question_en": "Which of the following is a recognized cause of internal haemorrhage?",
     "options": [
-      "Pressure, elevation, points, tourniquet",
-      "Ice, suction, packing, sutures",
-      "Antibiotics, fluids, heat, rest",
-      "Splints, slings, casts, traction"
+      "Superficial skin abrasion",
+      "Blunt or penetrating trauma",
+      "Mild capillary scratch",
+      "Minor surface cut"
     ],
-    "answer": 0,
-    "explanation_en": "The outline lists direct pressure, elevation, pressure point, and tourniquet."
+    "answer": 1,
+    "explanation_en": "Internal haemorrhage can result from blunt or penetrating trauma, or acute/chronic medical illnesses."
   },
   {
     "id": 19,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which head position is recommended for a nosebleed?",
+    "difficulty": "medium",
+    "question_en": "Which local finding is listed as a sign of internal bleeding?",
     "options": [
-      "Sit, tilt forward",
-      "Lie flat, tilt back",
-      "Stand, rotate left",
-      "Kneel, chin tucked"
+      "Bright red spurting blood",
+      "Tenderness and swelling at site",
+      "Dry and flushed warm skin",
+      "Slow and even blood oozing"
     ],
-    "answer": 0,
-    "explanation_en": "Nosebleed first aid instructs sitting down and tilting the head forward."
+    "answer": 1,
+    "explanation_en": "Tenderness and swelling at the site of injury are signs of internal bleeding."
   },
   {
     "id": 20,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which part of the nose is pinched during nosebleed care?",
+    "difficulty": "medium",
+    "question_en": "What are the three components of standard precautions when approaching an internal bleeding casualty?",
     "options": [
-      "Soft part of nose",
-      "Bony nasal bridge",
-      "Upper forehead skin",
-      "Nasal septum tip only"
+      "Check pulse, apply ice, call family",
+      "Look for danger, protect self, check response",
+      "Raise legs, give water, loosen clothes",
+      "Apply splint, wrap wound, start CPR"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture instructs pinching the soft part of the nose."
+    "answer": 1,
+    "explanation_en": "Standard precautions include looking for danger, personal protection, and looking for response."
   },
   {
     "id": 21,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Where is a tourniquet positioned relative to the heart and wound?",
+    "difficulty": "medium",
+    "question_en": "How should the airway be maintained in a casualty with suspected internal bleeding?",
     "options": [
-      "Between heart and wound",
-      "Distal to the fingers",
-      "Directly over wound edges",
-      "Across the neck carotid"
+      "With the head tilted far backward",
+      "With cervical immobilization in place",
+      "With the neck flexed toward chest",
+      "With the casualty seated fully upright"
     ],
-    "answer": 0,
-    "explanation_en": "Place the tourniquet between the heart and the wound without touching the wound edges."
+    "answer": 1,
+    "explanation_en": "The airway must be maintained with cervical immobilization."
   },
   {
     "id": 22,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which materials should NEVER be used to tie a tourniquet?",
+    "difficulty": "medium",
+    "question_en": "When is it contraindicated to raise the legs above heart level in internal bleeding?",
     "options": [
-      "Wire or rope",
-      "Wide cloth band",
-      "Rolled gauze wrap",
-      "Triangular bandage"
+      "When the casualty feels mildly thirsty",
+      "When tight clothing has been loosened",
+      "When lower limb fracture is present",
+      "When vital signs are being recorded"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture states that wire or rope should never be used for a tourniquet."
+    "answer": 2,
+    "explanation_en": "Do not raise the legs if there is a fracture of the lower limb, pelvis, head, or spinal injury."
   },
   {
     "id": 23,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which blood vessel type carries blood away from the heart?",
+    "difficulty": "medium",
+    "question_en": "What should a first aider give by mouth to a casualty with internal bleeding?",
     "options": [
-      "Artery",
-      "Vein",
-      "Venule",
-      "Lymphatic"
+      "Small sips of warm tea",
+      "Nothing by mouth at all",
+      "Cool water with sugar",
+      "Oral pain relief tablets"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture notes that an artery carries blood away from the heart."
+    "answer": 1,
+    "explanation_en": "A first aider must give nothing by mouth to a casualty with internal bleeding."
   },
   {
     "id": 24,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which sign of hemorrhage appears on the external bleeding slide?",
+    "difficulty": "medium",
+    "question_en": "What should be done if a casualty with internal bleeding stops breathing?",
     "options": [
-      "Cold, clammy skin",
-      "Warm, flushed face",
-      "Bounding bradycardia",
-      "Hypertensive crisis"
+      "Give small sips of water immediately",
+      "Start chest compressions and use AED",
+      "Leave the victim to fetch help",
+      "Apply a tourniquet to the leg"
     ],
-    "answer": 0,
-    "explanation_en": "External bleeding signs include cold and clammy skin, thirst, restlessness, weak rapid pulse, and low BP."
+    "answer": 1,
+    "explanation_en": "Start chest compressions and use the AED if the casualty is not breathing."
   },
   {
     "id": 25,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "How is external bleeding defined in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Which intervention is recommended for an extremity where internal bleeding is suspected?",
     "options": [
-      "Obvious bleeding from wound",
-      "Bruising beneath intact skin",
-      "Clotting inside a cavity",
-      "Occult stool discoloration"
+      "Apply a tourniquet above the limb",
+      "Apply a splint to the extremity",
+      "Massage the swollen area firmly",
+      "Keep the limb hanging downward"
     ],
-    "answer": 0,
-    "explanation_en": "External bleeding is defined as obvious bleeding that can be seen coming from a wound."
+    "answer": 1,
+    "explanation_en": "First aid for internal bleeding includes applying a splint to an extremity where internal bleeding is suspected."
   },
   {
     "id": 26,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "How does internal bleeding compare to external bleeding in outcomes?",
+    "question_en": "Which of the following can cause a nosebleed according to the lecture?",
     "options": [
-      "Higher morbidity and mortality",
-      "Lower morbidity and mortality",
-      "Identical clinical risk",
-      "Always self-limiting"
+      "Low blood pressure and cold air",
+      "Sneezing and high blood pressure",
+      "Excessive sleep and dehydration",
+      "Low blood sugar and fatigue"
     ],
-    "answer": 0,
-    "explanation_en": "A note slide states internal bleeding is associated with higher morbidity and mortality than external bleeding."
+    "answer": 1,
+    "explanation_en": "Nosebleeds occur when tiny vessels rupture inside the nostrils due to a blow, sneezing, or high blood pressure."
   },
   {
     "id": 27,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Which exception prevents raising a casualty's legs above heart level?",
+    "question_en": "How should a victim with a nosebleed be positioned?",
     "options": [
-      "Lower limb, pelvis, head, spine injury",
-      "Mild thirst or anxiety",
-      "Tight shirt collar",
-      "Normal vital signs"
+      "Lying flat with legs elevated",
+      "Sitting down with head tilted forward",
+      "Standing up with head tilted backward",
+      "Lying sideways with neck extended"
     ],
-    "answer": 0,
-    "explanation_en": "Do not raise legs if there is a fracture of the lower limb, pelvis, head, or spinal injury."
+    "answer": 1,
+    "explanation_en": "The victim should sit down and tilt their head forward during a nosebleed."
   },
   {
     "id": 28,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "What should be done if a direct-pressure dressing becomes soaked with blood?",
+    "question_en": "How should a victim breathe while pinching their nose for a nosebleed?",
     "options": [
-      "Layer another dressing on top",
-      "Remove gauze and irrigate",
-      "Leave wound uncovered",
-      "Apply hot compress instead"
+      "Rapidly through the nostrils",
+      "Slowly through the mouth",
+      "Deeply through the nose",
+      "Holding breath for two minutes"
     ],
-    "answer": 0,
-    "explanation_en": "If the dressing becomes soaked, do not remove it; apply another dressing over the first and press."
+    "answer": 1,
+    "explanation_en": "The victim should be asked to breathe from the mouth while the soft part of the nose is pinched."
   },
   {
     "id": 29,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "What check is required after applying a pressure bandage over a wound?",
+    "question_en": "If a nosebleed continues, how long should the pinching position be held additionally?",
     "options": [
-      "Check pulse for circulation",
-      "Remove bandage for 10 min",
-      "Give oral analgesics",
-      "Elevate above 90 degrees"
+      "One time of 5 minutes",
+      "Two times of 10 minutes",
+      "Three times of 15 minutes",
+      "Four times of 5 minutes"
     ],
-    "answer": 0,
-    "explanation_en": "After placing a pressure bandage, check the pulse to ensure circulation is not interrupted."
+    "answer": 1,
+    "explanation_en": "If bleeding continues, hold the position for an additional 2 times of 10 minutes."
   },
   {
     "id": 30,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "When should elevation of an injured area be avoided during bleeding care?",
+    "question_en": "Why is an ice bag applied to the nose and cheeks during a nosebleed?",
     "options": [
-      "When it causes extra pain",
-      "During any venous bleed",
-      "Whenever gloves are worn",
-      "After applying roll gauze"
+      "To dilate vessels and cool blood",
+      "To constrict blood vessels and stop bleeding",
+      "To numb pain and prevent sneezing",
+      "To reduce swelling inside the throat"
     ],
-    "answer": 0,
-    "explanation_en": "Elevate the injured area above heart level with direct pressure unless it causes additional pain."
+    "answer": 1,
+    "explanation_en": "An ice bag is applied to the nose and cheeks to constrict blood vessels in the nose and stop bleeding."
   },
   {
     "id": 31,
     "type": "mcq",
     "difficulty": "medium",
-    "question_en": "Why should bleeding be controlled quickly regarding damaged veins?",
+    "question_en": "How is arterial bleeding visually characterized?",
     "options": [
-      "Risk of air embolus entry",
-      "Rapid arterial calcification",
-      "Immediate bone necrosis",
-      "Excessive oxygen release"
+      "Steady, slow flow of dark blood",
+      "Slow, even oozing from the skin",
+      "Spurting flow of bright red blood",
+      "Thick, dark clots without active flow"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture warns of severe blood loss, reduced venous return, and air being sucked into a damaged vein."
+    "answer": 2,
+    "explanation_en": "Arterial bleeding is characterized by spurting blood, pulsating flow, and bright red color."
   },
   {
     "id": 32,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "Which pressure point controls severe bleeding of the lower limb?",
+    "question_en": "During a nosebleed, the victim should be told not to speak, swallow, or cough.",
     "options": [
-      "Femoral artery",
-      "Temporal artery",
-      "Facial artery",
-      "Radial artery"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Femoral artery compression stops bleeding of the lower limb."
+    "explanation_en": "The victim should keep pinching the nose and avoid speaking, swallowing, or coughing."
   },
   {
     "id": 33,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "Which pressure point controls superficial frontal scalp or forehead wounds?",
+    "question_en": "A casualty with suspected internal bleeding may be left unattended briefly to call for help.",
     "options": [
-      "Temporal artery",
-      "Femoral artery",
-      "Subclavian artery",
-      "Ulnar artery"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Temporal artery compression controls superficial wounds of the frontal scalp or forehead."
+    "answer": 1,
+    "explanation_en": "First aid guidelines explicitly state: DO NOT leave the casualty unattended at any time."
   },
   {
     "id": 34,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "Which two arteries are compressed together to control bleeding of the hand?",
+    "question_en": "Venous bleeding is more controllable than arterial bleeding.",
     "options": [
-      "Radial and ulnar arteries",
-      "Carotid and facial arteries",
-      "Temporal and femoral arteries",
-      "Aortic and brachial arteries"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Radial and ulnar arteries are used together to control severe bleeding of the hand."
+    "explanation_en": "Venous bleeding has a steady flow of dark blood and is more controllable than arterial bleeding."
   },
   {
     "id": 35,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What sensory sign indicates correct pressure-point compression in the lecture?",
+    "difficulty": "hard",
+    "question_en": "Which combination of injuries contraindicates elevating the legs in internal bleeding?",
     "options": [
-      "Numbness in injured area",
-      "Warmth in contralateral ear",
-      "Bounding radial pulse",
-      "Sudden pupillary dilation"
+      "Arm fracture and minor scalp bruise",
+      "Pelvis, head, or spinal injury",
+      "Finger laceration and superficial abrasion",
+      "Rib tenderness and mild nosebleed"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture notes that when the correct pressure point is done, numbness is felt on the injured area."
+    "answer": 1,
+    "explanation_en": "Legs should not be raised if there is a fracture of the lower limb, pelvis, head, or spinal injury."
   },
   {
     "id": 36,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "When is tourniquet use commonly indicated according to the lecture?",
+    "difficulty": "hard",
+    "question_en": "What serious risk arises when air is sucked into a damaged vein?",
     "options": [
-      "Partial or complete amputation",
-      "Superficial capillary scratch",
-      "Uncomplicated nosebleed",
-      "Minor facial bruising"
+      "Sudden arterial spasm",
+      "Air embolus formation",
+      "Rapid blood thickening",
+      "Delayed capillary oozing"
     ],
-    "answer": 0,
-    "explanation_en": "Tourniquets are used when direct pressure, elevation, and pressure points fail, commonly in amputations."
+    "answer": 1,
+    "explanation_en": "Bleeding should be controlled quickly because of the danger of an air embolus (air bubble) from air sucked into a damaged vein."
   },
   {
     "id": 37,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why should a tourniquet be avoided whenever possible?",
+    "difficulty": "hard",
+    "question_en": "Which three reasons justify controlling bleeding quickly according to the lecture?",
     "options": [
-      "Nerve and vessel damage risk",
-      "Excessive blood clotting",
-      "Rapid systemic warming",
-      "Increased venous return"
+      "Infection, fever, and muscle spasm",
+      "Severe blood loss, reduced venous return, air embolus",
+      "Bruising, swelling, and delayed wound healing",
+      "Thirst, restlessness, and slow breathing rate"
     ],
-    "answer": 0,
-    "explanation_en": "Tourniquets should be avoided when possible because of nerve and blood vessel damage danger."
+    "answer": 1,
+    "explanation_en": "Bleeding must be controlled quickly due to potential severe blood loss, consequent reduction in venous return, and air embolus danger."
   },
   {
     "id": 38,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which note must be attached to a victim after tourniquet placement?",
+    "difficulty": "hard",
+    "question_en": "Why is arterial blood bright red in color?",
     "options": [
-      "Location and application time",
-      "Blood type and allergies",
-      "Home address and ID",
-      "Preferred hospital meal"
+      "It contains high levels of carbon dioxide",
+      "It flows slowly under very low pressure",
+      "It carries oxygenated blood from the heart",
+      "It mixes with air on the skin"
     ],
-    "answer": 0,
-    "explanation_en": "Attach a note indicating the location of the tourniquet and the time it was applied."
+    "answer": 2,
+    "explanation_en": "Arterial blood is bright red in color because it carries oxygenated blood away from the heart."
   },
   {
     "id": 39,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How long should nosebleed pinching be held if bleeding continues?",
+    "difficulty": "hard",
+    "question_en": "Which type of external bleeding carries a higher risk of infection?",
     "options": [
-      "Additional 2 times of 10 min",
-      "Single 30-second pause",
-      "Continuous 2 hours",
-      "Three 1-minute intervals"
+      "Arterial bleeding",
+      "Venous bleeding",
+      "Capillary bleeding",
+      "Internal bleeding"
     ],
-    "answer": 0,
-    "explanation_en": "If bleeding continues, hold the position for an additional 2 times of 10 minutes."
+    "answer": 2,
+    "explanation_en": "Capillary bleeding (oozing from minor cuts, abrasions, and scratches) has a higher risk of infection."
   },
   {
     "id": 40,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why is an ice bag applied to the nose and cheeks during epistaxis?",
+    "difficulty": "hard",
+    "question_en": "Which three primary aims guide first aid for bleeding?",
     "options": [
-      "Constrict nasal blood vessels",
-      "Soften dried nasal clots",
-      "Warm the sinuses rapidly",
-      "Dilate capillary beds"
+      "Stop bleeding, prevent infection, prevent shock",
+      "Clean wound, give fluids, apply tourniquet",
+      "Lower legs, apply ice, remove dressings",
+      "Check pulse, elevate head, give oxygen"
     ],
     "answer": 0,
-    "explanation_en": "Applying an ice bag to the nose and cheeks constricts blood vessels to stop bleeding."
+    "explanation_en": "First aid for bleeding aims to stop the bleeding, prevent infection, and prevent shock."
   },
   {
     "id": 41,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which oral instruction applies during active nosebleed pinching?",
+    "difficulty": "hard",
+    "question_en": "Which skin finding is expected in a patient with significant external haemorrhage?",
     "options": [
-      "Do not speak, swallow, cough",
-      "Drink warm tea slowly",
-      "Clear throat forcefully",
-      "Chew dry gauze pads"
+      "Warm and dry skin",
+      "Cold and clammy skin",
+      "Hot and flushed skin",
+      "Red and itchy skin"
     ],
-    "answer": 0,
-    "explanation_en": "Tell the victim to breathe through the mouth and not speak, swallow, or cough."
+    "answer": 1,
+    "explanation_en": "Signs and symptoms of external bleeding/hemorrhage include cold and clammy skin."
   },
   {
     "id": 42,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which internal bleeding instruction prevents aspiration or surgical delay?",
+    "difficulty": "hard",
+    "question_en": "Which pulse and blood pressure pattern occurs in severe external bleeding?",
     "options": [
-      "Give nothing by mouth",
-      "Offer sweet juice sips",
-      "Feed salted crackers",
-      "Encourage deep laughing"
+      "Strong, slow pulse and high blood pressure",
+      "Weak, rapid pulse and dropped blood pressure",
+      "Irregular, slow pulse and normal blood pressure",
+      "Bounding, rapid pulse and high blood pressure"
     ],
-    "answer": 0,
-    "explanation_en": "Internal bleeding first aid instructs giving nothing by mouth and reassuring the casualty."
+    "answer": 1,
+    "explanation_en": "External hemorrhage produces a weak, rapid pulse and a drop in blood pressure."
   },
   {
     "id": 43,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which airway precaution accompanies internal bleeding first aid?",
+    "difficulty": "hard",
+    "question_en": "Which respiratory change is listed as a sign of external haemorrhage?",
     "options": [
-      "Cervical immobilization",
-      "Prone neck hyperextension",
-      "Nasopharyngeal suctioning",
-      "Trendelenburg inversion"
+      "Deep, slow respiration",
+      "Shallow respiration",
+      "Normal, quiet breathing",
+      "Absent breath sounds"
     ],
-    "answer": 0,
-    "explanation_en": "Maintain the airway with cervical immobilization as part of internal bleeding first aid."
+    "answer": 1,
+    "explanation_en": "Shallow respiration is one of the listed signs and symptoms of external bleeding/hemorrhage."
   },
   {
     "id": 44,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which pressure point controls bleeding of the arm and upper shoulder?",
+    "difficulty": "hard",
+    "question_en": "What should you do if the first dressing applied with direct pressure becomes soaked with blood?",
     "options": [
-      "Subclavian artery",
-      "Facial artery",
-      "Temporal artery",
-      "Femoral artery"
+      "Remove it and apply a clean pad",
+      "Leave it and apply another over it",
+      "Wash the wound before wrapping again",
+      "Immediately replace it with a tourniquet"
     ],
-    "answer": 0,
-    "explanation_en": "Subclavian artery compression controls bleeding of the arm and upper shoulder."
+    "answer": 1,
+    "explanation_en": "If the dressing becomes soaked, do not remove it; apply another dressing over the first and continue applying pressure."
   },
   {
     "id": 45,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which pressure point controls serious hemorrhage from the head?",
+    "difficulty": "hard",
+    "question_en": "What must be checked immediately after applying a pressure bandage over a wound?",
     "options": [
-      "Carotid artery",
-      "Femoral artery",
-      "Radial artery",
-      "Ulnar artery"
+      "Body temperature under the arm",
+      "Pulse to ensure circulation continues",
+      "Blood pressure in both legs",
+      "Respiratory rate for one minute"
     ],
-    "answer": 0,
-    "explanation_en": "Carotid artery compression is described as useful for serious hemorrhage from the head."
+    "answer": 1,
+    "explanation_en": "After the pressure bandage is in place, check the pulse to make sure circulation is not interrupted."
   },
   {
     "id": 46,
     "type": "mcq",
     "difficulty": "hard",
-    "question_en": "A blunt-trauma patient has suspected pelvic fracture and hypotension; what is safest?",
+    "question_en": "How does elevation help slow external bleeding?",
     "options": [
-      "Keep flat; no leg elevation",
-      "Raise legs 45 degrees high",
-      "Sit upright with oral fluids",
-      "Walk patient to ambulance"
+      "It increases arterial pressure at the wound",
+      "Gravity reduces blood pressure at the wound",
+      "It blocks venous return to the heart",
+      "It causes immediate constriction of large veins"
     ],
-    "answer": 0,
-    "explanation_en": "Do not raise legs when lower limb, pelvis, head, or spinal injury is present; transport immediately."
+    "answer": 1,
+    "explanation_en": "The force of gravity reduces blood pressure at the wound site so it can slow bleeding."
   },
   {
     "id": 47,
     "type": "mcq",
     "difficulty": "hard",
-    "question_en": "A forearm laceration spurts bright red blood despite direct pressure and elevation.",
+    "question_en": "When should elevation of an injured bleeding area be avoided?",
     "options": [
-      "Compress brachial; prep tourniquet",
-      "Apply ice pack; wait 1 hour",
-      "Remove soaked gauze; air-dry",
-      "Use wire loop over wound"
+      "When direct pressure is already applied",
+      "When it causes additional pain to victim",
+      "When the wound is on the arm",
+      "When a roll gauze bandage is used"
     ],
-    "answer": 0,
-    "explanation_en": "Arterial bleeding is severe; pressure points (brachial for arm) and tourniquet if life-threatening are indicated."
+    "answer": 1,
+    "explanation_en": "Elevate the injured area above heart level with direct pressure unless it causes additional pain."
   },
   {
     "id": 48,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "hard",
-    "question_en": "After twisting a windlass stick on a tourniquet, what confirms adequate tightening?",
+    "question_en": "A soaked dressing should be peeled off immediately so a fresh sterile dressing can touch the wound.",
     "options": [
-      "Pulse below tourniquet absent",
-      "Wound oozes dark venous blood",
-      "Bandage slips freely 2 cm",
-      "Skin above turns bright red"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture notes tightening the tourniquet until the pulse below it cannot be felt."
+    "answer": 1,
+    "explanation_en": "Never remove a soaked dressing; place another dressing directly over the first and maintain pressure."
   },
   {
     "id": 49,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "hard",
-    "question_en": "A bystander asks to loosen a tourniquet after 15 minutes; what is the rule?",
+    "question_en": "Restlessness, thirst, and decreased level of consciousness are signs of external haemorrhage.",
     "options": [
-      "Do not loosen unless advised",
-      "Loosen for 5 min every 10 min",
-      "Cover with coat and loosen",
-      "Cut cloth and pack with ice"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Do not loosen the tourniquet unless emergency personnel advise doing so, and do not cover it."
+    "explanation_en": "Thirst, restlessness, and decreased level of consciousness are all listed signs of external bleeding."
   },
   {
     "id": 50,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "hard",
-    "question_en": "Which pair correctly differentiates hematemesis from hemoptysis?",
+    "question_en": "A pressure point is compressed below the bleeding wound to slow blood flow.",
     "options": [
-      "Vomited blood vs coughed blood",
-      "Urine blood vs stool blood",
-      "Nasal blood vs vaginal blood",
-      "Venous oozing vs arterial spurts"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Hematemesis is vomiting blood, whereas hemoptysis is coughing up blood."
+    "answer": 1,
+    "explanation_en": "The pressure point must be just above the wound (between the heart and the wound)."
   },
   {
     "id": 51,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which internal bleeding step is required if the casualty stops breathing?",
+    "difficulty": "easy",
+    "question_en": "What is the first step in controlling external bleeding?",
     "options": [
-      "Chest compressions and AED",
-      "Leg elevation and tea sips",
-      "Tourniquet on neck vessels",
-      "Leave alone until EMS arrives"
+      "Applying a tourniquet",
+      "Applying direct pressure",
+      "Compressing pressure points",
+      "Elevating the leg"
     ],
-    "answer": 0,
-    "explanation_en": "If the casualty is not breathing, start chest compressions and use the AED."
+    "answer": 1,
+    "explanation_en": "Direct pressure is listed as the first method in first aid for external bleeding."
   },
   {
     "id": 52,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Why does elevating an injured limb above heart level slow bleeding?",
+    "difficulty": "easy",
+    "question_en": "Which type of bleeding flows steadily and is dark red in color?",
     "options": [
-      "Gravity lowers local BP",
-      "Gravity stops clotting factors",
-      "Cold constricts carotid flow",
-      "Pressure blocks lymph nodes"
+      "Arterial bleeding",
+      "Venous bleeding",
+      "Capillary bleeding",
+      "Epistaxis bleeding"
     ],
-    "answer": 0,
-    "explanation_en": "Gravity reduces blood pressure at the wound site, helping slow bleeding alongside direct pressure."
+    "answer": 1,
+    "explanation_en": "Venous bleeding is characterized by a steady, slow flow of dark red blood."
   },
   {
     "id": 53,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A patient with a suspected femur fracture shows swelling and shock signs.",
+    "difficulty": "easy",
+    "question_en": "Which type of bleeding presents as slow, even oozing from minor cuts?",
     "options": [
-      "Splint limb, warm, urgent transport",
-      "Raise leg high, give water",
-      "Massage thigh, delay transport",
-      "Apply tourniquet on forehead"
+      "Arterial bleeding",
+      "Venous bleeding",
+      "Capillary bleeding",
+      "Internal bleeding"
     ],
-    "answer": 0,
-    "explanation_en": "Apply a splint to suspected internal extremity bleeding, keep warm, monitor vitals, and transport immediately."
+    "answer": 2,
+    "explanation_en": "Capillary bleeding is oozing of blood from minor cuts, abrasions, and scratches."
   },
   {
     "id": 54,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which distinction separates venous from capillary bleeding in the lecture?",
+    "difficulty": "easy",
+    "question_en": "What material is used to hold a dressing in place over a wound?",
     "options": [
-      "Steady dark vs minor oozing",
-      "Bright spurts vs deep cavity",
-      "No infection risk vs fatal shock",
-      "Requires tourniquet vs no care"
+      "A wire coil",
+      "A pressure bandage",
+      "A thick rope",
+      "A wooden stick"
     ],
-    "answer": 0,
-    "explanation_en": "Venous bleeding is a steady dark flow; capillary bleeding is oozing from minor cuts/abrasions."
+    "answer": 1,
+    "explanation_en": "A bandage, such as roll gauze, is used to hold a dressing in place."
   },
   {
     "id": 55,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "During internal bleeding care, why must the casualty never be left unattended?",
+    "difficulty": "easy",
+    "question_en": "Which artery is compressed to control bleeding from the lower limb?",
     "options": [
-      "Shock and arrest can worsen",
-      "Clothing must be folded neatly",
-      "Vital signs only matter once",
-      "Ambulance drivers require it"
+      "Brachial artery",
+      "Radial artery",
+      "Femoral artery",
+      "Carotid artery"
     ],
-    "answer": 0,
-    "explanation_en": "Casualties require continuous monitoring, regular vitals, and immediate reporting of changes."
+    "answer": 2,
+    "explanation_en": "Femoral artery compression stops bleeding of the lower limb."
   },
   {
     "id": 56,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Bleeding is defined as leakage or flow of blood outside blood vessels.",
+    "question_en": "Which artery is compressed to control bleeding from the face and lower jaw?",
     "options": [
-      "True",
-      "False"
+      "Temporal artery",
+      "Facial artery",
+      "Subclavian artery",
+      "Ulnar artery"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture defines bleeding as leakage or flow of blood outside the blood vessels."
+    "answer": 1,
+    "explanation_en": "The facial artery controls bleeding of the face and lower jaw."
   },
   {
     "id": 57,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Venous bleeding is generally more controllable than arterial bleeding.",
+    "question_en": "Which artery is compressed to control serious hemorrhage from the head?",
     "options": [
-      "True",
-      "False"
+      "Carotid artery",
+      "Brachial artery",
+      "Femoral artery",
+      "Radial artery"
     ],
     "answer": 0,
-    "explanation_en": "The venous bleeding slide states it is more controllable than arterial bleeding."
+    "explanation_en": "Carotid artery compression is useful in controlling serious hemorrhage from the head."
   },
   {
     "id": 58,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Capillary bleeding has a higher risk of infection according to the lecture.",
+    "question_en": "Which artery is compressed for superficial wounds of the forehead or frontal scalp?",
     "options": [
-      "True",
-      "False"
+      "Temporal artery",
+      "Femoral artery",
+      "Brachial artery",
+      "Subclavian artery"
     ],
     "answer": 0,
-    "explanation_en": "The capillary bleeding slide explicitly notes a higher risk of infection."
+    "explanation_en": "Temporal artery compression controls superficial wounds of the frontal scalp or forehead."
   },
   {
     "id": 59,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Nosebleeds can result from high blood pressure, sneezing, or a blow to the nose.",
+    "question_en": "Which artery is compressed to control bleeding of the arm and upper shoulder?",
     "options": [
-      "True",
-      "False"
+      "Femoral artery",
+      "Subclavian artery",
+      "Facial artery",
+      "Temporal artery"
     ],
-    "answer": 0,
-    "explanation_en": "The nosebleed slide lists rupture of tiny nostril vessels from a blow, sneezing, or high BP."
+    "answer": 1,
+    "explanation_en": "Subclavian artery compression controls bleeding of the arm and upper shoulder."
   },
   {
     "id": 60,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Pressure points compress major arteries against bone or muscle just above the wound.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which artery is compressed to stop bleeding from the arm, hand, and fingers?",
     "options": [
-      "True",
-      "False"
+      "Brachial artery",
+      "Carotid artery",
+      "Femoral artery",
+      "Facial artery"
     ],
     "answer": 0,
-    "explanation_en": "The pressure point slide defines compression against bone or muscle just above the wound."
+    "explanation_en": "Brachial artery compression stops bleeding from the arm, hand, and fingers."
   },
   {
     "id": 61,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "A tourniquet should be covered with clothing after application to keep it warm.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which artery is used with the radial artery to control hand bleeding?",
     "options": [
-      "True",
-      "False"
+      "Ulnar artery",
+      "Femoral artery",
+      "Carotid artery",
+      "Temporal artery"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture explicitly instructs: do not cover the tourniquet with clothes."
+    "answer": 0,
+    "explanation_en": "The ulnar artery is used in conjunction with the radial artery to control bleeding of the hand."
   },
   {
     "id": 62,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Direct pressure uses clean covering such as thick gauze or clean material.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the fourth and last resort method for controlling external bleeding?",
     "options": [
-      "True",
-      "False"
+      "Direct pressure",
+      "Elevation",
+      "Pressure point",
+      "Tourniquet"
     ],
-    "answer": 0,
-    "explanation_en": "Direct pressure uses large thick gauze, dressing, or clean material."
+    "answer": 3,
+    "explanation_en": "The tourniquet is the fourth method, used only when other methods fail and life is threatened."
   },
   {
     "id": 63,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Internal bleeding can stem from blunt trauma, penetrating trauma, or medical illness.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Where is a tourniquet placed relative to the heart and the wound?",
     "options": [
-      "True",
-      "False"
+      "Directly over the open wound",
+      "Between the heart and wound",
+      "Below the wound toward fingers",
+      "Touching the bleeding wound edges"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture lists both blunt/penetrating trauma and acute/chronic medical illnesses."
+    "answer": 1,
+    "explanation_en": "Place the tourniquet between the heart and the wound, without touching the wound edges."
   },
   {
     "id": 64,
     "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Wrapping cloth around a limb twice and securing a knot precedes inserting a stick for a tourniquet.",
-    "options": [
-      "True",
-      "False"
-    ],
-    "answer": 0,
-    "explanation_en": "Wrap twice, tie a secure knot, insert a strong stick between loops, and twist to control bleeding."
-  },
-  {
-    "id": 65,
-    "type": "tf",
-    "difficulty": "hard",
-    "question_en": "Restlessness and decreased level of consciousness are late signs unrelated to hemorrhage.",
+    "difficulty": "easy",
+    "question_en": "A tourniquet should be covered with clothing to keep the limb warm.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Restlessness and decreased level of consciousness are explicitly listed under external bleeding/hemorrhage signs."
+    "explanation_en": "Do not cover the tourniquet with clothes so it remains clearly visible to emergency personnel."
+  },
+  {
+    "id": 65,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Wire or rope should never be used to make a tourniquet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly warns that wire or rope should never be used for a tourniquet."
+  },
+  {
+    "id": 66,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "When a correct pressure point is compressed, numbness is felt on the injured area.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "N.B. in the lecture states that when correct pressure point compression is done, numbness will be felt on the injured area."
+  },
+  {
+    "id": 67,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Capillary bleeding usually requires an immediate tourniquet to stop the oozing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Capillary bleeding is minor oozing controlled by standard first aid procedures, not a tourniquet."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Against what structures are major arteries compressed when using pressure points?",
+    "options": [
+      "Soft skin or fat layers",
+      "Underlying bone or muscle",
+      "Adjacent veins or nerves",
+      "Joint capsules or tendons"
+    ],
+    "answer": 1,
+    "explanation_en": "Pressure points compress major arteries against an underlying bone or muscle."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How many times should tourniquet material be wrapped around the limb?",
+    "options": [
+      "Once loosely",
+      "Twice securely",
+      "Four times tightly",
+      "Five times over wound"
+    ],
+    "answer": 1,
+    "explanation_en": "The appropriate material should be wrapped around the limb twice and tied with a secure knot."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What object should be inserted between the two loops of a tourniquet to tighten it?",
+    "options": [
+      "A thin metal wire",
+      "A strong rigid stick",
+      "A soft cotton swab",
+      "A narrow nylon rope"
+    ],
+    "answer": 1,
+    "explanation_en": "A suitable strong object, such as a strong stick, is inserted between the two loops and turned."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "When should you stop turning the stick to tighten a tourniquet?",
+    "options": [
+      "When the victim reports numbness",
+      "When bleeding stops and pulse disappears",
+      "After exactly two full turns",
+      "When the skin turns bright red"
+    ],
+    "answer": 1,
+    "explanation_en": "Turn the stick to tighten the tourniquet until bleeding is controlled and the pulse below the tourniquet cannot be felt."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What information must be written on a note attached to a tourniquet victim's clothing?",
+    "options": [
+      "Blood type and victim age",
+      "Location and time of application",
+      "Name of the first aider",
+      "Estimated volume of blood lost"
+    ],
+    "answer": 1,
+    "explanation_en": "Indicate in a note the location of the tourniquet and the time it was applied, attached in an obvious place."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Who is authorized to advise loosening an applied tourniquet?",
+    "options": [
+      "The victim's family member",
+      "Emergency medical personnel",
+      "Any bystander at the scene",
+      "The victim when feeling pain"
+    ],
+    "answer": 1,
+    "explanation_en": "Do not loosen the tourniquet unless emergency personnel advise doing so."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why should a tourniquet be avoided whenever possible?",
+    "options": [
+      "It increases risk of local infection",
+      "It risks nerve and vessel damage",
+      "It always causes severe air embolus",
+      "It fails to slow arterial flow"
+    ],
+    "answer": 1,
+    "explanation_en": "A tourniquet should be avoided wherever possible because of the danger of nerve and blood vessel damage."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In which trauma situation is a tourniquet commonly used?",
+    "options": [
+      "Superficial forehead scalp scratch",
+      "Partial or complete accidental amputation",
+      "Minor nosebleed after sneezing",
+      "Small abrasion on the forearm"
+    ],
+    "answer": 1,
+    "explanation_en": "Tourniquets are commonly used when partial or complete accidental amputation has occurred."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What should be done with the cloth tails after tightening the tourniquet stick?",
+    "options": [
+      "Cut them off with scissors",
+      "Wrap around stick and tie",
+      "Leave them hanging down freely",
+      "Tuck them inside the wound"
+    ],
+    "answer": 1,
+    "explanation_en": "The tails of the cloth should be wrapped around the object and tied in place."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which type of bleeding is most likely seen with a deep cut severing a vessel that spurts?",
+    "options": [
+      "Capillary bleeding",
+      "Venous bleeding",
+      "Arterial bleeding",
+      "Internal bruising"
+    ],
+    "answer": 2,
+    "explanation_en": "Arterial bleeding spurts with each heartbeat and requires immediate attention."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which covering is appropriate for applying hard, firm direct pressure to an external wound?",
+    "options": [
+      "Large thick gauze or clean cloth",
+      "Loose cotton wool balls",
+      "Bare ungloved hands only",
+      "Thin adhesive plastic strip"
+    ],
+    "answer": 0,
+    "explanation_en": "Apply hard, firm direct pressure with a clean covering such as large, thick gauze dressing or clean material."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What should be done with a casualty's clothing around the waist or neck in internal bleeding?",
+    "options": [
+      "Pull it tighter for warmth",
+      "Loosen tight clothing gently",
+      "Cut it completely off immediately",
+      "Leave tight belts fully buckled"
+    ],
+    "answer": 1,
+    "explanation_en": "First aid for internal bleeding includes loosening tight clothing."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How should vital signs be managed during first aid for internal bleeding?",
+    "options": [
+      "Check once at the beginning",
+      "Monitor and record at regular intervals",
+      "Wait until hospital arrival to check",
+      "Record only if the patient faints"
+    ],
+    "answer": 1,
+    "explanation_en": "Monitor the casualty and record vital signs at regular intervals."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why should a casualty with suspected internal bleeding be kept warm?",
+    "options": [
+      "To speed up capillary oozing",
+      "To help prevent shock",
+      "To raise blood pressure rapidly",
+      "To stop coughing of blood"
+    ],
+    "answer": 1,
+    "explanation_en": "Keeping the patient warm is part of internal bleeding first aid to prevent and manage shock."
+  },
+  {
+    "id": 82,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Internal bleeding can be caused by chronic medical illnesses as well as trauma.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Internal haemorrhage can result from blunt/penetrating trauma or acute/chronic medical illnesses."
+  },
+  {
+    "id": 83,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A victim with a nosebleed that does not stop in a short time should be transferred to the hospital.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "If nose bleeding does not stop in a short time, the victim should be transferred to the hospital."
+  },
+  {
+    "id": 84,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Any changes in an internal bleeding victim's condition must be reported to hospital personnel.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "First aiders must report any changes in the victim's condition to hospital personnel."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has severe bleeding from the palm and fingers. Which pair of arteries can be compressed together?",
+    "options": [
+      "Temporal and facial",
+      "Radial and ulnar",
+      "Carotid and subclavian",
+      "Femoral and brachial"
+    ],
+    "answer": 1,
+    "explanation_en": "The radial artery controls hand/finger bleeding and is used in conjunction with the ulnar artery."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which finding confirms that an applied tourniquet is tight enough?",
+    "options": [
+      "Skin below turns warm and pink",
+      "Pulse below tourniquet is absent",
+      "Victim complains of mild thirst",
+      "Blood continues to ooze slowly"
+    ],
+    "answer": 1,
+    "explanation_en": "The tourniquet must be tightened until bleeding is controlled and the pulse below the tourniquet cannot be felt."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which bleeding scenario best illustrates venous haemorrhage?",
+    "options": [
+      "Bright red blood spurting with pulse",
+      "Dark red blood flowing steadily",
+      "Light pink oozing from a scrape",
+      "Hidden swelling inside the abdomen"
+    ],
+    "answer": 1,
+    "explanation_en": "Venous bleeding presents as a steady flow of dark red blood."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A child loses 500 mL of blood after an accident. How is this classified according to the lecture?",
+    "options": [
+      "Harmless minor blood loss",
+      "Very dangerous blood loss",
+      "Normal circulating blood volume",
+      "Expected loss for capillary cut"
+    ],
+    "answer": 1,
+    "explanation_en": "The loss of 500 milliliters of blood in a child is very dangerous."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient vomits blood after blunt abdominal trauma. Which term documents this symptom?",
+    "options": [
+      "Hemoptysis",
+      "Hematemesis",
+      "Hematuria",
+      "Melena"
+    ],
+    "answer": 1,
+    "explanation_en": "Hematemesis is vomiting of blood and is a sign of internal bleeding."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient coughs up blood after a chest injury. Which term documents this symptom?",
+    "options": [
+      "Hematemesis",
+      "Hemoptysis",
+      "Epistaxis",
+      "Melena"
+    ],
+    "answer": 1,
+    "explanation_en": "Hemoptysis is coughing up of blood and indicates possible internal bleeding."
+  },
+  {
+    "id": 91,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which physiological sequence happens when bleeding is left uncontrolled?",
+    "options": [
+      "Increased venous return and high pressure",
+      "Reduced venous return and shock risk",
+      "Slower pulse and warm dry skin",
+      "Improved oxygen supply to body cells"
+    ],
+    "answer": 1,
+    "explanation_en": "Severe blood loss causes a consequent reduction in venous return and leads to shock."
+  },
+  {
+    "id": 92,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "In what order should external bleeding control methods be escalated?",
+    "options": [
+      "Tourniquet, elevation, pressure point, direct",
+      "Direct pressure, elevation, pressure point, tourniquet",
+      "Elevation, tourniquet, direct pressure, pressure point",
+      "Pressure point, direct pressure, tourniquet, elevation"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture sequence is: 1. Direct pressure, 2. Elevation, 3. Pressure point, 4. Tourniquet."
+  },
+  {
+    "id": 93,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Where should a patient with signs and symptoms of shock from internal bleeding be taken?",
+    "options": [
+      "Sent home to rest quietly",
+      "Given immediate hospital transport",
+      "Seated in a warm waiting room",
+      "Told to drink oral fluids slowly"
+    ],
+    "answer": 1,
+    "explanation_en": "Provide immediate transport for patients with signs and symptoms of shock."
+  },
+  {
+    "id": 94,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which action is performed immediately after calling for emergency services in internal bleeding?",
+    "options": [
+      "Give warm fluids by mouth",
+      "Perform the Primary Survey",
+      "Apply a tourniquet to arm",
+      "Massage the injured abdomen"
+    ],
+    "answer": 1,
+    "explanation_en": "After calling for emergency, the next step listed is to perform the Primary Survey."
+  },
+  {
+    "id": 95,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why is capillary bleeding typically easier to control than arterial bleeding?",
+    "options": [
+      "It comes from high-pressure vessels",
+      "It is slow oozing from minor cuts",
+      "It flows from deep internal cavities",
+      "It requires immediate carotid pressure"
+    ],
+    "answer": 1,
+    "explanation_en": "Capillary bleeding is oozing from minor cuts, abrasions, and scratches and is controlled by basic first aid."
+  },
+  {
+    "id": 96,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two anatomical locations are protected by compressing the subclavian artery?",
+    "options": [
+      "Forehead and lower jaw",
+      "Arm and upper shoulder",
+      "Lower leg and foot",
+      "Palm and fingertips"
+    ],
+    "answer": 1,
+    "explanation_en": "The subclavian artery controls bleeding of the arm and upper shoulder."
+  },
+  {
+    "id": 97,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which part of the nose should be pinched during first aid for epistaxis?",
+    "options": [
+      "The upper bony bridge",
+      "The soft part of nose",
+      "The area above eyebrows",
+      "The tip of the chin"
+    ],
+    "answer": 1,
+    "explanation_en": "First aid for nosebleed requires pinching the soft part of the nose."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Vaginal bleeding is listed among the possible signs and symptoms of internal bleeding.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 lists vaginal bleeding among the signs and symptoms of internal bleeding."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A tourniquet should touch the edges of the open wound to maximize direct compression.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Place the tourniquet between the heart and the wound, NOT touching the wound edges."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Direct pressure and elevation should be used before resorting to a tourniquet.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "A tourniquet is used only when direct pressure, elevation, and pressure point fail to stop life-threatening bleeding."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the role of circulating blood for body cells?",
+    "options": [
+      "Supplying oxygen and nutrients",
+      "Removing solid food waste",
+      "Producing bone marrow tissue",
+      "Blocking all nerve impulses"
+    ],
+    "answer": 0,
+    "explanation_en": "Body cells are supplied with oxygen and nutrients via the bloodstream."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of minor bleeding?",
+    "options": [
+      "Superficial bruising",
+      "Complete amputation",
+      "Massive arterial bleed",
+      "Deep chest trauma"
+    ],
+    "answer": 0,
+    "explanation_en": "Internal bleeding can range from minor superficial bruising to massive bleeds."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of severe external bleeding cause?",
+    "options": [
+      "Deep cuts and amputations",
+      "Small superficial scratches",
+      "Mild nasal sneezing",
+      "Minor skin bruising"
+    ],
+    "answer": 0,
+    "explanation_en": "Causes of bleeding range from small cuts and abrasions to deep cuts and amputations."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which type of blood vessel carries oxygenated blood away from the heart?",
+    "options": [
+      "Veins",
+      "Arteries",
+      "Capillaries",
+      "Lymphatics"
+    ],
+    "answer": 1,
+    "explanation_en": "Arteries carry oxygenated blood away from the heart."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which bleeding type is characterized by bright red spurting blood?",
+    "options": [
+      "Arterial",
+      "Venous",
+      "Capillary",
+      "Internal"
+    ],
+    "answer": 0,
+    "explanation_en": "Arterial bleeding is bright red and spurts with each heartbeat."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the color of venous blood?",
+    "options": [
+      "Bright red",
+      "Dark red",
+      "Pale yellow",
+      "Clear pink"
+    ],
+    "answer": 1,
+    "explanation_en": "Venous bleeding has a dark red color."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What should you do to reassure a casualty with a nosebleed?",
+    "options": [
+      "Calm and reassure the victim",
+      "Tell them they are in danger",
+      "Leave them alone to rest",
+      "Ask them to shout loudly"
+    ],
+    "answer": 0,
+    "explanation_en": "The first step in nosebleed first aid is to reassure the victim."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which item is applied to the nose and cheeks during a nosebleed?",
+    "options": [
+      "A hot towel",
+      "An ice bag",
+      "A tourniquet",
+      "A tight wire"
+    ],
+    "answer": 1,
+    "explanation_en": "Apply an ice bag to the nose and cheeks to constrict blood vessels and stop bleeding."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which sign of external bleeding relates to the victim's fluid need?",
+    "options": [
+      "Thirst",
+      "Hunger",
+      "Sleepiness",
+      "Itching"
+    ],
+    "answer": 0,
+    "explanation_en": "Thirst is a listed sign and symptom of external bleeding/hemorrhage."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which sign of external bleeding relates to the victim's mental state?",
+    "options": [
+      "Restlessness",
+      "Deep sleep",
+      "Calm smiling",
+      "Normal alertness"
+    ],
+    "answer": 0,
+    "explanation_en": "Restlessness and decreased level of consciousness are signs of external bleeding."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which artery is located at the thigh for lower limb bleeding control?",
+    "options": [
+      "Brachial",
+      "Femoral",
+      "Radial",
+      "Temporal"
+    ],
+    "answer": 1,
+    "explanation_en": "Femoral artery compression controls bleeding of the lower limb."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How should a patient with an applied tourniquet be transported?",
+    "options": [
+      "Slowly by walking",
+      "To hospital immediately",
+      "Next morning by bus",
+      "After removing tourniquet"
+    ],
+    "answer": 1,
+    "explanation_en": "Transport the patient with a tourniquet to a hospital as soon as possible."
+  },
+  {
+    "id": 113,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Direct pressure is applied with a clean covering such as thick gauze.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Apply hard, firm direct pressure with a clean covering such as large, thick gauze or clean material."
+  },
+  {
+    "id": 114,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A tourniquet should be placed directly on top of the wound.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The tourniquet must be placed between the heart and the wound, not touching the wound edges."
+  },
+  {
+    "id": 115,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A victim of internal bleeding should be reassured during first aid.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "First aid for internal bleeding includes reassuring the casualty."
+  },
+  {
+    "id": 116,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "External bleeding can be seen coming from a wound.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "External bleeding is defined as obvious bleeding that can be seen coming from a wound."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which lecture outline topic directly precedes 'Types of external bleeding'?",
+    "options": [
+      "First aids for bleeding",
+      "Signs and symptoms",
+      "First aids for external bleeding",
+      "Definition of bleeding"
+    ],
+    "answer": 0,
+    "explanation_en": "In the outlines, item 4 is 'First aids for bleeding' and item 5 is 'Types of external bleeding'."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Where does blood flow in internal haemorrhage?",
+    "options": [
+      "Outside onto the skin",
+      "Into cavity, organ, or tissues",
+      "Out through a deep cut",
+      "Directly onto sterile gauze"
+    ],
+    "answer": 1,
+    "explanation_en": "Internal haemorrhage is bleeding that flows into a body cavity, an organ, or between tissues."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is NOT listed as a sign of internal bleeding?",
+    "options": [
+      "Hematemesis",
+      "Hematuria",
+      "Melena",
+      "Fever"
+    ],
+    "answer": 3,
+    "explanation_en": "Slide 9 lists tenderness/swelling, hematemesis, hematuria, melena, hemoptysis, epistaxis, vaginal bleeding, and shock."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "In internal bleeding, what is the purpose of raising the casualty's legs?",
+    "options": [
+      "To stop external oozing",
+      "To help manage shock",
+      "To cool the lower limbs",
+      "To immobilize the spine"
+    ],
+    "answer": 1,
+    "explanation_en": "Laying the casualty down and raising the legs above heart level helps manage shock if no fractures/spinal injury exist."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What triggers a nosebleed inside the nostrils?",
+    "options": [
+      "Rupture of tiny blood vessels",
+      "Blockage of the nasal bone",
+      "Swelling of the vocal cords",
+      "Excess mucus production"
+    ],
+    "answer": 0,
+    "explanation_en": "Nosebleeds occur when tiny blood vessels rupture inside the nostrils."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which type of bleeding is most likely caused by minor cuts, abrasions, and scratches?",
+    "options": [
+      "Arterial bleeding",
+      "Venous bleeding",
+      "Capillary bleeding",
+      "Internal haemorrhage"
+    ],
+    "answer": 2,
+    "explanation_en": "Capillary bleeding is oozing of blood from minor cuts, abrasions, and scratches."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Why does arterial bleeding require immediate attention?",
+    "options": [
+      "It is severe and hard to control",
+      "It stops on its own slowly",
+      "It carries a high infection risk",
+      "It is always dark in color"
+    ],
+    "answer": 0,
+    "explanation_en": "Arterial bleeding is severe and hard to control, so it requires immediate attention."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which vital sign change is associated with external haemorrhage?",
+    "options": [
+      "Slow strong pulse",
+      "Weak rapid pulse",
+      "High blood pressure",
+      "Deep slow breathing"
+    ],
+    "answer": 1,
+    "explanation_en": "External bleeding/hemorrhage causes a weak, rapid pulse, dropped blood pressure, and shallow respiration."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What kind of pressure should be applied in direct pressure control?",
+    "options": [
+      "Light gentle pressure",
+      "Hard firm pressure",
+      "Brief tapping pressure",
+      "Intermittent soft pressure"
+    ],
+    "answer": 1,
+    "explanation_en": "Apply hard, firm direct pressure to the wound site."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "To what level should an injured bleeding limb be elevated?",
+    "options": [
+      "Below the waist level",
+      "Above the heart level",
+      "Flat on the floor",
+      "Above the nose level"
+    ],
+    "answer": 1,
+    "explanation_en": "Elevate the injured area above the level of the heart with direct pressure."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pressure point is labeled 'E' in the lecture diagram?",
+    "options": [
+      "Brachial",
+      "Femoral",
+      "Radial",
+      "Temporal"
+    ],
+    "answer": 0,
+    "explanation_en": "In slide 29, the pressure points are A. Temporal, B. Facial, C. Carotid, D. Subclavian, E. Brachial, F. Radial and Ulnar, G. Femoral."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pressure point is labeled 'G' in the lecture diagram?",
+    "options": [
+      "Brachial",
+      "Femoral",
+      "Carotid",
+      "Facial"
+    ],
+    "answer": 1,
+    "explanation_en": "In slide 29, G is the Femoral pressure point."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pressure point is labeled 'F' in the lecture diagram?",
+    "options": [
+      "Temporal and facial",
+      "Radial and ulnar",
+      "Carotid and subclavian",
+      "Brachial and femoral"
+    ],
+    "answer": 1,
+    "explanation_en": "In slide 29, F is Radial and Ulnar."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the consequence of not checking the pulse after applying a pressure bandage?",
+    "options": [
+      "Interrupted circulation may go unnoticed",
+      "The dressing may become dry",
+      "The wound may stop hurting",
+      "Blood pressure will rise sharply"
+    ],
+    "answer": 0,
+    "explanation_en": "Checking the pulse ensures circulation is not interrupted by the pressure bandage."
+  },
+  {
+    "id": 131,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The temporal artery pressure point is labeled 'A' in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "In slide 29, A is the Temporal pressure point."
+  },
+  {
+    "id": 132,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The carotid artery pressure point is labeled 'B' in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "In slide 29, B is Facial and C is Carotid."
+  },
+  {
+    "id": 133,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The subclavian artery pressure point is labeled 'D' in the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "In slide 29, D is the Subclavian pressure point."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has a bleeding wound on the forearm. Where is the brachial pressure point located relative to it?",
+    "options": [
+      "Just above the wound",
+      "Just below the wound",
+      "Directly on the wrist",
+      "On the opposite arm"
+    ],
+    "answer": 0,
+    "explanation_en": "The pressure point used is always just above the wound (between the heart and the wound)."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A casualty has a deep cut on the hand. Direct pressure slows it slightly. Which artery pairs can be compressed?",
+    "options": [
+      "Temporal and facial",
+      "Radial and ulnar",
+      "Femoral and carotid",
+      "Subclavian and temporal"
+    ],
+    "answer": 1,
+    "explanation_en": "Radial artery compression is used in conjunction with the ulnar artery to control hand bleeding."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A victim of a car crash has abdominal tenderness, cold clammy skin, and weak rapid pulse without external cuts. What is the priority suspicion?",
+    "options": [
+      "Capillary bleeding",
+      "Internal haemorrhage",
+      "Minor nosebleed",
+      "Superficial abrasion"
+    ],
+    "answer": 1,
+    "explanation_en": "Tenderness/swelling without obvious external flow plus shock signs indicate internal haemorrhage."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why must a first aider perform cervical immobilization while maintaining the airway in trauma-related internal bleeding?",
+    "options": [
+      "To prevent possible spinal injury",
+      "To stop bleeding from the nose",
+      "To increase blood flow to legs",
+      "To speed up chest compressions"
+    ],
+    "answer": 0,
+    "explanation_en": "Maintaining the airway with cervical immobilization is essential in trauma to protect the spine."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the correct sequence of actions for a nosebleed that persists after initial pinching?",
+    "options": [
+      "Tilt head back, blow nose, go home",
+      "Hold 2x10 min, apply ice, transport",
+      "Remove clots, pack with wire, walk",
+      "Give hot drink, lie flat, wait"
+    ],
+    "answer": 1,
+    "explanation_en": "Hold for an additional 2 times of 10 minutes, apply an ice bag, and transfer to hospital if it continues."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor directly explains why elevation slows external bleeding?",
+    "options": [
+      "Gravity reduces local blood pressure",
+      "Cold air constricts deep arteries",
+      "Tight bandaging stops venous return",
+      "Pressure increases on bone surface"
+    ],
+    "answer": 0,
+    "explanation_en": "The force of gravity reduces the blood pressure at the wound site so it can slow bleeding."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which complication is specific to damaged veins when bleeding is not controlled quickly?",
+    "options": [
+      "Air embolus",
+      "Bone fracture",
+      "Nerve numbness",
+      "High fever"
+    ],
+    "answer": 0,
+    "explanation_en": "Danger of an air embolus (air bubble) arises from air being sucked into a damaged vein."
+  },
+  {
+    "id": 141,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the proper placement rule for a tourniquet on a bleeding extremity?",
+    "options": [
+      "Between heart and wound, not touching edges",
+      "Directly over wound edges for firmness",
+      "Below wound to catch dripping blood",
+      "Wrapped once with strong metal wire"
+    ],
+    "answer": 0,
+    "explanation_en": "Place the tourniquet between the heart and the wound without touching the wound edges."
+  },
+  {
+    "id": 142,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "After tightening a tourniquet with a stick, what two actions secure and document it?",
+    "options": [
+      "Cover with coat and remove stick",
+      "Tie cloth tails and attach note",
+      "Loosen every 5 minutes and ice",
+      "Wash wound and give oral water"
+    ],
+    "answer": 1,
+    "explanation_en": "Wrap the cloth tails around the stick and tie in place; attach a note with location and time of application."
+  },
+  {
+    "id": 143,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has severe bleeding from an accidental partial leg amputation. Direct pressure fails. What is indicated?",
+    "options": [
+      "Apply a tourniquet above wound",
+      "Elevate leg without pressure",
+      "Apply ice bag to knee",
+      "Give water by mouth"
+    ],
+    "answer": 0,
+    "explanation_en": "A tourniquet is commonly used when partial or complete accidental amputation occurs and other methods fail."
+  },
+  {
+    "id": 144,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why should a tourniquet NOT be covered with clothing?",
+    "options": [
+      "So it remains visible to responders",
+      "To keep the wound dry and cool",
+      "To prevent infection from fabric",
+      "To allow easy air circulation"
+    ],
+    "answer": 0,
+    "explanation_en": "Do not cover the tourniquet with clothes so emergency personnel can immediately see it."
+  },
+  {
+    "id": 145,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which finding tells you a pressure point is being compressed correctly?",
+    "options": [
+      "Numbness on the injured area",
+      "Warmth on the injured area",
+      "Redness on the injured area",
+      "Swelling above the pressure point"
+    ],
+    "answer": 0,
+    "explanation_en": "When correct pressure point compression is done, numbness will be felt on the injured area."
+  },
+  {
+    "id": 146,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "How much total blood volume does an average adult lose before the loss is classified as very dangerous?",
+    "options": [
+      "About 16% to 20% (1 liter)",
+      "About 5% (250 milliliters)",
+      "About 50% (3 liters)",
+      "About 80% (4.5 liters)"
+    ],
+    "answer": 0,
+    "explanation_en": "Average adult blood volume is 5–6 liters; losing 1 liter (roughly 16–20%) is very dangerous."
+  },
+  {
+    "id": 147,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which lecture note highlights the difference in danger between internal and external bleeding?",
+    "options": [
+      "Internal has higher morbidity and mortality",
+      "External always causes immediate death",
+      "Internal rarely needs hospital transport",
+      "External cannot be stopped with pressure"
+    ],
+    "answer": 0,
+    "explanation_en": "Internal bleeding is associated with higher morbidity and mortality than external bleeding."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The first aider may loosen a tourniquet after 15 minutes even without emergency personnel advice.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Do not loosen the tourniquet unless emergency personnel advise doing so."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Direct pressure and elevation can be used together simultaneously to control external bleeding.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Elevation of the injured area above heart level is performed with direct pressure unless it causes additional pain."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A note indicating the tourniquet location and time applied should be placed in an obvious spot on the victim's clothing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Indicate in a note the location of the tourniquet and the time it was applied and attach it to the victim's clothing in an obvious place."
   }
 ]
