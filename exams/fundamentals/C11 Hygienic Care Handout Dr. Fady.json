@@ -2,631 +2,2041 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which of the following best defines hygiene?",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the lecturer on the C11 Hygienic Care handout?",
     "options": [
-      "A series of practices performed to maintain health and prevent the spread of diseases",
-      "A medical treatment prescribed exclusively for dermatological conditions",
-      "A surgical technique used to sterilize open wounds",
-      "A physical therapy routine designed to restore joint mobility"
+      "Dr. Fady Magdy Fathy",
+      "Amira Heyday",
+      "Dr. Mona Ali",
+      "Asmaa Ahmed"
     ],
     "answer": 0,
-    "explanation_en": "Hygiene is defined as a series of practices performed to maintain health and prevent the spread of diseases."
+    "explanation_en": "Page 1 lists Dr. Fady Magdy Fathy."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "What are the three primary outcomes ensured by personal hygiene care?",
+    "difficulty": "easy",
+    "question_en": "Which academic year is printed on the C11 handout?",
     "options": [
-      "Nutrition, hydration, and rest",
-      "Cleanliness, comfort, and infection prevention",
-      "Diagnosis, treatment, and rehabilitation",
-      "Mobility, sensation, and temperature regulation"
+      "2026/2027",
+      "2024/2025",
+      "2025/2026",
+      "2027/2028"
     ],
-    "answer": 1,
-    "explanation_en": "Personal hygiene care ensures patient cleanliness and comfort and helps prevent infection."
+    "answer": 0,
+    "explanation_en": "Page 1 lists Academic Year 2026/2027."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a purpose of nurse-provided hygiene?",
+    "difficulty": "easy",
+    "question_en": "How many pages are in the C11 Hygienic Care handout?",
     "options": [
-      "To clean the patient's skin",
-      "To assess the patient's physical condition",
-      "To increase circulation",
-      "To prescribe topical antibiotics"
+      "11 pages",
+      "9 pages",
+      "15 pages",
+      "20 pages"
     ],
-    "answer": 3,
-    "explanation_en": "The purposes of nurse-provided hygiene are to clean the skin, assess physical condition, increase circulation, and provide comfort."
+    "answer": 0,
+    "explanation_en": "Footers run from Page 2 of 11 to Page 11 of 11."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "A patient who cannot perform any hygiene care and relies on the nurse to provide all of it is classified as:",
+    "difficulty": "easy",
+    "question_en": "What is the core definition of hygiene in Section 2?",
     "options": [
-      "Independent",
-      "Partial dependent",
-      "Total dependent",
-      "Ambulatory"
+      "Health/disease control",
+      "Surgery preparation",
+      "Medication dosing",
+      "Radiology imaging"
     ],
-    "answer": 2,
-    "explanation_en": "A total dependent patient cannot perform hygiene care, so the nurse provides all of it."
+    "answer": 0,
+    "explanation_en": "Hygiene is a series of practices performed to maintain health and prevent disease spread."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which functional level describes a patient who performs part of their hygiene care while the nurse completes the rest?",
+    "difficulty": "easy",
+    "question_en": "Which functional level means the nurse provides all care?",
     "options": [
       "Total dependent",
       "Partial dependent",
       "Independent",
-      "Unassisted"
+      "Ambulatory only"
     ],
-    "answer": 1,
-    "explanation_en": "In the partial dependent functional level, the patient and nurse share the hygiene care."
+    "answer": 0,
+    "explanation_en": "Total dependent patients cannot perform hygiene care; the nurse provides all of it."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which functional level requires the least amount of nurse involvement?",
+    "difficulty": "easy",
+    "question_en": "Which functional level means nurse and patient share care?",
     "options": [
-      "Total dependent",
       "Partial dependent",
+      "Total dependent",
       "Independent",
-      "Assisted dependent"
+      "Bedbound only"
     ],
-    "answer": 2,
-    "explanation_en": "An independent patient performs their own hygiene care without nurse assistance, requiring the least nurse involvement."
+    "answer": 0,
+    "explanation_en": "Partial dependent patients perform part of the care; the nurse completes the rest."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Beliefs about bathing, modesty, and who may provide care are examples of which factor affecting personal hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which functional level means no nurse assistance is needed?",
     "options": [
-      "Developmental stage",
-      "Cultural / religious beliefs",
-      "Mobility",
-      "Physical illness"
+      "Independent",
+      "Total dependent",
+      "Partial dependent",
+      "Therapeutic"
     ],
-    "answer": 1,
-    "explanation_en": "Cultural and religious factors include beliefs about bathing, modesty, and who may provide care."
+    "answer": 0,
+    "explanation_en": "Independent patients perform hygiene care without nurse assistance."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "How does the developmental stage factor influence personal hygiene?",
+    "difficulty": "easy",
+    "question_en": "Which factor is NOT one of the 6 factors in Figure 2?",
     "options": [
-      "It determines the patient's preferred brand of soap",
-      "Infants and older adults need different levels of assistance",
-      "It restricts bathing to once a week",
-      "It only affects patients with skeletal impairments"
+      "Blood pressure",
+      "Cultural/religious",
+      "Developmental",
+      "Personal choice"
     ],
-    "answer": 1,
-    "explanation_en": "Developmental stage affects hygiene because infants and older adults require different levels of assistance."
+    "answer": 0,
+    "explanation_en": "Figure 2 lists cultural/religious, developmental, mobility, emotional, physical illness, personal preference."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Low mood reducing a patient's motivation for self-care is an example of which factor?",
+    "difficulty": "easy",
+    "question_en": "How many body areas are shown in Figure 3?",
     "options": [
-      "Emotional factor",
-      "Cultural factor",
-      "Personal preference",
-      "Developmental stage"
+      "10 areas",
+      "6 areas",
+      "8 areas",
+      "12 areas"
     ],
     "answer": 0,
-    "explanation_en": "Emotional factors, such as low mood, can reduce a patient's motivation to perform self-care."
+    "explanation_en": "Skin, hair, eyes, ears, nose, mouth, teeth, nails, feet, perineal area."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Pain or fatigue limiting a patient's ability to perform hygiene is classified under which factor?",
+    "difficulty": "easy",
+    "question_en": "How many etiologies of self-care deficit are in Figure 4?",
     "options": [
-      "Personal preference",
-      "Cultural / religious",
-      "Physical illness",
-      "Emotional"
+      "6 causes",
+      "4 causes",
+      "5 causes",
+      "8 causes"
     ],
-    "answer": 2,
-    "explanation_en": "Physical illness causes symptoms like pain or fatigue that can limit the ability to perform hygiene."
+    "answer": 0,
+    "explanation_en": "Visual, activity intolerance/weakness, pain/discomfort, mental, therapeutic, skeletal."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Preferred timing, products, and routines are examples of which factor affecting personal hygiene?",
+    "difficulty": "easy",
+    "question_en": "What is the definition of skin in Section 8?",
     "options": [
-      "Mobility",
-      "Personal preference",
-      "Developmental stage",
-      "Emotional"
+      "Largest body organ",
+      "Smallest gland",
+      "Hollow muscle",
+      "Connective bone"
     ],
-    "answer": 1,
-    "explanation_en": "Personal preference encompasses a patient's preferred timing, products, and hygiene routines."
+    "answer": 0,
+    "explanation_en": "The skin is the largest organ of the body and covers all of its surface."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Which of the following is NOT one of the ten body areas included in hygiene care?",
+    "difficulty": "easy",
+    "question_en": "Which function is NOT listed in Figure 5 for skin?",
     "options": [
-      "Perineal area",
-      "Nails",
-      "Internal organs",
-      "Ears"
+      "Fat digestion",
+      "Protection",
+      "Sensation",
+      "Vitamin making"
     ],
-    "answer": 2,
-    "explanation_en": "The ten areas of hygiene care are skin, hair, eyes, ears, nose, mouth, teeth, nails, feet, and the perineal area."
+    "answer": 0,
+    "explanation_en": "Figure 5 lists protection, sensation, fluid balance, temperature regulation, vitamin production, immune response."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "When a patient is unable to perform some or all hygiene activities, this condition is termed:",
+    "difficulty": "easy",
+    "question_en": "How many risk factors appear in Figure 6 (Skin problems)?",
     "options": [
-      "Altered venous circulation",
-      "Self-care deficit",
-      "Independent functioning",
-      "Therapeutic bath"
+      "8 factors",
+      "5 factors",
+      "6 factors",
+      "10 factors"
     ],
-    "answer": 1,
-    "explanation_en": "A self-care deficit exists when a patient cannot perform some or all hygiene activities and requires nurse assistance."
+    "answer": 0,
+    "explanation_en": "Altered LOC, nutrition, immobility, dehydration, sensation, secretions, devices/casts/restraints, venous circulation."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "Which of the following is a listed etiology (cause) of self-care deficit?",
+    "difficulty": "easy",
+    "question_en": "Which direction of bath strokes promotes venous return?",
     "options": [
-      "Skeletal impairment",
-      "Excessive hydration",
-      "Personal preference",
-      "High motivation"
+      "Distal to proximal",
+      "Proximal to distal",
+      "Circular only",
+      "Superior to inferior"
     ],
     "answer": 0,
-    "explanation_en": "Skeletal impairment is one of the six common etiologies of self-care deficit listed in the handout."
+    "explanation_en": "Distal to proximal strokes move from farthest limb point toward trunk."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "Which set correctly lists three common etiologies of self-care deficit?",
+    "difficulty": "easy",
+    "question_en": "Which bath usually requires a doctor's order?",
     "options": [
-      "Visual impairment, pain or discomfort, therapeutic procedures",
-      "Hair color, eye color, height",
-      "Cultural beliefs, vitamin production, fluid balance",
-      "Shower chair, warm water, privacy"
+      "Therapeutic bath",
+      "Complete bed bath",
+      "Partial bath",
+      "Shower bath"
     ],
     "answer": 0,
-    "explanation_en": "The etiologies include visual impairment, activity intolerance or weakness, pain or discomfort, mental impairment, therapeutic procedures, and skeletal impairment."
+    "explanation_en": "A therapeutic bath is used for treatment and usually requires a doctor's order."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "What is the first nursing implication when managing a patient with a self-care deficit?",
+    "difficulty": "easy",
+    "question_en": "How many guidelines are listed in Section 13?",
     "options": [
-      "Automatically perform all care without asking the patient",
-      "Identify the cause of the deficit, determine the functional level, and provide needed assistance",
-      "Discontinue all bathing activities until discharge",
-      "Order a therapeutic bath immediately"
+      "4 guidelines",
+      "3 guidelines",
+      "5 guidelines",
+      "6 guidelines"
     ],
-    "answer": 1,
-    "explanation_en": "Nurses should identify the cause of the deficit, determine the patient's functional level, and provide the amount of assistance needed."
+    "answer": 0,
+    "explanation_en": "Provide privacy, maintain safety, maintain warmth, promote independence."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "Which organ is defined as the largest organ of the body, covering all of its surface?",
+    "difficulty": "easy",
+    "question_en": "Which reference author pair wrote the skin barrier citation?",
     "options": [
-      "The liver",
-      "The lungs",
-      "The skin",
-      "The brain"
+      "Proksch et al.",
+      "Potter et al.",
+      "Haesler et al.",
+      "Sehulster et al."
     ],
-    "answer": 2,
-    "explanation_en": "The skin is the largest organ of the body and covers all of its surface."
+    "answer": 0,
+    "explanation_en": "Proksch et al. (2008) is cited on page 7 and page 11."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "How does the skin perform its protection function?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #1?",
     "options": [
-      "By pumping blood to the extremities",
-      "By acting as a barrier unless there is a break in it",
-      "By producing red blood cells",
-      "By absorbing nutrients from food"
+      "A (Health/spread)",
+      "B (Nurses only)",
+      "C (Skin disease)",
+      "D (Doctor bath)"
     ],
-    "answer": 1,
-    "explanation_en": "The skin protects the body unless there is a break in the skin barrier, which allows harmful substances and microorganisms to enter."
+    "answer": 0,
+    "explanation_en": "Answer key on page 11 gives 1-A."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Which stimuli are detected by the sensation function of the skin?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #2?",
     "options": [
-      "Light waves and sound frequencies",
-      "Temperature, pain, light touch, and pressure or heavy touch",
-      "Taste and smell",
-      "Blood glucose and oxygen levels"
+      "B (Partial dep)",
+      "A (Independent)",
+      "C (Total dep)",
+      "D (Ambulatory)"
     ],
-    "answer": 1,
-    "explanation_en": "The skin detects temperature, pain, light touch, and pressure or heavy touch."
+    "answer": 0,
+    "explanation_en": "Answer key on page 11 gives 2-B."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "Which of the following is NOT a function of the skin?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #3?",
     "options": [
-      "Fluid balance",
-      "Temperature regulation",
-      "Vitamin production",
-      "Digestion of proteins"
+      "D (Hair color)",
+      "A (Cultural)",
+      "B (Developmental)",
+      "C (Mobility)"
     ],
-    "answer": 3,
-    "explanation_en": "Skin functions include protection, sensation, fluid balance, temperature regulation, vitamin production, and immune response."
+    "answer": 0,
+    "explanation_en": "Answer key on page 11 gives 3-D."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which of the following patients is at increased risk for skin problems?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #4?",
     "options": [
-      "A patient with full mobility and normal nutrition",
-      "A patient with altered level of consciousness",
-      "A patient who showers independently daily",
-      "A patient with intact sensation and normal circulation"
+      "A (Vitamin prod)",
+      "B (Fat digest)",
+      "C (Clotting)",
+      "D (O2 transport)"
     ],
-    "answer": 1,
-    "explanation_en": "Patients with an altered level of consciousness are at risk for skin problems."
+    "answer": 0,
+    "explanation_en": "Answer key on page 11 gives 4-A."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "Which combination represents patients at risk for skin problems?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #5?",
     "options": [
-      "Dehydration, immobility, and secretions on skin",
-      "Normal weight, high fluid intake, and ambulation",
-      "Intact skin barrier, normal sensation, and good hygiene",
-      "Independent level, personal preference, and warm water"
+      "C (Circulation)",
+      "A (Sterilize)",
+      "B (Cool body)",
+      "D (No privacy)"
     ],
     "answer": 0,
-    "explanation_en": "Risk factors for skin problems include dehydration, immobility, secretions on skin, altered nutrition, altered sensation, altered LOC, devices/casts/restraints, and altered venous circulation."
+    "explanation_en": "Answer key on page 11 gives 5-C."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "Devices, casts, and restraints put patients at risk for which condition?",
+    "difficulty": "easy",
+    "question_en": "Which answer matches Check Your Understanding #6?",
     "options": [
-      "Skin problems and pressure injuries",
-      "Improved self-image",
-      "Increased vitamin production",
-      "Enhanced mobility"
+      "D (Therapeutic)",
+      "A (Complete bed)",
+      "B (Self-help)",
+      "C (Partial bath)"
     ],
     "answer": 0,
-    "explanation_en": "Devices, casts, and restraints are identified as risk factors for skin problems and are linked to pressure injury risk."
+    "explanation_en": "Answer key on page 11 gives 6-D."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "How does cleansing the skin during a bath help the patient?",
+    "difficulty": "easy",
+    "question_en": "Which purpose is in Section 3 (Nurse-provided hygiene)?",
     "options": [
-      "It removes perspiration and bacteria, minimizing irritation and infection risk",
-      "It permanently eliminates all microorganisms from the body",
-      "It lowers the patient's core body temperature dangerously",
-      "It prevents the need for skin assessment"
+      "Assess status",
+      "Prescribe drugs",
+      "Perform surgery",
+      "Order labs"
     ],
     "answer": 0,
-    "explanation_en": "Bathing removes perspiration and bacteria, which minimizes skin irritation and reduces the chance of infection."
+    "explanation_en": "Section 3 lists cleaning skin, assessing physical condition, increasing circulation, comfort."
   },
   {
     "id": 25,
     "type": "mcq",
-    "question_en": "In which direction should gentle strokes be applied during a bath to increase circulation and promote venous return?",
+    "difficulty": "easy",
+    "question_en": "Which area is included in Figure 3 hygiene care?",
     "options": [
-      "Proximal to distal",
-      "Distal to proximal",
-      "Circular over joints only",
-      "From the head straight to the toes"
+      "Perineal area",
+      "Liver lobe",
+      "Coronary bed",
+      "Retinal vein"
     ],
-    "answer": 1,
-    "explanation_en": "Strokes directed from distal to proximal (farthest from the trunk toward the trunk) promote venous return and stimulate circulation."
+    "answer": 0,
+    "explanation_en": "Figure 3 includes perineal area."
   },
   {
     "id": 26,
     "type": "mcq",
-    "question_en": "Which purpose of bathing promotes a feeling of being refreshed and relaxed?",
+    "difficulty": "easy",
+    "question_en": "Which etiology is in Figure 4 self-care deficit?",
     "options": [
-      "Cleansing the skin",
-      "Stimulation of circulation",
-      "Improving self-image",
-      "Fluid balance"
+      "Skeletal limit",
+      "High literacy",
+      "Good sleep",
+      "Normal BMI"
     ],
-    "answer": 2,
-    "explanation_en": "Improving self-image is achieved by promoting a feeling of being refreshed and relaxed."
+    "answer": 0,
+    "explanation_en": "Figure 4 includes skeletal impairment."
   },
   {
     "id": 27,
     "type": "mcq",
-    "question_en": "Which of the following is a piece of patient information assessed during bathing?",
+    "difficulty": "easy",
+    "question_en": "Which bath is for ambulatory patients with minimal help?",
     "options": [
-      "Skin turgor",
-      "Blood type",
-      "Electrocardiogram rhythm",
-      "Chest X-ray results"
+      "Shower",
+      "Complete bed",
+      "Therapeutic",
+      "Total soak"
     ],
     "answer": 0,
-    "explanation_en": "During bathing, the nurse assesses patient information such as history, relationships, weight loss or gain, and skin turgor."
+    "explanation_en": "Section 12 describes shower for ambulatory patients with minimal help."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Which observation should a nurse specifically look for while bathing a patient?",
+    "difficulty": "easy",
+    "question_en": "Which bath is easiest for bathing and rinsing vs bed?",
     "options": [
-      "Pain on movement, level of consciousness, injuries, and scars",
-      "Favorite television programs",
-      "Previous hospital billing statements",
-      "Dietary fiber intake"
+      "Tub bath",
+      "Complete bed",
+      "Partial bath",
+      "Sponge wipe"
     ],
     "answer": 0,
-    "explanation_en": "Observations during the bath include pain on movement, level of consciousness, injuries, and scars."
+    "explanation_en": "Section 12 states tub bath is much easier for bathing and rinsing than bed."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "Which type of cleansing bath involves the nurse bathing the entire body of a dependent patient in bed?",
+    "difficulty": "easy",
+    "question_en": "Which bath has the nurse wash the entire dependent body?",
     "options": [
-      "Self-help bath",
+      "Complete bed",
+      "Self-help",
       "Partial bath",
-      "Complete bed bath",
-      "Tub bath"
+      "Shower"
     ],
-    "answer": 2,
-    "explanation_en": "In a complete bed bath, the nurse bathes the entire body of a dependent patient in bed."
+    "answer": 0,
+    "explanation_en": "Complete bed bath is for a dependent patient in bed."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "A patient confined to bed who is able to bathe themselves with some help receives which type of bath?",
+    "difficulty": "easy",
+    "question_en": "Which term is in Section 14 Key Terms?",
     "options": [
-      "Complete bed bath",
-      "Self-help bath",
-      "Shower",
-      "Therapeutic bath"
+      "Self-care deficit",
+      "Hemostasis",
+      "Peristalsis",
+      "Auscultation"
     ],
-    "answer": 1,
-    "explanation_en": "A self-help bath is for patients confined to bed who are able to bathe themselves with some assistance."
+    "answer": 0,
+    "explanation_en": "Section 14 defines self-care deficit."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "In which type of bath are some parts of the body washed by the patient and some by the nurse?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Emotional' in Section 5?",
     "options": [
-      "Partial bath",
-      "Complete bed bath",
-      "Shower",
-      "Therapeutic bath"
+      "Low mood",
+      "Infant age",
+      "Pain/fatigue",
+      "Modesty"
     ],
     "answer": 0,
-    "explanation_en": "In a partial bath, the patient and nurse share the washing of body parts."
+    "explanation_en": "Section 5: low mood can reduce motivation for self-care."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "Which cleansing bath is described as much easier for bathing and rinsing than in a bed and varies in style?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Developmental' in Section 5?",
     "options": [
-      "Complete bed bath",
-      "Self-help bath",
-      "Tub bath",
-      "Partial bath"
+      "Infants/elders",
+      "Low mood",
+      "Modesty",
+      "Timing"
     ],
-    "answer": 2,
-    "explanation_en": "A tub bath is much easier for bathing and rinsing than in a bed and varies in style."
+    "answer": 0,
+    "explanation_en": "Section 5: infants and older adults need different assistance."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Which type of bath is used by ambulatory patients who require only minimal assistance and can be used with a shower chair?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Cultural/religious' in Section 5?",
     "options": [
-      "Complete bed bath",
-      "Partial bath",
-      "Shower",
-      "Therapeutic bath"
+      "Modesty/beliefs",
+      "Low mood",
+      "Infants/elders",
+      "Timing"
     ],
-    "answer": 2,
-    "explanation_en": "A shower is used by ambulatory patients needing minimal assistance and can incorporate a shower chair."
+    "answer": 0,
+    "explanation_en": "Section 5: beliefs about bathing, modesty, and caregiver gender."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Which bath is used for treatment and usually requires a doctor's order?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Personal preference' in Section 5?",
     "options": [
-      "Shower",
-      "Tub bath",
-      "Therapeutic bath",
-      "Self-help bath"
+      "Timing/products",
+      "Low mood",
+      "Infants/elders",
+      "Modesty"
     ],
-    "answer": 2,
-    "explanation_en": "A therapeutic bath is used for treatment purposes and usually requires a doctor's order."
+    "answer": 0,
+    "explanation_en": "Section 5: preferred timing, products, and routines."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "In general, cleansing baths are arranged from greatest to least nurse involvement in which order?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Physical illness' in Section 5?",
     "options": [
-      "Shower, tub bath, partial bath, self-help bath, complete bed bath",
-      "Complete bed bath, self-help bath, partial bath, tub bath, shower",
-      "Tub bath, shower, complete bed bath, partial bath, self-help bath",
-      "Partial bath, complete bed bath, tub bath, self-help bath, shower"
+      "Pain/fatigue",
+      "Low mood",
+      "Infants/elders",
+      "Modesty"
     ],
-    "answer": 1,
-    "explanation_en": "From greatest to least nurse involvement: complete bed bath, self-help bath, partial bath, tub bath, and shower."
+    "answer": 0,
+    "explanation_en": "Section 5: pain or fatigue can limit hygiene ability."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "What is the aim of the bathing guideline 'Provide privacy'?",
+    "difficulty": "easy",
+    "question_en": "Which factor example matches 'Mobility' in Section 5?",
     "options": [
-      "To speed up the bathing procedure",
-      "To protect the patient's dignity and comfort",
-      "To keep the water warm longer",
-      "To avoid assessing the patient's skin"
+      "Limited motion",
+      "Low mood",
+      "Infants/elders",
+      "Modesty"
     ],
-    "answer": 1,
-    "explanation_en": "Providing privacy protects the patient's dignity and comfort during bathing."
+    "answer": 0,
+    "explanation_en": "Section 5: limited movement can make washing difficult."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "Which bathing guideline aims to prevent injury to the patient during the bath?",
+    "difficulty": "easy",
+    "question_en": "Which item is under 'Patient information' in Section 11?",
     "options": [
-      "Maintain warmth",
-      "Maintain safety",
-      "Provide privacy",
-      "Promote independence"
+      "Skin turgor",
+      "Pain on move",
+      "Injuries",
+      "Scars"
     ],
-    "answer": 1,
-    "explanation_en": "Maintaining safety aims to prevent injury to the patient during the bath."
+    "answer": 0,
+    "explanation_en": "Section 11 lists history, relationships, weight loss/gain, skin turgor."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "What is the purpose of maintaining warmth during a bath?",
+    "difficulty": "easy",
+    "question_en": "Which item is under 'Observations' in Section 11?",
     "options": [
-      "To keep the patient comfortably warm",
-      "To eliminate the need for a towel",
-      "To prevent the patient from moving",
-      "To replace the skin's temperature regulation function permanently"
+      "Scars",
+      "History",
+      "Relationships",
+      "Weight change"
     ],
     "answer": 0,
-    "explanation_en": "Maintaining warmth keeps the patient comfortably warm throughout the bath."
+    "explanation_en": "Section 11 lists pain on movement, LOC, injuries, scars."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "How does a nurse follow the guideline 'Promote independence'?",
+    "difficulty": "easy",
+    "question_en": "Which city is on the C11 cover page?",
     "options": [
-      "By doing everything for the patient to save time",
-      "By encouraging the patient to do as much as possible independently",
-      "By leaving the patient completely unattended in the tub",
-      "By refusing to assist with hard-to-reach areas"
+      "Beni Suef",
+      "Cairo",
+      "Alexandria",
+      "Aswan"
     ],
-    "answer": 1,
-    "explanation_en": "Promoting independence means encouraging the patient to do as much of their care as possible independently."
+    "answer": 0,
+    "explanation_en": "Cover page lists Nahda University, Beni Suef, Egypt."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "What does the term 'distal to proximal' mean?",
+    "difficulty": "easy",
+    "question_en": "Which section is numbered 10 in Contents?",
     "options": [
-      "From the trunk outward toward the fingers or toes",
-      "From the part of a limb farthest from the trunk toward the trunk",
-      "From the left side of the body to the right side",
-      "From the front of the body to the back"
+      "Purposes/bath",
+      "Skin care",
+      "Key terms",
+      "Summary"
     ],
-    "answer": 1,
-    "explanation_en": "Distal to proximal refers to strokes directed from the part of a limb farthest from the trunk toward the trunk, promoting venous return."
+    "answer": 0,
+    "explanation_en": "Section 10 is Purposes of Bathing (page 8)."
   },
   {
     "id": 41,
     "type": "tf",
-    "question_en": "All hospitalized patients are completely able to provide their own hygiene care without nurse assistance.",
+    "difficulty": "easy",
+    "question_en": "Hygiene is a procedure performed exclusively by nurses.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Some patients are unable to provide hygiene care for themselves and must rely on nurses for assistance."
+    "explanation_en": "False. Check Your Understanding #1-A defines it as health/disease-prevention practices."
   },
   {
     "id": 42,
     "type": "tf",
-    "question_en": "A break in the skin barrier allows harmful substances and microorganisms to enter the body.",
+    "difficulty": "easy",
+    "question_en": "Total dependent patients require more nurse involvement than independent patients.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The skin barrier is central to protection; any break allows harmful substances and microorganisms to enter."
+    "explanation_en": "True. Figure 1 shows decreasing nurse involvement from total dependent to independent."
   },
   {
     "id": 43,
     "type": "tf",
-    "question_en": "Nurses should consider each patient individually when assessing factors affecting personal hygiene.",
+    "difficulty": "easy",
+    "question_en": "The skin is the largest organ of the body.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Factors affecting hygiene vary, so the nurse should assess each patient individually."
+    "explanation_en": "True. Section 8 confirms this."
   },
   {
     "id": 44,
     "type": "tf",
-    "question_en": "Altered venous circulation is a risk factor for developing skin problems.",
+    "difficulty": "easy",
+    "question_en": "A break in the skin barrier allows microorganisms to enter.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Altered venous circulation is listed among the conditions that put patients at risk for skin problems."
+    "explanation_en": "True. Page 7 cites Proksch et al. (2008)."
   },
   {
     "id": 45,
     "type": "tf",
-    "question_en": "Mental impairment is NOT a recognized etiology of self-care deficit.",
+    "difficulty": "easy",
+    "question_en": "Self-help bath patients are confined to bed and bathe with some help.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "Mental impairment is one of the six common etiologies of self-care deficit."
+    "answer": 0,
+    "explanation_en": "True. Section 12 confirms this."
   },
   {
     "id": 46,
     "type": "tf",
-    "question_en": "The skin contributes to the body's immune response function.",
+    "difficulty": "easy",
+    "question_en": "Hair color is a factor affecting personal hygiene.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 0,
-    "explanation_en": "Immune response function is one of the six key functions of the skin."
+    "answer": 1,
+    "explanation_en": "False. Check Your Understanding #3-D identifies hair color as NOT a factor."
   },
   {
     "id": 47,
     "type": "tf",
-    "question_en": "A therapeutic bath is the standard daily cleansing bath used for all ambulatory patients without an order.",
+    "difficulty": "easy",
+    "question_en": "Distal-to-proximal strokes promote venous return.",
     "options": [
       "True",
       "False"
     ],
-    "answer": 1,
-    "explanation_en": "A therapeutic bath is used for treatment and usually requires a doctor's order; ambulatory patients typically use a shower."
+    "answer": 0,
+    "explanation_en": "True. Section 14 confirms this."
   },
   {
     "id": 48,
     "type": "tf",
-    "question_en": "Bathing provides the nurse with an opportunity to assess the patient's weight loss or gain and scars.",
+    "difficulty": "easy",
+    "question_en": "Therapeutic baths usually require a doctor's order.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "During bathing, the nurse assesses patient history, relationships, weight loss or gain, skin turgor, pain on movement, LOC, injuries, and scars."
+    "explanation_en": "True. Sections 12 and 14 confirm this."
   },
   {
     "id": 49,
     "type": "tf",
-    "question_en": "Warm water and gentle strokes from distal to proximal decrease circulation and block venous return.",
+    "difficulty": "easy",
+    "question_en": "Providing privacy protects patient dignity and comfort.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 13 confirms this."
+  },
+  {
+    "id": 50,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Section 11 notes bathing gives an opportunity to assess the patient.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 8 confirms this."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which nursing implication follows identifying a self-care deficit?",
+    "options": [
+      "Match assist",
+      "Skip bath",
+      "Discharge",
+      "Order CT"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7: identify cause, determine functional level, provide needed assistance."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skin function detects temperature, pain, and light touch?",
+    "options": [
+      "Sensation",
+      "Fluid balance",
+      "Immune role",
+      "Vitamin role"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 table defines sensation this way."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skin function helps maintain body fluid balance?",
+    "options": [
+      "Fluid balance",
+      "Sensation",
+      "Immune role",
+      "Vitamin role"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 table defines fluid balance this way."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skin function contributes to defense against pathogens?",
+    "options": [
+      "Immune role",
+      "Sensation",
+      "Fluid balance",
+      "Vitamin role"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 table defines immune response function."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skin function takes part in vitamin synthesis?",
+    "options": [
+      "Vitamin role",
+      "Sensation",
+      "Fluid balance",
+      "Immune role"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 8 table notes skin participates in vitamin production."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which bathing purpose removes perspiration and bacteria?",
+    "options": [
+      "Cleansing",
+      "Circulation",
+      "Self-image",
+      "Sedation"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 10: cleansing removes perspiration and bacteria."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which bathing purpose promotes feeling refreshed and relaxed?",
+    "options": [
+      "Self-image",
+      "Cleansing",
+      "Circulation",
+      "Analgesia"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 10: improving self-image promotes feeling refreshed/relaxed."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which order matches Figure 7 (most to least nurse involvement)?",
+    "options": [
+      "Bed-help-part",
+      "Shower-tub",
+      "Tub-bed-part",
+      "Part-bed-tub"
+    ],
+    "answer": 0,
+    "explanation_en": "Complete bed bath, self-help bath, partial bath, tub bath, shower."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 links directly to moisture/skin breakdown?",
+    "options": [
+      "Secretions",
+      "Relationships",
+      "History",
+      "Modesty"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists secretions on skin; page 8 links moisture to pressure injury risk."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves mechanical restriction?",
+    "options": [
+      "Devices/casts",
+      "Weight gain",
+      "Timing",
+      "Beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists devices, casts, restraints."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves impaired perfusion?",
+    "options": [
+      "Venous flow",
+      "Hair length",
+      "Room light",
+      "Diet menu"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists altered venous circulation."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves reduced awareness?",
+    "options": [
+      "Altered LOC",
+      "Dry towel",
+      "Soap scent",
+      "Chair height"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists altered level of consciousness."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves inadequate intake?",
+    "options": [
+      "Nutrition",
+      "Modesty",
+      "Timing",
+      "Scars"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists altered nutrition."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves fluid deficit?",
+    "options": [
+      "Dehydration",
+      "Preference",
+      "History",
+      "Privacy"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists dehydration."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves limited movement?",
+    "options": [
+      "Immobility",
+      "Routine",
+      "Beliefs",
+      "Culture"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists immobility."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which risk factor in Figure 6 involves sensory loss?",
+    "options": [
+      "Sensation",
+      "Warmth",
+      "Safety",
+      "Comfort"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 6 lists altered sensation."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which guideline aims to prevent injury during the bath?",
+    "options": [
+      "Safety",
+      "Privacy",
+      "Warmth",
+      "Independence"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 13: maintain safety prevents injury during the bath."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which guideline keeps the patient comfortably warm?",
+    "options": [
+      "Warmth",
+      "Privacy",
+      "Safety",
+      "Independence"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 13: maintain warmth."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which guideline encourages self-care as much as possible?",
+    "options": [
+      "Independence",
+      "Privacy",
+      "Safety",
+      "Warmth"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 13: promote independence."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which observation belongs in Section 11 'Observations'?",
+    "options": [
+      "Pain/motion",
+      "History",
+      "Weight",
+      "Turgo"
+    ],
+    "answer": 0,
+    "explanation_en": "Observations include pain on movement, LOC, injuries, scars."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item belongs in Section 11 'Patient information'?",
+    "options": [
+      "Weight/gain",
+      "Injuries",
+      "Scars",
+      "Pain/motion"
+    ],
+    "answer": 0,
+    "explanation_en": "Patient information includes history, relationships, weight loss/gain, skin turgor."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which section in C11 is numbered 6 in Contents?",
+    "options": [
+      "Hygiene areas",
+      "Skin care",
+      "Key terms",
+      "Summary"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 6 is Areas of Hygiene Care (page 6)."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which section in C11 is numbered 7 in Contents?",
+    "options": [
+      "Deficit causes",
+      "Skin care",
+      "Key terms",
+      "Summary"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 7 is Etiologies of Self-Care Deficit (page 6)."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which section in C11 is numbered 9 in Contents?",
+    "options": [
+      "Skin risks",
+      "Bathing aims",
+      "Key terms",
+      "Summary"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 9 is Patients at Risk for Skin Problems (page 8)."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which section in C11 is numbered 12 in Contents?",
+    "options": [
+      "Cleansing bath",
+      "Guidelines",
+      "Key terms",
+      "Summary"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 12 is Cleansing Baths (page 9)."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which section in C11 is numbered 13 in Contents?",
+    "options": [
+      "Bath guides",
+      "Key terms",
+      "Summary",
+      "References"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 13 is Guidelines for Bathing (page 9)."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pair of areas in Figure 3 is oral/dental?",
+    "options": [
+      "Mouth/teeth",
+      "Eyes/ears",
+      "Skin/hair",
+      "Feet/nails"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 lists mouth and teeth separately."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pair of areas in Figure 3 is sensory/facial?",
+    "options": [
+      "Eyes/ears",
+      "Mouth/teeth",
+      "Feet/nails",
+      "Skin/hair"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 lists eyes, ears, and nose."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pair of areas in Figure 3 is distal extremities?",
+    "options": [
+      "Nails/feet",
+      "Eyes/ears",
+      "Mouth/teeth",
+      "Skin/hair"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 3 lists nails and feet."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which etiology in Figure 4 relates to cognition?",
+    "options": [
+      "Mental limit",
+      "Visual limit",
+      "Skeletal",
+      "Activity"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 4 lists mental impairment."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which etiology in Figure 4 relates to treatments/lines?",
+    "options": [
+      "Therapeutic",
+      "Visual limit",
+      "Skeletal",
+      "Activity"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 4 lists therapeutic procedures."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which etiology in Figure 4 relates to endurance?",
+    "options": [
+      "Activity/weak",
+      "Visual limit",
+      "Skeletal",
+      "Mental"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 4 lists activity intolerance or weakness."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which etiology in Figure 4 relates to nociception?",
+    "options": [
+      "Pain/discmf",
+      "Visual limit",
+      "Skeletal",
+      "Mental"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 4 lists pain or discomfort."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which etiology in Figure 4 relates to vision?",
+    "options": [
+      "Visual limit",
+      "Skeletal",
+      "Mental",
+      "Activity"
+    ],
+    "answer": 0,
+    "explanation_en": "Figure 4 lists visual impairment."
+  },
+  {
+    "id": 85,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which note in Section 5 warns against assumptions?",
+    "options": [
+      "Assess indiv",
+      "Skip culture",
+      "Use one soap",
+      "Rush bath"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 5 notes examples are illustrative; assess each patient individually."
+  },
+  {
+    "id": 86,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which reference is the pressure-injury guideline?",
+    "options": [
+      "Haesler 2019",
+      "Proksch 2008",
+      "Potter 2023",
+      "CDC 2003"
+    ],
+    "answer": 0,
+    "explanation_en": "Haesler (2019) is cited for international pressure-injury guidance."
+  },
+  {
+    "id": 87,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which reference is the skin-barrier article?",
+    "options": [
+      "Proksch 2008",
+      "Haesler 2019",
+      "Potter 2023",
+      "WHO 2020"
+    ],
+    "answer": 0,
+    "explanation_en": "Proksch et al. (2008) is cited on page 7 and page 11."
+  },
+  {
+    "id": 88,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which reference is the fundamentals textbook?",
+    "options": [
+      "Potter 2023",
+      "Haesler 2019",
+      "Proksch 2008",
+      "CDC 2003"
+    ],
+    "answer": 0,
+    "explanation_en": "Potter et al. (2023) Fundamentals of Nursing (11th ed.)."
+  },
+  {
+    "id": 89,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which bath option can use a shower chair?",
+    "options": [
+      "Shower",
+      "Complete bed",
+      "Partial bed",
+      "Dry wipe"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 12 notes shower can be used with a shower chair."
+  },
+  {
+    "id": 90,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which bath varies in style and aids rinsing?",
+    "options": [
+      "Tub bath",
+      "Complete bed",
+      "Self-help",
+      "Partial bath"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 12 notes tub bath varies in style and makes rinsing easier."
+  },
+  {
+    "id": 91,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Patients with low mood may have reduced motivation for self-care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 5 confirms this."
+  },
+  {
+    "id": 92,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Cultural and religious beliefs never affect modesty or caregiver preferences.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Warm water and gentle strokes from distal to proximal increase circulation and promote venous return."
+    "explanation_en": "False. Section 5 lists modesty and caregiver preferences under cultural/religious."
   },
   {
-    "id": 50,
+    "id": 93,
     "type": "tf",
-    "question_en": "Mouth, teeth, nose, eyes, and feet are all areas included in hygiene care.",
+    "difficulty": "medium",
+    "question_en": "Altered sensation is a risk factor for skin problems.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Hygiene care includes skin, hair, eyes, ears, nose, mouth, teeth, nails, feet, and the perineal area."
+    "explanation_en": "True. Figure 6 confirms this."
+  },
+  {
+    "id": 94,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "A self-care deficit requires determining the patient's functional level.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 7 nursing implication confirms this."
+  },
+  {
+    "id": 95,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Partial bath means the nurse washes all body parts alone.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Some parts are washed by the patient and some by the nurse."
+  },
+  {
+    "id": 96,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Warm water and gentle strokes from distal to proximal stimulate circulation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 10 confirms this."
+  },
+  {
+    "id": 97,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Section 11 includes skin turgor under observations rather than patient information.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Skin turgor is under patient information."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Devices, casts, and restraints can increase skin-problem risk.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Figure 6 confirms this."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Infants and older adults require identical hygiene assistance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Section 5 notes different developmental stages need different assistance."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Summary reminds nurses to provide privacy, safety, warmth, and independence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 10 confirms this."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has a femur cast and IV lines; can wash face only. Functional level?",
+    "options": [
+      "Partial dep",
+      "Total dep",
+      "Independent",
+      "Therapeutic"
+    ],
+    "answer": 0,
+    "explanation_en": "Sharing care with the nurse corresponds to partial dependent."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An unconscious patient is in bed with incontinence. Bath & priority?",
+    "options": [
+      "Bed/moisture",
+      "Shower/fast",
+      "Tub/alone",
+      "No skin chk"
+    ],
+    "answer": 0,
+    "explanation_en": "Complete bed bath with skin assessment and moisture management."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An ambulatory patient wants a bath with a chair for balance. Choice?",
+    "options": [
+      "Shower/chair",
+      "Complete bed",
+      "Partial bed",
+      "Dry wipe"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 12 notes showers can be used with a shower chair."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient asks for a medicated soak for psoriasis. Nursing step?",
+    "options": [
+      "Verify order",
+      "Give plain",
+      "Skip bath",
+      "Use alcohol"
+    ],
+    "answer": 0,
+    "explanation_en": "Therapeutic baths are for treatment and usually require a doctor's order."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During a limb bath, which stroke direction best aids venous return?",
+    "options": [
+      "Distal->prox",
+      "Prox->dist",
+      "Random rub",
+      "Downward"
+    ],
+    "answer": 0,
+    "explanation_en": "Distal-to-proximal strokes promote venous return."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair maps C11's two skin-barrier references accurately?",
+    "options": [
+      "Proksch/Haes",
+      "Potter/CDC",
+      "Haesler/CDC",
+      "Proksch/CDC"
+    ],
+    "answer": 0,
+    "explanation_en": "Proksch (2008) covers skin barrier; Haesler (2019) covers pressure injuries."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario best reflects 'Therapeutic procedures' in Figure 4?",
+    "options": [
+      "IV/traction",
+      "Low mood",
+      "Infant age",
+      "Modesty"
+    ],
+    "answer": 0,
+    "explanation_en": "External tubes/equipment can limit self-care."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which error is most likely if a nurse ignores 'Physical illness' in Section 5?",
+    "options": [
+      "Fatigue/pain",
+      "Hair color",
+      "Room view",
+      "Chart font"
+    ],
+    "answer": 0,
+    "explanation_en": "Pain or fatigue limits ability to perform hygiene."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates 'Self-help bath' from 'Partial bath'?",
+    "options": [
+      "Bed/shared",
+      "Tub/shower",
+      "Order/none",
+      "Face/feet"
+    ],
+    "answer": 0,
+    "explanation_en": "Self-help is bed-confined with some help; partial shares washing across parts."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates 'Total dependent' from 'Partial dependent'?",
+    "options": [
+      "All vs part",
+      "Bed vs tub",
+      "Skin vs hair",
+      "Fast vs slow"
+    ],
+    "answer": 0,
+    "explanation_en": "Total dependent receives all care; partial dependent shares care."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which C11 section repeats 'Remember' guidelines from Section 13?",
+    "options": [
+      "Summary (15)",
+      "Intro (1)",
+      "Def (2)",
+      "Areas (6)"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 15 Summary repeats privacy, safety, warmth, and independence."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests skin physiology directly?",
+    "options": [
+      "Item 4",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 4 asks which option is a function of the skin."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests exception logic directly?",
+    "options": [
+      "Item 3",
+      "Item 1",
+      "Item 2",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 3 asks which is NOT a factor affecting personal hygiene."
+  },
+  {
+    "id": 114,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests stroke rationale directly?",
+    "options": [
+      "Item 5",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 5 asks what warm water and distal-to-proximal strokes mainly do."
+  },
+  {
+    "id": 115,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests bath ordering directly?",
+    "options": [
+      "Item 6",
+      "Item 1",
+      "Item 2",
+      "Item 3"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 6 asks which bath requires a doctor's order."
+  },
+  {
+    "id": 116,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests functional sharing directly?",
+    "options": [
+      "Item 2",
+      "Item 1",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 2 asks about partial dependent care sharing."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which Check Your Understanding item tests hygiene definition directly?",
+    "options": [
+      "Item 1",
+      "Item 2",
+      "Item 3",
+      "Item 4"
+    ],
+    "answer": 0,
+    "explanation_en": "Item 1 asks for the best definition of hygiene."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Figure 6 combines perfusion and systemic fluid status?",
+    "options": [
+      "Venous/dehyd",
+      "Modesty/tim",
+      "Scars/LOC",
+      "Beliefs/age"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered venous circulation and dehydration both affect tissue perfusion/integrity."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which typo appears in C11's Contents table punctuation?",
+    "options": [
+      "Double dots",
+      "Missing 1",
+      "Roman IV",
+      "No titles"
+    ],
+    "answer": 0,
+    "explanation_en": "Contents has double dots on lines 10 and 15 (Bathing.. and Summary..)."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which extra symbol appears on page 8 above Figure 6?",
+    "options": [
+      "Ampersand",
+      "Asterisk",
+      "Percent",
+      "Hashtag"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 8 text extraction shows '&' near Figure 6."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which extra symbol appears on page 6 near Section 6?",
+    "options": [
+      "Arabic alif",
+      "Greek pi",
+      "Sigma sum",
+      "Omega"
+    ],
+    "answer": 0,
+    "explanation_en": "Page 6 text extraction includes an stray 'ا' character."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which section 3 item is also a Section 10 bathing purpose?",
+    "options": [
+      "Skin/circ",
+      "Discharge",
+      "Billing",
+      "Coding"
+    ],
+    "answer": 0,
+    "explanation_en": "Both sections emphasize cleansing skin and increasing circulation."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which section 8 note explains why intact skin matters?",
+    "options": [
+      "Entry block",
+      "Color tint",
+      "Hair growth",
+      "Sweat rate"
+    ],
+    "answer": 0,
+    "explanation_en": "Break in skin barrier lets harmful substances and microorganisms enter."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment item in Section 11 detects past trauma?",
+    "options": [
+      "Scars",
+      "History",
+      "Weight",
+      "Turgo"
+    ],
+    "answer": 0,
+    "explanation_en": "Scars are listed under observations during the bath."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment item in Section 11 detects social context?",
+    "options": [
+      "Relation",
+      "Scars",
+      "Injuries",
+      "LOC"
+    ],
+    "answer": 0,
+    "explanation_en": "Relationships are listed under patient information."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment item in Section 11 detects hydration/elasticity?",
+    "options": [
+      "Skin turgor",
+      "Scars",
+      "Injuries",
+      "LOC"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin turgor is listed under patient information."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which assessment item in Section 11 detects acute neurology?",
+    "options": [
+      "LOC/injuries",
+      "History",
+      "Relation",
+      "Weight"
+    ],
+    "answer": 0,
+    "explanation_en": "Level of consciousness and injuries are under observations."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which bath type sits in the middle of Figure 7's continuum?",
+    "options": [
+      "Partial bath",
+      "Complete bed",
+      "Shower",
+      "Therapeutic"
+    ],
+    "answer": 0,
+    "explanation_en": "Partial bath sits between self-help/bed and tub/shower on the continuum."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which guideline is NOT duplicated in Section 14 Key Terms?",
+    "options": [
+      "Privacy",
+      "Hygiene",
+      "Skin",
+      "Distal->prox"
+    ],
+    "answer": 0,
+    "explanation_en": "Section 14 defines hygiene, functional level, deficit, skin, baths, distal-to-proximal."
+  },
+  {
+    "id": 130,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which combination best supports a patient with low mood + immobility?",
+    "options": [
+      "Emp/assist",
+      "Rush/alone",
+      "Skip/ignore",
+      "Scold/force"
+    ],
+    "answer": 0,
+    "explanation_en": "Assess individual factors, provide needed assistance, protect dignity."
+  },
+  {
+    "id": 131,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Section 5 could conflict with a standard morning bath?",
+    "options": [
+      "Preference",
+      "Gravity",
+      "Osmosis",
+      "Diffusion"
+    ],
+    "answer": 0,
+    "explanation_en": "Personal preference includes preferred timing, products, and routines."
+  },
+  {
+    "id": 132,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Section 5 could require a same-gender caregiver?",
+    "options": [
+      "Culture/rel",
+      "Weight",
+      "Turgo",
+      "Scars"
+    ],
+    "answer": 0,
+    "explanation_en": "Cultural/religious beliefs cover modesty and who may provide care."
+  },
+  {
+    "id": 133,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Section 5 could require adaptive equipment?",
+    "options": [
+      "Mobility",
+      "Modesty",
+      "Timing",
+      "Beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "Limited mobility can make washing difficult."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Section 5 could require shorter sessions?",
+    "options": [
+      "Illness",
+      "Culture",
+      "Modesty",
+      "Routine"
+    ],
+    "answer": 0,
+    "explanation_en": "Pain or fatigue from physical illness limits ability."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor in Section 5 could require simplified instructions?",
+    "options": [
+      "Develop/cog",
+      "Modesty",
+      "Timing",
+      "Routine"
+    ],
+    "answer": 0,
+    "explanation_en": "Developmental stage and mental impairment shape assistance."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin-risk item directly impairs warning pain signals?",
+    "options": [
+      "Altered sens",
+      "Dehydration",
+      "Nutrition",
+      "Secretions"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered sensation reduces awareness of pressure or heat injury."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin-risk item directly impairs tissue repair?",
+    "options": [
+      "Nutrition",
+      "Modesty",
+      "Timing",
+      "Beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered nutrition is linked to pressure-injury risk."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin-risk item directly increases maceration risk?",
+    "options": [
+      "Secretions",
+      "Scars",
+      "History",
+      "Relation"
+    ],
+    "answer": 0,
+    "explanation_en": "Moisture from secretions is linked to skin breakdown."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin-risk item directly restricts turning?",
+    "options": [
+      "Immobility",
+      "Modesty",
+      "Timing",
+      "Beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "Immobility is a major skin-problem and pressure-injury risk."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which skin-risk item directly reflects decreased alertness?",
+    "options": [
+      "Altered LOC",
+      "Modesty",
+      "Timing",
+      "Beliefs"
+    ],
+    "answer": 0,
+    "explanation_en": "Altered level of consciousness is listed in Figure 6."
+  },
+  {
+    "id": 141,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Warm water and distal-to-proximal strokes permanently sterilize the skin.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Check Your Understanding #5-C rejects permanent sterilization."
+  },
+  {
+    "id": 142,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "International pressure-injury guidance overlaps with several Figure 6 factors.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 8 explicitly links Figure 6 to Haesler (2019)."
+  },
+  {
+    "id": 143,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Shower is listed at the highest nurse-involvement end of Figure 7.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Complete bed bath is highest; shower is lowest."
+  },
+  {
+    "id": 144,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Section 5 states that illustrative examples replace individual assessment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Nurses should assess each patient individually."
+  },
+  {
+    "id": 145,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Figure 3 includes both mouth and teeth as separate hygiene areas.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Figure 3 lists mouth and teeth separately."
+  },
+  {
+    "id": 146,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Figure 4 includes skeletal impairment as a self-care deficit cause.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Figure 4 confirms this."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Section 14 defines distal to proximal as strokes from trunk toward toes.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. It is from farthest limb point toward the trunk."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Proksch et al. (2008) is cited in the C11 References list.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Page 11 includes Proksch et al. (2008)."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A dependent patient with limited mobility is best suited for a complete bed bath.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. Section 12 confirms this."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "C11 Check Your Understanding #3 answer is A.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Answer key on page 11 gives 3-D (Hair color)."
   }
 ]
