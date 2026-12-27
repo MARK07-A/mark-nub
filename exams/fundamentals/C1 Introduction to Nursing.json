@@ -3,1224 +3,2034 @@
     "id": 1,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which department prepared the 'Introduction to Nursing' lecture at Nahda University?",
+    "question_en": "Which university and faculty prepared the C1 Introduction to Nursing lecture?",
     "options": [
-      "Pediatric Nursing Department",
-      "Medical Surgical Nursing Department",
-      "Community Health Nursing Department",
-      "Psychiatric Nursing Department"
+      "Nahda University Faculty of Nursing",
+      "Cairo University Faculty of Medicine",
+      "Ain Shams Faculty of Pharmacy",
+      "Alexandria Higher Nursing Institute"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture was prepared by the Medical Surgical Nursing Department at the Faculty of Nursing, Nahda University."
+    "answer": 0,
+    "explanation_en": "Slide 1 identifies Nahda University (NUB) – Beni Suef, Faculty of Nursing, Medical Surgical Nursing Department."
   },
   {
     "id": 2,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "How has nursing historically responded during times of war?",
+    "question_en": "Who prepared the C1 Introduction to Nursing lecture?",
     "options": [
-      "By suspending clinical training programs",
-      "By focusing solely on hospital administration",
-      "By caring for the wounded in combat zones",
-      "By closing all military health facilities"
+      "Dr. Rasha Kamel",
+      "Dr. Mona Nadr",
+      "Asmaa Ahmed",
+      "Mary Mahoney"
     ],
-    "answer": 2,
-    "explanation_en": "In times of war, nursing has responded by meeting the needs of the wounded in combat zones and military hospitals."
+    "answer": 0,
+    "explanation_en": "Slide 1 states the lecture was prepared by Dr. Rasha Kamel."
   },
   {
     "id": 3,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "In what year did the American Nurses Association (ANA) publish the definition of nursing cited in the lecture?",
+    "question_en": "Which organization's 2003 definition of nursing is quoted in the lecture?",
     "options": [
-      "1990",
-      "1995",
-      "2003",
-      "2010"
+      "American Nurses Association (ANA)",
+      "World Health Organization (WHO)",
+      "International Council of Nurses",
+      "Egyptian Nursing Syndicate"
     ],
-    "answer": 2,
-    "explanation_en": "The lecture cites the American Nurses Association (ANA) definition of nursing from 2003."
+    "answer": 0,
+    "explanation_en": "Slide 3 quotes the American Nurses Association (ANA, 2003) definition of nursing."
   },
   {
     "id": 4,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "According to the ANA (2003) definition, what does nursing alleviate through the diagnosis and treatment of human response?",
+    "question_en": "Who is recognized in the lecture as the founder of modern nursing?",
     "options": [
-      "Suffering",
-      "Poverty",
-      "Legislation",
-      "Competition"
+      "Florence Nightingale",
+      "Clara Barton",
+      "Mary Mahoney",
+      "Mary Adelaide Nutting"
     ],
     "answer": 0,
-    "explanation_en": "The ANA defines nursing as including the alleviation of suffering through the diagnosis and treatment of human response."
+    "explanation_en": "Slide 3 identifies Florence Nightingale as the founder of modern nursing."
   },
   {
     "id": 5,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who is recognized as the founder of modern nursing?",
+    "question_en": "In which year did Florence Nightingale establish her training school at St. Thomas' Hospital?",
     "options": [
-      "Clara Barton",
-      "Mary Mahoney",
-      "Florence Nightingale",
-      "Mary Adelaide Nutting"
+      "1860",
+      "1865",
+      "1907",
+      "1990"
     ],
-    "answer": 2,
-    "explanation_en": "Florence Nightingale is recognized as the founder of modern nursing."
+    "answer": 0,
+    "explanation_en": "Slide 3 notes the Nightingale Training School for Nurses opened at St. Thomas' Hospital in London in 1860."
   },
   {
     "id": 6,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "What was the basis of the first nursing philosophy established by Florence Nightingale?",
+    "question_en": "Who founded the American Red Cross according to the lecture?",
     "options": [
-      "Surgical intervention and drug therapy",
-      "Health maintenance and restoration",
-      "Hospital billing and cost reduction",
-      "Genetic screening and laboratory testing"
+      "Clara Barton",
+      "Florence Nightingale",
+      "Rufaidah bent Sa'ad",
+      "Mary Adelaide Nutting"
     ],
-    "answer": 1,
-    "explanation_en": "Florence Nightingale established the first nursing philosophy based on health maintenance and restoration."
+    "answer": 0,
+    "explanation_en": "Slide 4 identifies Clara Barton as the founder of the American Red Cross."
   },
   {
     "id": 7,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Where did Florence Nightingale establish the Nightingale Training School for nurses in 1860?",
+    "question_en": "Who was the first African-American professional nurse mentioned in the lecture?",
     "options": [
-      "Johns Hopkins Hospital in Baltimore",
-      "Columbia University in New York",
-      "St. Thomas' Hospital in London",
-      "Massachusetts General Hospital in Boston"
+      "Mary Mahoney",
+      "Clara Barton",
+      "Mary Nutting",
+      "Rufaidah Sa'ad"
     ],
-    "answer": 2,
-    "explanation_en": "She developed the first organized training program at St. Thomas' Hospital in London in 1860."
+    "answer": 0,
+    "explanation_en": "Slide 4 identifies Mary Mahoney, RN as the first African-American professional nurse."
   },
   {
     "id": 8,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who was the first practicing nurse epidemiologist?",
+    "question_en": "Who became the first professor of nursing at Columbia University Teachers College in 1907?",
     "options": [
+      "Mary Adelaide Nutting",
       "Florence Nightingale",
       "Clara Barton",
-      "Mary Mahoney",
-      "Rufaidah bent Sa'ad"
+      "Mary Mahoney"
     ],
     "answer": 0,
-    "explanation_en": "Florence Nightingale was the first practicing nurse epidemiologist."
+    "explanation_en": "Slide 5 notes Mary Adelaide Nutting became the first professor of nursing at Columbia University in 1907."
   },
   {
     "id": 9,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Which historical conflict spanned 1860 to 1865 and stimulated the growth of nursing in the United States?",
+    "question_en": "Who is recognized in the lecture as the first Muslim nurse?",
     "options": [
-      "World War I",
-      "The Civil War",
-      "The Crimean War",
-      "World War II"
+      "Rufaidah bent Sa'ad",
+      "Mary Mahoney",
+      "Clara Barton",
+      "Florence Nightingale"
     ],
-    "answer": 1,
-    "explanation_en": "The Civil War (1860 to 1865) stimulated the growth of nursing in the United States."
+    "answer": 0,
+    "explanation_en": "Slide 6 identifies Rufaidah bent Sa'ad as the first Muslim nurse."
   },
   {
     "id": 10,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who founded the American Red Cross?",
+    "question_en": "Where was Rufaidah bent Sa'ad born according to the lecture?",
     "options": [
-      "Mary Mahoney",
-      "Clara Barton",
-      "Florence Nightingale",
-      "Mary Adelaide Nutting"
+      "Yathrib",
+      "London",
+      "Baltimore",
+      "Cairo"
     ],
-    "answer": 1,
-    "explanation_en": "Clara Barton was the founder of the American Red Cross."
+    "answer": 0,
+    "explanation_en": "Slide 6 states Rufaidah bent Sa'ad was born in Yathrib before the Prophet's migration."
   },
   {
     "id": 11,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "Who was the first African-American professional nurse?",
+    "question_en": "In which year did the ANA establish the Center for Ethics and Human Rights?",
     "options": [
-      "Mary Mahoney",
-      "Clara Barton",
-      "Mary Adelaide Nutting",
-      "Rufaidah bent Sa'ad"
+      "1990",
+      "1860",
+      "1907",
+      "1945"
     ],
     "answer": 0,
-    "explanation_en": "Mary Mahoney, RN, was the first African-American professional nurse."
+    "explanation_en": "Slide 6 states that in 1990 the ANA established the center for ethics and human rights."
   },
   {
     "id": 12,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "From which institution's first graduating class was Mary Adelaide Nutting a member?",
+    "question_en": "Which term describes being reasonably independent and self-governing in decision making?",
     "options": [
-      "St. Thomas' Hospital",
-      "Johns Hopkins Hospital",
-      "Columbia University Hospital",
-      "Nahda University Hospital"
+      "Autonomy",
+      "Accountability",
+      "Advocacy",
+      "Counseling"
     ],
-    "answer": 1,
-    "explanation_en": "Mary Adelaide Nutting was a member of the first graduated class at Johns Hopkins Hospital."
+    "answer": 0,
+    "explanation_en": "Slide 8 defines autonomy as being reasonably independent and self-governing in decision making and practice."
   },
   {
     "id": 13,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "In which year did Mary Adelaide Nutting become the first professor of nursing at Columbia University Teachers College?",
+    "question_en": "Which term means being professionally and legally responsible for nursing care quality?",
     "options": [
-      "1860",
-      "1865",
-      "1907",
-      "1940"
+      "Accountability",
+      "Autonomy",
+      "Delegation",
+      "Consultation"
     ],
-    "answer": 2,
-    "explanation_en": "She became the first professor of nursing at Columbia University Teachers College in 1907."
+    "answer": 0,
+    "explanation_en": "Slide 9 defines accountability as being professionally and legally responsible for the type and quality of nursing care."
   },
   {
     "id": 14,
     "type": "mcq",
     "difficulty": "easy",
-    "question_en": "In which year did the ANA establish the Center for Ethics and Human Rights?",
+    "question_en": "Which period covers the American Civil War in slide 4?",
     "options": [
-      "1950",
-      "1975",
-      "1990",
-      "2003"
+      "1860 to 1865",
+      "1850 to 1855",
+      "1900 to 1905",
+      "1940 to 1945"
     ],
-    "answer": 2,
-    "explanation_en": "In 1990, the American Nurses Association established the Center for Ethics and Human Rights."
+    "answer": 0,
+    "explanation_en": "Slide 4 specifies the Civil War as 1860 to 1865."
   },
   {
     "id": 15,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Who is recognized as the first Muslim nurse?",
+    "question_en": "Florence Nightingale was the first practicing nurse epidemiologist mentioned in the lecture.",
     "options": [
-      "Rufaidah bent Sa'ad",
-      "Florence Nightingale",
-      "Mary Mahoney",
-      "Clara Barton"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Rufaidah bent Sa'ad is recognized as the first Muslim nurse."
+    "explanation_en": "Slide 4 explicitly states Nightingale was the first practicing nurse epidemiologist."
   },
   {
     "id": 16,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "Where was Rufaidah bent Sa'ad born?",
+    "question_en": "Nursing deals with promotion of health, prevention of illness, curative care, restoration, and rehabilitation.",
     "options": [
-      "Makkah",
-      "Yathrib",
-      "Cairo",
-      "Baghdad"
+      "True",
+      "False"
     ],
-    "answer": 1,
-    "explanation_en": "She was born in Yathrib before the migration of the Prophet Muhammad."
+    "answer": 0,
+    "explanation_en": "Slide 7 lists these exact five areas of nursing."
   },
   {
     "id": 17,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "easy",
-    "question_en": "What was the profession of Rufaidah bent Sa'ad's father?",
+    "question_en": "A profession requires no code of ethics if its members have clinical skills.",
     "options": [
-      "Merchant",
-      "Physician",
-      "Teacher",
-      "Judge"
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "Rufaidah's father was a physician, and she learned medical care by working as his assistant."
+    "explanation_en": "Characteristic 5 on slide 7 states a profession as a whole has a code of ethics for practice."
   },
   {
     "id": 18,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which term describes being reasonably independent and self-governing in decision making and practice?",
+    "difficulty": "medium",
+    "question_en": "How did Florence Nightingale reduce mortality rates according to the lecture?",
     "options": [
-      "Accountability",
-      "Autonomy",
-      "Advocacy",
-      "Counseling"
+      "Hygiene, sanitation, and practice reforms",
+      "Surgical antibiotics and blood banks",
+      "Automated ventilators and telemetry",
+      "Private insurance billing systems"
     ],
-    "answer": 1,
-    "explanation_en": "Autonomy means that a person is reasonably independent and self-governing in decision making and practice."
+    "answer": 0,
+    "explanation_en": "Slide 4 notes she studied and implemented major reforms in hygiene, sanitation, and nursing practice."
   },
   {
     "id": 19,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which term means being professionally and legally responsible for the type and quality of nursing care provided?",
+    "difficulty": "medium",
+    "question_en": "What leadership contribution is specifically credited to Mary Mahoney on slide 4?",
     "options": [
-      "Autonomy",
-      "Leadership",
-      "Accountability",
-      "Communication"
+      "Cultural diversity and individual respect",
+      "Founding university nursing faculties",
+      "Establishing Red Cross field tents",
+      "Creating modern epidemiology charts"
     ],
-    "answer": 2,
-    "explanation_en": "Accountability means the nurse is professionally and legally responsible for the type and quality of care provided."
+    "answer": 0,
+    "explanation_en": "Mary Mahoney brought awareness of cultural diversity and respect regardless of background, race, color, or religion."
   },
   {
     "id": 20,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which nursing role involves helping a client regain health through the healing process?",
+    "difficulty": "medium",
+    "question_en": "What financial conclusion did Mary Adelaide Nutting reach regarding nursing education?",
     "options": [
-      "Caregiver",
-      "Researcher",
-      "Administrator",
-      "Consultant"
+      "Support university nursing schools more",
+      "Close all hospital-based clinics",
+      "Eliminate graduate nurse midwifery",
+      "Replace professors with technicians"
     ],
     "answer": 0,
-    "explanation_en": "As caregiver, the nurse helps the client regain health through the healing process."
+    "explanation_en": "Slide 5 notes she concluded nursing education needed increased financial support directed to university schools."
   },
   {
     "id": 21,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which nursing role focuses on protecting the client's human and legal rights?",
+    "difficulty": "medium",
+    "question_en": "Which specialty nursing organizations formed in the late 1940s and early 1950s are cited?",
     "options": [
-      "Manager",
-      "Advocate",
-      "Educator",
-      "Researcher"
+      "OR, critical care, and oncology nurses",
+      "School, forensic, and flight nurses",
+      "Midwife, dental, and hospice aides",
+      "Geriatric, rural, and clinic clerks"
     ],
-    "answer": 1,
-    "explanation_en": "As a client advocate, the nurse protects the client's human and legal rights."
+    "answer": 0,
+    "explanation_en": "Slide 5 cites Association of Operating Room Nurses, American Association of Critical Care Nurses, and Oncology Nursing Society."
   },
   {
     "id": 22,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which nursing role explains health concepts and demonstrates self-care procedures to clients?",
+    "difficulty": "medium",
+    "question_en": "How did Rufaidah bent Sa'ad extend nursing beyond hospital/clinical settings?",
     "options": [
-      "Educator",
-      "Counselor",
-      "Administrator",
-      "Leader"
+      "Community public health and social work",
+      "Private pharmaceutical manufacturing",
+      "Military aviation engineering",
+      "Hospital accounting audits"
     ],
     "answer": 0,
-    "explanation_en": "As an educator, the nurse explains health concepts and demonstrates procedures such as self-care activities."
+    "explanation_en": "Slides 6–7 state she went out to the community to solve social problems, acting as both public health nurse and social worker."
   },
   {
     "id": 23,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which nursing role investigates problems to improve nursing care and expand the scope of practice?",
+    "difficulty": "medium",
+    "question_en": "Which profession characteristic links extended education with a basic liberal foundation?",
     "options": [
-      "Caregiver",
-      "Researcher",
-      "Communicator",
-      "Advocate"
+      "Characteristic 1 of a profession",
+      "Characteristic 3 of a profession",
+      "Characteristic 4 of a profession",
+      "Characteristic 5 of a profession"
     ],
-    "answer": 1,
-    "explanation_en": "A nurse researcher investigates problems to improve nursing care and expand the scope of nursing practice."
+    "answer": 0,
+    "explanation_en": "Characteristic 1 states a profession requires extended education of its members plus a basic liberal foundation."
   },
   {
     "id": 24,
     "type": "mcq",
-    "difficulty": "easy",
-    "question_en": "Which nursing role involves influencing others to work together to accomplish a specific goal?",
+    "difficulty": "medium",
+    "question_en": "How does the lecture distinguish 'healing' from 'curing' in the caregiver role?",
     "options": [
-      "Leader",
-      "Consultant",
-      "Counselor",
-      "Caregiver"
+      "Healing addresses holistic well-being",
+      "Healing replaces physical treatments",
+      "Curing covers spiritual comfort only",
+      "Curing requires no clinical skills"
     ],
     "answer": 0,
-    "explanation_en": "A leader influences others to work together to accomplish a specific goal."
+    "explanation_en": "Slide 9 states healing is more than curing a disease, addressing emotional, spiritual, and social well-being."
   },
   {
     "id": 25,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Florence Nightingale established the first organized program for training nurses in 1860.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factors must a nurse keep in mind when acting as a client advocate?",
     "options": [
-      "True",
-      "False"
+      "Religion, culture, and legal rights",
+      "Ward budget, shift length, and rank",
+      "Chart color, bed count, and meals",
+      "Visitor hours, parking, and uniforms"
     ],
     "answer": 0,
-    "explanation_en": "True. She developed the Nightingale Training School for nurses at St. Thomas' Hospital in London in 1860."
+    "explanation_en": "Slide 9 states the nurse protects human and legal rights while keeping religion and culture in mind."
   },
   {
     "id": 26,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Nursing is simply a collection of specific tasks performed by a trained worker.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which steps belong to the nurse's educator role on slide 9?",
     "options": [
-      "True",
-      "False"
+      "Explain, demonstrate, reinforce, evaluate",
+      "Prescribe, operate, bill, discharge",
+      "Admit, sedate, restrain, transfer",
+      "Audit, hire, schedule, terminate"
     ],
-    "answer": 1,
-    "explanation_en": "False. Nursing is a profession, not simply a collection of specific skills or tasks."
+    "answer": 0,
+    "explanation_en": "Slide 9 lists explaining concepts, demonstrating procedures, verifying understanding, reinforcing, and evaluating progress."
   },
   {
     "id": 27,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "A profession as a whole has a code of ethics for practice.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which team members are explicitly named under the nurse manager role on slide 10?",
     "options": [
-      "True",
-      "False"
+      "Nutritionists and physical therapists",
+      "Pharmacists and radiologists",
+      "Surgeons and anesthesiologists",
+      "Chaplains and security guards"
     ],
     "answer": 0,
-    "explanation_en": "True. Having a code of ethics for practice is one of the five core characteristics of a profession."
+    "explanation_en": "Slide 10 states the manager coordinates members such as nutritionists and physical therapists."
   },
   {
     "id": 28,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Nursing administration begins with positions such as the charge nurse or assistant nurse manager.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Where does nursing administration typically begin according to slide 10?",
     "options": [
-      "True",
-      "False"
+      "Charge nurse or assistant manager",
+      "Hospital chief financial officer",
+      "First-year undergraduate student",
+      "Medical board commissioner"
     ],
     "answer": 0,
-    "explanation_en": "True. The lecture states that nursing administration begins with positions like charge nurse or assistant nurse manager."
+    "explanation_en": "Slide 10 notes nursing administration begins with positions such as charge nurse or assistant nurse manager."
   },
   {
     "id": 29,
-    "type": "tf",
-    "difficulty": "easy",
-    "question_en": "Clara Barton was the first African-American professional nurse in the United States.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary purpose of the nurse researcher role on slide 10?",
     "options": [
-      "True",
-      "False"
+      "Investigate problems to improve care",
+      "Approve outpatient drug refills",
+      "Manage hospital laundry contracts",
+      "Perform emergency trauma triage"
     ],
-    "answer": 1,
-    "explanation_en": "False. Clara Barton founded the American Red Cross; Mary Mahoney was the first African-American professional nurse."
+    "answer": 0,
+    "explanation_en": "Slide 10 states a nurse researcher investigates problems to improve care and expand nursing scope."
   },
   {
     "id": 30,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which three types of support are involved in counseling on slide 10?",
+    "options": [
+      "Emotional, intellectual, psychological",
+      "Financial, legal, and housing",
+      "Surgical, dental, and optical",
+      "Dietary, athletic, and clerical"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 states counseling provides emotional, intellectual, and psychological support."
+  },
+  {
+    "id": 31,
     "type": "tf",
-    "difficulty": "easy",
-    "question_en": "In the role of educator, the nurse reinforces learning and evaluates the client's progress.",
+    "difficulty": "medium",
+    "question_en": "Higher levels of education help nurses attain increased autonomy.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Evaluating the client's progress in learning is a key responsibility of the nurse educator."
-  },
-  {
-    "id": 31,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How did Florence Nightingale achieve a reduction in mortality rates?",
-    "options": [
-      "Through reforms in hygiene and sanitation",
-      "Through the invention of early antibiotics",
-      "Through establishing military draft laws",
-      "Through limiting hospital admissions"
-    ],
-    "answer": 0,
-    "explanation_en": "She studied and implemented methods for major reforms in hygiene, sanitation, and nursing practice, reducing mortality rates."
+    "explanation_en": "Slide 9 explicitly states nurses attain increased autonomy through higher levels of education."
   },
   {
     "id": 32,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "Which specific battlefield actions did Clara Barton perform during the Civil War?",
+    "question_en": "In the past, the principal role of nurses focused heavily on health promotion rather than care and comfort.",
     "options": [
-      "Performing surgeries and prescribing drugs",
-      "Cleansing wounds and comforting the dying",
-      "Designing hospital buildings and wards",
-      "Training university professors of nursing"
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "Clara Barton tended soldiers on battlefields, cleansing their wounds, meeting basic needs, and comforting them in death."
+    "explanation_en": "Slide 8 states that in the past the principal role was care and comfort; promotion/prevention expanded later."
   },
   {
     "id": 33,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "What social awareness did Mary Mahoney bring to the nursing profession?",
+    "question_en": "A change agent assists clients in modifying behavior and can also push for system/clinical care changes.",
     "options": [
-      "Awareness of hospital budgeting methods",
-      "Awareness of cultural diversity and respect",
-      "Awareness of battlefield triage protocols",
-      "Awareness of surgical sterilization rules"
+      "True",
+      "False"
     ],
-    "answer": 1,
-    "explanation_en": "She brought forth an awareness of cultural diversity and respect for the individual regardless of background, race, color, or religion."
+    "answer": 0,
+    "explanation_en": "Slide 11 defines the change agent role in both behavioral and health-system terms."
   },
   {
     "id": 34,
-    "type": "mcq",
+    "type": "tf",
     "difficulty": "medium",
-    "question_en": "What key recommendation did Mary Adelaide Nutting make regarding financial support for nursing education?",
+    "question_en": "Leadership in nursing applies only to individual bedside patients and never to colleagues or communities.",
     "options": [
-      "Give funds directly to private clinics",
-      "Give funds to university nursing schools",
-      "End all financial grants for students",
-      "Redirect funds to military hospitals"
+      "True",
+      "False"
     ],
     "answer": 1,
-    "explanation_en": "She concluded nursing education needed increased financial support and suggested giving the money to university schools of nursing."
+    "explanation_en": "Slide 11 notes leader roles apply to individuals, families, client groups, colleagues, or communities."
   },
   {
     "id": 35,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "During which period were specialty nursing organizations such as AORN, AACN, and ONS formed?",
+    "difficulty": "hard",
+    "question_en": "A nurse notices a hospital policy that conflicts with a patient's cultural rights and speaks up to protect them. Which role is primary?",
     "options": [
-      "Late 1900s and early 1910s",
-      "Late 1920s and early 1930s",
-      "Late 1940s and early 1950s",
-      "Late 1980s and early 1990s"
+      "Client advocate",
+      "Nurse researcher",
+      "Consultant",
+      "Administrator"
     ],
-    "answer": 2,
-    "explanation_en": "Specialty nursing organizations like the Association of Operating Room Nurses, American Association of Critical Care Nurses, and Oncology Nursing Society formed in the late 1940s and early 1950s."
+    "answer": 0,
+    "explanation_en": "Defending human/legal rights and speaking against endangering policies reflects the advocate role."
   },
   {
     "id": 36,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which of the following is a twenty-first-century challenge driving revisions in nursing school curricula?",
+    "difficulty": "hard",
+    "question_en": "During a shift, a nurse uses critical thinking to select the safest assessment and care plan before acting. Which role is shown?",
     "options": [
-      "Elimination of hospital technology",
-      "Bioterrorism and emerging infections",
-      "Decreasing acuity of hospitalized clients",
-      "Longer inpatient hospital stays"
+      "Decision maker",
+      "Counselor",
+      "Rehabilitator",
+      "Communicator"
     ],
-    "answer": 1,
-    "explanation_en": "Curricula are revised to meet society's changing needs, including bioterrorism, emerging infections, and disaster management."
+    "answer": 0,
+    "explanation_en": "Slide 10 defines the decision maker as using critical thinking across the nursing process to plan the best approach."
   },
   {
     "id": 37,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Why must nurses in all settings maintain a strong and current knowledge base in the twenty-first century?",
+    "difficulty": "hard",
+    "question_en": "A post-stroke patient needs daily exercises to regain function after discharge. Which two roles from slide 11 align most directly?",
     "options": [
-      "Early discharge and rising client acuity",
-      "Fewer medical technologies in hospitals",
-      "Reduced need for clinical decision making",
-      "Lower expectations from health agencies"
+      "Educator/teacher and rehabilitator",
+      "Administrator and consultant",
+      "Researcher and epidemiologist",
+      "Historian and registrar"
     ],
     "answer": 0,
-    "explanation_en": "Advances in technology, rising acuity of hospitalized clients, and early discharge require a strong and current knowledge base."
+    "explanation_en": "Slide 11 highlights teaching recovery exercises after stroke and rehabilitating clients to optimal functional level."
   },
   {
     "id": 38,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which two community-focused roles did Rufaidah bent Sa'ad combine outside the clinical setting?",
+    "difficulty": "hard",
+    "question_en": "A nursing curriculum committee updates disaster-response training to address bioterrorism and emerging infections. Which slide trend is this?",
     "options": [
-      "Nurse administrator and researcher",
-      "Public health nurse and social worker",
-      "Surgical assistant and pharmacist",
-      "Midwife and hospital architect"
+      "Twenty-first century evolution",
+      "Civil War battlefield relief",
+      "Nightingale London school (1860)",
+      "Early hospital task training"
     ],
-    "answer": 1,
-    "explanation_en": "She went into the community to solve social problems leading to disease, acting as both a public health nurse and a social worker."
+    "answer": 0,
+    "explanation_en": "Slide 6 notes 21st-century curricula evolve to meet bioterrorism, emerging infections, and disaster management."
   },
   {
     "id": 39,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which of the following is NOT listed as one of the five main areas nursing deals with?",
+    "difficulty": "hard",
+    "question_en": "Which statement best contrasts independent nursing measures with medical orders?",
     "options": [
-      "Promotion of health",
-      "Prevention of illness",
-      "Rehabilitation of disabling",
-      "Management of hospital finances"
+      "Initiated without orders; carries accountability",
+      "Requires physician signature before acting",
+      "Limited strictly to hospital billing tasks",
+      "Excludes legal responsibility for outcomes"
     ],
-    "answer": 3,
-    "explanation_en": "The five areas are promotion of health, prevention of illness, curative of disease, restoration of health, and rehabilitation of disabling."
+    "answer": 0,
+    "explanation_en": "Slides 8–9 state independent nursing measures can be initiated without medical orders and carry accountability."
   },
   {
     "id": 40,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What does acting 'professionally' imply about a person according to the lecture?",
+    "difficulty": "hard",
+    "question_en": "A client struggles with interpersonal stress after a chronic diagnosis and seeks guidance for personal growth. Which role fits?",
     "options": [
-      "Conscientious, knowledgeable, and responsible",
-      "Fast, obedient, and strictly task-oriented",
-      "Wealthy, independent, and self-employed",
-      "Quiet, passive, and dependent on orders"
+      "Counselor",
+      "Manager",
+      "Educator",
+      "Advocate"
     ],
     "answer": 0,
-    "explanation_en": "Acting professionally implies being conscientious in actions, knowledgeable in the subject, and responsible to self and others."
+    "explanation_en": "Slide 10 defines counseling as helping clients recognize and cope with stressful psychological/social problems."
   },
   {
     "id": 41,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which of the following is NOT listed as a characteristic of a profession in the lecture?",
+    "difficulty": "hard",
+    "question_en": "A nurse reorganizes a bedside handoff checklist because the current routine delays patient return to health. Which role is enacted?",
     "options": [
-      "Extended education and liberal foundation",
-      "Theoretical body of knowledge",
-      "Autonomy in decision making",
-      "Mandatory lifetime hospital employment"
+      "Change agent",
+      "Counselor",
+      "Rehabilitator",
+      "Caregiver"
     ],
-    "answer": 3,
-    "explanation_en": "The five characteristics are extended education, theoretical body of knowledge, specific service, autonomy, and a code of ethics."
+    "answer": 0,
+    "explanation_en": "Slide 11 notes nurses act as change agents to modify clinical care systems not helping clients return to health."
   },
   {
     "id": 42,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How has the principal role of nurses changed compared to the past?",
+    "difficulty": "hard",
+    "question_en": "Which scenario violates the lecture's view of 'nursing as a profession'?",
     "options": [
-      "Expanded to include health promotion",
-      "Narrowed to bedside comfort only",
-      "Removed all patient education duties",
-      "Eliminated holistic care approaches"
+      "Treating nursing only as task execution",
+      "Using a theoretical body of knowledge",
+      "Following a shared code of ethics",
+      "Exercising autonomous clinical judgment"
     ],
     "answer": 0,
-    "explanation_en": "Changes in nursing expanded the role beyond care and comfort to emphasize health promotion, illness prevention, and concern for the client as a whole."
+    "explanation_en": "Slide 7 emphasizes nursing is not simply a collection of skills or task performance."
   },
   {
     "id": 43,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How do nurses typically attain increased autonomy in their practice?",
+    "difficulty": "hard",
+    "question_en": "A patient with chemical addiction and physical injury is guided back to optimal function. Which slide 11 concept applies?",
     "options": [
-      "Through higher levels of education",
-      "Through avoiding legal accountability",
-      "Through working fewer clinical hours",
-      "Through delegating all patient care"
+      "Rehabilitation role",
+      "Epidemiology reform",
+      "Red Cross founding",
+      "Ethics center launch"
     ],
     "answer": 0,
-    "explanation_en": "Nurses attain increased autonomy through higher levels of education, which bring greater responsibility and accountability."
+    "explanation_en": "Slide 11 specifies rehabilitating clients following physical/mental illness, injury, or chemical addiction."
   },
   {
     "id": 44,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "How does the lecture distinguish 'healing' from simply 'curing a specific disease'?",
+    "difficulty": "hard",
+    "question_en": "According to the ANA (2003) definition on slide 3, how is suffering alleviated?",
     "options": [
-      "Healing restores holistic well-being",
-      "Healing uses only surgical methods",
-      "Healing ignores emotional recovery",
-      "Healing avoids spiritual support"
+      "Diagnosing and treating human response",
+      "Performing surgical cures exclusively",
+      "Issuing hospital discharge orders",
+      "Replacing family support networks"
     ],
     "answer": 0,
-    "explanation_en": "Healing is more than curing a specific disease; it includes restoring emotional, spiritual, and social well-being."
+    "explanation_en": "Slide 3 states alleviation of suffering occurs through diagnosis and treatment of human response."
   },
   {
     "id": 45,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "With which group of people does the nurse interact in the communicator role?",
+    "difficulty": "hard",
+    "question_en": "Why does early discharge and rising acuity in the 21st century demand a strong knowledge base?",
     "options": [
-      "Clients, families, team, and community",
-      "Physicians and hospital owners only",
-      "Patients and insurance agents only",
-      "Nurses and pharmacy staff only"
+      "Clients need safe care across settings",
+      "Hospitals no longer employ educators",
+      "Research replaces clinical judgment",
+      "Autonomy is reduced in acute wards"
     ],
     "answer": 0,
-    "explanation_en": "Nursing communication involves clients and families, other nurses, health care professionals, resource persons, and the community."
+    "explanation_en": "Slide 6 links technology, rising acuity, and early discharge to needing a strong, current knowledge base."
   },
   {
     "id": 46,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What is the primary distinction between the Manager role and the Administrator role?",
+    "difficulty": "hard",
+    "question_en": "Which historical figure's training method most directly parallels Rufaidah bent Sa'ad's mentorship?",
     "options": [
-      "Managers coordinate teams; administrators manage agencies",
-      "Managers teach clients; administrators perform research",
-      "Managers defend rights; administrators provide counseling",
-      "Managers treat wounds; administrators design curricula"
+      "Working alongside a physician father",
+      "Attending Columbia University in 1907",
+      "Leading the American Red Cross board",
+      "Drafting the 1990 ANA ethics charter"
     ],
     "answer": 0,
-    "explanation_en": "A manager coordinates health care team activities for a group of clients, whereas an administrator manages client care and service delivery within an agency."
+    "explanation_en": "Slide 6 notes Rufaidah learned medical care by assisting her physician father and trained fellow nurses."
   },
   {
     "id": 47,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which skill is central to the nurse's role as a clinical decision maker?",
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "According to slide 9, emotional, spiritual, and social restoration are part of holistic caregiving.",
     "options": [
-      "Critical thinking skills",
-      "Financial auditing skills",
-      "Legal prosecution skills",
-      "Architectural drawing skills"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "As a clinical decision maker, the nurse uses critical thinking skills throughout the nursing process to provide effective care."
+    "explanation_en": "Slide 9 states holistic care includes restoring emotional, spiritual, and social well-being."
   },
   {
     "id": 48,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What types of support are involved in the nursing role of counselor?",
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Greater autonomy in nursing is paired with lower legal responsibility for patient outcomes.",
     "options": [
-      "Emotional, intellectual, and psychological",
-      "Financial, legal, and administrative",
-      "Surgical, pharmaceutical, and physical",
-      "Technical, clerical, and mechanical"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Counseling involves providing emotional, intellectual, and psychological support to help clients cope with stress."
+    "answer": 1,
+    "explanation_en": "Slide 9 states that with increased autonomy come greater responsibility and accountability."
   },
   {
     "id": 49,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What two targets can a nurse influence when acting as a change agent?",
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The communicator role involves only nurse-to-patient talk and excludes families or communities.",
     "options": [
-      "Client behavior and care systems",
-      "Drug patents and hospital architecture",
-      "Physician salaries and shift schedules",
-      "Insurance premiums and tax laws"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "A change agent assists clients to modify their own behavior and works to change clinical care systems that are not helping clients."
+    "answer": 1,
+    "explanation_en": "Slide 10 includes clients, families, other nurses, health professionals, resource persons, and the community."
   },
   {
     "id": 50,
-    "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which of the following is an example of the rehabilitative function of nursing?",
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A leader in nursing influences others to work together toward a specific goal.",
     "options": [
-      "Restoring function after chemical addiction",
-      "Approving hospital staffing budgets",
-      "Conducting laboratory drug trials",
-      "Writing legal hospital policies"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Rehabilitation restores clients to their optimal functional level following physical or mental illness, injury, or chemical addiction."
+    "explanation_en": "Slide 11 directly defines a leader as someone who influences others to work together to accomplish a goal."
   },
   {
     "id": 51,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What is the goal of teaching a client recovery exercises after a stroke?",
+    "difficulty": "easy",
+    "question_en": "How many main items are listed in the Outlines slide of C1?",
     "options": [
-      "To accelerate the client's recovery",
-      "To replace physical therapy staff",
-      "To eliminate all medical follow-ups",
-      "To reduce hospital communication"
+      "5 items",
+      "3 items",
+      "7 items",
+      "9 items"
     ],
     "answer": 0,
-    "explanation_en": "The lecture cites teaching clients about recovery activities, such as exercises that will accelerate recovery after a stroke."
+    "explanation_en": "Slide 2 lists 5 outlines: introduction, definition, history, profession, and nurse responsibilities."
   },
   {
     "id": 52,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "When did hospital-based nursing notably expand according to the lecture's historical timeline?",
+    "difficulty": "easy",
+    "question_en": "Which department is listed on slide 1 of C1?",
     "options": [
-      "Early eighteenth century",
-      "Late nineteenth century",
-      "Mid twenty-first century",
-      "Early seventeenth century"
+      "Medical Surgical Nursing Department",
+      "Pediatric Nursing Department",
+      "Maternity Nursing Department",
+      "Community Health Department"
     ],
-    "answer": 1,
-    "explanation_en": "The lecture notes that nursing in hospitals expanded in the late nineteenth century."
+    "answer": 0,
+    "explanation_en": "Slide 1 lists the Medical Surgical Nursing Department at Nahda University."
   },
   {
     "id": 53,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "What movement evolved in nursing during the early twentieth century?",
+    "difficulty": "easy",
+    "question_en": "Which four groups are named in the ANA definition of nursing on slide 3?",
     "options": [
-      "A move toward scientific research-based knowledge",
-      "A move away from formal nursing education",
-      "A move toward strictly apprenticeship training",
-      "A move toward banning specialty organizations"
+      "Individuals, families, communities, populations",
+      "Infants, toddlers, adolescents, elders",
+      "Physicians, pharmacists, aides, clerks",
+      "Inpatients, outpatients, donors, guests"
     ],
     "answer": 0,
-    "explanation_en": "In the early twentieth century, a movement toward a scientific, research-based defined body of nursing knowledge and practice was evolving."
+    "explanation_en": "Slide 3 specifies care of individuals, families, communities, and populations."
   },
   {
     "id": 54,
     "type": "mcq",
-    "difficulty": "medium",
-    "question_en": "Which factor is described as a critical element in meeting the needs of individuals, families, and communities?",
+    "difficulty": "easy",
+    "question_en": "Where was the Nightingale Training School for Nurses established?",
     "options": [
-      "Quality of communication",
-      "Quantity of paperwork",
-      "Size of hospital wards",
-      "Cost of nursing uniforms"
+      "St. Thomas' Hospital in London",
+      "Johns Hopkins Hospital in Baltimore",
+      "Columbia University in New York",
+      "Al-Azhar Hospital in Cairo"
     ],
     "answer": 0,
-    "explanation_en": "The quality of communication is a critical factor in meeting the needs of individuals, families, and communities."
+    "explanation_en": "Slide 3 states the school was at St. Thomas' Hospital in London."
   },
   {
     "id": 55,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "There are independent nursing measures that a nurse can initiate without medical orders.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which hospital's first graduated class included Mary Adelaide Nutting?",
     "options": [
-      "True",
-      "False"
+      "Johns Hopkins Hospital",
+      "St. Thomas' Hospital",
+      "Mass General Hospital",
+      "Bellevue Hospital"
     ],
     "answer": 0,
-    "explanation_en": "True. Autonomy allows nurses to initiate independent nursing measures without medical orders."
+    "explanation_en": "Slide 5 identifies her as a member of the first graduated class at Johns Hopkins Hospital."
   },
   {
     "id": 56,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "A nurse advocate should ignore a client's religion and culture to ensure uniform care.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which graduate program is explicitly mentioned as expanding on slide 5?",
     "options": [
-      "True",
-      "False"
+      "Nurse-midwifery programs",
+      "Dental hygiene programs",
+      "Radiology technician programs",
+      "Hospital billing programs"
     ],
-    "answer": 1,
-    "explanation_en": "False. The nurse advocates for the client while keeping the client's religion and culture in mind."
+    "answer": 0,
+    "explanation_en": "Slide 5 notes graduate nurse-midwifery programs were initiated."
   },
   {
     "id": 57,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Rufaidah bent Sa'ad confined her nursing practice strictly to clinical hospital situations.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "How many characteristics of a profession are numbered on slide 7?",
     "options": [
-      "True",
-      "False"
+      "5 characteristics",
+      "3 characteristics",
+      "4 characteristics",
+      "8 characteristics"
     ],
-    "answer": 1,
-    "explanation_en": "False. She did not confine her nursing to clinical situations; she went out to the community to solve social problems causing disease."
+    "answer": 0,
+    "explanation_en": "Slide 7 enumerates 5 characteristics of a profession."
   },
   {
     "id": 58,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Graduate nurse-midwifery programs began developing as nursing education expanded in the twentieth century.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (2) under nurse roles on slide 9?",
     "options": [
-      "True",
-      "False"
+      "Caregiver",
+      "Advocate",
+      "Educator",
+      "Manager"
     ],
     "answer": 0,
-    "explanation_en": "True. As nursing education developed, graduate nurse-midwifery programs were initiated and practice expanded."
+    "explanation_en": "Slide 9 labels (2) Caregiver."
   },
   {
     "id": 59,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "The theoretical body of knowledge in a profession leads to defined skills, abilities, and norms.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (3) under nurse roles on slide 9?",
     "options": [
-      "True",
-      "False"
+      "Advocate",
+      "Caregiver",
+      "Educator",
+      "Communicator"
     ],
     "answer": 0,
-    "explanation_en": "True. This is listed as the second characteristic of a profession in the lecture."
+    "explanation_en": "Slide 9 labels (3) Advocate."
   },
   {
     "id": 60,
-    "type": "tf",
-    "difficulty": "medium",
-    "question_en": "Increased autonomy in nursing practice leads to decreased professional responsibility.",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (4) under nurse roles on slide 9?",
     "options": [
-      "True",
-      "False"
+      "Educator",
+      "Manager",
+      "Counselor",
+      "Researcher"
     ],
-    "answer": 1,
-    "explanation_en": "False. With increased autonomy come greater responsibility and accountability."
+    "answer": 0,
+    "explanation_en": "Slide 9 labels (4) Educator."
   },
   {
     "id": 61,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse publicly challenges a clinic policy that prevents elderly patients from receiving timely pain relief, arguing it violates their rights. Which role is demonstrated?",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (5) under nurse roles on slide 10?",
     "options": [
-      "Client advocate",
-      "Nurse researcher",
-      "Nurse administrator",
-      "Case manager"
+      "Communicator",
+      "Administrator",
+      "Consultant",
+      "Leader"
     ],
     "answer": 0,
-    "explanation_en": "Speaking out against policies that endanger clients' well-being or conflict with their rights is a core function of the client advocate role."
+    "explanation_en": "Slide 10 labels (5) Communicator."
   },
   {
     "id": 62,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse coordinates meal plans with a nutritionist and mobility schedules with a physical therapist for a group of stroke patients. Which role is primarily performed?",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (6) under nurse roles on slide 10?",
     "options": [
-      "Counselor",
       "Manager",
-      "Researcher",
-      "Advocate"
+      "Decision Maker",
+      "Counselor",
+      "Change agent"
     ],
-    "answer": 1,
-    "explanation_en": "Coordinating the activities of other health care team members when managing care for a group of clients defines the manager role."
+    "answer": 0,
+    "explanation_en": "Slide 10 labels (6) Manager."
   },
   {
     "id": 63,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse helps a patient recognize anxiety triggers, cope with family stress, and build healthier interpersonal relationships. Which role is being applied?",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (8) under nurse roles on slide 10?",
     "options": [
-      "Counselor",
       "Administrator",
-      "Educator",
-      "Decision maker"
+      "Researcher",
+      "Consultant",
+      "Communicator"
     ],
     "answer": 0,
-    "explanation_en": "Counseling helps clients recognize and cope with stressful psychological or social problems and improve interpersonal relationships."
+    "explanation_en": "Slide 10 labels (8) Administrator."
   },
   {
     "id": 64,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse guides a patient to quit smoking and also works with hospital staff to replace an ineffective discharge protocol. Which role encompasses both actions?",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (12) under nurse roles on slide 11?",
     "options": [
-      "Client advocate",
       "Change agent",
-      "Caregiver",
-      "Counselor"
+      "Leader",
+      "Counselor",
+      "Consultant"
     ],
-    "answer": 1,
-    "explanation_en": "A change agent helps clients modify their behavior and makes changes in clinical care systems that are not helping clients return to health."
+    "answer": 0,
+    "explanation_en": "Slide 11 labels (12) Change agent."
   },
   {
     "id": 65,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse assesses a patient's pain, weighs alternative comfort measures, and selects the best intervention before acting. Which role is highlighted?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Slide 10 lists Consultant as role (10) and Counselor as role (11).",
     "options": [
-      "Decision maker",
-      "Communicator",
-      "Counselor",
-      "Leader"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Planning an action by deciding the best approach using critical thinking throughout the nursing process defines the decision maker role."
+    "explanation_en": "Slide 10 numbers Consultant as (10) and Counselor as (11)."
   },
   {
     "id": 66,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse demonstrates wound dressing steps to a patient, checks for complete understanding, and evaluates the patient's progress. Which role is shown?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Florence Nightingale's first nursing philosophy centered on health maintenance and restoration.",
     "options": [
-      "Counselor",
-      "Educator",
-      "Advocate",
-      "Change agent"
+      "True",
+      "False"
     ],
-    "answer": 1,
-    "explanation_en": "Demonstrating self-care procedures, confirming understanding, reinforcing learning, and evaluating progress are key duties of the educator role."
+    "answer": 0,
+    "explanation_en": "Slide 3 explicitly states Nightingale established the first nursing philosophy based on health maintenance and restoration."
   },
   {
     "id": 67,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse provides physical medication while also addressing a patient's spiritual distress and emotional needs to promote healing. Which role is this?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Rufaidah bent Sa'ad kept her clinical skills secret from other nurses.",
     "options": [
-      "Caregiver",
-      "Administrator",
-      "Researcher",
-      "Manager"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "As a caregiver, the nurse addresses holistic needs by restoring emotional, spiritual, and social well-being alongside physical care."
+    "answer": 1,
+    "explanation_en": "Slide 6 states she shared her clinical skills with the other nurses she trained and worked with."
   },
   {
     "id": 68,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A charge nurse oversees the delivery of nursing services and staffing across an entire inpatient department. Which role does this represent?",
+    "difficulty": "medium",
+    "question_en": "Which trait is explicitly stated when describing someone who acts 'professionally' on slide 7?",
     "options": [
-      "Nurse administrator",
-      "Nurse researcher",
-      "Client advocate",
-      "Nurse counselor"
+      "Conscientious, knowledgeable, responsible",
+      "Fast, silent, obedient, uncertified",
+      "Independent, wealthy, licensed, retired",
+      "Strict, distant, technical, informal"
     ],
     "answer": 0,
-    "explanation_en": "Nursing administration begins with positions like charge nurse and involves managing client care and service delivery within an agency."
+    "explanation_en": "Slide 7 states acting professionally implies being conscientious in actions, knowledgeable, and responsible to self and others."
   },
   {
     "id": 69,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse initiates an independent turning schedule for a bedridden patient without a medical order and assumes legal responsibility for the outcome. Which pair of concepts applies?",
+    "difficulty": "medium",
+    "question_en": "How did nursing respond during times of war according to slide 3?",
     "options": [
-      "Advocacy and empathy",
-      "Autonomy and accountability",
-      "Education and counseling",
-      "Leadership and research"
+      "Meeting wounded needs in combat and military hospitals",
+      "Closing civilian clinics until peace treaties",
+      "Delegating all triage to untrained volunteers",
+      "Limiting care strictly to outpatient clinics"
     ],
-    "answer": 1,
-    "explanation_en": "Initiating independent nursing measures reflects autonomy, while accepting legal and professional responsibility reflects accountability."
+    "answer": 0,
+    "explanation_en": "Slide 3 notes nursing responded by meeting needs of the wounded in combat zones and military hospitals."
   },
   {
     "id": 70,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse unites colleagues on a surgical unit to work together toward lowering post-operative infection rates. Which role is demonstrated?",
+    "difficulty": "medium",
+    "question_en": "What distinguishes an administrator from a staff caregiver on slide 10?",
     "options": [
-      "Leader",
-      "Counselor",
-      "Caregiver",
-      "Educator"
+      "Manages care and nursing services in an agency",
+      "Performs only bedside wound dressings",
+      "Avoids supervising charge nurses",
+      "Focuses solely on laboratory research"
     ],
     "answer": 0,
-    "explanation_en": "A leader influences others—including colleagues—to work together to accomplish a specific goal."
+    "explanation_en": "Slide 10 states a nurse administrator manages client care and nursing service delivery within a health care agency."
   },
   {
     "id": 71,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse conducts an investigation to identify causes of patient falls in order to improve nursing care and expand practice. Which role is performed?",
+    "difficulty": "medium",
+    "question_en": "Which element is part of characteristic 2 of a profession on slide 7?",
     "options": [
-      "Researcher",
-      "Educator",
-      "Manager",
-      "Caregiver"
+      "Theoretical body of knowledge and norms",
+      "Annual membership dues in cash",
+      "Uniforms restricted to one color",
+      "Government-owned hospital buildings"
     ],
     "answer": 0,
-    "explanation_en": "A nurse researcher investigates problems to improve nursing care and to define and expand the scope of nursing practice."
+    "explanation_en": "Characteristic 2 specifies a theoretical body of knowledge leading to defined skills, abilities, and norms."
   },
   {
     "id": 72,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which scenario best distinguishes a nurse acting as a 'Change Agent' rather than a 'Client Advocate'?",
+    "difficulty": "medium",
+    "question_en": "Which element is part of characteristic 3 of a profession on slide 7?",
     "options": [
-      "Defending a patient's right to refuse care",
-      "Reforming an outdated clinical care system",
-      "Explaining discharge instructions to family",
-      "Coordinating physical therapy sessions"
+      "Providing a specific service",
+      "Publishing weekly newspapers",
+      "Manufacturing medical devices",
+      "Operating ambulance dispatch"
     ],
-    "answer": 1,
-    "explanation_en": "Defending rights is advocacy, whereas reforming a clinical care system or modifying behavior defines a change agent."
+    "answer": 0,
+    "explanation_en": "Characteristic 3 states a profession provides a specific service."
   },
   {
     "id": 73,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse ensures that a patient's religious beliefs and cultural customs are respected by the health team during hospitalization. Whose historical legacy does this best reflect?",
+    "difficulty": "medium",
+    "question_en": "Which element is part of characteristic 4 of a profession on slide 7?",
     "options": [
-      "Mary Mahoney",
-      "Clara Barton",
-      "Mary Adelaide Nutting",
-      "Florence Nightingale"
+      "Autonomy in decision making and practice",
+      "Absence of legal accountability",
+      "Uniform salary scales nationwide",
+      "Mandatory physician supervision"
     ],
     "answer": 0,
-    "explanation_en": "Mary Mahoney championed cultural diversity and respect for the individual regardless of background, race, color, or religion."
+    "explanation_en": "Characteristic 4 states members of a profession have autonomy in decision making and practice."
   },
   {
     "id": 74,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which pioneer's career best illustrates the combination of training other nurses, clinical empathy, and community-level public health problem solving?",
+    "difficulty": "medium",
+    "question_en": "Which shift occurred in the early twentieth century according to slide 4?",
     "options": [
-      "Rufaidah bent Sa'ad",
-      "Mary Mahoney",
-      "Mary Adelaide Nutting",
-      "Clara Barton"
+      "Scientific research-based nursing knowledge",
+      "Elimination of hospital nursing roles",
+      "Replacement of education with apprenticeships",
+      "Removal of epidemiology from practice"
     ],
     "answer": 0,
-    "explanation_en": "Rufaidah bent Sa'ad was empathetic, trained other nurses, and went out into the community to solve social problems causing disease."
+    "explanation_en": "Slide 4 notes a movement toward a scientific research-based defined body of nursing knowledge and practice."
   },
   {
     "id": 75,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which element of the 2003 ANA definition of nursing specifically covers protecting patients' interests at individual, family, and population levels?",
+    "difficulty": "medium",
+    "question_en": "How did Clara Barton support soldiers on battlefields according to slide 4?",
     "options": [
-      "Diagnosis of human response",
-      "Advocacy in care",
-      "Alleviation of suffering",
-      "Prevention of injury"
+      "Cleansing wounds, basic needs, comforting",
+      "Performing neurosurgery in field tents",
+      "Drafting military pension budgets",
+      "Commanding infantry battalions"
     ],
-    "answer": 1,
-    "explanation_en": "The ANA (2003) definition explicitly includes advocacy in the care of individuals, families, communities, and populations."
+    "answer": 0,
+    "explanation_en": "Slide 4 states Barton tended soldiers on battlefields, cleansing wounds, meeting basic needs, and comforting them in death."
   },
   {
     "id": 76,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse helps a patient recovering from chemical addiction regain their optimal functional level in daily life. Which nursing role is demonstrated?",
+    "difficulty": "medium",
+    "question_en": "What is the role of communication quality in nursing according to slide 10?",
     "options": [
-      "Rehabilitator",
-      "Administrator",
-      "Researcher",
-      "Communicator"
+      "Critical factor in meeting needs",
+      "Optional skill for bedside aides",
+      "Secondary to chart formatting",
+      "Needed only during discharge"
     ],
     "answer": 0,
-    "explanation_en": "Rehabilitating clients to their optimal functional level following physical or mental illness, injury, or chemical addiction is the rehabilitator role."
+    "explanation_en": "Slide 10 states the quality of communication is a critical factor in meeting individual, family, and community needs."
   },
   {
     "id": 77,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which subtle difference separates the 'Counselor' role from the 'Educator' role?",
+    "difficulty": "medium",
+    "question_en": "What does the lecture say about nursing in the late nineteenth century?",
     "options": [
-      "Counseling addresses emotional coping; educating teaches skills",
-      "Counseling manages unit budgets; educating coordinates teams",
-      "Counseling defends legal rights; educating investigates problems",
-      "Counseling prescribes medicine; educating delegates duties"
+      "Nursing in hospitals expanded",
+      "Nursing schools were abolished",
+      "Telehealth replaced inpatient care",
+      "Ethics codes were discontinued"
     ],
     "answer": 0,
-    "explanation_en": "Counseling helps clients cope with stressful psychological or social problems, while educating explains health concepts and demonstrates self-care."
+    "explanation_en": "Slide 4 explicitly states: 'Nursing in hospitals expanded in the late nineteenth century.'"
   },
   {
     "id": 78,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Why is Florence Nightingale's work in sanitation considered epidemiological rather than purely bedside care?",
+    "difficulty": "medium",
+    "question_en": "Which leadership attributes describe Rufaidah bent Sa'ad on slide 6?",
     "options": [
-      "She studied patterns to reduce mortality rates",
-      "She invented modern surgical anesthesia tools",
-      "She founded the American Red Cross agency",
-      "She established university nursing degrees"
+      "Kind, empathetic, capable leader/organizer",
+      "Isolated, reluctant, strictly clerical",
+      "PUNITIVE, secretive, non-clinical",
+      "Passive, unorganized, detached"
     ],
     "answer": 0,
-    "explanation_en": "As the first practicing nurse epidemiologist, she studied and implemented major hygiene and sanitation reforms that reduced mortality rates."
+    "explanation_en": "Slide 6 describes her as kind, empathetic, and a capable leader and organizer able to mobilize others."
   },
   {
     "id": 79,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "How did Mary Adelaide Nutting's contribution differ from Florence Nightingale's 1860 school?",
+    "difficulty": "medium",
+    "question_en": "Which timing applies to planning in the decision-maker role on slide 10?",
     "options": [
-      "Nutting affiliated nursing with universities",
-      "Nutting founded hospital diploma programs",
-      "Nutting focused on battlefield wound care",
-      "Nutting created the Red Cross organization"
+      "Before undertaking any nursing action",
+      "Only after discharge summaries",
+      "After family complaints arise",
+      "During shift-change billing"
     ],
     "answer": 0,
-    "explanation_en": "While Nightingale founded the first organized training school at a hospital, Nutting was instrumental in affiliating nursing education with universities."
+    "explanation_en": "Slide 10 states that before undertaking any nursing action, the nurse plans by deciding the best approach."
   },
   {
     "id": 80,
     "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse evaluates whether a client can accurately demonstrate self-injection after a teaching session. Which step of the educator role is this?",
+    "difficulty": "medium",
+    "question_en": "Which area is included under the 'optimization' phrase of the ANA definition?",
     "options": [
-      "Determining full understanding and progress",
-      "Initiating an independent medical order",
-      "Coordinating other health team members",
-      "Modifying an outdated hospital system"
+      "Health and abilities",
+      "Hospital real estate",
+      "Insurance premiums",
+      "Equipment patents"
     ],
     "answer": 0,
-    "explanation_en": "As an educator, the nurse determines that the client fully understands, reinforces learning, and evaluates the client's progress."
+    "explanation_en": "Slide 3 quotes 'protection, promotion and optimization of health and abilities'."
   },
   {
     "id": 81,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which situation best exemplifies the concept of 'nursing professionalism' as defined in the lecture?",
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "In the twentieth century, nurses began assuming expanded and advanced practice roles.",
     "options": [
-      "Acting conscientiously, knowledgeably, and responsibly",
-      "Completing assigned tasks quickly without questioning",
-      "Following only physician orders without autonomy",
-      "Focusing strictly on physical symptoms over emotion"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Acting professionally implies being conscientious in actions, knowledgeable in the subject, and responsible to self and others."
+    "explanation_en": "Slide 4 explicitly states nurses began to assume expanded and advanced practice roles."
   },
   {
     "id": 82,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "A nurse communicates with a client's family, a social worker, and a local clinic to arrange post-discharge support. Which role is emphasized?",
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Advocacy in nursing only applies to individual patients and never to broader policies.",
     "options": [
-      "Communicator",
-      "Researcher",
-      "Administrator",
-      "Counselor"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Nursing communication spans clients, families, other professionals, resource persons, and the community."
+    "answer": 1,
+    "explanation_en": "Slide 9 notes nurses may defend rights in general by speaking out against policies that endanger well-being."
   },
   {
     "id": 83,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which historical development directly preceded the formation of specialty nursing organizations like AORN and ONS?",
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The educator role includes determining that the client fully understands health facts.",
     "options": [
-      "Expansion of nursing education and practice",
-      "Establishment of the ANA Ethics Center",
-      "Rise of twenty-first-century bioterrorism",
-      "Outbreak of the American Civil War"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "As nursing education developed in the twentieth century, nursing practice expanded, leading to specialty organizations in the late 1940s and early 1950s."
+    "explanation_en": "Slide 9 lists determining full client understanding as part of the educator role."
   },
   {
     "id": 84,
-    "type": "mcq",
-    "difficulty": "hard",
-    "question_en": "Which role can be applied across individual clients, families, groups, colleagues, and the wider community to achieve a shared goal?",
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Nurses are continually dealing with change in the health care system.",
     "options": [
-      "Leader",
-      "Administrator",
-      "Researcher",
-      "Caregiver"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "The lecture explicitly states that the leader role can be employed at the level of individual client, family, groups of clients, colleagues, or the community."
+    "explanation_en": "Slide 11 states nurses are continually dealing with change in the health care system."
   },
   {
     "id": 85,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "hard",
-    "question_en": "In the caregiver role, mastering physical treatment skills alone is sufficient to achieve complete healing.",
+    "question_en": "A charge nurse coordinates physical therapy and nutrition schedules for six recovering patients. Which role is emphasized?",
     "options": [
-      "True",
-      "False"
+      "Manager",
+      "Counselor",
+      "Researcher",
+      "Educator"
     ],
-    "answer": 1,
-    "explanation_en": "False. Healing requires holistic care that restores emotional, spiritual, and social well-being in addition to physical healing."
+    "answer": 0,
+    "explanation_en": "Slide 10 defines the manager as coordinating activities of team members like nutritionists and physical therapists."
   },
   {
     "id": 86,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "hard",
-    "question_en": "A nurse's accountability is limited strictly to professional standards and does not carry legal responsibility.",
+    "question_en": "A nurse evaluates whether a diabetic patient can accurately perform self-care insulin teaching. Which role is demonstrated?",
     "options": [
-      "True",
-      "False"
+      "Educator",
+      "Administrator",
+      "Consultant",
+      "Advocate"
     ],
-    "answer": 1,
-    "explanation_en": "False. Accountability means the nurse is responsible both professionally and legally for the type and quality of nursing care provided."
+    "answer": 0,
+    "explanation_en": "Slide 9 specifies demonstrating self-care activities, reinforcing learning, and evaluating progress as educator tasks."
   },
   {
     "id": 87,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "hard",
-    "question_en": "The leader role in nursing applies strictly to nurse managers supervising staff and cannot be used with individual clients.",
+    "question_en": "Why does the lecture connect 'rehabilitation' to chemical addiction as well as physical illness?",
     "options": [
-      "True",
-      "False"
+      "Optimal functional recovery spans both",
+      "Addiction requires no behavioral care",
+      "Physical injury excludes mental health",
+      "Rehab ends at hospital admission"
     ],
-    "answer": 1,
-    "explanation_en": "False. The leader role can be employed at different levels, including the individual client, family, groups of clients, colleagues, or the community."
+    "answer": 0,
+    "explanation_en": "Slide 11 defines rehabilitation as restoring optimal functional level after physical/mental illness, injury, or addiction."
   },
   {
     "id": 88,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "hard",
-    "question_en": "Early discharge from health care institutions makes it less necessary for nurses to maintain a current knowledge base.",
+    "question_en": "Which historical milestone directly links nursing education to higher-education institutions?",
     "options": [
-      "True",
-      "False"
+      "Nutting's Columbia affiliation advocacy",
+      "Civil War battlefield cleansing",
+      "Unregulated bedside task lists",
+      "Emergency 123 hotline launch"
     ],
-    "answer": 1,
-    "explanation_en": "False. Advances in technology, rising acuity, and early discharge require nurses to have a strong and current knowledge base."
+    "answer": 0,
+    "explanation_en": "Slide 5 credits Mary Adelaide Nutting with affiliating nursing education with universities."
   },
   {
     "id": 89,
-    "type": "tf",
+    "type": "mcq",
     "difficulty": "hard",
-    "question_en": "A nurse acting as a change agent works exclusively on modifying patient behavior and never addresses clinical care systems.",
+    "question_en": "A nurse advocates for a patient's prayer schedule during Ramadan while maintaining clinical safety. Which slide 9 principle applies?",
     "options": [
-      "True",
-      "False"
+      "Respecting religion and culture in advocacy",
+      "Prioritizing task speed over autonomy",
+      "Limiting care to physical cure only",
+      "Delegating advocacy to administrators"
     ],
-    "answer": 1,
-    "explanation_en": "False. Nurses also act as change agents to make changes in a system, such as clinical care, if it is not helping a client return to health."
+    "answer": 0,
+    "explanation_en": "Slide 9 emphasizes advocating for clients while keeping their religion and culture in mind."
   },
   {
     "id": 90,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates a nurse manager from a nurse administrator on slide 10?",
+    "options": [
+      "Team care coordination vs. agency delivery",
+      "Research writing vs. wound cleansing",
+      "Student grading vs. patient advocacy",
+      "Counseling vs. bedside vitals"
+    ],
+    "answer": 0,
+    "explanation_en": "Manager coordinates team activities for clients; administrator manages care and nursing services within an agency."
+  },
+  {
+    "id": 91,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse observes rising medication errors on a unit and designs a study to test a new verification step. Which role fits?",
+    "options": [
+      "Researcher",
+      "Caregiver",
+      "Communicator",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 states a nurse researcher investigates problems to improve care and expand nursing scope."
+  },
+  {
+    "id": 92,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two concepts from slide 6–7 highlight both clinical and societal dimensions of nursing?",
+    "options": [
+      "Public health and social problem-solving",
+      "Bedside tasks and billing codes",
+      "Short shifts and isolated wards",
+      "Uniforms and equipment sales"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 6–7 highlight Rufaidah's community work solving social problems as public health nurse and social worker."
+  },
+  {
+    "id": 93,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "When a nurse delegates an independent assessment task improperly, what aspect of professionalism fails?",
+    "options": [
+      "Accountability for care quality",
+      "Historical Red Cross membership",
+      "Ability to spell epidemiology",
+      "University campus location"
+    ],
+    "answer": 0,
+    "explanation_en": "Accountability holds the nurse professionally and legally responsible for the type and quality of care provided."
+  },
+  {
+    "id": 94,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best reflects the lecture's view of nursing's future responsiveness?",
+    "options": [
+      "Continuously adapts to client/society needs",
+      "Remains fixed in 1860 hospital routines",
+      "Focuses solely on combat casualties",
+      "Separates ethics from clinical care"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 3 and 6 emphasize nursing always responds to evolving client and societal needs."
+  },
+  {
+    "id": 95,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse mentors three colleagues to meet a unit quality target during a surge. Which role is most prominent?",
+    "options": [
+      "Leader",
+      "Consultant",
+      "Rehabilitator",
+      "Advocate"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 defines a leader as influencing others to work together to accomplish a specific goal."
+  },
+  {
+    "id": 96,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which element is NOT explicitly listed among the five profession characteristics on slide 7?",
+    "options": [
+      "Mandatory hospital ownership",
+      "Extended education and liberal base",
+      "Theoretical body of knowledge",
+      "Autonomy and code of ethics"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 lists education, knowledge base, service, autonomy, and code of ethics—not hospital ownership."
+  },
+  {
+    "id": 97,
     "type": "tf",
     "difficulty": "hard",
-    "question_en": "The 2003 ANA definition limits nursing advocacy strictly to individual hospitalized patients.",
+    "question_en": "According to slide 9, physical treatment skills alone fulfill the caregiver role without holistic support.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. The ANA (2003) definition includes advocacy in the care of individuals, families, communities, and populations."
+    "explanation_en": "Slide 9 states healing is more than curing and requires addressing emotional, spiritual, and social well-being."
+  },
+  {
+    "id": 98,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The ANA Center for Ethics and Human Rights was established in 1990 as part of nursing's evolution.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 states the ANA established the center for ethics and human rights in 1990."
+  },
+  {
+    "id": 99,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Communicating with resource persons is included in the nurse communicator role on slide 10.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 explicitly lists communication with resource persons alongside clients, families, and teams."
+  },
+  {
+    "id": 100,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Decision making in nursing happens only during assessment and never during evaluation of care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Slide 10 states critical thinking is used throughout the nursing process, including evaluating results."
+  },
+  {
+    "id": 101,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which city is named alongside Nahda University on slide 1?",
+    "options": [
+      "Beni Suef",
+      "Mansoura",
+      "Tanta",
+      "Aswan"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 1 displays Nahda University – Beni Suef."
+  },
+  {
+    "id": 102,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which topic is item 1 in the C1 Outlines slide?",
+    "options": [
+      "Introduction",
+      "History of nursing",
+      "Nursing as a profession",
+      "Nurse responsibilities"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 2 lists 1- Introduction."
+  },
+  {
+    "id": 103,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which topic is item 2 in the C1 Outlines slide?",
+    "options": [
+      "Definition of nursing",
+      "History of nursing",
+      "Introduction",
+      "Nurse responsibilities"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 2 lists 2- Definition of nursing."
+  },
+  {
+    "id": 104,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which topic is item 3 in the C1 Outlines slide?",
+    "options": [
+      "History of nursing",
+      "Definition of nursing",
+      "Nursing as a profession",
+      "Nurse responsibilities"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 2 lists 3- History of nursing."
+  },
+  {
+    "id": 105,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which topic is item 4 in the C1 Outlines slide?",
+    "options": [
+      "Nursing as a profession",
+      "History of nursing",
+      "Introduction",
+      "Nurse responsibilities"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 2 lists 4- Nursing as a profession."
+  },
+  {
+    "id": 106,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which topic is item 5 in the C1 Outlines slide?",
+    "options": [
+      "Nurse responsibilities",
+      "Introduction",
+      "Definition of nursing",
+      "History of nursing"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 2 lists 5- Professional nurse responsibilities (roles and functions)."
+  },
+  {
+    "id": 107,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (1) on slide 8?",
+    "options": [
+      "Autonomy and Accountability",
+      "Caregiver",
+      "Advocate",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists (1) Autonomy and Accountability."
+  },
+  {
+    "id": 108,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (7) on slide 10?",
+    "options": [
+      "Decision Maker",
+      "Manager",
+      "Administrator",
+      "Researcher"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 lists (7) Decision Maker."
+  },
+  {
+    "id": 109,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (9) on slide 10?",
+    "options": [
+      "Researcher",
+      "Consultant",
+      "Counselor",
+      "Administrator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 lists (9) Researcher."
+  },
+  {
+    "id": 110,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (10) on slide 10?",
+    "options": [
+      "Consultant",
+      "Counselor",
+      "Researcher",
+      "Change agent"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 lists (10) Consultant."
+  },
+  {
+    "id": 111,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (11) on slide 10?",
+    "options": [
+      "Counselor",
+      "Consultant",
+      "Leader",
+      "Manager"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 lists (11) Counselor."
+  },
+  {
+    "id": 112,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which role is listed as number (13) on slide 11?",
+    "options": [
+      "A leader",
+      "Change agent",
+      "Counselor",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 lists (13) A leader."
+  },
+  {
+    "id": 113,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which century is featured on slide 6 right before Nursing in Islam?",
+    "options": [
+      "Twenty-first century",
+      "Nineteenth century",
+      "Eighteenth century",
+      "Seventeenth century"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 presents Twenty First century before Nursing in Islam."
+  },
+  {
+    "id": 114,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Slide 3 includes 'prevention of illness and injury' in the ANA definition.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 explicitly includes prevention of illness and injury."
+  },
+  {
+    "id": 115,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Slide 8 mentions 'Career Roles' under roles and functions of a professional nurse.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 lists Career Roles in the roles and functions bullets."
+  },
+  {
+    "id": 116,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Slide 7 states that nursing is simply a collection of specific skills.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Slide 7 explicitly states nursing is NOT simply a collection of specific skills."
+  },
+  {
+    "id": 117,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which three bullets on slide 7 represent curative and restorative nursing work?",
+    "options": [
+      "Curative, restoration, rehabilitation",
+      "Billing, auditing, and coding",
+      "Admission, parking, and security",
+      "Pharmacy, imaging, and surgery"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 includes curative of disease, restoration of health, and rehabilitation of disabling."
+  },
+  {
+    "id": 118,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which reform area did Florence Nightingale study to lower mortality?",
+    "options": [
+      "Hygiene and sanitation",
+      "Telehealth software",
+      "Vaccine patents",
+      "Ambulance sirens"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 states she studied and implemented major reforms in hygiene and sanitation."
+  },
+  {
+    "id": 119,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which pair of concepts appears in the autonomy explanation on slides 8–9?",
+    "options": [
+      "Self-governing and independent measures",
+      "Medical orders and passive obedience",
+      "Financial audits and bed quotas",
+      "Hospital tours and meal plans"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 8–9 define autonomy as self-governing decision making and independent nursing measures."
+  },
+  {
+    "id": 120,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the lecture describe nursing's role in war zones?",
+    "options": [
+      "Meeting wounded needs in combat/military sites",
+      "Avoiding military hospital assignments",
+      "Limiting duties to supply inventory",
+      "Replacing physicians in court trials"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 notes nursing met needs of the wounded in combat zones and military hospitals."
+  },
+  {
+    "id": 121,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the focus of the 'protector and client advocate' bullet on slide 8?",
+    "options": [
+      "Safeguarding rights and well-being",
+      "Managing cafeteria inventories",
+      "Publishing textbook indexes",
+      "Scheduling resident rotations"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 8–9 describe protecting human and legal rights and speaking against endangering policies."
+  },
+  {
+    "id": 122,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which specialty group is NOT mentioned on slide 5?",
+    "options": [
+      "Association of Operating Room Nurses",
+      "American Association of Critical Care Nurses",
+      "Oncology Nursing Society",
+      "Association of Pediatric Dentists"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 lists OR, critical care, and oncology nursing organizations—not pediatric dentists."
+  },
+  {
+    "id": 123,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which aspect of nursing education did Mary Adelaide Nutting emphasize in 1907?",
+    "options": [
+      "Financial support for university schools",
+      "Ending all clinical practicums",
+      "Replacing nurses with clerks",
+      "Shortening programs to two weeks"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 5 notes she concluded nursing education needed increased financial support for university schools."
+  },
+  {
+    "id": 124,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which group is included under 'communicator' on slide 10?",
+    "options": [
+      "Clients, families, teams, community",
+      "Only night-shift supervisors",
+      "Only external vendors",
+      "Only hospital lawyers"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 includes clients, families, other nurses, health professionals, resource persons, and community."
+  },
+  {
+    "id": 125,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is a key feature of the counselor role on slide 10?",
+    "options": [
+      "Developing improved relationships and growth",
+      "Administering intravenous antibiotics",
+      "Calculating hospital depreciation",
+      "Inspecting surgical instruments"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 notes counseling helps develop improved interpersonal relationships and promote personal growth."
+  },
+  {
+    "id": 126,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which professional trait relates to 'basic liberal foundation' on slide 7?",
+    "options": [
+      "Characteristic 1 (extended education)",
+      "Characteristic 2 (norms only)",
+      "Characteristic 3 (service only)",
+      "Characteristic 5 (ethics code)"
+    ],
+    "answer": 0,
+    "explanation_en": "Characteristic 1 pairs extended education with a basic liberal foundation."
+  },
+  {
+    "id": 127,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which shift in nursing roles is highlighted on slide 8?",
+    "options": [
+      "Expanded promotion, prevention, holistic care",
+      "Narrowed focus on single-organ tasks",
+      "Removal of patient comfort measures",
+      "Elimination of independent judgment"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 8 notes expanded emphasis on health promotion, illness prevention, and the client as a whole."
+  },
+  {
+    "id": 128,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How did Rufaidah bent Sa'ad's background prepare her for nursing?",
+    "options": [
+      "Assisting her physician father",
+      "Graduating from London in 1860",
+      "Leading Civil War naval ships",
+      "Chairing the 1990 ANA board"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 states Rufaidah's father was a physician and she learned medical care assisting him."
+  },
+  {
+    "id": 129,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which term on slide 3 precedes 'optimization of health and abilities'?",
+    "options": [
+      "Protection and promotion",
+      "Limitation and restriction",
+      "Billing and coding",
+      "Isolation and discharge"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 quotes 'protection, promotion and optimization of health and abilities'."
+  },
+  {
+    "id": 130,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Slide 10 notes nursing administration begins with positions like charge nurse or assistant nurse manager.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 explicitly states this starting point for nursing administration."
+  },
+  {
+    "id": 131,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Slide 4 notes that Mary Mahoney was concerned with relationships between cultures and races.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 explicitly states this about Mary Mahoney."
+  },
+  {
+    "id": 132,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The rehabilitator role is limited to physical trauma and excludes mental illness.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Slide 11 covers physical illness, mental illness, injury, and chemical addiction."
+  },
+  {
+    "id": 133,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Slide 6 states that rising acuity and early discharge require a strong, current knowledge base.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 6 explicitly links technology, rising acuity, and early discharge to current knowledge."
+  },
+  {
+    "id": 134,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse helps a patient quit smoking by supporting behavior change and also advocates for smoke-free clinic signage. Which role?",
+    "options": [
+      "Change agent",
+      "Administrator",
+      "Researcher",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 describes change agents as helping clients modify behavior and driving system changes."
+  },
+  {
+    "id": 135,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A student argues nursing is just a set of technical tasks. Which slide 7 point refutes this?",
+    "options": [
+      "Knowledge body, autonomy, ethics code",
+      "Uniform buttons and shift schedules",
+      "Hospital parking and cafeteria rules",
+      "Shortened training without theory"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 7 emphasizes nursing is a profession with education, knowledge, service, autonomy, and ethics."
+  },
+  {
+    "id": 136,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which nurse role bridges bedside assessment with selecting the best plan before acting?",
+    "options": [
+      "Decision maker",
+      "Consultant",
+      "Historian",
+      "Registrar"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 defines the decision maker as planning before any action using critical thinking."
+  },
+  {
+    "id": 137,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient with newly diagnosed heart failure needs teaching, emotional coping, and team coordination. Which roles combine?",
+    "options": [
+      "Educator, counselor, manager",
+      "Auditor, architect, pharmacist",
+      "Registrar, surgeon, coder",
+      "Inspector, clerk, dispatcher"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 9–10 define educator (teaching), counselor (emotional/psych support), and manager (team coordination)."
+  },
+  {
+    "id": 138,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which historical figure's work most directly reflects epidemiology and sanitation reform?",
+    "options": [
+      "Florence Nightingale",
+      "Mary Mahoney",
+      "Mary Adelaide Nutting",
+      "Rufaidah bent Sa'ad"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 identifies Nightingale as the first practicing nurse epidemiologist reforming hygiene and sanitation."
+  },
+  {
+    "id": 139,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why does slide 9 emphasize that healing is more than curing a specific disease?",
+    "options": [
+      "Holistic emotional, spiritual, social care",
+      "Avoiding physical treatment skills",
+      "Replacing nursing diagnoses with billing",
+      "Limiting care to outpatient clinics"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 states healing includes restoring emotional, spiritual, and social well-being."
+  },
+  {
+    "id": 140,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse questions an unsafe discharge order that endangers a frail elder's rights. Which role is enacted?",
+    "options": [
+      "Advocate",
+      "Manager",
+      "Researcher",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 9 notes advocates protect human/legal rights and speak against policies endangering well-being."
+  },
+  {
+    "id": 141,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which factor expands a nurse's scope to initiate independent measures while maintaining safety?",
+    "options": [
+      "Higher education and accountability",
+      "Avoiding documentation of care",
+      "Eliminating ethics oversight",
+      "Ignoring cultural preferences"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 8–9 link higher education to increased autonomy, balanced by greater accountability."
+  },
+  {
+    "id": 142,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "During a community outbreak, a nurse organizes neighbors to address sanitation barriers. Which historical parallel fits?",
+    "options": [
+      "Rufaidah's public health leadership",
+      "1907 university tuition debates",
+      "Late-1940s OR bylaws only",
+      "Static bedside task lists"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 6–7 highlight Rufaidah's community leadership solving social problems linked to disease."
+  },
+  {
+    "id": 143,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which statement best captures the nurse leader role across care levels on slide 11?",
+    "options": [
+      "Influences individuals, teams, communities",
+      "Supervises only laboratory equipment",
+      "Operates outside nursing ethics",
+      "Replaces all clinical educators"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 11 states leadership applies to individual clients, families, groups, colleagues, or the community."
+  },
+  {
+    "id": 144,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which two terms on slide 3 frame the ANA definition's scope of nursing practice?",
+    "options": [
+      "Human response and advocacy",
+      "Profitability and privatization",
+      "Surgery and pharmacology",
+      "Inspection and enforcement"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 3 specifies diagnosis and treatment of human response and advocacy in care."
+  },
+  {
+    "id": 145,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse evaluates whether a client's newly learned stroke exercises are improving mobility. Which role?",
+    "options": [
+      "Educator / rehabilitator",
+      "Administrator",
+      "Consultant",
+      "Epidemiologist"
+    ],
+    "answer": 0,
+    "explanation_en": "Slides 9 and 11 link teaching recovery exercises and evaluating progress with rehabilitation."
+  },
+  {
+    "id": 146,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "What is the primary goal of the researcher role in expanding nursing practice on slide 10?",
+    "options": [
+      "Define and expand practice scope",
+      "Reduce patient safety standards",
+      "Eliminate interdisciplinary teams",
+      "Restrict care to one setting"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 states a nurse researcher investigates problems to improve care and define/expand scope."
+  },
+  {
+    "id": 147,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Slide 7 identifies a theoretical body of knowledge as a core characteristic of a profession.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Characteristic 2 explicitly requires a theoretical body of knowledge leading to defined skills and norms."
+  },
+  {
+    "id": 148,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Clara Barton founded the American Red Cross and tended soldiers during the Civil War (1860–1865).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 4 explicitly states these facts about Clara Barton."
+  },
+  {
+    "id": 149,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Accountability means nurses are exempt from legal responsibility when following unit routines.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Slide 9 states accountability means being professionally and legally responsible for care quality."
+  },
+  {
+    "id": 150,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Counseling involves emotional, intellectual, and psychological support for personal growth.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Slide 10 explicitly defines counseling with these elements."
   }
 ]
