@@ -2,631 +2,1225 @@
   {
     "id": 1,
     "type": "mcq",
-    "question_en": "Which department prepared the 'Ethical and Legal Issues in Nursing' lecture at Nahda University?",
+    "difficulty": "easy",
+    "question_en": "Which department prepared the 'Introduction to Nursing' lecture at Nahda University?",
     "options": [
-      "Medical-surgical department",
-      "Pediatric nursing department",
-      "Community health department",
-      "Psychiatric nursing department"
+      "Pediatric Nursing Department",
+      "Medical Surgical Nursing Department",
+      "Community Health Nursing Department",
+      "Psychiatric Nursing Department"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture was prepared by Dr. Rasha Kamel in the medical-surgical department, Faculty of Nursing, Nahda University."
+    "answer": 1,
+    "explanation_en": "The lecture was prepared by the Medical Surgical Nursing Department at the Faculty of Nursing, Nahda University."
   },
   {
     "id": 2,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as a lecture objective?",
+    "difficulty": "easy",
+    "question_en": "How has nursing historically responded during times of war?",
     "options": [
-      "Define ethics",
-      "Differentiate between moral and ethics",
-      "Compare between 2 different theories of ethics",
-      "Draft a national nursing licensure law"
+      "By suspending clinical training programs",
+      "By focusing solely on hospital administration",
+      "By caring for the wounded in combat zones",
+      "By closing all military health facilities"
     ],
-    "answer": 3,
-    "explanation_en": "The listed objectives cover defining ethics, importance of ethics, morals vs. ethics, comparing 2 theories, applying ethical principles, and recognizing the code of ethics."
+    "answer": 2,
+    "explanation_en": "In times of war, nursing has responded by meeting the needs of the wounded in combat zones and military hospitals."
   },
   {
     "id": 3,
     "type": "mcq",
-    "question_en": "According to the introduction, what does the image of any organization depend upon?",
+    "difficulty": "easy",
+    "question_en": "In what year did the American Nurses Association (ANA) publish the definition of nursing cited in the lecture?",
     "options": [
-      "The behavior of the people who constitute it",
-      "The size of the hospital building",
-      "The number of administrative forms used",
-      "The cost of medical equipment"
+      "1990",
+      "1995",
+      "2003",
+      "2010"
     ],
-    "answer": 0,
-    "explanation_en": "The image of any organization depends upon the behavior of people who constitute it, and the way nurses behave reflects that organization's image."
+    "answer": 2,
+    "explanation_en": "The lecture cites the American Nurses Association (ANA) definition of nursing from 2003."
   },
   {
     "id": 4,
     "type": "mcq",
-    "question_en": "What is the origin of the word 'Ethics'?",
+    "difficulty": "easy",
+    "question_en": "According to the ANA (2003) definition, what does nursing alleviate through the diagnosis and treatment of human response?",
     "options": [
-      "The Greek word 'Ethos', meaning customs or guiding beliefs (character)",
-      "The Latin word 'Ethica', meaning written law",
-      "The Greek word 'Logos', meaning logical punishment",
-      "The Arabic word 'Akhlaq', meaning social status"
+      "Suffering",
+      "Poverty",
+      "Legislation",
+      "Competition"
     ],
     "answer": 0,
-    "explanation_en": "Ethics is derived from the Greek word 'Ethos', which means customs or guiding beliefs (character)."
+    "explanation_en": "The ANA defines nursing as including the alleviation of suffering through the diagnosis and treatment of human response."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "How is ethics defined as a philosophical study in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Who is recognized as the founder of modern nursing?",
     "options": [
-      "The philosophical study of moral principles and standards of right and wrong that guide human behavior and decision-making",
-      "The study of human anatomy and surgical procedures",
-      "The enforcement of hospital billing policies",
-      "The memorization of personal religious rituals only"
+      "Clara Barton",
+      "Mary Mahoney",
+      "Florence Nightingale",
+      "Mary Adelaide Nutting"
     ],
-    "answer": 0,
-    "explanation_en": "Ethics is the philosophical study of moral principles and standards of right and wrong that guide human behavior and decision-making."
+    "answer": 2,
+    "explanation_en": "Florence Nightingale is recognized as the founder of modern nursing."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "Which three elements does ethics study according to slide 6?",
+    "difficulty": "easy",
+    "question_en": "What was the basis of the first nursing philosophy established by Florence Nightingale?",
     "options": [
-      "Good conduct, character, and motives",
-      "Salary, workload, and seniority",
-      "Diagnosis, treatment, and discharge",
-      "Anatomy, physiology, and pathology"
+      "Surgical intervention and drug therapy",
+      "Health maintenance and restoration",
+      "Hospital billing and cost reduction",
+      "Genetic screening and laboratory testing"
     ],
-    "answer": 0,
-    "explanation_en": "Ethics is defined as the study of good conduct, character, and motives."
+    "answer": 1,
+    "explanation_en": "Florence Nightingale established the first nursing philosophy based on health maintenance and restoration."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "How does slide 7 summarize ethics in our social world?",
+    "difficulty": "easy",
+    "question_en": "Where did Florence Nightingale establish the Nightingale Training School for nurses in 1860?",
     "options": [
-      "The study of principles that govern human behavior in our social world, defining what is right or wrong",
-      "A set of optional habits with no social impact",
-      "Private personal feelings kept secret from others",
-      "Strict financial regulations for clinics"
+      "Johns Hopkins Hospital in Baltimore",
+      "Columbia University in New York",
+      "St. Thomas' Hospital in London",
+      "Massachusetts General Hospital in Boston"
     ],
-    "answer": 0,
-    "explanation_en": "Ethics is defined as the study of principles that govern human behavior in our social world and defines what is right or wrong."
+    "answer": 2,
+    "explanation_en": "She developed the first organized training program at St. Thomas' Hospital in London in 1860."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "How are 'Morals' defined in comparison to 'Ethics'?",
+    "difficulty": "easy",
+    "question_en": "Who was the first practicing nurse epidemiologist?",
     "options": [
-      "Private, personal, or group standards of right and wrong based on custom, tradition, and beliefs",
-      "A formal, systematic process using specific rules and theories",
-      "Laws passed exclusively by a national parliament",
-      "Rules of conduct that ignore religion and tradition"
+      "Florence Nightingale",
+      "Clara Barton",
+      "Mary Mahoney",
+      "Rufaidah bent Sa'ad"
     ],
     "answer": 0,
-    "explanation_en": "Morals are private, personal, or group standards of right and wrong according to custom and tradition, usually reflecting professional or religious beliefs."
+    "explanation_en": "Florence Nightingale was the first practicing nurse epidemiologist."
   },
   {
     "id": 9,
     "type": "mcq",
-    "question_en": "Which statement accurately describes 'Ethics' in contrast to 'Morals'?",
+    "difficulty": "easy",
+    "question_en": "Which historical conflict spanned 1860 to 1865 and stimulated the growth of nursing in the United States?",
     "options": [
-      "Ethics is a systematic study of right and wrong using a formal process, specific rules, theories, and principles",
-      "Ethics refers only to private habits an individual believes are right",
-      "Ethics is based purely on emotion without logical reasoning",
-      "Ethics has no connection to societal norms or group conduct"
+      "World War I",
+      "The Civil War",
+      "The Crimean War",
+      "World War II"
     ],
-    "answer": 0,
-    "explanation_en": "Ethics is a systematic study of right and wrong and a formal process of making logical decisions using specific rules, theories, principles, and perspectives."
+    "answer": 1,
+    "explanation_en": "The Civil War (1860 to 1865) stimulated the growth of nursing in the United States."
   },
   {
     "id": 10,
     "type": "mcq",
-    "question_en": "Which phrase best describes morals on slide 8?",
+    "difficulty": "easy",
+    "question_en": "Who founded the American Red Cross?",
     "options": [
-      "Habits or behaviors with respect to what an individual believes is right or wrong",
-      "Rules of conduct strictly enforced by courts",
-      "Formal academic theories taught in philosophy departments",
-      "Hospital accreditation checklists"
+      "Mary Mahoney",
+      "Clara Barton",
+      "Florence Nightingale",
+      "Mary Adelaide Nutting"
     ],
-    "answer": 0,
-    "explanation_en": "Morals are described as habits or behaviors with respect to what an individual believes is right or wrong."
+    "answer": 1,
+    "explanation_en": "Clara Barton was the founder of the American Red Cross."
   },
   {
     "id": 11,
     "type": "mcq",
-    "question_en": "Which phrase best describes ethics on slide 8?",
+    "difficulty": "easy",
+    "question_en": "Who was the first African-American professional nurse?",
     "options": [
-      "Rules of conduct or societal norms with respect to a group or culture",
-      "Private traditions kept only within one family",
-      "Personal superstitions without logic",
-      "Random impulses in clinical practice"
+      "Mary Mahoney",
+      "Clara Barton",
+      "Mary Adelaide Nutting",
+      "Rufaidah bent Sa'ad"
     ],
     "answer": 0,
-    "explanation_en": "Ethics is described as rules of conduct or societal norms with respect to a group or culture."
+    "explanation_en": "Mary Mahoney, RN, was the first African-American professional nurse."
   },
   {
     "id": 12,
     "type": "mcq",
-    "question_en": "Why is studying ethics significant in nursing according to slide 10?",
+    "difficulty": "easy",
+    "question_en": "From which institution's first graduating class was Mary Adelaide Nutting a member?",
     "options": [
-      "Nurses work with human beings as the central focus and need ethics to make decisions and resolve conflicting situations",
-      "Ethics eliminates the need for clinical skills",
-      "Ethics prevents nurses from interacting with families",
-      "Ethics allows nurses to ignore team members"
+      "St. Thomas' Hospital",
+      "Johns Hopkins Hospital",
+      "Columbia University Hospital",
+      "Nahda University Hospital"
     ],
-    "answer": 0,
-    "explanation_en": "Because nurses work with human beings in varied settings and face conflicting situations, knowledge of ethics enables sound decision-making and issue resolution."
+    "answer": 1,
+    "explanation_en": "Mary Adelaide Nutting was a member of the first graduated class at Johns Hopkins Hospital."
   },
   {
     "id": 13,
     "type": "mcq",
-    "question_en": "In which settings do nurses encounter conflicting situations where ethics help resolve issues?",
+    "difficulty": "easy",
+    "question_en": "In which year did Mary Adelaide Nutting become the first professor of nursing at Columbia University Teachers College?",
     "options": [
-      "Both hospital and community settings",
-      "Only in operating rooms",
-      "Only in university classrooms",
-      "Only in private pharmacies"
+      "1860",
+      "1865",
+      "1907",
+      "1940"
     ],
-    "answer": 0,
-    "explanation_en": "Nurses may come across various conflicting situations while working in hospital and community settings, where ethics help resolve the issues."
+    "answer": 2,
+    "explanation_en": "She became the first professor of nursing at Columbia University Teachers College in 1907."
   },
   {
     "id": 14,
     "type": "mcq",
-    "question_en": "What are the two ethical theories compared in the lecture?",
+    "difficulty": "easy",
+    "question_en": "In which year did the ANA establish the Center for Ethics and Human Rights?",
     "options": [
-      "Deontology and Consequentialism",
-      "Utilitarianism and Marxism",
-      "Paternalism and Autonomy",
-      "Fidelity and Justice"
+      "1950",
+      "1975",
+      "1990",
+      "2003"
     ],
-    "answer": 0,
-    "explanation_en": "The lecture compares two ethical theories: Deontology and Consequentialism."
+    "answer": 2,
+    "explanation_en": "In 1990, the American Nurses Association established the Center for Ethics and Human Rights."
   },
   {
     "id": 15,
     "type": "mcq",
-    "question_en": "According to Deontology, how should an action be judged?",
+    "difficulty": "easy",
+    "question_en": "Who is recognized as the first Muslim nurse?",
     "options": [
-      "People have to do the right action, even if it brings bad results, disregarding consequences",
-      "An action is right only if it produces the greatest good for the greatest number",
-      "The end always justifies the means",
-      "An action is right if it avoids all rules"
+      "Rufaidah bent Sa'ad",
+      "Florence Nightingale",
+      "Mary Mahoney",
+      "Clara Barton"
     ],
     "answer": 0,
-    "explanation_en": "Deontology states that people have to do the right action even if it brings bad results, disregarding the consequences when determining right and wrong."
+    "explanation_en": "Rufaidah bent Sa'ad is recognized as the first Muslim nurse."
   },
   {
     "id": 16,
     "type": "mcq",
-    "question_en": "Which summary statement belongs to Deontology?",
+    "difficulty": "easy",
+    "question_en": "Where was Rufaidah bent Sa'ad born?",
     "options": [
-      "The end does not justify the means",
-      "The end justifies the means",
-      "Consequences are the only measure of morality",
-      "Rules should be ignored if outcomes are popular"
+      "Makkah",
+      "Yathrib",
+      "Cairo",
+      "Baghdad"
     ],
-    "answer": 0,
-    "explanation_en": "Slide 13 summarizes Deontology as 'The end does not justify the means.'"
+    "answer": 1,
+    "explanation_en": "She was born in Yathrib before the migration of the Prophet Muhammad."
   },
   {
     "id": 17,
     "type": "mcq",
-    "question_en": "According to Consequentialism, how is an action judged right or wrong?",
+    "difficulty": "easy",
+    "question_en": "What was the profession of Rufaidah bent Sa'ad's father?",
     "options": [
-      "On the basis of its consequences",
-      "Strictly by the nurse's personal tradition",
-      "Without considering outcomes",
-      "Only by whether it follows religious custom"
+      "Merchant",
+      "Physician",
+      "Teacher",
+      "Judge"
     ],
-    "answer": 0,
-    "explanation_en": "Consequentialism states that an action should be judged right or wrong on the basis of its consequences."
+    "answer": 1,
+    "explanation_en": "Rufaidah's father was a physician, and she learned medical care by working as his assistant."
   },
   {
     "id": 18,
     "type": "mcq",
-    "question_en": "Which concept forms the basis of Consequentialism?",
+    "difficulty": "easy",
+    "question_en": "Which term describes being reasonably independent and self-governing in decision making and practice?",
     "options": [
-      "The greatest good for the greatest number",
-      "Duty regardless of harm",
-      "Limiting autonomy for tradition",
-      "Strict confidentiality without exceptions"
+      "Accountability",
+      "Autonomy",
+      "Advocacy",
+      "Counseling"
     ],
-    "answer": 0,
-    "explanation_en": "Consequentialism is based on the concept of 'the greatest good for the greatest number.'"
+    "answer": 1,
+    "explanation_en": "Autonomy means that a person is reasonably independent and self-governing in decision making and practice."
   },
   {
     "id": 19,
     "type": "mcq",
-    "question_en": "Which summary statement belongs to Consequentialism?",
+    "difficulty": "easy",
+    "question_en": "Which term means being professionally and legally responsible for the type and quality of nursing care provided?",
     "options": [
-      "The end justifies the means",
-      "The end does not justify the means",
-      "Consequences never matter",
-      "Private habits define universal truth"
+      "Autonomy",
+      "Leadership",
+      "Accountability",
+      "Communication"
     ],
-    "answer": 0,
-    "explanation_en": "Slide 13 summarizes Consequentialism as 'The end justifies the means.'"
+    "answer": 2,
+    "explanation_en": "Accountability means the nurse is professionally and legally responsible for the type and quality of care provided."
   },
   {
     "id": 20,
     "type": "mcq",
-    "question_en": "How many principles of ethics are listed on slide 14?",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves helping a client regain health through the healing process?",
     "options": [
-      "4",
-      "6",
-      "8",
-      "10"
+      "Caregiver",
+      "Researcher",
+      "Administrator",
+      "Consultant"
     ],
-    "answer": 2,
-    "explanation_en": "Slide 14 lists 8 principles: Respect for Autonomy, Beneficence, Non-maleficence, Justice, Fidelity, Confidentiality, Paternalism, and Respect for Persons."
+    "answer": 0,
+    "explanation_en": "As caregiver, the nurse helps the client regain health through the healing process."
   },
   {
     "id": 21,
     "type": "mcq",
-    "question_en": "Which of the following is NOT listed as one of the 8 principles of ethics on slide 14?",
+    "difficulty": "easy",
+    "question_en": "Which nursing role focuses on protecting the client's human and legal rights?",
     "options": [
-      "Respect for Autonomy",
-      "Beneficence",
-      "Paternalism",
-      "Malpractice"
+      "Manager",
+      "Advocate",
+      "Educator",
+      "Researcher"
     ],
-    "answer": 3,
-    "explanation_en": "Malpractice is not one of the 8 ethical principles listed on slide 14."
+    "answer": 1,
+    "explanation_en": "As a client advocate, the nurse protects the client's human and legal rights."
   },
   {
     "id": 22,
     "type": "mcq",
-    "question_en": "How is 'Autonomy' defined in the lecture?",
+    "difficulty": "easy",
+    "question_en": "Which nursing role explains health concepts and demonstrates self-care procedures to clients?",
     "options": [
-      "Self-determining action and freedom of choice",
-      "Limiting another person's freedom for their own good",
-      "Keeping all patient data hidden from the healthcare team",
-      "Treating unequal cases identically without fairness"
+      "Educator",
+      "Counselor",
+      "Administrator",
+      "Leader"
     ],
     "answer": 0,
-    "explanation_en": "Autonomy is defined as self-determining action and freedom of choice."
+    "explanation_en": "As an educator, the nurse explains health concepts and demonstrates procedures such as self-care activities."
   },
   {
     "id": 23,
     "type": "mcq",
-    "question_en": "What does 'Respect for autonomy' require from the nurse?",
+    "difficulty": "easy",
+    "question_en": "Which nursing role investigates problems to improve nursing care and expand the scope of practice?",
     "options": [
-      "Respecting other people's wishes and supporting them in their decisions",
-      "Making surgical decisions on behalf of competent patients",
-      "Withholding the pros and cons of surgery",
-      "Forcing patients to accept every recommended treatment"
+      "Caregiver",
+      "Researcher",
+      "Communicator",
+      "Advocate"
     ],
-    "answer": 0,
-    "explanation_en": "Respect for autonomy means respecting other people's wishes and supporting them in their decisions."
+    "answer": 1,
+    "explanation_en": "A nurse researcher investigates problems to improve nursing care and expand the scope of nursing practice."
   },
   {
     "id": 24,
     "type": "mcq",
-    "question_en": "In the lecture's example of Respect for Autonomy, what should happen before a patient decides about surgery?",
+    "difficulty": "easy",
+    "question_en": "Which nursing role involves influencing others to work together to accomplish a specific goal?",
     "options": [
-      "The nurse explains the pros and cons of surgery, and the patient determines the decision",
-      "The nurse signs the consent form for the patient",
-      "The family overrides a competent patient's choice",
-      "The physician hides the risks of surgery"
+      "Leader",
+      "Consultant",
+      "Counselor",
+      "Caregiver"
     ],
     "answer": 0,
-    "explanation_en": "Once the nurse has explained the pros and cons of surgery, the decision should be determined by the patient himself/herself."
+    "explanation_en": "A leader influences others to work together to accomplish a specific goal."
   },
   {
     "id": 25,
-    "type": "mcq",
-    "question_en": "How is 'Beneficence' defined in the lecture?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Florence Nightingale established the first organized program for training nurses in 1860.",
     "options": [
-      "The principle of doing well and providing care to others",
-      "The obligation not to inflict harm on others",
-      "The accurate transfer of information",
-      "Treating like cases alike"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Beneficence is defined as the principle of doing well and providing care to others (promotion of well-being and caring)."
+    "explanation_en": "True. She developed the Nightingale Training School for nurses at St. Thomas' Hospital in London in 1860."
   },
   {
     "id": 26,
-    "type": "mcq",
-    "question_en": "Which phrase appears with Beneficence on slide 16?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Nursing is simply a collection of specific tasks performed by a trained worker.",
     "options": [
-      "Care for others by first caring for yourself",
-      "The end justifies the means",
-      "Top secret confidential",
-      "Leave medical decisions to us"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Slide 16 emphasizes caring and the promotion of well-being with the phrase 'Care for others by first caring for yourself.'"
+    "answer": 1,
+    "explanation_en": "False. Nursing is a profession, not simply a collection of specific skills or tasks."
   },
   {
     "id": 27,
-    "type": "mcq",
-    "question_en": "How is 'Non-maleficence' defined in the lecture?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "A profession as a whole has a code of ethics for practice.",
     "options": [
-      "Obligation not to inflict harm on others, as well as to prevent and remove harm",
-      "Freedom of choice and self-determination",
-      "Keeping promises and being faithful",
-      "Distributing resources only to wealthy patients"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Non-maleficence is the obligation not to inflict harm on others, as well as to prevent and remove harm."
+    "explanation_en": "True. Having a code of ethics for practice is one of the five core characteristics of a profession."
   },
   {
     "id": 28,
-    "type": "mcq",
-    "question_en": "What is the principle of 'Justice' about according to slide 18?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Nursing administration begins with positions such as the charge nurse or assistant nurse manager.",
     "options": [
-      "Meeting everyone's individual needs fairly",
-      "Always doing what brings bad results",
-      "Limiting a patient's liberty without justification",
-      "Disclosing patient secrets to neighbors"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Justice is about meeting everyone's individual needs fairly."
+    "explanation_en": "True. The lecture states that nursing administration begins with positions like charge nurse or assistant nurse manager."
   },
   {
     "id": 29,
-    "type": "mcq",
-    "question_en": "Which classic rule is stated under the principle of Justice?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Clara Barton was the first African-American professional nurse in the United States.",
     "options": [
-      "Like cases should be treated alike",
-      "Every patient must receive the exact same medication dose",
-      "Older patients always come before emergency patients",
-      "Consequences override fairness"
+      "True",
+      "False"
     ],
-    "answer": 0,
-    "explanation_en": "Justice states that like cases should be treated alike."
+    "answer": 1,
+    "explanation_en": "False. Clara Barton founded the American Red Cross; Mary Mahoney was the first African-American professional nurse."
   },
   {
     "id": 30,
-    "type": "mcq",
-    "question_en": "How does slide 19 define 'Fidelity' regarding communication?",
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "In the role of educator, the nurse reinforces learning and evaluates the client's progress.",
     "options": [
-      "The accurate transfer of information in a way that is suitable for the individual to understand",
-      "Using complex medical jargon to confuse the patient",
-      "Hiding information from the patient to save time",
-      "Sharing patient records publicly"
+      "True",
+      "False"
     ],
     "answer": 0,
-    "explanation_en": "Fidelity includes the accurate transfer of information in a way that is suitable for the individual to understand."
+    "explanation_en": "True. Evaluating the client's progress in learning is a key responsibility of the nurse educator."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "Which traits describe Fidelity on slide 19?",
+    "difficulty": "medium",
+    "question_en": "How did Florence Nightingale achieve a reduction in mortality rates?",
     "options": [
-      "Being faithful, keeping promises, always doing what is right, and being trustworthy",
-      "Overriding patient wishes based on authority",
-      "Avoiding all interaction with families",
-      "Focusing solely on outcomes over honesty"
+      "Through reforms in hygiene and sanitation",
+      "Through the invention of early antibiotics",
+      "Through establishing military draft laws",
+      "Through limiting hospital admissions"
     ],
     "answer": 0,
-    "explanation_en": "Fidelity is about being faithful, keeping promises, always doing what is right, and being trustworthy."
+    "explanation_en": "She studied and implemented methods for major reforms in hygiene, sanitation, and nursing practice, reducing mortality rates."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "Which concept is directly related to 'Confidentiality'?",
+    "difficulty": "medium",
+    "question_en": "Which specific battlefield actions did Clara Barton perform during the Civil War?",
     "options": [
-      "Privacy",
-      "Paternalism",
-      "Deontology",
-      "Justice"
+      "Performing surgeries and prescribing drugs",
+      "Cleansing wounds and comforting the dying",
+      "Designing hospital buildings and wards",
+      "Training university professors of nursing"
     ],
-    "answer": 0,
-    "explanation_en": "Slide 20 states that confidentiality relates to the concept of privacy."
+    "answer": 1,
+    "explanation_en": "Clara Barton tended soldiers on battlefields, cleansing their wounds, meeting basic needs, and comforting them in death."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "When may confidential information obtained from an individual be disclosed to another person?",
+    "difficulty": "medium",
+    "question_en": "What social awareness did Mary Mahoney bring to the nursing profession?",
     "options": [
-      "Only if it will benefit the person or there is a direct threat to the social good",
-      "Whenever a curious friend asks for an update",
-      "To post an interesting case on social media",
-      "Whenever the nurse feels bored during a shift"
+      "Awareness of hospital budgeting methods",
+      "Awareness of cultural diversity and respect",
+      "Awareness of battlefield triage protocols",
+      "Awareness of surgical sterilization rules"
     ],
-    "answer": 0,
-    "explanation_en": "Confidential information will not be disclosed to another unless it will benefit the person or there is a direct threat to the social good."
+    "answer": 1,
+    "explanation_en": "She brought forth an awareness of cultural diversity and respect for the individual regardless of background, race, color, or religion."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "What is 'Paternalism' in nursing ethics?",
+    "difficulty": "medium",
+    "question_en": "What key recommendation did Mary Adelaide Nutting make regarding financial support for nursing education?",
     "options": [
-      "The intentional limitation of another's autonomy, justified by an appeal to beneficence or the welfare/needs of another",
-      "Always letting a patient refuse life-saving care without explanation",
-      "Disclosing private records to the press",
-      "Treating like cases alike"
+      "Give funds directly to private clinics",
+      "Give funds to university nursing schools",
+      "End all financial grants for students",
+      "Redirect funds to military hospitals"
     ],
-    "answer": 0,
-    "explanation_en": "Paternalism is the intentional limitation of another's autonomy, justified by an appeal to beneficence or the welfare or needs of another."
+    "answer": 1,
+    "explanation_en": "She concluded nursing education needed increased financial support and suggested giving the money to university schools of nursing."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Under the principle of Paternalism, what takes precedence?",
+    "difficulty": "medium",
+    "question_en": "During which period were specialty nursing organizations such as AORN, AACN, and ONS formed?",
     "options": [
-      "The prevention of evil or harm takes precedence over any potential evil caused by interference with autonomy or liberty",
-      "Patient liberty always takes precedence over preventing harm",
-      "Hospital profit takes precedence over patient welfare",
-      "Personal tradition takes precedence over clinical safety"
+      "Late 1900s and early 1910s",
+      "Late 1920s and early 1930s",
+      "Late 1940s and early 1950s",
+      "Late 1980s and early 1990s"
     ],
-    "answer": 0,
-    "explanation_en": "Under paternalism, preventing evil or harm takes precedence over interfering with the individual's autonomy or liberty."
+    "answer": 2,
+    "explanation_en": "Specialty nursing organizations like the Association of Operating Room Nurses, American Association of Critical Care Nurses, and Oncology Nursing Society formed in the late 1940s and early 1950s."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "A nurse decides to withhold a patient's decision-making option saying, 'You just can't be trusted with making medical decisions... leave that to us.' Which principle is illustrated?",
+    "difficulty": "medium",
+    "question_en": "Which of the following is a twenty-first-century challenge driving revisions in nursing school curricula?",
     "options": [
-      "Paternalism",
-      "Respect for Autonomy",
-      "Justice",
-      "Fidelity"
+      "Elimination of hospital technology",
+      "Bioterrorism and emerging infections",
+      "Decreasing acuity of hospitalized clients",
+      "Longer inpatient hospital stays"
     ],
-    "answer": 0,
-    "explanation_en": "That exact quote appears in the cartoon on slide 21 illustrating Paternalism."
+    "answer": 1,
+    "explanation_en": "Curricula are revised to meet society's changing needs, including bioterrorism, emerging infections, and disaster management."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "A nurse ensures a patient understands the risks and benefits of a procedure and then supports the patient's own choice. Which principle is applied?",
+    "difficulty": "medium",
+    "question_en": "Why must nurses in all settings maintain a strong and current knowledge base in the twenty-first century?",
     "options": [
-      "Respect for Autonomy",
-      "Paternalism",
-      "Confidentiality",
-      "Consequentialism"
+      "Early discharge and rising client acuity",
+      "Fewer medical technologies in hospitals",
+      "Reduced need for clinical decision making",
+      "Lower expectations from health agencies"
     ],
     "answer": 0,
-    "explanation_en": "Supporting a patient's informed, self-determined decision applies Respect for Autonomy."
+    "explanation_en": "Advances in technology, rising acuity of hospitalized clients, and early discharge require a strong and current knowledge base."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "A nurse keeps a promise to return in 15 minutes to check on a patient's pain and explains the care plan clearly. Which principle is demonstrated?",
+    "difficulty": "medium",
+    "question_en": "Which two community-focused roles did Rufaidah bent Sa'ad combine outside the clinical setting?",
     "options": [
-      "Fidelity",
-      "Paternalism",
-      "Justice",
-      "Non-maleficence"
+      "Nurse administrator and researcher",
+      "Public health nurse and social worker",
+      "Surgical assistant and pharmacist",
+      "Midwife and hospital architect"
     ],
-    "answer": 0,
-    "explanation_en": "Keeping promises, being trustworthy, and accurately transferring information demonstrate Fidelity."
+    "answer": 1,
+    "explanation_en": "She went into the community to solve social problems leading to disease, acting as both a public health nurse and a social worker."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "A nurse refuses to share a patient's diagnosis with an unauthorized visitor. Which principle is the nurse upholding?",
+    "difficulty": "medium",
+    "question_en": "Which of the following is NOT listed as one of the five main areas nursing deals with?",
     "options": [
-      "Confidentiality",
-      "Paternalism",
-      "Beneficence",
-      "Justice"
+      "Promotion of health",
+      "Prevention of illness",
+      "Rehabilitation of disabling",
+      "Management of hospital finances"
     ],
-    "answer": 0,
-    "explanation_en": "Protecting patient information from unauthorized disclosure upholds Confidentiality (privacy)."
+    "answer": 3,
+    "explanation_en": "The five areas are promotion of health, prevention of illness, curative of disease, restoration of health, and rehabilitation of disabling."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "Which principle focuses on preventing and removing harm as well as not inflicting harm?",
+    "difficulty": "medium",
+    "question_en": "What does acting 'professionally' imply about a person according to the lecture?",
     "options": [
-      "Non-maleficence",
-      "Beneficence",
-      "Autonomy",
-      "Fidelity"
+      "Conscientious, knowledgeable, and responsible",
+      "Fast, obedient, and strictly task-oriented",
+      "Wealthy, independent, and self-employed",
+      "Quiet, passive, and dependent on orders"
     ],
     "answer": 0,
-    "explanation_en": "Non-maleficence is the obligation not to inflict harm, as well as to prevent and remove harm."
+    "explanation_en": "Acting professionally implies being conscientious in actions, knowledgeable in the subject, and responsible to self and others."
   },
   {
     "id": 41,
-    "type": "tf",
-    "question_en": "The way nurses behave reflects the image of the health care organization.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is NOT listed as a characteristic of a profession in the lecture?",
     "options": [
-      "True",
-      "False"
+      "Extended education and liberal foundation",
+      "Theoretical body of knowledge",
+      "Autonomy in decision making",
+      "Mandatory lifetime hospital employment"
     ],
-    "answer": 0,
-    "explanation_en": "True. Slide 5 states that the way nurses behave reflects the image of that organization."
+    "answer": 3,
+    "explanation_en": "The five characteristics are extended education, theoretical body of knowledge, specific service, autonomy, and a code of ethics."
   },
   {
     "id": 42,
-    "type": "tf",
-    "question_en": "Ethics is derived from a Greek word 'Ethos' meaning customs or guiding beliefs.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How has the principal role of nurses changed compared to the past?",
     "options": [
-      "True",
-      "False"
+      "Expanded to include health promotion",
+      "Narrowed to bedside comfort only",
+      "Removed all patient education duties",
+      "Eliminated holistic care approaches"
     ],
     "answer": 0,
-    "explanation_en": "True. 'Ethos' is the Greek root meaning customs or guiding beliefs (character)."
+    "explanation_en": "Changes in nursing expanded the role beyond care and comfort to emphasize health promotion, illness prevention, and concern for the client as a whole."
   },
   {
     "id": 43,
-    "type": "tf",
-    "question_en": "Morals and ethics are completely identical terms with no differences between them.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How do nurses typically attain increased autonomy in their practice?",
     "options": [
-      "True",
-      "False"
+      "Through higher levels of education",
+      "Through avoiding legal accountability",
+      "Through working fewer clinical hours",
+      "Through delegating all patient care"
     ],
-    "answer": 1,
-    "explanation_en": "False. Morals are private/personal/group standards based on custom and tradition, while ethics is a formal, systematic study of right and wrong using rules and theories."
+    "answer": 0,
+    "explanation_en": "Nurses attain increased autonomy through higher levels of education, which bring greater responsibility and accountability."
   },
   {
     "id": 44,
-    "type": "tf",
-    "question_en": "According to Deontology, people should disregard the consequences of actions when determining what is right and wrong.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the lecture distinguish 'healing' from simply 'curing a specific disease'?",
     "options": [
-      "True",
-      "False"
+      "Healing restores holistic well-being",
+      "Healing uses only surgical methods",
+      "Healing ignores emotional recovery",
+      "Healing avoids spiritual support"
     ],
     "answer": 0,
-    "explanation_en": "True. Deontology requires doing the right action even if it brings bad results, disregarding consequences."
+    "explanation_en": "Healing is more than curing a specific disease; it includes restoring emotional, spiritual, and social well-being."
   },
   {
     "id": 45,
-    "type": "tf",
-    "question_en": "Consequentialism is summarized by the phrase 'The end does not justify the means.'",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "With which group of people does the nurse interact in the communicator role?",
     "options": [
-      "True",
-      "False"
+      "Clients, families, team, and community",
+      "Physicians and hospital owners only",
+      "Patients and insurance agents only",
+      "Nurses and pharmacy staff only"
     ],
-    "answer": 1,
-    "explanation_en": "False. That phrase summarizes Deontology; Consequentialism is summarized by 'The end justifies the means.'"
+    "answer": 0,
+    "explanation_en": "Nursing communication involves clients and families, other nurses, health care professionals, resource persons, and the community."
   },
   {
     "id": 46,
-    "type": "tf",
-    "question_en": "Beneficence is defined as the obligation not to inflict harm on others.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the primary distinction between the Manager role and the Administrator role?",
     "options": [
-      "True",
-      "False"
+      "Managers coordinate teams; administrators manage agencies",
+      "Managers teach clients; administrators perform research",
+      "Managers defend rights; administrators provide counseling",
+      "Managers treat wounds; administrators design curricula"
     ],
-    "answer": 1,
-    "explanation_en": "False. That is Non-maleficence. Beneficence is the principle of doing well and providing care to others."
+    "answer": 0,
+    "explanation_en": "A manager coordinates health care team activities for a group of clients, whereas an administrator manages client care and service delivery within an agency."
   },
   {
     "id": 47,
-    "type": "tf",
-    "question_en": "Justice states that like cases should be treated alike.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which skill is central to the nurse's role as a clinical decision maker?",
     "options": [
-      "True",
-      "False"
+      "Critical thinking skills",
+      "Financial auditing skills",
+      "Legal prosecution skills",
+      "Architectural drawing skills"
     ],
     "answer": 0,
-    "explanation_en": "True. Slide 18 explicitly states that justice is about meeting individual needs fairly and that like cases should be treated alike."
+    "explanation_en": "As a clinical decision maker, the nurse uses critical thinking skills throughout the nursing process to provide effective care."
   },
   {
     "id": 48,
-    "type": "tf",
-    "question_en": "Confidential information may be disclosed if there is a direct threat to the social good.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What types of support are involved in the nursing role of counselor?",
     "options": [
-      "True",
-      "False"
+      "Emotional, intellectual, and psychological",
+      "Financial, legal, and administrative",
+      "Surgical, pharmaceutical, and physical",
+      "Technical, clerical, and mechanical"
     ],
     "answer": 0,
-    "explanation_en": "True. Slide 20 states information will not be disclosed unless it benefits the person or there is a direct threat to the social good."
+    "explanation_en": "Counseling involves providing emotional, intellectual, and psychological support to help clients cope with stress."
   },
   {
     "id": 49,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What two targets can a nurse influence when acting as a change agent?",
+    "options": [
+      "Client behavior and care systems",
+      "Drug patents and hospital architecture",
+      "Physician salaries and shift schedules",
+      "Insurance premiums and tax laws"
+    ],
+    "answer": 0,
+    "explanation_en": "A change agent assists clients to modify their own behavior and works to change clinical care systems that are not helping clients."
+  },
+  {
+    "id": 50,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which of the following is an example of the rehabilitative function of nursing?",
+    "options": [
+      "Restoring function after chemical addiction",
+      "Approving hospital staffing budgets",
+      "Conducting laboratory drug trials",
+      "Writing legal hospital policies"
+    ],
+    "answer": 0,
+    "explanation_en": "Rehabilitation restores clients to their optimal functional level following physical or mental illness, injury, or chemical addiction."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What is the goal of teaching a client recovery exercises after a stroke?",
+    "options": [
+      "To accelerate the client's recovery",
+      "To replace physical therapy staff",
+      "To eliminate all medical follow-ups",
+      "To reduce hospital communication"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture cites teaching clients about recovery activities, such as exercises that will accelerate recovery after a stroke."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "When did hospital-based nursing notably expand according to the lecture's historical timeline?",
+    "options": [
+      "Early eighteenth century",
+      "Late nineteenth century",
+      "Mid twenty-first century",
+      "Early seventeenth century"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture notes that nursing in hospitals expanded in the late nineteenth century."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What movement evolved in nursing during the early twentieth century?",
+    "options": [
+      "A move toward scientific research-based knowledge",
+      "A move away from formal nursing education",
+      "A move toward strictly apprenticeship training",
+      "A move toward banning specialty organizations"
+    ],
+    "answer": 0,
+    "explanation_en": "In the early twentieth century, a movement toward a scientific, research-based defined body of nursing knowledge and practice was evolving."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which factor is described as a critical element in meeting the needs of individuals, families, and communities?",
+    "options": [
+      "Quality of communication",
+      "Quantity of paperwork",
+      "Size of hospital wards",
+      "Cost of nursing uniforms"
+    ],
+    "answer": 0,
+    "explanation_en": "The quality of communication is a critical factor in meeting the needs of individuals, families, and communities."
+  },
+  {
+    "id": 55,
     "type": "tf",
-    "question_en": "Fidelity includes being faithful, keeping promises, and being trustworthy.",
+    "difficulty": "medium",
+    "question_en": "There are independent nursing measures that a nurse can initiate without medical orders.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "True. Slide 19 defines fidelity with those exact qualities."
+    "explanation_en": "True. Autonomy allows nurses to initiate independent nursing measures without medical orders."
   },
   {
-    "id": 50,
+    "id": 56,
     "type": "tf",
-    "question_en": "Paternalism promotes unlimited patient autonomy even when serious harm occurs.",
+    "difficulty": "medium",
+    "question_en": "A nurse advocate should ignore a client's religion and culture to ensure uniform care.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "False. Paternalism is the intentional limitation of another's autonomy to prevent harm or promote their welfare."
+    "explanation_en": "False. The nurse advocates for the client while keeping the client's religion and culture in mind."
+  },
+  {
+    "id": 57,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Rufaidah bent Sa'ad confined her nursing practice strictly to clinical hospital situations.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. She did not confine her nursing to clinical situations; she went out to the community to solve social problems causing disease."
+  },
+  {
+    "id": 58,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Graduate nurse-midwifery programs began developing as nursing education expanded in the twentieth century.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. As nursing education developed, graduate nurse-midwifery programs were initiated and practice expanded."
+  },
+  {
+    "id": 59,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "The theoretical body of knowledge in a profession leads to defined skills, abilities, and norms.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "True. This is listed as the second characteristic of a profession in the lecture."
+  },
+  {
+    "id": 60,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Increased autonomy in nursing practice leads to decreased professional responsibility.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. With increased autonomy come greater responsibility and accountability."
+  },
+  {
+    "id": 61,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse publicly challenges a clinic policy that prevents elderly patients from receiving timely pain relief, arguing it violates their rights. Which role is demonstrated?",
+    "options": [
+      "Client advocate",
+      "Nurse researcher",
+      "Nurse administrator",
+      "Case manager"
+    ],
+    "answer": 0,
+    "explanation_en": "Speaking out against policies that endanger clients' well-being or conflict with their rights is a core function of the client advocate role."
+  },
+  {
+    "id": 62,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse coordinates meal plans with a nutritionist and mobility schedules with a physical therapist for a group of stroke patients. Which role is primarily performed?",
+    "options": [
+      "Counselor",
+      "Manager",
+      "Researcher",
+      "Advocate"
+    ],
+    "answer": 1,
+    "explanation_en": "Coordinating the activities of other health care team members when managing care for a group of clients defines the manager role."
+  },
+  {
+    "id": 63,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse helps a patient recognize anxiety triggers, cope with family stress, and build healthier interpersonal relationships. Which role is being applied?",
+    "options": [
+      "Counselor",
+      "Administrator",
+      "Educator",
+      "Decision maker"
+    ],
+    "answer": 0,
+    "explanation_en": "Counseling helps clients recognize and cope with stressful psychological or social problems and improve interpersonal relationships."
+  },
+  {
+    "id": 64,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse guides a patient to quit smoking and also works with hospital staff to replace an ineffective discharge protocol. Which role encompasses both actions?",
+    "options": [
+      "Client advocate",
+      "Change agent",
+      "Caregiver",
+      "Counselor"
+    ],
+    "answer": 1,
+    "explanation_en": "A change agent helps clients modify their behavior and makes changes in clinical care systems that are not helping clients return to health."
+  },
+  {
+    "id": 65,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse assesses a patient's pain, weighs alternative comfort measures, and selects the best intervention before acting. Which role is highlighted?",
+    "options": [
+      "Decision maker",
+      "Communicator",
+      "Counselor",
+      "Leader"
+    ],
+    "answer": 0,
+    "explanation_en": "Planning an action by deciding the best approach using critical thinking throughout the nursing process defines the decision maker role."
+  },
+  {
+    "id": 66,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse demonstrates wound dressing steps to a patient, checks for complete understanding, and evaluates the patient's progress. Which role is shown?",
+    "options": [
+      "Counselor",
+      "Educator",
+      "Advocate",
+      "Change agent"
+    ],
+    "answer": 1,
+    "explanation_en": "Demonstrating self-care procedures, confirming understanding, reinforcing learning, and evaluating progress are key duties of the educator role."
+  },
+  {
+    "id": 67,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse provides physical medication while also addressing a patient's spiritual distress and emotional needs to promote healing. Which role is this?",
+    "options": [
+      "Caregiver",
+      "Administrator",
+      "Researcher",
+      "Manager"
+    ],
+    "answer": 0,
+    "explanation_en": "As a caregiver, the nurse addresses holistic needs by restoring emotional, spiritual, and social well-being alongside physical care."
+  },
+  {
+    "id": 68,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A charge nurse oversees the delivery of nursing services and staffing across an entire inpatient department. Which role does this represent?",
+    "options": [
+      "Nurse administrator",
+      "Nurse researcher",
+      "Client advocate",
+      "Nurse counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Nursing administration begins with positions like charge nurse and involves managing client care and service delivery within an agency."
+  },
+  {
+    "id": 69,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse initiates an independent turning schedule for a bedridden patient without a medical order and assumes legal responsibility for the outcome. Which pair of concepts applies?",
+    "options": [
+      "Advocacy and empathy",
+      "Autonomy and accountability",
+      "Education and counseling",
+      "Leadership and research"
+    ],
+    "answer": 1,
+    "explanation_en": "Initiating independent nursing measures reflects autonomy, while accepting legal and professional responsibility reflects accountability."
+  },
+  {
+    "id": 70,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse unites colleagues on a surgical unit to work together toward lowering post-operative infection rates. Which role is demonstrated?",
+    "options": [
+      "Leader",
+      "Counselor",
+      "Caregiver",
+      "Educator"
+    ],
+    "answer": 0,
+    "explanation_en": "A leader influences others—including colleagues—to work together to accomplish a specific goal."
+  },
+  {
+    "id": 71,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse conducts an investigation to identify causes of patient falls in order to improve nursing care and expand practice. Which role is performed?",
+    "options": [
+      "Researcher",
+      "Educator",
+      "Manager",
+      "Caregiver"
+    ],
+    "answer": 0,
+    "explanation_en": "A nurse researcher investigates problems to improve nursing care and to define and expand the scope of nursing practice."
+  },
+  {
+    "id": 72,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which scenario best distinguishes a nurse acting as a 'Change Agent' rather than a 'Client Advocate'?",
+    "options": [
+      "Defending a patient's right to refuse care",
+      "Reforming an outdated clinical care system",
+      "Explaining discharge instructions to family",
+      "Coordinating physical therapy sessions"
+    ],
+    "answer": 1,
+    "explanation_en": "Defending rights is advocacy, whereas reforming a clinical care system or modifying behavior defines a change agent."
+  },
+  {
+    "id": 73,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse ensures that a patient's religious beliefs and cultural customs are respected by the health team during hospitalization. Whose historical legacy does this best reflect?",
+    "options": [
+      "Mary Mahoney",
+      "Clara Barton",
+      "Mary Adelaide Nutting",
+      "Florence Nightingale"
+    ],
+    "answer": 0,
+    "explanation_en": "Mary Mahoney championed cultural diversity and respect for the individual regardless of background, race, color, or religion."
+  },
+  {
+    "id": 74,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pioneer's career best illustrates the combination of training other nurses, clinical empathy, and community-level public health problem solving?",
+    "options": [
+      "Rufaidah bent Sa'ad",
+      "Mary Mahoney",
+      "Mary Adelaide Nutting",
+      "Clara Barton"
+    ],
+    "answer": 0,
+    "explanation_en": "Rufaidah bent Sa'ad was empathetic, trained other nurses, and went out into the community to solve social problems causing disease."
+  },
+  {
+    "id": 75,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which element of the 2003 ANA definition of nursing specifically covers protecting patients' interests at individual, family, and population levels?",
+    "options": [
+      "Diagnosis of human response",
+      "Advocacy in care",
+      "Alleviation of suffering",
+      "Prevention of injury"
+    ],
+    "answer": 1,
+    "explanation_en": "The ANA (2003) definition explicitly includes advocacy in the care of individuals, families, communities, and populations."
+  },
+  {
+    "id": 76,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse helps a patient recovering from chemical addiction regain their optimal functional level in daily life. Which nursing role is demonstrated?",
+    "options": [
+      "Rehabilitator",
+      "Administrator",
+      "Researcher",
+      "Communicator"
+    ],
+    "answer": 0,
+    "explanation_en": "Rehabilitating clients to their optimal functional level following physical or mental illness, injury, or chemical addiction is the rehabilitator role."
+  },
+  {
+    "id": 77,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which subtle difference separates the 'Counselor' role from the 'Educator' role?",
+    "options": [
+      "Counseling addresses emotional coping; educating teaches skills",
+      "Counseling manages unit budgets; educating coordinates teams",
+      "Counseling defends legal rights; educating investigates problems",
+      "Counseling prescribes medicine; educating delegates duties"
+    ],
+    "answer": 0,
+    "explanation_en": "Counseling helps clients cope with stressful psychological or social problems, while educating explains health concepts and demonstrates self-care."
+  },
+  {
+    "id": 78,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Why is Florence Nightingale's work in sanitation considered epidemiological rather than purely bedside care?",
+    "options": [
+      "She studied patterns to reduce mortality rates",
+      "She invented modern surgical anesthesia tools",
+      "She founded the American Red Cross agency",
+      "She established university nursing degrees"
+    ],
+    "answer": 0,
+    "explanation_en": "As the first practicing nurse epidemiologist, she studied and implemented major hygiene and sanitation reforms that reduced mortality rates."
+  },
+  {
+    "id": 79,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "How did Mary Adelaide Nutting's contribution differ from Florence Nightingale's 1860 school?",
+    "options": [
+      "Nutting affiliated nursing with universities",
+      "Nutting founded hospital diploma programs",
+      "Nutting focused on battlefield wound care",
+      "Nutting created the Red Cross organization"
+    ],
+    "answer": 0,
+    "explanation_en": "While Nightingale founded the first organized training school at a hospital, Nutting was instrumental in affiliating nursing education with universities."
+  },
+  {
+    "id": 80,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse evaluates whether a client can accurately demonstrate self-injection after a teaching session. Which step of the educator role is this?",
+    "options": [
+      "Determining full understanding and progress",
+      "Initiating an independent medical order",
+      "Coordinating other health team members",
+      "Modifying an outdated hospital system"
+    ],
+    "answer": 0,
+    "explanation_en": "As an educator, the nurse determines that the client fully understands, reinforces learning, and evaluates the client's progress."
+  },
+  {
+    "id": 81,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which situation best exemplifies the concept of 'nursing professionalism' as defined in the lecture?",
+    "options": [
+      "Acting conscientiously, knowledgeably, and responsibly",
+      "Completing assigned tasks quickly without questioning",
+      "Following only physician orders without autonomy",
+      "Focusing strictly on physical symptoms over emotion"
+    ],
+    "answer": 0,
+    "explanation_en": "Acting professionally implies being conscientious in actions, knowledgeable in the subject, and responsible to self and others."
+  },
+  {
+    "id": 82,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A nurse communicates with a client's family, a social worker, and a local clinic to arrange post-discharge support. Which role is emphasized?",
+    "options": [
+      "Communicator",
+      "Researcher",
+      "Administrator",
+      "Counselor"
+    ],
+    "answer": 0,
+    "explanation_en": "Nursing communication spans clients, families, other professionals, resource persons, and the community."
+  },
+  {
+    "id": 83,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which historical development directly preceded the formation of specialty nursing organizations like AORN and ONS?",
+    "options": [
+      "Expansion of nursing education and practice",
+      "Establishment of the ANA Ethics Center",
+      "Rise of twenty-first-century bioterrorism",
+      "Outbreak of the American Civil War"
+    ],
+    "answer": 0,
+    "explanation_en": "As nursing education developed in the twentieth century, nursing practice expanded, leading to specialty organizations in the late 1940s and early 1950s."
+  },
+  {
+    "id": 84,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which role can be applied across individual clients, families, groups, colleagues, and the wider community to achieve a shared goal?",
+    "options": [
+      "Leader",
+      "Administrator",
+      "Researcher",
+      "Caregiver"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly states that the leader role can be employed at the level of individual client, family, groups of clients, colleagues, or the community."
+  },
+  {
+    "id": 85,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In the caregiver role, mastering physical treatment skills alone is sufficient to achieve complete healing.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Healing requires holistic care that restores emotional, spiritual, and social well-being in addition to physical healing."
+  },
+  {
+    "id": 86,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A nurse's accountability is limited strictly to professional standards and does not carry legal responsibility.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Accountability means the nurse is responsible both professionally and legally for the type and quality of nursing care provided."
+  },
+  {
+    "id": 87,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The leader role in nursing applies strictly to nurse managers supervising staff and cannot be used with individual clients.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The leader role can be employed at different levels, including the individual client, family, groups of clients, colleagues, or the community."
+  },
+  {
+    "id": 88,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Early discharge from health care institutions makes it less necessary for nurses to maintain a current knowledge base.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Advances in technology, rising acuity, and early discharge require nurses to have a strong and current knowledge base."
+  },
+  {
+    "id": 89,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A nurse acting as a change agent works exclusively on modifying patient behavior and never addresses clinical care systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. Nurses also act as change agents to make changes in a system, such as clinical care, if it is not helping a client return to health."
+  },
+  {
+    "id": 90,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "The 2003 ANA definition limits nursing advocacy strictly to individual hospitalized patients.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "False. The ANA (2003) definition includes advocacy in the care of individuals, families, communities, and populations."
   }
 ]
