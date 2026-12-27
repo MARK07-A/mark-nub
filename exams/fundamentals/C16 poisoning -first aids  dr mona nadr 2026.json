@@ -2,631 +2,1021 @@
   {
     "id": 1,
     "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which course title is listed on the poisoning lecture slides?",
+    "options": [
+      "Fundamental of Nursing I",
+      "Critical Care Nursing II",
+      "Community Health Nursing",
+      "Pediatric Nursing Practice"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture identifies the course as Fundamental of Nursing I."
+  },
+  {
+    "id": 2,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Who is credited as the professor for this poisoning lecture?",
+    "options": [
+      "Dr. Mona Nadr",
+      "Dr. Salma Hassan",
+      "Dr. Hoda Mansour",
+      "Dr. Nadia Kamal"
+    ],
+    "answer": 0,
+    "explanation_en": "The slides list Dr. Mona Nadr, Professor of Medical Surgical Nursing."
+  },
+  {
+    "id": 3,
+    "type": "mcq",
+    "difficulty": "easy",
     "question_en": "How is a poison defined in the lecture?",
     "options": [
-      "Any substance capable of causing harmful effects when it enters the body in a sufficient dose",
-      "A medication that only causes harm when injected intravenously",
-      "Any microorganism that colonizes the skin without tissue damage",
-      "A sterile solution used to irrigate eye splashes"
+      "Any substance causing harm in sufficient dose",
+      "Only synthetic gases inhaled into the lungs",
+      "Any food item kept past its expiration date",
+      "A drug that always causes irreversible coma"
     ],
     "answer": 0,
     "explanation_en": "A poison is defined as any substance capable of causing harmful effects when it enters the body in a sufficient dose."
   },
   {
-    "id": 2,
-    "type": "mcq",
-    "question_en": "Harm from a poison depends on which factors listed in the lecture?",
-    "options": [
-      "Substance, dose, route, and patient factors",
-      "Room temperature, hospital floor, and time of day",
-      "Blood group, shoe size, and eye color",
-      "Only the brand name of the container"
-    ],
-    "answer": 0,
-    "explanation_en": "Harm depends on the substance, dose, route of exposure, and patient factors."
-  },
-  {
-    "id": 3,
-    "type": "mcq",
-    "question_en": "Which of the following is NOT one of the four major exposure routes for poisons?",
-    "options": [
-      "Inhalation",
-      "Ingestion (swallowing)",
-      "Skin and eye contact (absorption)",
-      "Auscultation"
-    ],
-    "answer": 3,
-    "explanation_en": "The four major exposure routes are inhalation, ingestion, skin/eye contact (absorption), and injection."
-  },
-  {
     "id": 4,
     "type": "mcq",
-    "question_en": "Carbon monoxide, chemical fumes, and smoke are common examples of which exposure route?",
+    "difficulty": "easy",
+    "question_en": "What is poisoning according to the lecture definition?",
     "options": [
-      "Inhalation",
-      "Ingestion",
-      "Injection",
-      "Skin absorption"
+      "Harmful physiological effect from a toxin",
+      "Temporary irritation limited to fingernails",
+      "An allergic reaction strictly to pollen",
+      "A chronic deficiency of dietary vitamins"
     ],
     "answer": 0,
-    "explanation_en": "Inhalation involves breathing toxic gases, vapors, fumes, dusts, or aerosols such as carbon monoxide and smoke into the lungs."
+    "explanation_en": "Poisoning is the harmful physiological or medical effect when a toxic substance enters or is absorbed by the body."
   },
   {
     "id": 5,
     "type": "mcq",
-    "question_en": "Which exposure route involves a toxic substance bypassing the skin's protective barrier through a puncture, cut, or open wound?",
+    "difficulty": "easy",
+    "question_en": "How many major exposure routes for poisons are presented?",
     "options": [
-      "Ingestion",
-      "Injection (skin penetration)",
-      "Inhalation",
-      "Eye contact"
+      "Four major routes",
+      "Two major routes",
+      "Six major routes",
+      "Eight major routes"
     ],
-    "answer": 1,
-    "explanation_en": "Injection includes animal bites and stings (venom), needlestick injuries, and high-pressure industrial equipment accidents."
+    "answer": 0,
+    "explanation_en": "The lecture outlines four major routes: inhalation, ingestion, skin/eye contact, and injection."
   },
   {
     "id": 6,
     "type": "mcq",
-    "question_en": "How does the dose of a poison affect its action?",
+    "difficulty": "easy",
+    "question_en": "Which exposure route involves breathing toxic vapors into the lungs?",
     "options": [
-      "The bigger the dose, the higher the action",
-      "The bigger the dose, the lower the action",
-      "Dose has no relationship to toxicity",
-      "Small doses always act faster than large doses"
+      "Inhalation route",
+      "Ingestion route",
+      "Injection route",
+      "Absorption route"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that the bigger the dose, the higher the action."
+    "explanation_en": "Inhalation occurs when toxic gases, vapors, fumes, dusts, or aerosols are breathed into the lungs."
   },
   {
     "id": 7,
     "type": "mcq",
-    "question_en": "Which method of administration is specifically noted as having a more rapid action?",
+    "difficulty": "easy",
+    "question_en": "Which substance is a classic example of an inhaled poison?",
     "options": [
-      "An inhaled poison",
-      "A poison on dry clothing",
-      "A poison stored in a sealed bottle",
-      "A poison mixed with heavy fiber"
+      "Carbon monoxide",
+      "Spoiled seafood",
+      "Poison ivy sap",
+      "Scorpion venom"
     ],
     "answer": 0,
-    "explanation_en": "An inhaled poison has a more rapid action."
+    "explanation_en": "Carbon monoxide, chemical fumes, and smoke are listed as common examples of inhaled poisons."
   },
   {
     "id": 8,
     "type": "mcq",
-    "question_en": "Which age groups are more affected by poisons than young adults?",
+    "difficulty": "easy",
+    "question_en": "Which route involves absorption through the stomach or intestines?",
     "options": [
-      "Children and old age",
-      "Teenagers only",
-      "Athletes in their twenties",
-      "Middle-aged adults without chronic illness"
+      "Ingestion route",
+      "Inhalation route",
+      "Injection route",
+      "Ocular route"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion (swallowing) introduces a harmful substance to be absorbed through the stomach or intestines."
+  },
+  {
+    "id": 9,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which example represents poison exposure by injection?",
+    "options": [
+      "Animal bites and stings",
+      "Breathing factory smoke",
+      "Swallowing bleach cleaner",
+      "Splashing eye detergent"
+    ],
+    "answer": 0,
+    "explanation_en": "Injection bypasses the skin barrier via punctures, cuts, or wounds, including animal bites, stings, and needlesticks."
+  },
+  {
+    "id": 10,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Why is carbon monoxide described as especially dangerous in the lecture?",
+    "options": [
+      "It cannot be seen or smelled",
+      "It forms thick colored crystals",
+      "It causes instant skin blisters",
+      "It tastes strongly of bitter almonds"
+    ],
+    "answer": 0,
+    "explanation_en": "Carbon monoxide is dangerous because you cannot see or smell it."
+  },
+  {
+    "id": 11,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which metal is listed as a heavy metal poison in the lecture?",
+    "options": [
+      "Mercury",
+      "Potassium",
+      "Magnesium",
+      "Calcium"
+    ],
+    "answer": 0,
+    "explanation_en": "Mercury, arsenic, and lead are given as examples of heavy metals that can cause poisoning."
+  },
+  {
+    "id": 12,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which plant is specifically named as a poisonous plant example?",
+    "options": [
+      "Poison ivy",
+      "Aloe vera",
+      "Peppermint",
+      "Chamomile"
+    ],
+    "answer": 0,
+    "explanation_en": "Poison ivy is listed as an example of a poisonous plant."
+  },
+  {
+    "id": 13,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What causes alcohol poisoning according to the lecture?",
+    "options": [
+      "Ethyl alcohol intake exceeding clearance",
+      "Inhaling rubbing alcohol vapor briefly",
+      "Applying ethanol to intact skin once",
+      "Mixing water with small wine amounts"
+    ],
+    "answer": 0,
+    "explanation_en": "Alcohol poisoning occurs when ethyl alcohol is consumed faster than the body can process and eliminate it."
+  },
+  {
+    "id": 14,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which organisms are cited as sources of food-contaminating toxins?",
+    "options": [
+      "Bacteria, fungi, and mold",
+      "Viruses, algae, and coral",
+      "Yeasts, ferns, and mosses",
+      "Protozoa, ticks, and mites"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that toxins from bacteria, fungi, and mold can contaminate food and cause food poisoning."
+  },
+  {
+    "id": 15,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "For how long should skin be flushed with lukewarm running water after contact?",
+    "options": [
+      "15 to 20 minutes",
+      "2 to 5 minutes",
+      "30 to 40 seconds",
+      "60 to 90 minutes"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin contact care specifies rinsing under lukewarm running water for 15 to 20 minutes."
+  },
+  {
+    "id": 16,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What is the recommended flushing duration for chemical eye exposure?",
+    "options": [
+      "15 to 20 minutes",
+      "3 to 5 minutes",
+      "1 to 2 minutes",
+      "45 to 60 minutes"
+    ],
+    "answer": 0,
+    "explanation_en": "Eye contact care advises flushing immediately with cool or lukewarm water for 15 to 20 minutes."
+  },
+  {
+    "id": 17,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which medication is specified for suspected opioid overdose?",
+    "options": [
+      "Naloxone",
+      "Atropine",
+      "Flumazenil",
+      "Epinephrine"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture instructs administering nasal or injectable naloxone immediately if opioid overdose is suspected."
+  },
+  {
+    "id": 18,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian emergency number dispatches ambulances?",
+    "options": [
+      "123",
+      "122",
+      "105",
+      "16474"
+    ],
+    "answer": 0,
+    "explanation_en": "Egyptian Ambulance (الإسعاف المصرية) is reached at 123."
+  },
+  {
+    "id": 19,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian hotline is listed for food poisoning services and follow-up?",
+    "options": [
+      "16474",
+      "123",
+      "122",
+      "137"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists 16474 as the food poisoning services and follow-up center hotline."
+  },
+  {
+    "id": 20,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian number corresponds to emergency police services?",
+    "options": [
+      "122",
+      "123",
+      "105",
+      "16474"
+    ],
+    "answer": 0,
+    "explanation_en": "Police emergency (شرطة النجدة) is listed as 122."
+  },
+  {
+    "id": 21,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which Egyptian hotline belongs to the Ministry of Health and Population?",
+    "options": [
+      "105",
+      "122",
+      "123",
+      "137"
+    ],
+    "answer": 0,
+    "explanation_en": "The Ministry of Health and Population hotline is listed as 105."
+  },
+  {
+    "id": 22,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "What position should an unconscious, breathing poisoning victim be placed in?",
+    "options": [
+      "Recovery side position",
+      "High Fowler sitting",
+      "Flat supine position",
+      "Trendelenburg tilt"
+    ],
+    "answer": 0,
+    "explanation_en": "Unconscious breathing victims are placed on their side in the recovery position to maintain the airway."
+  },
+  {
+    "id": 23,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which bite is described as carrying a risk of rabies in the lecture?",
+    "options": [
+      "Bat bite",
+      "Bee sting",
+      "Jellyfish sting",
+      "Fire ant bite"
+    ],
+    "answer": 0,
+    "explanation_en": "The animal bites chart highlights rabies risk with bat bites."
+  },
+  {
+    "id": 24,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which sign is characteristic of opioid overdose in the lecture table?",
+    "options": [
+      "Pinpoint pupils",
+      "Dilated fixed pupils",
+      "Severe wheezing",
+      "Dry blistering skin"
+    ],
+    "answer": 0,
+    "explanation_en": "Pinpoint pupils and extreme drowsiness are listed as common in opioid overdose."
+  },
+  {
+    "id": 25,
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_en": "Which item should be saved for emergency responders after ingestion?",
+    "options": [
+      "Container or plant sample",
+      "Used kitchen towels",
+      "Empty drinking glasses",
+      "Discarded bed linens"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion first aid directs saving the bottle, label, or plant sample for emergency responders."
+  },
+  {
+    "id": 26,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does patient age affect poison susceptibility according to the lecture?",
+    "options": [
+      "Children and older adults are more affected",
+      "Young adults are always most vulnerable",
+      "Age has no impact on toxic response",
+      "Only infants resist systemic toxicity"
     ],
     "answer": 0,
     "explanation_en": "Children and older adults are more affected by poisons than young adults."
   },
   {
-    "id": 9,
-    "type": "mcq",
-    "question_en": "How does the state of the stomach at the time of ingestion affect poison absorption?",
-    "options": [
-      "The emptier the stomach, the quicker the absorption",
-      "A full stomach always stops absorption completely",
-      "Stomach contents never influence poison absorption",
-      "Food always doubles the speed of every poison"
-    ],
-    "answer": 0,
-    "explanation_en": "The emptier the stomach, the quicker the absorption; food type may also enhance or delay absorption of some poisons."
-  },
-  {
-    "id": 10,
-    "type": "mcq",
-    "question_en": "How does a patient's general state of health influence the effect of a poison?",
-    "options": [
-      "The healthier the patient, the less effective the poison",
-      "The healthier the patient, the more lethal the poison",
-      "Health status has no effect on poison action",
-      "Only hospitalized patients resist poisons"
-    ],
-    "answer": 0,
-    "explanation_en": "The lecture states that the healthier the patient, the less effective the poison."
-  },
-  {
-    "id": 11,
-    "type": "mcq",
-    "question_en": "Why is carbon monoxide (CO) poisoning particularly dangerous?",
-    "options": [
-      "Because you cannot see or smell it",
-      "Because it only causes mild skin itching",
-      "Because it is neutralized by drinking water",
-      "Because it only affects the toes"
-    ],
-    "answer": 0,
-    "explanation_en": "Carbon monoxide is dangerous because it is colorless and odorless (cannot be seen or smelled)."
-  },
-  {
-    "id": 12,
-    "type": "mcq",
-    "question_en": "Mercury, arsenic, and lead poisoning are examples of which type of poison?",
-    "options": [
-      "Heavy metals",
-      "Venom",
-      "Poisonous plants",
-      "Alcohol"
-    ],
-    "answer": 0,
-    "explanation_en": "Mercury, arsenic, and lead are heavy metals that can become poisonous when they build up in the body."
-  },
-  {
-    "id": 13,
-    "type": "mcq",
-    "question_en": "When does alcohol poisoning occur according to the lecture?",
-    "options": [
-      "When ethyl alcohol is consumed faster than the body can process and eliminate it",
-      "When alcohol is applied to a closed bottle label",
-      "Whenever a person drinks water after dinner",
-      "Only when alcohol is inhaled as steam"
-    ],
-    "answer": 0,
-    "explanation_en": "Alcohol poisoning happens when ethyl alcohol is consumed faster than the body can process and eliminate it."
-  },
-  {
-    "id": 14,
-    "type": "mcq",
-    "question_en": "Which of the following is a key sign or symptom of ingested (swallowed) poisoning?",
-    "options": [
-      "Nausea, vomiting, diarrhea, abdominal cramps, or mouth/lip burns",
-      "Two puncture marks on the calf with no GI symptoms",
-      "Isolated blurred vision without stomach pain",
-      "Pinpoint pupils caused strictly by sunlight"
-    ],
-    "answer": 0,
-    "explanation_en": "Ingested poisoning can cause nausea, vomiting, diarrhea, abdominal cramps, burns around the mouth/lips, drooling, drowsiness, confusion, or seizures."
-  },
-  {
-    "id": 15,
-    "type": "mcq",
-    "question_en": "Why should you NOT induce vomiting after ingestion poisoning?",
-    "options": [
-      "Vomiting corrosive substances causes second-degree burns on the way back up",
-      "It always neutralizes the toxin in the stomach",
-      "It speeds up transfer to the emergency department",
-      "It prevents drooling and confusion"
-    ],
-    "answer": 0,
-    "explanation_en": "The handout warns not to induce vomiting because vomiting corrosive substances causes second-degree burns on the way back up."
-  },
-  {
-    "id": 16,
-    "type": "mcq",
-    "question_en": "In ingestion poisoning, when is it acceptable to give a small sip of water or milk?",
-    "options": [
-      "Only if the person is conscious, able to swallow, and ingested a burning/irritating chemical",
-      "Whenever the person is having a seizure",
-      "Whenever the person is unconscious and snoring",
-      "For every type of poisoning without exception"
-    ],
-    "answer": 0,
-    "explanation_en": "Do not routinely give fluids or charcoal; only give a small sip of water or milk if conscious, able to swallow, and exposed to a burning/irritating chemical."
-  },
-  {
-    "id": 17,
-    "type": "mcq",
-    "question_en": "What should be saved for emergency responders after an ingestion poisoning?",
-    "options": [
-      "The bottle, label, or plant sample",
-      "Only the victim's shoes",
-      "Empty water glasses from the kitchen",
-      "Nothing, to avoid contamination"
-    ],
-    "answer": 0,
-    "explanation_en": "Save the container, bottle, label, or plant sample for emergency responders."
-  },
-  {
-    "id": 18,
-    "type": "mcq",
-    "question_en": "Which of the following is a sign or symptom of inhalation poisoning?",
-    "options": [
-      "Difficulty breathing, coughing, wheezing, dizziness, headache, or bluish skin/lips",
-      "Hives limited strictly to the soles of the feet",
-      "Dental cavities and gum recession",
-      "Dry, peeling nails without respiratory distress"
-    ],
-    "answer": 0,
-    "explanation_en": "Inhalation poisoning causes difficulty breathing, coughing, wheezing, dizziness, severe headache, chest pain, confusion, fainting, or bluish skin/lips."
-  },
-  {
-    "id": 19,
-    "type": "mcq",
-    "question_en": "What is the immediate first aid action for inhalation poisoning after ensuring scene safety?",
-    "options": [
-      "Move the person to fresh air, loosen tight clothing, and monitor breathing",
-      "Light a match to check for gas leaks",
-      "Keep the victim inside a closed room with doors shut",
-      "Give large amounts of milk immediately"
-    ],
-    "answer": 0,
-    "explanation_en": "Move to fresh air, avoid sparks/matches/switches near suspected gas leaks, loosen tight clothing, and prepare for CPR if breathing stops."
-  },
-  {
-    "id": 20,
-    "type": "mcq",
-    "question_en": "Before touching contaminated items in a skin-contact poisoning, what should the responder do?",
-    "options": [
-      "Put on gloves or use a barrier",
-      "Apply hot oil to the rash",
-      "Cover the area with a tight tourniquet",
-      "Rub the skin briskly with a dry towel"
-    ],
-    "answer": 0,
-    "explanation_en": "Put on gloves or use a barrier before touching contaminated items, then remove contaminated clothing, watches, and jewelry."
-  },
-  {
-    "id": 21,
-    "type": "mcq",
-    "question_en": "For how long should skin be rinsed under lukewarm running water after chemical skin contact?",
-    "options": [
-      "15 to 20 minutes",
-      "1 to 2 minutes",
-      "30 seconds",
-      "60 to 90 minutes"
-    ],
-    "answer": 0,
-    "explanation_en": "Flush skin under lukewarm running water for 15 to 20 minutes."
-  },
-  {
-    "id": 22,
-    "type": "mcq",
-    "question_en": "What should be done before rinsing dry chemical powders off the skin with water?",
-    "options": [
-      "Gently brush dry powders off the skin first",
-      "Seal them under an occlusive dressing",
-      "Apply ice directly to the powder",
-      "Blow them toward the patient's eyes"
-    ],
-    "answer": 0,
-    "explanation_en": "Gently brush dry powders off the skin before rinsing with water."
-  },
-  {
-    "id": 23,
-    "type": "mcq",
-    "question_en": "How should eye contact with a poison be managed immediately?",
-    "options": [
-      "Flush with a gentle stream of cool or lukewarm water for 15 to 20 minutes",
-      "Patch both eyes tightly with dry gauze",
-      "Instill household vinegar into the eye",
-      "Wait 1 hour to see if vision clears"
-    ],
-    "answer": 0,
-    "explanation_en": "Flush the eye immediately with a gentle stream of cool or lukewarm water for 15 to 20 minutes."
-  },
-  {
-    "id": 24,
-    "type": "mcq",
-    "question_en": "Which signs are classic indicators of an opioid overdose in the injection/poisoning table?",
-    "options": [
-      "Pinpoint pupils, extreme drowsiness, and slow, shallow, or stopped breathing",
-      "Dilated pupils and rapid, bounding pulses only",
-      "Isolated earache and sneezing",
-      "Blistering on the elbows without sedation"
-    ],
-    "answer": 0,
-    "explanation_en": "Opioid overdose commonly presents with pinpoint pupils, extreme drowsiness, and slow, shallow, or stopped breathing."
-  },
-  {
-    "id": 25,
-    "type": "mcq",
-    "question_en": "What medication should be administered immediately if an opioid overdose is suspected?",
-    "options": [
-      "Naloxone (nasal or injectable)",
-      "Insulin",
-      "Aspirin",
-      "Activated charcoal by mouth"
-    ],
-    "answer": 0,
-    "explanation_en": "Administer nasal or injectable naloxone immediately if an opioid overdose is suspected."
-  },
-  {
-    "id": 26,
-    "type": "mcq",
-    "question_en": "For venomous bites, how should the bitten limb be positioned?",
-    "options": [
-      "Immobilized at or slightly below heart level",
-      "Elevated high above the head while walking",
-      "Packed in ice for 2 hours",
-      "Massaged vigorously toward the torso"
-    ],
-    "answer": 0,
-    "explanation_en": "Keep the person calm and immobilize the bitten limb at or slightly below heart level."
-  },
-  {
     "id": 27,
     "type": "mcq",
-    "question_en": "Which of the following is an outdated method for venomous bites that MUST be avoided?",
+    "difficulty": "medium",
+    "question_en": "How does an empty stomach influence ingested poison absorption?",
     "options": [
-      "Cutting the wound, sucking out venom, applying ice, or using a tight tourniquet",
-      "Removing rings before swelling starts",
-      "Monitoring airway and breathing",
-      "Calling emergency services"
+      "It speeds up absorption",
+      "It halts gastric uptake",
+      "It neutralizes all acids",
+      "It delays onset indefinitely"
     ],
     "answer": 0,
-    "explanation_en": "The handout warns against cutting the wound, sucking out venom, applying ice, or using a tight tourniquet."
+    "explanation_en": "The lecture states that the emptier the stomach, the quicker the absorption."
   },
   {
     "id": 28,
     "type": "mcq",
-    "question_en": "Why should rings and tight clothing near a bite be removed early?",
+    "difficulty": "medium",
+    "question_en": "What is the relationship between patient health status and poison effect?",
     "options": [
-      "Before swelling starts",
-      "Only after necrosis develops",
-      "To increase venous pressure",
-      "To keep the limb warm"
+      "Better health reduces poison effectiveness",
+      "Better health amplifies toxin potency",
+      "Health status only alters skin rashes",
+      "Chronic illness prevents absorption"
     ],
     "answer": 0,
-    "explanation_en": "Remove tight items such as rings or tight clothing near a bite before swelling starts."
+    "explanation_en": "The lecture notes that a healthier patient experiences less effectiveness from a poison."
   },
   {
     "id": 29,
     "type": "mcq",
-    "question_en": "In the universal emergency rules, how should an unconscious breathing victim be positioned?",
+    "difficulty": "medium",
+    "question_en": "Why should vomiting NOT be induced after corrosive ingestion?",
     "options": [
-      "On their side in the recovery position",
-      "Flat prone with the face straight down",
-      "Sitting upright in a chair unassisted",
-      "With legs elevated 90 degrees against a wall"
+      "It causes second-degree burns on return",
+      "It forces toxins into the kidneys",
+      "It dissolves the stomach lining instantly",
+      "It blocks absorption in the colon"
     ],
     "answer": 0,
-    "explanation_en": "Place unconscious breathing victims in the recovery position on their side to keep the airway open and prevent choking if they vomit."
+    "explanation_en": "Vomiting corrosive substances causes second-degree burns on the way back up."
   },
   {
     "id": 30,
     "type": "mcq",
-    "question_en": "In the recovery position diagram, what is the purpose of the hand under the chin?",
+    "difficulty": "medium",
+    "question_en": "When is a small sip of water or milk permitted after ingestion?",
     "options": [
-      "To keep the mouth open",
-      "To stop arterial bleeding in the neck",
-      "To immobilize the femur",
-      "To measure radial pulse"
+      "Conscious, able to swallow, burning chemical",
+      "Drowsy patient with recent seizures",
+      "Any child after any pill ingestion",
+      "Unconscious patient with drooling"
     ],
     "answer": 0,
-    "explanation_en": "The diagram labels the hand under the chin as keeping the mouth open, the leg bent to support position, and the arm bent to prevent rolling over."
+    "explanation_en": "Only give a small sip of water or milk if conscious, able to swallow, and after a burning/irritating chemical."
   },
   {
     "id": 31,
     "type": "mcq",
-    "question_en": "When giving rescue breaths during CPR for a victim with chemicals on their mouth, what should be used?",
+    "difficulty": "medium",
+    "question_en": "Which precaution is required near suspected gas leaks during inhalation care?",
     "options": [
-      "A barrier mask",
-      "Direct mouth-to-mouth contact without protection",
-      "A wet cotton handkerchief soaked in bleach",
-      "No chest compressions"
+      "Avoid sparks, matches, and switches",
+      "Turn on exhaust fans immediately",
+      "Light a candle to check airflow",
+      "Keep all doors sealed shut"
     ],
     "answer": 0,
-    "explanation_en": "Begin CPR immediately if unresponsive and not breathing normally, using a barrier mask for rescue breaths if chemicals are on the mouth."
+    "explanation_en": "Inhalation first aid warns to avoid sparks, matches, smoking, or electrical switches near suspected gas leaks."
   },
   {
     "id": 32,
     "type": "mcq",
-    "question_en": "For conscious, stable poisoning cases, who should be contacted with the substance container in hand?",
+    "difficulty": "medium",
+    "question_en": "What must be done before rinsing dry chemical powders off the skin?",
     "options": [
-      "A regional poison control center (or crisis hotline)",
-      "A car dealership",
-      "A pharmacy billing desk",
-      "A local weather station"
+      "Gently brush dry powders off",
+      "Apply thick petroleum ointment",
+      "Cover with an occlusive bandage",
+      "Rub vigorously with dry gauze"
     ],
     "answer": 0,
-    "explanation_en": "Contact a regional poison control center for conscious, stable cases with the container in hand."
+    "explanation_en": "The lecture directs gently brushing dry powders off the skin before rinsing with water."
   },
   {
     "id": 33,
     "type": "mcq",
-    "question_en": "Which route-specific summary matches 'Swallowed' in the lecture outline?",
+    "difficulty": "medium",
+    "question_en": "Which personal protective action precedes touching contaminated items in skin exposure?",
     "options": [
-      "Call poison control; rinse mouth",
-      "Move to fresh air; loosen tight clothing",
-      "Flush skin/eyes with water for 15-20 minutes",
-      "Immobilize limb; monitor airway"
+      "Don gloves or use a barrier",
+      "Apply alcohol gel to bare hands",
+      "Wash hands after removing clothes",
+      "Use a wet towel without gloves"
     ],
     "answer": 0,
-    "explanation_en": "The outline summarizes swallowed poisoning as calling poison control and rinsing the mouth."
+    "explanation_en": "Rescuers should put on gloves or use a barrier before touching contaminated items."
   },
   {
     "id": 34,
     "type": "mcq",
-    "question_en": "Which route-specific summary matches 'Absorbed' in the lecture outline?",
+    "difficulty": "medium",
+    "question_en": "Where should a venomous bite limb be positioned during immobilization?",
     "options": [
-      "Flush skin/eyes with water for 15-20 minutes",
-      "Call poison control; rinse mouth",
-      "Move to fresh air; loosen tight clothing",
-      "Administer oral charcoal first"
+      "At or slightly below heart level",
+      "Elevated high above the head",
+      "Hanging vertically downward",
+      "Bent tightly against the chest"
     ],
     "answer": 0,
-    "explanation_en": "The outline summarizes absorbed poisoning as flushing skin/eyes with water for 15-20 minutes."
+    "explanation_en": "For venomous bites, immobilize the bitten limb at or slightly below heart level."
   },
   {
     "id": 35,
     "type": "mcq",
-    "question_en": "Which route-specific summary matches 'Injected' in the lecture outline?",
+    "difficulty": "medium",
+    "question_en": "Which outdated snakebite practice is explicitly prohibited by the lecture?",
     "options": [
-      "Immobilize limb; monitor airway",
-      "Rinse mouth; induce vomiting",
-      "Brush off dry powder and ignore breathing",
-      "Open windows and light a candle"
+      "Applying a tight tourniquet",
+      "Keeping the victim calm",
+      "Removing tight rings early",
+      "Monitoring airway patency"
     ],
     "answer": 0,
-    "explanation_en": "The outline summarizes injected poisoning as immobilizing the limb and monitoring the airway."
+    "explanation_en": "Cutting the wound, sucking out venom, applying ice, and using a tight tourniquet are prohibited."
   },
   {
     "id": 36,
     "type": "mcq",
-    "question_en": "Which of the following is an example of a venomous bite or sting listed in the lecture?",
+    "difficulty": "medium",
+    "question_en": "Why should rings and tight clothing be removed early near a bite?",
     "options": [
-      "Bee, jellyfish, scorpion, fire ant, or snake",
-      "Common cold droplet",
-      "Seasonal pollen allergy",
-      "Sunburn from UV light"
+      "Before swelling restricts circulation",
+      "To sterilize the puncture wound",
+      "To speed venom evaporation",
+      "Because metal attracts insects"
     ],
     "answer": 0,
-    "explanation_en": "Venom examples include bee stings, jellyfish stings, scorpion stings, fire ant bites, and snake bites."
+    "explanation_en": "Removing rings or tight clothing before swelling starts prevents constriction."
   },
   {
     "id": 37,
     "type": "mcq",
-    "question_en": "What causes contaminated food poisoning according to the lecture?",
+    "difficulty": "medium",
+    "question_en": "Which bite description matches a cat bite in the lecture?",
     "options": [
-      "Toxins from bacteria, fungi, and mold",
-      "Excessive oxygen inhalation",
-      "Immersion in lukewarm water",
-      "Wearing loose cotton clothing"
+      "Deep punctures, high infection risk",
+      "Wide superficial skin abrasion",
+      "Single painless ink-dot mark",
+      "Blistering ring without punctures"
     ],
     "answer": 0,
-    "explanation_en": "Toxins from bacteria, fungi, and mold can contaminate food and cause food poisoning."
+    "explanation_en": "Cat bites cause deep punctures from sharp teeth with a high risk of infection."
   },
   {
     "id": 38,
     "type": "mcq",
-    "question_en": "Which household exposure is specifically mentioned as poisonous when ingested, mishandled, combined, or used incorrectly?",
+    "difficulty": "medium",
+    "question_en": "How is a snake bite visually distinguished in the lecture chart?",
     "options": [
-      "Cleaning products",
-      "Distilled water",
-      "Plain table salt in cooking",
-      "Sterile saline"
+      "Two puncture marks",
+      "Circular tooth arcade",
+      "Clustered scratch rows",
+      "Single raised wheal"
     ],
     "answer": 0,
-    "explanation_en": "Household cleaning products contain chemicals that can be poisonous when ingested, mishandled, combined, or used incorrectly."
+    "explanation_en": "The lecture chart identifies snake bites by two puncture marks."
   },
   {
     "id": 39,
     "type": "mcq",
-    "question_en": "Which nursing priority applies when a poisoning victim collapses, has a seizure, struggles to breathe, or cannot be awakened?",
+    "difficulty": "medium",
+    "question_en": "Which action is specified for rescue breaths if chemicals are on the mouth?",
     "options": [
-      "Call for emergency help immediately",
-      "Wait until the next outpatient clinic visit",
-      "Offer a large meal to dilute the toxin",
-      "Leave the victim alone to rest"
+      "Use a barrier mask",
+      "Skip breaths permanently",
+      "Blow directly through nose",
+      "Perform mouth-to-mouth bare"
     ],
     "answer": 0,
-    "explanation_en": "Universal emergency rules direct calling emergency services immediately if the person collapses, seizes, struggles to breathe, or is unarousable."
+    "explanation_en": "When starting CPR with chemicals on the mouth, use a barrier mask for rescue breaths."
   },
   {
     "id": 40,
     "type": "mcq",
-    "question_en": "In the animal bites guide, which risk is specifically highlighted for bat bites?",
+    "difficulty": "medium",
+    "question_en": "Which group of signs belongs to ingestion poisoning in the lecture?",
     "options": [
-      "Risk of rabies",
-      "Risk of sunstroke",
-      "Risk of dental caries",
-      "Risk of frostbite"
+      "Cramps, drooling, mouth burns",
+      "Wheezing, sparks, cyanosis",
+      "Pinpoint pupils, hives, venom",
+      "Blurred vision, tearing, lids"
     ],
     "answer": 0,
-    "explanation_en": "The animal bites graphic highlights that bat bites may be small or unnoticed and carry a risk of rabies requiring immediate medical care."
+    "explanation_en": "Ingestion signs include nausea, vomiting, diarrhea, cramps, burns/swelling around lips, and drooling."
   },
   {
     "id": 41,
-    "type": "tf",
-    "question_en": "Poisoning is the harmful physiological or medical effect that occurs when a toxic substance is introduced into or absorbed by the body.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which symptom set matches inhalation poisoning in the lecture?",
     "options": [
-      "True",
-      "False"
+      "Wheezing, headache, bluish lips",
+      "Diarrhea, lip burns, drooling",
+      "Rash, dry powder, hives",
+      "Puncture pain, swelling, rash"
     ],
     "answer": 0,
-    "explanation_en": "This matches the lecture's definition of poisoning."
+    "explanation_en": "Inhalation signs include breathing difficulty, coughing, wheezing, headache, chest pain, and bluish skin/lips."
   },
   {
     "id": 42,
-    "type": "tf",
-    "question_en": "Higher concentration of a poison generally increases its action.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which resource is recommended for conscious, stable poisoning cases?",
     "options": [
-      "True",
-      "False"
+      "Regional poison control center",
+      "Routine outpatient clinic visit",
+      "Pharmacy counter consultation",
+      "Overnight observation at home"
     ],
     "answer": 0,
-    "explanation_en": "The lecture states that the greater the concentration, the greater the action."
+    "explanation_en": "Conscious, stable cases should contact a poison control center or crisis hotline with the container."
   },
   {
     "id": 43,
-    "type": "tf",
-    "question_en": "You should enter a toxic area without protection if fumes are visible or overwhelming.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "How does the lecture describe Ain Shams University Poison Institute contact?",
     "options": [
-      "True",
-      "False"
+      "Emergency numbers or university hospital",
+      "Toll-free SMS registration only",
+      "Direct home-visit ambulance line",
+      "Online portal upload exclusively"
     ],
-    "answer": 1,
-    "explanation_en": "Scene safety comes first; do not enter a toxic area without proper protection if fumes are visible or overwhelming."
+    "answer": 0,
+    "explanation_en": "The slide states to contact Ain Shams Poison Institute via emergency numbers or go to the nearest university hospital."
   },
   {
     "id": 44,
-    "type": "tf",
-    "question_en": "In ingestion poisoning, you should remove remaining pills, plants, or objects from the mouth.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What role does the bent arm play in the recovery position diagram?",
     "options": [
-      "True",
-      "False"
+      "Prevents rolling over",
+      "Supports the lower leg",
+      "Opens the nasal passage",
+      "Compresses the carotid artery"
     ],
     "answer": 0,
-    "explanation_en": "Clearing the mouth of remaining pills, plants, or objects is an immediate first aid step for ingestion."
+    "explanation_en": "The recovery position diagram labels the bent arm as preventing rolling over."
   },
   {
     "id": 45,
-    "type": "tf",
-    "question_en": "Electrical switches should be flipped on near suspected gas leaks to improve visibility.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "What role does the hand under the chin serve in the recovery diagram?",
     "options": [
-      "True",
-      "False"
+      "Keeps the mouth open",
+      "Stabilizes the femur",
+      "Prevents hip rotation",
+      "Warms the upper cheek"
     ],
-    "answer": 1,
-    "explanation_en": "Avoid sparks; do not light matches, smoke, or use electrical switches near suspected gas leaks."
+    "answer": 0,
+    "explanation_en": "The diagram labels the hand under the chin as keeping the mouth open."
   },
   {
     "id": 46,
-    "type": "tf",
-    "question_en": "Contaminated clothing, watches, and jewelry should be removed immediately after skin contact with a poison.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which two factors directly scale poison action upward when increased?",
     "options": [
-      "True",
-      "False"
+      "Dose and concentration",
+      "Humidity and altitude",
+      "Hair color and height",
+      "Sleep debt and hydration"
     ],
     "answer": 0,
-    "explanation_en": "Removing contaminated items immediately limits ongoing skin absorption."
+    "explanation_en": "The lecture states that larger dose and higher concentration increase poison action."
   },
   {
     "id": 47,
-    "type": "tf",
-    "question_en": "Eye contact with a poison can cause severe eye pain, stinging, burning, redness, tearing, swollen eyelids, and blurred vision.",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which route is explicitly cited as having a more rapid action?",
     "options": [
-      "True",
-      "False"
+      "Inhaled poison route",
+      "Intact skin absorption",
+      "Delayed dietary intake",
+      "Subcutaneous crystallization"
     ],
     "answer": 0,
-    "explanation_en": "All of these are listed as key signs and symptoms of eye-contact poisoning."
+    "explanation_en": "Under methods of administration, the lecture notes an inhaled poison has more rapid action."
   },
   {
     "id": 48,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which Egyptian hotline is listed as the medical emergency hotline?",
+    "options": [
+      "137",
+      "105",
+      "122",
+      "16474"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture lists 137 as the medical emergency hotline (الخط الساخن للطوارئ الطبية)."
+  },
+  {
+    "id": 49,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which household item group becomes poisonous when combined or misused?",
+    "options": [
+      "Cleaning products",
+      "Cooking vinegars",
+      "Baking powders",
+      "Mineral salts"
+    ],
+    "answer": 0,
+    "explanation_en": "Cleaning products contain chemicals that can be poisonous when ingested, mishandled, combined, or misused."
+  },
+  {
+    "id": 50,
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_en": "Which item is removed alongside clothing during skin decontamination?",
+    "options": [
+      "Watches and jewelry",
+      "Eyeglass frames only",
+      "Dentition retainers",
+      "Earplugs and caps"
+    ],
+    "answer": 0,
+    "explanation_en": "Skin contact care directs removing affected clothing, watches, and jewelry immediately."
+  },
+  {
+    "id": 51,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A conscious adult swallows bleach and has lip redness; what is safest?",
+    "options": [
+      "Small sip of water if swallowing",
+      "Induce emesis with warm salt",
+      "Administer activated charcoal",
+      "Give large forced fluids"
+    ],
+    "answer": 0,
+    "explanation_en": "Lecture allows only a small sip of water/milk if conscious, able to swallow, and after a burning chemical; no emesis or charcoal."
+  },
+  {
+    "id": 52,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A worker collapses inside a room with thick fumes; what is priority one?",
+    "options": [
+      "Ensure scene safety and protection",
+      "Sprint inside and perform CPR",
+      "Pour water over the doorway",
+      "Give oral fluids immediately"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care prioritizes scene safety; do not enter toxic fumes without proper protection."
+  },
+  {
+    "id": 53,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Dry pesticide powder coats a forearm; which sequence prevents worsening?",
+    "options": [
+      "Brush powder, remove gear, flush",
+      "Flush immediately, brush, cover",
+      "Apply ice, wrap tightly, rinse",
+      "Wipe with alcohol, then brush"
+    ],
+    "answer": 0,
+    "explanation_en": "Brush dry chemicals off before rinsing, remove contaminated items/jewelry, and flush for 15-20 minutes."
+  },
+  {
+    "id": 54,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has pinpoint pupils and bradypnea after injection; what is next?",
+    "options": [
+      "Give naloxone and support airway",
+      "Apply ice pack and elevate limb",
+      "Incise site and suction blood",
+      "Induce vomiting with syrup"
+    ],
+    "answer": 0,
+    "explanation_en": "Pinpoint pupils and slow/stopped breathing suggest opioid overdose, requiring immediate naloxone and airway monitoring."
+  },
+  {
+    "id": 55,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "An unresponsive patient is not breathing normally with chemical residue on lips.",
+    "options": [
+      "Compressions plus barrier breaths",
+      "Recovery position without CPR",
+      "Oral rinse before compressions",
+      "Wait for poison center callback"
+    ],
+    "answer": 0,
+    "explanation_en": "Unresponsive patients not breathing normally need immediate chest compressions and barrier-mask rescue breaths if chemicals are present."
+  },
+  {
+    "id": 56,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Two identical doses are ingested; one patient is fasting, one just ate.",
+    "options": [
+      "Fasting patient absorbs faster",
+      "Fed patient absorbs faster",
+      "Both absorb at identical speed",
+      "Food blocks all toxicity"
+    ],
+    "answer": 0,
+    "explanation_en": "An empty stomach accelerates absorption, though food type can enhance or delay specific poisons."
+  },
+  {
+    "id": 57,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A snakebite victim develops early forearm edema; which nursing mistake is worst?",
+    "options": [
+      "Applying a tight tourniquet",
+      "Keeping the patient calm",
+      "Splinting the limb neutrally",
+      "Removing a wrist watch"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture explicitly warns against tight tourniquets, cutting, suction, and ice on venomous bites."
+  },
+  {
+    "id": 58,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "A patient has a seizure after ingesting pills; which universal rule applies first?",
+    "options": [
+      "Call emergency services immediately",
+      "Clear mouth with bare fingers",
+      "Offer milk to dilute tablets",
+      "Wait until postictal period"
+    ],
+    "answer": 0,
+    "explanation_en": "Universal rules require calling emergency help immediately if the person collapses, has a seizure, cannot breathe, or cannot wake."
+  },
+  {
+    "id": 59,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which pair reflects the Cairo University Poison Institute numbers listed?",
+    "options": [
+      "02236431299 and 0223640402",
+      "02236411111 and 0223640000",
+      "02279431299 and 0227940402",
+      "02255431299 and 0225540402"
+    ],
+    "answer": 0,
+    "explanation_en": "The slide lists Cairo University Poison Institute numbers as 02236431299 and 0223640402."
+  },
+  {
+    "id": 60,
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_en": "Which distinction separates ingestion from injection in the lecture?",
+    "options": [
+      "GI absorption vs barrier bypass",
+      "Lung diffusion vs ocular splash",
+      "Intact skin vs vapor inhalation",
+      "Food mold vs metal buildup"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion absorbs through the stomach/intestines, whereas injection bypasses the skin barrier via punctures or wounds."
+  },
+  {
+    "id": 61,
     "type": "tf",
-    "question_en": "Applying a tight tourniquet is recommended for snake bites to stop venom spread.",
+    "difficulty": "easy",
+    "question_en": "Activated charcoal should be routinely given at home for all ingestions.",
     "options": [
       "True",
       "False"
     ],
     "answer": 1,
-    "explanation_en": "Tight tourniquets are explicitly listed as an outdated method to avoid."
+    "explanation_en": "Ingestion first aid states not to give fluids or charcoal except the specified small sip for conscious corrosive burns."
   },
   {
-    "id": 49,
+    "id": 62,
     "type": "tf",
-    "question_en": "Dog bites, cat bites, and rat bites all carry a risk of infection.",
+    "difficulty": "easy",
+    "question_en": "Venom is defined in the lecture as a poison produced by animals.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "The animal bites graphic notes infection risk for dog, cat, and rat bites."
+    "explanation_en": "The lecture defines venom as a poison made by animals that enters via a wound or injury."
   },
   {
-    "id": 50,
+    "id": 63,
     "type": "tf",
-    "question_en": "The recovery position helps keep the airway open and prevents choking if an unconscious breathing victim vomits.",
+    "difficulty": "easy",
+    "question_en": "Pesticides can be poisonous if consumed.",
     "options": [
       "True",
       "False"
     ],
     "answer": 0,
-    "explanation_en": "Universal emergency rules specify the recovery position for this exact purpose."
+    "explanation_en": "The lecture states that chemicals in most pesticides are poisonous if consumed."
+  },
+  {
+    "id": 64,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Eye flushing after chemical contact should use cool or lukewarm water.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Eye contact care specifies a gentle stream of cool or lukewarm water for 15 to 20 minutes."
+  },
+  {
+    "id": 65,
+    "type": "tf",
+    "difficulty": "easy",
+    "question_en": "Narcotic pain medications are listed as an example of medication poisoning.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture cites narcotic pain medications as a common example of medication poisoning."
+  },
+  {
+    "id": 66,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Food in the stomach can either enhance or delay absorption of certain poisons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The lecture notes that the type of food in the stomach may enhance or delay absorption of some poisons."
+  },
+  {
+    "id": 67,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Removing remaining pills or plant material from the mouth is part of ingestion care.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Ingestion first aid begins by clearing the mouth of remaining pills, plants, or objects."
+  },
+  {
+    "id": 68,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Rat bites carry no risk of infection or disease according to the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture notes rat bites cause small punctures with risk of infection and diseases."
+  },
+  {
+    "id": 69,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Loosening tight clothing is part of immediate first aid for inhaled poisons.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care includes moving to fresh air, monitoring breathing, and loosening tight clothing."
+  },
+  {
+    "id": 70,
+    "type": "tf",
+    "difficulty": "medium",
+    "question_en": "Naloxone for suspected opioid overdose is only available in intravenous form.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture specifies giving nasal or injectable naloxone immediately if opioid overdose is suspected."
+  },
+  {
+    "id": 71,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Applying ice directly to a venomous snakebite is supported by the lecture.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "The lecture lists applying ice among outdated methods to avoid for venomous bites."
+  },
+  {
+    "id": 72,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "In the recovery position, the lower leg is bent to support the body.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The recovery position diagram labels the bent leg as providing a support position."
+  },
+  {
+    "id": 73,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Opening windows or doors is recommended during suspected gas-leak inhalation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "Inhalation care directs moving the person outdoors and opening windows or doors while avoiding ignition sources."
+  },
+  {
+    "id": 74,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "A conscious, stable poisoning patient should bypass poison control and never bring the container.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation_en": "Universal rules instruct contacting a poison control center or crisis hotline with the substance container in hand."
+  },
+  {
+    "id": 75,
+    "type": "tf",
+    "difficulty": "hard",
+    "question_en": "Skin contact poisoning can cause systemic signs such as dizziness or weakness.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 0,
+    "explanation_en": "The skin contact table lists dizziness, sweating, and systemic weakness alongside local rashes and burns."
   }
 ]
