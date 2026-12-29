@@ -324,7 +324,31 @@
     .exam-nav { display: flex; gap: 12px; flex-wrap: wrap; justify-content: space-between; margin-top: auto; }
     .exam-nav .btn { padding: 14px 20px; font-size: 16px; }
 
-    @media (max-width: 720px) { .sections-grid { grid-template-columns: 1fr; } }
+    .match-row {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center;
+      margin: 10px 0; padding: 12px; border-radius: 12px;
+      background: rgba(7, 11, 20, 0.7); border: 1px solid var(--border);
+    }
+    .match-row select {
+      width: 100%; padding: 10px 12px; border-radius: 10px;
+      border: 1px solid var(--border); background: #0f172a; color: var(--text);
+      font-family: inherit; font-size: 15px; font-weight: 700;
+    }
+    .text-answer-box {
+      width: 100%; min-height: 110px; padding: 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: #070b14; color: var(--text);
+      font-family: inherit; font-size: 16px; line-height: 1.6; margin-bottom: 12px;
+    }
+    .model-answer-box {
+      margin-top: 12px; padding: 14px; border-radius: 12px;
+      background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #dcfce7; font-size: 16px; font-weight: 700; line-height: 1.7;
+    }
+
+    @media (max-width: 720px) {
+      .sections-grid { grid-template-columns: 1fr; }
+      .match-row { grid-template-columns: 1fr; }
+    }
     @media (prefers-reduced-motion: reduce) { .bg-layer__video { display: none; } }
   </style>
 </head>
@@ -830,20 +854,101 @@
       return { options: items.map((x) => x.text), answer: nextAns >= 0 ? nextAns : 0 };
     }
 
+    function isComprehensiveFundamentalsExam(exam) {
+      const hay = `${exam?.id || ""} ${exam?.title || ""} ${exam?.url || ""}`.toLowerCase();
+      return (
+        hay.includes("all-fundamentals") ||
+        hay.includes("comprehensive") ||
+        hay.includes("157") ||
+        hay.includes("final-fundamentals")
+      );
+    }
+
     function prepareQuestionItem(q) {
-      const rawOpts = q.options || q.opts || [];
-      const rawAns = Number(q.answer_index ?? q.answer ?? q.ans ?? 0);
+      const rawType = String(q.type || "mcq").toLowerCase();
       const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
       const qEn = cleanDisplayText(q.question_en || "");
       const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
       const expEn = cleanDisplayText(q.explanation_en || "");
       const diff = String(q.difficulty || q.level || "medium").toLowerCase();
-      const qKey = normalizeKey(qAr || qEn) || JSON.stringify([qAr, qEn, rawOpts]);
-      if (q.type === "tf" || rawOpts.length === 2) {
-        return { ...q, _key: qKey, difficulty: diff, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: rawOpts.map(cleanDisplayText), answer: rawAns };
+      const qKey = normalizeKey(qAr || qEn) || JSON.stringify([qAr, qEn, rawType]);
+
+      if (rawType === "matching" || rawType === "match") {
+        const pairs = Array.isArray(q.pairs)
+          ? q.pairs.map((p) => ({ left: cleanDisplayText(p.left ?? p.term ?? ""), right: cleanDisplayText(p.right ?? p.definition ?? "") }))
+          : [];
+        const rightPool = pairs.map((p) => p.right).filter(Boolean);
+        return {
+          ...q,
+          type: "matching",
+          _key: qKey,
+          difficulty: diff,
+          question_ar: qAr || "صل كل عنصر في العمود الأول بما يناسبه في العمود الثاني",
+          question_en: qEn,
+          explanation_ar: expAr,
+          explanation_en: expEn,
+          pairs,
+          rightPool
+        };
+      }
+
+      if (rawType === "term" || rawType === "scientific_term" || rawType === "scientific-term") {
+        return {
+          ...q,
+          type: "term",
+          _key: qKey,
+          difficulty: diff,
+          question_ar: qAr,
+          question_en: qEn,
+          explanation_ar: expAr,
+          explanation_en: expEn,
+          model_answer: cleanDisplayText(q.model_answer || q.answer_text || q.term || q.answer || "")
+        };
+      }
+
+      if (rawType === "essay" || rawType === "short_essay" || rawType === "short-essay") {
+        return {
+          ...q,
+          type: "essay",
+          _key: qKey,
+          difficulty: diff,
+          question_ar: qAr,
+          question_en: qEn,
+          explanation_ar: expAr,
+          explanation_en: expEn,
+          model_answer: cleanDisplayText(q.model_answer || q.answer_text || q.answer || "")
+        };
+      }
+
+      const rawOpts = q.options || q.opts || [];
+      const rawAns = Number(q.answer_index ?? q.answer ?? q.ans ?? 0);
+      if (rawType === "tf" || rawOpts.length === 2) {
+        return {
+          ...q,
+          type: "tf",
+          _key: qKey,
+          difficulty: diff,
+          question_ar: qAr,
+          question_en: qEn,
+          explanation_ar: expAr,
+          explanation_en: expEn,
+          options: rawOpts.map(cleanDisplayText),
+          answer: rawAns
+        };
       }
       const shuffled = shuffleOptions(rawOpts, rawAns);
-      return { ...q, _key: qKey, difficulty: diff, question_ar: qAr, question_en: qEn, explanation_ar: expAr, explanation_en: expEn, options: shuffled.options, answer: shuffled.answer };
+      return {
+        ...q,
+        type: "mcq",
+        _key: qKey,
+        difficulty: diff,
+        question_ar: qAr,
+        question_en: qEn,
+        explanation_ar: expAr,
+        explanation_en: expEn,
+        options: shuffled.options,
+        answer: shuffled.answer
+      };
     }
 
     function getUserStorageKey(prefix, id) {
@@ -1122,7 +1227,7 @@
 
     async function saveExamScore(examTitle, score, total, durationSec, difficulty = "medium") {
       if (!sb || !currentUser) return;
-      const diff = ["easy", "medium", "hard"].includes(difficulty) ? difficulty : "medium";
+      const diff = ["easy", "medium", "hard", "all"].includes(difficulty) ? difficulty : "medium";
       const taggedTitle = examTitle.includes(`[${diff}]`) ? examTitle : `${examTitle} [${diff}]`;
       const percent = total > 0 ? Number(((score / total) * 100).toFixed(2)) : 0;
       await sb.from("exam_scores").insert({ user_id: currentUser.id, subject_id: activeSubject, exam_title: taggedTitle, score, total, percent, duration_sec: durationSec });
@@ -1194,6 +1299,18 @@
 
     async function openQuizSetup(exam) {
       if (!exam.available || !exam.url) return;
+
+      // الكويز الشامل للأساسيات (157 سؤال) يفتح مباشرة بدون اختيار صعوبة أو عدد
+      if (isComprehensiveFundamentalsExam(exam)) {
+        const pool = await fetchExamBankPool(exam);
+        if (!pool.length) {
+          alert("تعذر قراءة ملف الامتحان الشامل أو لا يحتوي على أسئلة.");
+          return;
+        }
+        openExam({ ...exam, difficulty: "all", fullPool: pool }, true, pool);
+        return;
+      }
+
       pendingQuizExam = exam;
       selectedQuizDifficulty = "medium";
       selectQuizDifficulty("medium");
@@ -1407,6 +1524,29 @@
       } catch { return []; }
     }
 
+    function getQuestionTypeLabel(type) {
+      const map = {
+        mcq: "اختيار من متعدد (MCQ)",
+        tf: "صح / خطأ",
+        matching: "توصيل (Matching)",
+        term: "مصطلح علمي (Scientific Term)",
+        essay: "مقالي قصير (Short Essay)"
+      };
+      return map[type] || type;
+    }
+
+    function isQuestionCorrect(q, st) {
+      if (!st?.locked) return false;
+      if (q.type === "matching") {
+        const pairs = q.pairs || [];
+        if (!pairs.length) return false;
+        const picked = Array.isArray(st.matchPicked) ? st.matchPicked : [];
+        return pairs.every((p, idx) => String(picked[idx] || "") === p.right);
+      }
+      if (q.type === "term" || q.type === "essay") return false;
+      return st.picked === Number(q.answer ?? 0);
+    }
+
     async function openExam(exam, forceFresh = false, customQuestions = null) {
       if (!exam.available || !exam.url) return;
       if (typeof activeExamCleanup === "function") activeExamCleanup();
@@ -1418,7 +1558,7 @@
       document.getElementById("viewerTabLink").style.display = "none";
       pauseBtn.style.display = "inline-block";
       const examDifficulty = exam.difficulty || "medium";
-      document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title} [${examDifficulty}]`;
+      document.getElementById("viewerTitle").textContent = `امتحان: ${exam.title}${examDifficulty === "all" ? " (شامل)" : ` [${examDifficulty}]`}`;
       const body = document.getElementById("viewerBody");
       body.innerHTML = "<p>جاري تحميل الامتحان...</p>";
       dlg.showModal();
@@ -1439,7 +1579,7 @@
       const QUESTION_SECONDS = 120;
       const state = saved?.state && saved.state.length === preparedQuestions.length
         ? saved.state
-        : preparedQuestions.map(() => ({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+        : preparedQuestions.map(() => ({ picked: null, matchPicked: [], textAnswer: "", showModel: false, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
       const elapsedBeforePause = Number(saved?.elapsedBeforePause || 0);
       const examStartedAt = Date.now() - elapsedBeforePause * 1000;
       let scoreSubmitted = false, index = Number(saved?.index || 0), timerId = null, autoNextId = null, closed = false, finished = false;
@@ -1469,8 +1609,8 @@
         if (!fullBankPool) fullBankPool = await fetchExamBankPool(exam);
         const existingKeys = new Set(preparedQuestions.map((q) => q._key || normalizeKey(q.question_ar || q.question_en || "")));
         const unused = fullBankPool.filter((q) => !existingKeys.has(q._key));
-        const matching = unused.filter((q) => q.difficulty === examDifficulty);
-        const others = unused.filter((q) => q.difficulty !== examDifficulty);
+        const matching = examDifficulty === "all" ? unused : unused.filter((q) => q.difficulty === examDifficulty);
+        const others = examDifficulty === "all" ? [] : unused.filter((q) => q.difficulty !== examDifficulty);
         const candidates = [...matching, ...others].slice(0, addNum);
         if (!candidates.length) {
           const stEl = document.getElementById("appendStatusMsg");
@@ -1479,7 +1619,7 @@
         }
         const prevLen = preparedQuestions.length;
         preparedQuestions.push(...candidates);
-        candidates.forEach(() => state.push({ picked: null, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
+        candidates.forEach(() => state.push({ picked: null, matchPicked: [], textAnswer: "", showModel: false, locked: false, timeLeft: QUESTION_SECONDS, timedOut: false }));
         finished = false;
         scoreSubmitted = false;
         persistPauseState();
@@ -1511,51 +1651,90 @@
         });
       }
 
-      activeExamAutoSave = () => {
-        stopTimers();
-        persistPauseState();
-      };
-
+      activeExamAutoSave = () => { stopTimers(); persistPauseState(); };
       activeExamPauseHandler = () => {
-        stopTimers();
-        persistPauseState();
-        pauseBtn.style.display = "none";
+        stopTimers(); persistPauseState(); pauseBtn.style.display = "none";
         if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-        body.innerHTML = "";
-        dlg.close();
-        renderView();
+        body.innerHTML = ""; dlg.close(); renderView();
       };
       pauseBtn.onclick = activeExamPauseHandler;
       activeExamCleanup = () => { closed = true; stopTimers(); pauseBtn.style.display = "none"; pauseBtn.onclick = null; activeExamAutoSave = null; };
 
       function formatTime(sec) { return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`; }
 
+      function renderQuestionBody(q, st) {
+        if (q.type === "matching") {
+          const pairs = q.pairs || [];
+          const options = q.rightPool && q.rightPool.length ? q.rightPool : pairs.map((p) => p.right);
+          const picked = Array.isArray(st.matchPicked) ? st.matchPicked : [];
+          return `
+            <div>
+              ${pairs.map((p, pi) => {
+                const chosen = picked[pi] || "";
+                const isRight = st.locked && chosen === p.right;
+                const borderCol = st.locked ? (isRight ? "#22c55e" : "#ef4444") : "var(--border)";
+                return `
+                  <div class="match-row" style="border-color:${borderCol};">
+                    <div style="font-weight:800;">${pi + 1}. ${escapeHtml(p.left)}</div>
+                    <select data-match-idx="${pi}" ${st.locked ? "disabled" : ""}>
+                      <option value="">-- اختر المطابقة --</option>
+                      ${options.map((opt) => `<option value="${escapeHtml(opt)}" ${chosen === opt ? "selected" : ""}>${escapeHtml(opt)}</option>`).join("")}
+                    </select>
+                    ${st.locked && !isRight ? `<div style="grid-column:1/-1;color:#22c55e;font-size:14px;font-weight:800;">الإجابة الصحيحة: ${escapeHtml(p.right)}</div>` : ""}
+                  </div>
+                `;
+              }).join("")}
+              ${!st.locked ? `<button class="btn btn--primary" id="submitMatchBtn" type="button" style="margin-top:10px;">تأكيد التوصيل</button>` : ""}
+            </div>
+          `;
+        }
+
+        if (q.type === "term" || q.type === "essay") {
+          const placeholder = q.type === "term" ? "اكتب المصطلح العلمي هنا..." : "اكتب إجابتك المختصرة هنا...";
+          return `
+            <div>
+              <textarea id="textAnswerInput" class="text-answer-box" placeholder="${placeholder}">${escapeHtml(st.textAnswer || "")}</textarea>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;">
+                <button class="btn btn--success" id="toggleModelBtn" type="button" style="flex:0 0 auto;">${st.showModel ? "إخفاء الإجابة النموذجية" : "إظهار الإجابة النموذجية"}</button>
+              </div>
+              ${st.showModel ? `<div class="model-answer-box"><b>الإجابة النموذجية:</b> ${escapeHtml(q.model_answer || "راجع المحاضرة لتأكيد الصياغة.")}</div>` : ""}
+            </div>
+          `;
+        }
+
+        const opts = q.options || [];
+        const correctIdx = Number(q.answer ?? 0);
+        return `
+          <div id="optsWrap">
+            ${opts.map((opt, oi) => {
+              let cls = "q-opt";
+              if (st.locked) { if (oi === correctIdx) cls += " correct"; else if (oi === st.picked) cls += " wrong"; }
+              return `<button class="${cls}" data-oi="${oi}" type="button" ${st.locked ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
+            }).join("")}
+          </div>
+        `;
+      }
+
       function renderQuestion() {
         if (closed) return;
         stopTimers();
         const q = preparedQuestions[index], st = state[index];
-        const typeLabel = q.type === "tf" ? "صح / خطأ" : "اختيار من متعدد";
-        const opts = q.options || [], correctIdx = Number(q.answer ?? 0);
+        const typeLabel = getQuestionTypeLabel(q.type);
+        const showExp = st.locked || (st.showModel && (q.explanation_ar || q.explanation_en));
 
         body.innerHTML = `
           ${saved ? `<div class="resume-hint">▶ تم استئناف الامتحان من السؤال ${index + 1} (محفوظ مسبقًا)</div>` : ""}
           <div class="exam-meta">
-            <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${typeLabel} • [${escapeHtml(examDifficulty)}]</span>
+            <span class="exam-badge">سؤال ${index + 1} من ${preparedQuestions.length} • ${escapeHtml(typeLabel)}</span>
             <strong id="qTimer" class="exam-timer">⏱ ${formatTime(st.timeLeft)}</strong>
           </div>
           ${renderAppendBar("running")}
           <div class="q-card">
             <div class="q-text-ar">${escapeHtml(q.question_ar)}</div>
             ${q.question_en ? `<div class="q-text-en" dir="ltr">${escapeHtml(q.question_en)}</div>` : ""}
-            <div id="optsWrap">
-              ${opts.map((opt, oi) => {
-                let cls = "q-opt";
-                if (st.locked) { if (oi === correctIdx) cls += " correct"; else if (oi === st.picked) cls += " wrong"; }
-                return `<button class="${cls}" data-oi="${oi}" type="button" ${st.locked ? "disabled" : ""}>${escapeHtml(opt)}</button>`;
-              }).join("")}
-            </div>
-            <div id="expBox" class="q-exp" style="display:${st.locked ? "block" : "none"};">
-              ${st.timedOut && st.picked === null ? `<div style="color:var(--gold);margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
+            ${renderQuestionBody(q, st)}
+            <div id="expBox" class="q-exp" style="display:${showExp ? "block" : "none"};">
+              ${st.timedOut && st.picked === null && (q.type === "mcq" || q.type === "tf") ? `<div style="color:var(--gold);margin-bottom:6px;">انتهى الوقت — تم إظهار الإجابة الصحيحة.</div>` : ""}
               ${q.explanation_ar ? `<div style="color:var(--cyan);margin-bottom:6px;">${escapeHtml(q.explanation_ar)}</div>` : ""}
               ${q.explanation_en ? `<div style="color:#e2e8f0;" dir="ltr">${escapeHtml(q.explanation_en)}</div>` : ""}
             </div>
@@ -1569,7 +1748,7 @@
 
         bindAppendBarEvents();
 
-        if (!st.locked) {
+        if (!st.locked && q.type !== "term" && q.type !== "essay") {
           timerId = setInterval(() => {
             if (closed) return stopTimers();
             st.timeLeft -= 1;
@@ -1586,6 +1765,24 @@
           if (st.locked) return;
           stopTimers(); st.picked = Number(btn.dataset.oi); st.locked = true; persistPauseState(); renderQuestion();
         }));
+
+        body.querySelectorAll("[data-match-idx]").forEach((sel) => sel.addEventListener("change", () => {
+          if (!Array.isArray(st.matchPicked)) st.matchPicked = [];
+          st.matchPicked[Number(sel.dataset.matchIdx)] = sel.value;
+          persistPauseState();
+        }));
+
+        document.getElementById("submitMatchBtn")?.addEventListener("click", () => {
+          if (st.locked) return;
+          stopTimers(); st.locked = true; persistPauseState(); renderQuestion();
+        });
+
+        const txtInput = document.getElementById("textAnswerInput");
+        txtInput?.addEventListener("input", () => { st.textAnswer = txtInput.value; persistPauseState(); });
+        document.getElementById("toggleModelBtn")?.addEventListener("click", () => {
+          st.showModel = !st.showModel; st.locked = true; persistPauseState(); renderQuestion();
+        });
+
         document.getElementById("prevQBtn")?.addEventListener("click", () => { if (index > 0) { index -= 1; persistPauseState(); renderQuestion(); } });
         document.getElementById("nextQBtn")?.addEventListener("click", () => { if (index < preparedQuestions.length - 1) { index += 1; persistPauseState(); renderQuestion(); } else renderSummary(); });
         document.getElementById("finishExamBtn")?.addEventListener("click", renderSummary);
@@ -1594,14 +1791,22 @@
       async function renderSummary() {
         finished = true;
         stopTimers(); pauseBtn.style.display = "none"; clearSavedExamProgress(exam);
-        const correctCount = preparedQuestions.reduce((acc, q, i) => acc + (state[i].locked && state[i].picked === Number(q.answer ?? 0) ? 1 : 0), 0);
-        const unanswered = state.filter((s) => s.picked === null).length;
+        const gradableQuestions = preparedQuestions.filter((q) => q.type !== "term" && q.type !== "essay");
+        const correctCount = preparedQuestions.reduce((acc, q, i) => acc + (isQuestionCorrect(q, state[i]) ? 1 : 0), 0);
+        const manualReviewCount = preparedQuestions.length - gradableQuestions.length;
+        const unanswered = state.filter((s, i) => {
+          const q = preparedQuestions[i];
+          if (q.type === "matching") return !Array.isArray(s.matchPicked) || !s.matchPicked.some(Boolean);
+          if (q.type === "term" || q.type === "essay") return !String(s.textAnswer || "").trim();
+          return s.picked === null;
+        }).length;
         const durationSec = Math.max(1, Math.round((Date.now() - examStartedAt) / 1000));
-        if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, preparedQuestions.length, durationSec, examDifficulty); }
+        if (!scoreSubmitted) { scoreSubmitted = true; await saveExamScore(exam.title, correctCount, Math.max(1, gradableQuestions.length), durationSec, examDifficulty); }
         body.innerHTML = `
           <div class="q-card" style="text-align:center;">
-            <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان [${escapeHtml(examDifficulty)}]</h3>
-            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${preparedQuestions.length}</p>
+            <h3 style="margin:0 0 10px;color:var(--cyan);font-size:28px;">نتيجة الامتحان</h3>
+            <p style="font-size:34px;font-weight:900;margin:8px 0;">${correctCount} / ${gradableQuestions.length}</p>
+            ${manualReviewCount ? `<p style="color:var(--cyan);font-size:15px;">أسئلة مصطلح علمي / مقالي للمراجعة الذاتية: ${manualReviewCount}</p>` : ""}
             <p style="color:var(--gold);font-size:16px;">تم تسجيل درجتك في لوحة الترتيب التنافسية 🏆</p>
             <p style="color:var(--muted);font-size:16px;">أسئلة لم تُجب أو انتهى وقتها: ${unanswered}</p>
           </div>
@@ -1614,7 +1819,7 @@
         bindAppendBarEvents();
         document.getElementById("reviewExamBtn")?.addEventListener("click", () => { finished = false; index = 0; renderQuestion(); });
         document.getElementById("retryExamBtn")?.addEventListener("click", () => {
-          state.forEach((s) => { s.picked = null; s.locked = false; s.timeLeft = QUESTION_SECONDS; s.timedOut = false; });
+          state.forEach((s) => { s.picked = null; s.matchPicked = []; s.textAnswer = ""; s.showModel = false; s.locked = false; s.timeLeft = QUESTION_SECONDS; s.timedOut = false; });
           finished = false; scoreSubmitted = false; index = 0; renderQuestion();
         });
       }
@@ -1748,7 +1953,8 @@
       if (activeSection === "exams") {
         grid.innerHTML = list.map((item, idx) => {
           const saved = item.available ? getSavedExamProgress(item) : null;
-          const statusText = !item.available ? "قيد الرفع" : (saved ? `متوقف عند سؤال ${Number(saved.index || 0) + 1}` : "جاهز للبدء");
+          const isComp = isComprehensiveFundamentalsExam(item);
+          const statusText = !item.available ? "قيد الرفع" : (saved ? `متوقف عند سؤال ${Number(saved.index || 0) + 1}` : (isComp ? "امتحان شامل (MCQ + Matching + Term + Essay)" : "جاهز للبدء"));
           return `<article class="card"><span class="card__subj">${escapeHtml(subjObj.label)}</span><h3 class="card__title">${escapeHtml(item.title)}</h3><span class="card__status">${escapeHtml(statusText)}</span><div class="card__actions">${saved ? `<button class="btn btn--success" data-resume="${idx}" type="button">استئناف</button><button class="btn" data-fresh="${idx}" type="button">بدء جديد</button>` : `<button class="btn btn--primary" data-exam="${idx}" type="button" ${item.available ? "" : "disabled"}>بدء الامتحان</button>`}</div></article>`;
         }).join("");
         grid.querySelectorAll("[data-exam]").forEach((btn) => btn.addEventListener("click", () => openQuizSetup(list[Number(btn.dataset.exam)])));
