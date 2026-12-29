@@ -630,7 +630,9 @@
         { order: 20, id: "C20_Fundamentals", title: "C19 Bleeding first aid", videoUrl: "https://drive.google.com/file/d/1hLEqSj8HAmCRxPDq7MjGYwOn0zx_x_jK/preview" },
         { order: 21, id: "C21_Fundamentals", title: "C20 Burn Injury first year2026", videoUrl: "https://drive.google.com/file/d/1tHxvJAA1eicC0pypQEKGRB4AG8qRCdkx/preview" },
         { order: 22, id: "C22_Fundamentals", title: "C21 Shocke", videoUrl: "https://drive.google.com/file/d/1GLgJmlZgmDn5ZGGnZArHE_aW37zj_6QE/preview" },
-        { order: 23, id: "C23_Fundamentals", title: "C22 Fracture NUB", videoUrl: "https://drive.google.com/file/d/1wCT7PsLg4hAUIj3j1RblcAhqiwlBWmnZ/preview" }
+        { order: 23, id: "C23_Fundamentals", title: "C22 Fracture NUB", videoUrl: "https://drive.google.com/file/d/1wCT7PsLg4hAUIj3j1RblcAhqiwlBWmnZ/preview" },
+        { order: 24, id: "QUICK_NURSE_46", title: "QUICK NURSE", displayTitle: "QUICK NURSE — الدليل الشامل (46 سؤال مقالي)", pdfOnly: true, videoUrl: "" },
+        { order: 25, id: "FUND_TERM_SUMMARY", title: "ملخص المصطلحات", displayTitle: "ملخص المصطلحات والأسئلة - أساسيات التمريض (C1–C22)", pdfOnly: true, videoUrl: "" }
       ],
       "medical-terminology": [
         { order: 1, id: "C1_MedTerm", title: "C1 Prefixes and Suffixes", videoUrl: "" },
@@ -1470,17 +1472,20 @@
     }
 
     function getMergedSectionList(section, subjectId) {
-      const registry = [...(LECTURE_REGISTRY[subjectId] || [])].sort((a, b) => a.order - b.order);
+      const registry = [...(LECTURE_REGISTRY[subjectId] || [])]
+        .filter((reg) => !reg.pdfOnly || section === "pdf")
+        .sort((a, b) => a.order - b.order);
       const rawList = repoFiles[section] || [];
       const used = new Set();
       const merged = registry.map((reg) => {
         const matched = matchRepoItem(rawList, reg, subjectId);
         if (matched) used.add(matched.url);
         const lectureId = reg.id || `${subjectId}_C${reg.order}`;
-        if (section === "videos") return { id: lectureId, subject: subjectId, title: reg.title, url: reg.videoUrl || matched?.url || "", available: Boolean(reg.videoUrl || matched?.url), order: reg.order };
-        if (section === "exams") return { id: lectureId, subject: subjectId, title: reg.title, url: matched?.url || reg.examUrl || "", available: Boolean(matched?.url || reg.examUrl), order: reg.order };
-        if (section === "pdf") return { id: lectureId, subject: subjectId, title: reg.title, url: matched?.url || reg.pdfUrl || "", pagesUrl: matched?.pagesUrl || "", available: Boolean(matched?.url || reg.pdfUrl), order: reg.order };
-        return { id: lectureId, subject: subjectId, title: reg.title, url: matched?.url || reg.sumUrl || "", available: Boolean(matched?.url || reg.sumUrl), order: reg.order };
+        const labelTitle = reg.displayTitle || reg.title;
+        if (section === "videos") return { id: lectureId, subject: subjectId, title: labelTitle, url: reg.videoUrl || matched?.url || "", available: Boolean(reg.videoUrl || matched?.url), order: reg.order };
+        if (section === "exams") return { id: lectureId, subject: subjectId, title: labelTitle, url: matched?.url || reg.examUrl || "", available: Boolean(matched?.url || reg.examUrl), order: reg.order };
+        if (section === "pdf") return { id: lectureId, subject: subjectId, title: labelTitle, url: matched?.url || reg.pdfUrl || "", pagesUrl: matched?.pagesUrl || "", available: Boolean(matched?.url || reg.pdfUrl), order: reg.order };
+        return { id: lectureId, subject: subjectId, title: labelTitle, url: matched?.url || reg.sumUrl || "", available: Boolean(matched?.url || reg.sumUrl), order: reg.order };
       });
       const extra = rawList.filter((x) => x.subject === subjectId && !used.has(x.url)).sort((a, b) => extractLectureNumber(a.title) - extractLectureNumber(b.title)).map((x) => ({ ...x, id: `${subjectId}_${normalizeKey(x.title)}`, available: true, order: 900 + extractLectureNumber(x.title) }));
       return [...merged, ...extra];
