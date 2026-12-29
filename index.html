@@ -832,7 +832,7 @@
 
     function prepareQuestionItem(q) {
       const rawOpts = q.options || q.opts || [];
-      const rawAns = Number(q.answer ?? q.ans ?? 0);
+      const rawAns = Number(q.answer_index ?? q.answer ?? q.ans ?? 0);
       const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
       const qEn = cleanDisplayText(q.question_en || "");
       const expAr = cleanDisplayText(q.explanation_ar || q.explanation || "");
