@@ -1,0 +1,2265 @@
+{
+  "platform": "MARK NUB",
+  "credit": "تم الاعداد بواسطه المطور MARK",
+  "course": "Fundamentals of Nursing - Level 1 (NUB)",
+  "level": "First Level (Year 1)",
+  "academic_year": "2026/2027",
+  "total_lectures": 21,
+  "total_questions": 157,
+  "lectures_covered": [
+    "C1 Introduction to Nursing",
+    "C2 Legal and Ethical Issues",
+    "C3 Hand Hygiene",
+    "C4 Hand Washing Procedure",
+    "C5 Body Temperature",
+    "C5 Respiration",
+    "C6 Pulse",
+    "C7 Blood Pressure",
+    "C8 & C9 Bed Making",
+    "C10 Body Mechanics",
+    "C11 Hygienic Care",
+    "C12 Patient Positioning",
+    "C13 Infection Control",
+    "C14 Communication in Nursing",
+    "C15 Basic Human Needs",
+    "C16 Poisoning First Aid",
+    "C17 Health Promotion",
+    "C18 CPR",
+    "C19 Bleeding / Hemorrhage First Aid",
+    "C20 Burn Injury First Aid",
+    "C21 Shock",
+    "C22 Fracture"
+  ],
+  "questions": [
+    {
+      "id": "C1-01",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "According to the ANA (2003) definition, nursing includes advocacy and alleviation of suffering through:",
+      "options": [
+        "Diagnosis and treatment of human response",
+        "Prescribing controlled medications independently",
+        "Performing surgical incisions",
+        "Replacing medical diagnosis entirely"
+      ],
+      "answer_index": 0,
+      "explanation": "ANA defines nursing as protection, promotion, optimization of health, prevention, alleviation of suffering via diagnosis/treatment of human response, and advocacy."
+    },
+    {
+      "id": "C1-02",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Where did Florence Nightingale establish the first organized training program for nurses in 1860?",
+      "options": [
+        "Johns Hopkins Hospital",
+        "St. Thomas' Hospital in London",
+        "Columbia University",
+        "Yathrib Military Hospital"
+      ],
+      "answer_index": 1,
+      "explanation": "Florence Nightingale established the Nightingale Training School at St. Thomas' Hospital in London in 1860."
+    },
+    {
+      "id": "C1-03",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Who was the first African-American professional nurse noted for promoting cultural diversity and respect?",
+      "options": [
+        "Clara Barton",
+        "Mary Adelaide Nutting",
+        "Mary Mahoney",
+        "Rufaidah bent Sa'ad"
+      ],
+      "answer_index": 2,
+      "explanation": "Mary Mahoney, RN was the first African-American professional nurse and emphasized cultural diversity."
+    },
+    {
+      "id": "C1-04",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Who founded the American Red Cross and tended soldiers during the Civil War (1860–1865)?",
+      "options": [
+        "Clara Barton",
+        "Florence Nightingale",
+        "Mary Mahoney",
+        "Rufaidah bent Sa'ad"
+      ],
+      "answer_index": 0,
+      "explanation": "Clara Barton founded the American Red Cross and cared for wounded soldiers during the Civil War."
+    },
+    {
+      "id": "C1-05",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Who became the first professor of nursing at Columbia University Teachers College in 1907?",
+      "options": [
+        "Florence Nightingale",
+        "Mary Adelaide Nutting",
+        "Clara Barton",
+        "Mary Mahoney"
+      ],
+      "answer_index": 1,
+      "explanation": "Mary Adelaide Nutting was instrumental in affiliating nursing education with universities and became the first nursing professor in 1907."
+    },
+    {
+      "id": "C1-06",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Rufaidah bent Sa'ad is recognized in nursing history as:",
+      "options": [
+        "The first Muslim nurse and public health leader",
+        "The author of the 1860 London curriculum",
+        "The founder of the American Red Cross",
+        "The first surgical anesthesiologist"
+      ],
+      "answer_index": 0,
+      "explanation": "Rufaidah bent Sa'ad was the first Muslim nurse, combining clinical care, leadership, and community public health."
+    },
+    {
+      "id": "C1-07",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "Which nursing role involves using critical thinking throughout the nursing process to select the best approach?",
+      "options": [
+        "Decision maker",
+        "Consultant",
+        "Administrator",
+        "Record keeper"
+      ],
+      "answer_index": 0,
+      "explanation": "As a clinical decision maker, the nurse applies critical thinking before assessing, intervening, or evaluating."
+    },
+    {
+      "id": "C1-08",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "tf",
+      "question": "Accountability means the nurse is professionally and legally responsible for the type and quality of nursing care provided.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Higher autonomy brings greater professional and legal accountability."
+    },
+    {
+      "id": "C1-09",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "tf",
+      "question": "A profession does not require a code of ethics as long as members have technical tasks.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "A code of ethics is one of the five core characteristics of a profession."
+    },
+    {
+      "id": "C1-10",
+      "lecture": "C1 Introduction to Nursing",
+      "type": "mcq",
+      "question": "In which year did the ANA establish the Center for Ethics and Human Rights?",
+      "options": [
+        "1860",
+        "1907",
+        "1990",
+        "2003"
+      ],
+      "answer_index": 2,
+      "explanation": "The lecture notes that ANA established the Center for Ethics and Human Rights in 1990."
+    },
+    {
+      "id": "C2-01",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "The word 'ethics' is derived from the Greek word 'Ethos', which refers to:",
+      "options": [
+        "Customs or guiding beliefs",
+        "Statutory court penalties",
+        "Hospital billing rules",
+        "Surgical instruments"
+      ],
+      "answer_index": 0,
+      "explanation": "Ethos means customs, character, or guiding beliefs."
+    },
+    {
+      "id": "C2-02",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Which ethical theory judges an action right or wrong based on its consequences ('the greatest good for the greatest number')?",
+      "options": [
+        "Deontology",
+        "Consequentialism",
+        "Paternalism",
+        "Retributive justice"
+      ],
+      "answer_index": 1,
+      "explanation": "Consequentialism evaluates actions by their outcomes, whereas deontology focuses on duty regardless of consequences."
+    },
+    {
+      "id": "C2-03",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Deontology is best summarized by which statement?",
+      "options": [
+        "The end justifies the means",
+        "The end does not justify the means",
+        "Outcomes always override duty",
+        "Rules apply only to physicians"
+      ],
+      "answer_index": 1,
+      "explanation": "Deontology holds that right actions must be followed even if they yield unfavorable consequences."
+    },
+    {
+      "id": "C2-04",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Explaining pros and cons of surgery and letting the patient decide reflects:",
+      "options": [
+        "Respect for autonomy",
+        "Paternalism",
+        "Veracity violation",
+        "Non-maleficence breach"
+      ],
+      "answer_index": 0,
+      "explanation": "Respect for autonomy supports self-determination and freedom of choice."
+    },
+    {
+      "id": "C2-05",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "The obligation not to inflict harm and to prevent or remove harm is called:",
+      "options": [
+        "Beneficence",
+        "Non-maleficence",
+        "Fidelity",
+        "Justice"
+      ],
+      "answer_index": 1,
+      "explanation": "Non-maleficence is the duty to do no harm."
+    },
+    {
+      "id": "C2-06",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Treating similar cases alike and meeting individual needs fairly describes:",
+      "options": [
+        "Justice",
+        "Confidentiality",
+        "Paternalism",
+        "Autonomy"
+      ],
+      "answer_index": 0,
+      "explanation": "Justice focuses on fairness and equitable care."
+    },
+    {
+      "id": "C2-07",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Intentional limitation of another's autonomy justified by appeals to beneficence or welfare is:",
+      "options": [
+        "Fidelity",
+        "Paternalism",
+        "Justice",
+        "Transparency"
+      ],
+      "answer_index": 1,
+      "explanation": "Paternalism interferes with liberty/autonomy to prevent perceived harm."
+    },
+    {
+      "id": "C2-08",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "tf",
+      "question": "Morals generally reflect personal, cultural, or religious standards, while ethics is the systematic study of right and wrong.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "The lecture contrasts personal/group morals with formal ethical analysis."
+    },
+    {
+      "id": "C2-09",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "tf",
+      "question": "Confidentiality permits zero disclosure under any circumstance, even if there is a direct threat to social good.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Confidentiality protects privacy unless disclosure benefits the person or addresses a direct threat to social good."
+    },
+    {
+      "id": "C2-10",
+      "lecture": "C2 Legal and Ethical Issues",
+      "type": "mcq",
+      "question": "Being faithful, keeping promises, and being trustworthy align with:",
+      "options": [
+        "Fidelity",
+        "Paternalism",
+        "Non-maleficence",
+        "Utilitarianism"
+      ],
+      "answer_index": 0,
+      "explanation": "Fidelity centers on faithfulness and trustworthiness."
+    },
+    {
+      "id": "C3-01",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "What is the recommended duration for routine hand washing with soap and water?",
+      "options": [
+        "10-15 seconds",
+        "20-30 seconds",
+        "40-60 seconds",
+        "2-5 minutes"
+      ],
+      "answer_index": 2,
+      "explanation": "Routine soap-and-water handwashing takes 40-60 seconds."
+    },
+    {
+      "id": "C3-02",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "Which method is required after caring for a patient with suspected or confirmed Clostridioides (Clostridium) difficile?",
+      "options": [
+        "Alcohol-based hand rub",
+        "Mechanical hand washing with soap and water",
+        "Gloves only without washing",
+        "20-second sanitizer rub"
+      ],
+      "answer_index": 1,
+      "explanation": "Alcohol does not kill spore-forming pathogens; mechanical washing with soap and water is required."
+    },
+    {
+      "id": "C3-03",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "Under WHO 5 Moments, hand hygiene is required after touching patient surroundings even if:",
+      "options": [
+        "The worker wore gloves",
+        "The worker did not directly touch the patient",
+        "The patient was non-infectious",
+        "The room was cleaned earlier"
+      ],
+      "answer_index": 1,
+      "explanation": "Moment 5 applies whenever surroundings are touched, regardless of direct patient contact."
+    },
+    {
+      "id": "C3-04",
+      "lecture": "C3 Hand Hygiene",
+      "type": "tf",
+      "question": "Wearing gloves replaces the need for hand hygiene.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Gloves do not replace hand hygiene."
+    },
+    {
+      "id": "C3-05",
+      "lecture": "C3 Hand Hygiene",
+      "type": "tf",
+      "question": "Artificial nails and extensions are discouraged because they can harbor Gram-negative bacilli and fungi.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Artificial nails trap pathogens such as Pseudomonas aeruginosa and fungi."
+    },
+    {
+      "id": "C3-06",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "What minimum alcohol concentration is generally recommended for alcohol-based hand rub?",
+      "options": [
+        "30%",
+        "45%",
+        "60%",
+        "99%"
+      ],
+      "answer_index": 2,
+      "explanation": "Alcohol-based rubs should generally contain at least 60% alcohol (60-80% in the poster)."
+    },
+    {
+      "id": "C3-07",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "What water temperature is recommended for routine handwashing to prevent irritant contact dermatitis?",
+      "options": [
+        "Boiling water",
+        "Hot water",
+        "Warm or lukewarm water",
+        "Ice water"
+      ],
+      "answer_index": 2,
+      "explanation": "Warm or lukewarm water is recommended; hot water promotes irritation."
+    },
+    {
+      "id": "C3-08",
+      "lecture": "C3 Hand Hygiene",
+      "type": "mcq",
+      "question": "Which element is NOT one of the six links in the chain of infection?",
+      "options": [
+        "Pathogen",
+        "Reservoir",
+        "Portal of entry",
+        "Antipyretic"
+      ],
+      "answer_index": 3,
+      "explanation": "The chain comprises pathogen, reservoir, portal of exit, mode of transmission, portal of entry, and susceptible host."
+    },
+    {
+      "id": "C4-01",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "mcq",
+      "question": "During routine handwashing, hands should be kept:",
+      "options": [
+        "Above the elbows at all times",
+        "Lower than the elbows so water flows toward fingertips",
+        "Resting against the sink rim",
+        "Clenched tightly together"
+      ],
+      "answer_index": 1,
+      "explanation": "Water flows from cleaner areas (forearms) toward more contaminated areas (fingertips)."
+    },
+    {
+      "id": "C4-02",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "mcq",
+      "question": "How should open cuts or lesions on the hands be managed prior to clinical duty?",
+      "options": [
+        "Leave uncovered to air-dry",
+        "Cover with a waterproof plaster/dressing",
+        "Apply alcohol gel repeatedly only",
+        "Wrap in cotton gauze"
+      ],
+      "answer_index": 1,
+      "explanation": "Broken skin harbors high concentrations of microbes and requires a waterproof covering."
+    },
+    {
+      "id": "C4-03",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "mcq",
+      "question": "Why are rings and wristwatches removed before handwashing?",
+      "options": [
+        "To prevent scratching the faucet",
+        "Skin under jewelry is more heavily colonized and blocks friction",
+        "To keep metal dry",
+        "Because soap dissolves silver"
+      ],
+      "answer_index": 1,
+      "explanation": "Jewelry traps moisture and microorganisms and hinders thorough cleaning."
+    },
+    {
+      "id": "C4-04",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "tf",
+      "question": "Clothing should be allowed to touch the sink during handwashing to stabilize posture.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "The sink is contaminated; wet clothes touching it promote bacterial growth."
+    },
+    {
+      "id": "C4-05",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "mcq",
+      "question": "How should a hand faucet be turned off after rinsing if foot/knee controls are unavailable?",
+      "options": [
+        "With bare palms",
+        "With a clean dry paper towel that is then discarded",
+        "With the cuff of the uniform",
+        "Leave running"
+      ],
+      "answer_index": 1,
+      "explanation": "Using a disposable dry towel protects clean hands from recontamination."
+    },
+    {
+      "id": "C4-06",
+      "lecture": "C4 Hand Washing Procedure",
+      "type": "mcq",
+      "question": "Which statement describes alcohol-based hand rub (ABHR)?",
+      "options": [
+        "Effective on visibly soiled hands",
+        "Waterless gold standard when hands are not visibly soiled",
+        "Replaces surgical antisepsis in all cases",
+        "Requires 5 minutes of scrubbing"
+      ],
+      "answer_index": 1,
+      "explanation": "ABHR is used when hands are not visibly dirty; visible soil requires soap and water."
+    },
+    {
+      "id": "C5-Temp-01",
+      "lecture": "C5 Body Temperature",
+      "type": "mcq",
+      "question": "What is the normal oral body temperature range stated in the lecture?",
+      "options": [
+        "34.0 C to 35.5 C",
+        "36.0 C to 37.4 C",
+        "37.8 C to 39.0 C",
+        "38.5 C to 40.0 C"
+      ],
+      "answer_index": 1,
+      "explanation": "The normal oral range is 36 C to 37.4 C (average ~37 C)."
+    },
+    {
+      "id": "C5-Temp-02",
+      "lecture": "C5 Body Temperature",
+      "type": "mcq",
+      "question": "Which adjustment rule is listed in the lecture for rectal vs. axillary temperature readings?",
+      "options": [
+        "Rectal decrease 0.5 C; axillary increase 0.5 C",
+        "Rectal increase 1.0 C; axillary decrease 1.0 C",
+        "No adjustment for either site",
+        "Oral decrease 2.0 C"
+      ],
+      "answer_index": 0,
+      "explanation": "The slide specifies subtracting 0.5 C for rectal and adding 0.5 C for axillary."
+    },
+    {
+      "id": "C5-Temp-03",
+      "lecture": "C5 Body Temperature",
+      "type": "mcq",
+      "question": "Which brain structure acts as the body's thermoregulatory thermostat?",
+      "options": [
+        "Cerebellum",
+        "Hypothalamus",
+        "Hippocampus",
+        "Pons"
+      ],
+      "answer_index": 1,
+      "explanation": "Neurons in the hypothalamus regulate heat conservation and dissipation."
+    },
+    {
+      "id": "C5-Temp-04",
+      "lecture": "C5 Body Temperature",
+      "type": "mcq",
+      "question": "Which mechanism is NOT one of the heat-loss routes listed in the lecture?",
+      "options": [
+        "Radiation",
+        "Conduction",
+        "Convection",
+        "Filtration"
+      ],
+      "answer_index": 3,
+      "explanation": "Heat loss occurs via radiation, conduction, convection, and vaporization/evaporation."
+    },
+    {
+      "id": "C5-Temp-05",
+      "lecture": "C5 Body Temperature",
+      "type": "mcq",
+      "question": "Which fluid intake range is mentioned as a nursing intervention for clients with fever?",
+      "options": [
+        "500-800 mL/day",
+        "2500-3000 mL/day",
+        "6000-7000 mL/day",
+        "Restricted to 200 mL/day"
+      ],
+      "answer_index": 1,
+      "explanation": "The lecture cites adequate fluids such as 2500-3000 mL/day."
+    },
+    {
+      "id": "C5-Resp-01",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "Which structure is the primary site for gas exchange in the lungs?",
+      "options": [
+        "Alveoli",
+        "Bronchi",
+        "Trachea",
+        "Bronchioles"
+      ],
+      "answer_index": 0,
+      "explanation": "Alveoli are microscopic air sacs where O2 and CO2 exchange occurs."
+    },
+    {
+      "id": "C5-Resp-02",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "The process of inhaling oxygen is known as:",
+      "options": [
+        "Expiration",
+        "Ventilation",
+        "Inspiration",
+        "Respiration"
+      ],
+      "answer_index": 2,
+      "explanation": "Inspiration (inhalation) is normally an active process drawing air into the lungs."
+    },
+    {
+      "id": "C5-Resp-03",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "Which muscle flattens during inspiration to expand the chest cavity?",
+      "options": [
+        "Intercostal muscle",
+        "Diaphragm",
+        "Sternocleidomastoid",
+        "Trapezius"
+      ],
+      "answer_index": 1,
+      "explanation": "Contraction and flattening of the diaphragm increase thoracic volume."
+    },
+    {
+      "id": "C5-Resp-04",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "What term describes abnormally rapid breathing?",
+      "options": [
+        "Bradypnea",
+        "Apnea",
+        "Dyspnea",
+        "Tachypnea"
+      ],
+      "answer_index": 3,
+      "explanation": "Tachypnea is abnormally rapid breathing."
+    },
+    {
+      "id": "C5-Resp-05",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "What is the normal adult respiratory rate and approximate respiration-to-pulse ratio?",
+      "options": [
+        "12-20 breaths/min; ratio ~1:4",
+        "6-10 breaths/min; ratio ~1:2",
+        "24-30 breaths/min; ratio ~1:6",
+        "30-40 breaths/min; ratio ~1:1"
+      ],
+      "answer_index": 0,
+      "explanation": "Healthy adults breathe 12-20 times/min with an approximate 1:4 ratio to pulse."
+    },
+    {
+      "id": "C5-Resp-06",
+      "lecture": "C5 Respiration",
+      "type": "mcq",
+      "question": "Most oxygen is transported in the blood:",
+      "options": [
+        "Bound to hemoglobin in RBCs",
+        "Exclusively as bicarbonate ions",
+        "Stored in pleural fluid",
+        "Bound to albumin only"
+      ],
+      "answer_index": 0,
+      "explanation": "Most O2 binds hemoglobin, whereas most CO2 travels as bicarbonate ions."
+    },
+    {
+      "id": "C6-01",
+      "lecture": "C6 Pulse",
+      "type": "mcq",
+      "question": "The most common site for routine pulse assessment is:",
+      "options": [
+        "Femoral",
+        "Radial",
+        "Carotid",
+        "Temporal"
+      ],
+      "answer_index": 1,
+      "explanation": "The radial artery is the standard peripheral site for routine assessment."
+    },
+    {
+      "id": "C6-02",
+      "lecture": "C6 Pulse",
+      "type": "mcq",
+      "question": "A pulse rate of 110 bpm in an adult is called:",
+      "options": [
+        "Bradycardia",
+        "Tachycardia",
+        "Dysrhythmia",
+        "Apnea"
+      ],
+      "answer_index": 1,
+      "explanation": "Adult tachycardia is a rate above 100 bpm."
+    },
+    {
+      "id": "C6-03",
+      "lecture": "C6 Pulse",
+      "type": "mcq",
+      "question": "Pulse deficit is defined as the difference between:",
+      "options": [
+        "Systolic and diastolic BP",
+        "Apical and radial pulse rates",
+        "Core and surface temperature",
+        "Carotid and femoral pressures"
+      ],
+      "answer_index": 1,
+      "explanation": "Ineffective contractions that fail to transmit to the periphery create an apical-radial deficit."
+    },
+    {
+      "id": "C6-04",
+      "lecture": "C6 Pulse",
+      "type": "mcq",
+      "question": "Which stethoscope part is used for heart and vascular sounds according to the slide?",
+      "options": [
+        "Bell",
+        "Earpiece tubing only",
+        "Binomial clamp",
+        "Pressure bulb"
+      ],
+      "answer_index": 0,
+      "explanation": "The lecture notes auscultating heart and vascular sounds with the bell."
+    },
+    {
+      "id": "C6-05",
+      "lecture": "C6 Pulse",
+      "type": "mcq",
+      "question": "Pulsus bigeminus (bigeminy) describes:",
+      "options": [
+        "Premature weak beat alternating with a normal sinus beat",
+        "Complete absence of pulse for 1 minute",
+        "Three premature beats in a row",
+        "Regular bradycardia below 40 bpm"
+      ],
+      "answer_index": 0,
+      "explanation": "Bigeminy is a paired pattern of a premature beat alternating with a normal beat."
+    },
+    {
+      "id": "C7-01",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "Systolic blood pressure is the highest arterial pressure during:",
+      "options": [
+        "Ventricular contraction",
+        "Ventricular relaxation",
+        "Atrial relaxation only",
+        "Ventricular filling only"
+      ],
+      "answer_index": 0,
+      "explanation": "Systole reflects ventricular contraction and ejection into the aorta."
+    },
+    {
+      "id": "C7-02",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "In a reading of 118/76 mmHg, which value represents diastolic pressure?",
+      "options": [
+        "118 mmHg",
+        "42 mmHg",
+        "194 mmHg",
+        "76 mmHg"
+      ],
+      "answer_index": 3,
+      "explanation": "The bottom number (76 mmHg) is diastolic pressure."
+    },
+    {
+      "id": "C7-03",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "Stroke volume is the volume of blood ejected by each ventricle:",
+      "options": [
+        "In one minute",
+        "In one heartbeat",
+        "In one hour",
+        "In one respiratory cycle"
+      ],
+      "answer_index": 1,
+      "explanation": "Cardiac Output (CO) = Heart Rate (HR) x Stroke Volume (SV)."
+    },
+    {
+      "id": "C7-04",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "A cuff that is too small for the patient's arm tends to produce a reading that is:",
+      "options": [
+        "Falsely low",
+        "Unaffected by cuff size",
+        "Falsely high",
+        "Equal to pulse pressure"
+      ],
+      "answer_index": 2,
+      "explanation": "An undersized cuff requires higher pressure to compress the artery, causing falsely high readings."
+    },
+    {
+      "id": "C7-05",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "Smoking, caffeine, and exercise should generally be avoided for at least how long before resting BP measurement?",
+      "options": [
+        "2 minutes",
+        "5 minutes",
+        "30 minutes",
+        "5 hours"
+      ],
+      "answer_index": 2,
+      "explanation": "The exercise slide lists at least 30 minutes prior to resting measurement."
+    },
+    {
+      "id": "C7-06",
+      "lecture": "C7 Blood Pressure",
+      "type": "mcq",
+      "question": "Which hemodynamic relationship determines arterial blood pressure?",
+      "options": [
+        "BP ≈ CO x SVR",
+        "BP = SV / HR",
+        "BP = HR - DBP",
+        "BP = Hematocrit + 80"
+      ],
+      "answer_index": 0,
+      "explanation": "Blood pressure depends on cardiac output and systemic vascular resistance."
+    },
+    {
+      "id": "C8-C9-01",
+      "lecture": "C8 & C9 Bed Making",
+      "type": "mcq",
+      "question": "Which bed is made while the patient remains in it?",
+      "options": [
+        "Closed bed",
+        "Open bed",
+        "Occupied bed",
+        "Unoccupied bed"
+      ],
+      "answer_index": 2,
+      "explanation": "Occupied bed making is performed for patients who cannot safely leave the bed."
+    },
+    {
+      "id": "C8-C9-02",
+      "lecture": "C8 & C9 Bed Making",
+      "type": "mcq",
+      "question": "What is the correct way to handle used linen?",
+      "options": [
+        "Shake gently to remove debris",
+        "Place on the floor temporarily",
+        "Hold away from uniform and place directly into laundry container",
+        "Reuse if it looks clean"
+      ],
+      "answer_index": 2,
+      "explanation": "Never shake, floor, or reuse used linen; contain it directly to prevent contamination."
+    },
+    {
+      "id": "C8-C9-03",
+      "lecture": "C8 & C9 Bed Making",
+      "type": "mcq",
+      "question": "How does a closed bed differ from an open bed?",
+      "options": [
+        "Made with patient inside",
+        "Upper linens fully cover the bed rather than folded back",
+        "Has no pillow",
+        "Used only after surgery"
+      ],
+      "answer_index": 1,
+      "explanation": "Closed beds are fully covered for incoming admissions; open beds have top linens folded back for access."
+    },
+    {
+      "id": "C8-C9-04",
+      "lecture": "C8 & C9 Bed Making",
+      "type": "mcq",
+      "question": "Which statement about pressure injuries is correct?",
+      "options": [
+        "Bed making alone prevents pressure injuries",
+        "Bed making has no relation to comfort",
+        "Bed making does not replace repositioning and skin assessment",
+        "Wrinkled sheets reduce risk"
+      ],
+      "answer_index": 2,
+      "explanation": "Prevention requires repositioning, skin assessment, moisture control, nutrition, and redistribution."
+    },
+    {
+      "id": "C8-C9-05",
+      "lecture": "C8 & C9 Bed Making",
+      "type": "mcq",
+      "question": "After bed making, the bed should usually be returned to:",
+      "options": [
+        "Highest position",
+        "Lowest safe position with call bell accessible",
+        "Trendelenburg tilt",
+        "Maximum Fowler's angle"
+      ],
+      "answer_index": 1,
+      "explanation": "Lowering the bed reduces fall/injury risk and keeps call bells within reach."
+    },
+    {
+      "id": "C10-01",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Where is the center of gravity located in the human body according to body mechanics principles?",
+      "options": [
+        "In the pelvis near the second sacral vertebra",
+        "At the seventh cervical vertebra",
+        "In the center of the sternum",
+        "At the midpoint of the humerus"
+      ],
+      "answer_index": 0,
+      "explanation": "The center of gravity sits in the pelvis around S2, helping maintain balance over the base of support."
+    },
+    {
+      "id": "C10-02",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When preparing to lift a heavy object from the floor, which posture best protects the nurse's lumbar spine?",
+      "options": [
+        "Wide base of support, squat by bending knees and hips, keep back straight",
+        "Feet together, bend at the waist, twist while lifting",
+        "Lock the knees, reach far forward, lift with one arm",
+        "Hyperextend the lower back and jerk upward"
+      ],
+      "answer_index": 0,
+      "explanation": "Using strong leg muscles and avoiding spinal flexion/rotation prevents herniation and muscle strain."
+    },
+    {
+      "id": "C10-03",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Why should a nurse hold a load as close as possible to the center of gravity?",
+      "options": [
+        "To minimize lever-arm torque and lower-back strain",
+        "To widen the patient's airway",
+        "To increase friction against the floor",
+        "To raise the center of gravity above the shoulders"
+      ],
+      "answer_index": 0,
+      "explanation": "Distance from the body multiplies torque on the spine; proximity keeps equilibrium stable."
+    },
+    {
+      "id": "C10-04",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which action generally requires less energy than lifting a heavy patient?",
+      "options": [
+        "Sliding, pushing, rolling, or pulling with friction reduction",
+        "Carrying the patient at arm's length",
+        "Pivoting with locked ankles",
+        "Bouncing the torso to gain momentum"
+      ],
+      "answer_index": 0,
+      "explanation": "Working against gravity by lifting demands more energy than reducing friction and shifting weight."
+    },
+    {
+      "id": "C10-05",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "How should a nurse turn to face a new direction while holding a load?",
+      "options": [
+        "Pivot with the feet so the whole body turns together",
+        "Twist at the waist while keeping feet planted",
+        "Swing the hips backward",
+        "Tilt the neck laterally"
+      ],
+      "answer_index": 0,
+      "explanation": "Pivoting eliminates shear and rotational forces across intervertebral discs."
+    },
+    {
+      "id": "C10-06",
+      "lecture": "C10 Body Mechanics",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "Raising a hospital bed to waist level before assisting a patient primarily serves to:",
+      "options": [
+        "Reduce stooping and keep the nurse's center of gravity aligned",
+        "Increase bedside friction",
+        "Eliminate the need for a gait belt",
+        "Lower the patient's blood pressure"
+      ],
+      "answer_index": 0,
+      "explanation": "Proper bed height prevents forward trunk flexion and ergonomic fatigue."
+    },
+    {
+      "id": "C10-07",
+      "lecture": "C10 Body Mechanics",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "A wider base of support increases body stability and balance.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Spreading the feet lowers the risk of losing balance during transfers."
+    },
+    {
+      "id": "C10-08",
+      "lecture": "C10 Body Mechanics",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Contracting abdominal and gluteal muscles before lifting helps stabilize the pelvis and spine.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Core bracing acts as an internal corset to protect lumbar structures."
+    },
+    {
+      "id": "C11-01",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which hygiene dependency level describes a patient who can perform part of self-care while the nurse completes the rest?",
+      "options": [
+        "Partial dependent",
+        "Total dependent",
+        "Independent",
+        "Comatose only"
+      ],
+      "answer_index": 0,
+      "explanation": "Partial dependency means shared participation between patient and nurse."
+    },
+    {
+      "id": "C11-02",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "What is the primary physiological rationale for bathing extremities from distal to proximal?",
+      "options": [
+        "Promoting circulation and venous return toward the heart",
+        "Sterilizing deep dermal tissues",
+        "Preventing perspiration permanently",
+        "Causing vasoconstriction"
+      ],
+      "answer_index": 0,
+      "explanation": "Gentle distal-to-proximal strokes support venous flow and comfort."
+    },
+    {
+      "id": "C11-03",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When performing perineal care for a female patient, in which direction should strokes be wiped?",
+      "options": [
+        "From front (urethra/meatus) to back (rectum)",
+        "From back to front",
+        "In circular motions across the anal area",
+        "Side to side over the urethra"
+      ],
+      "answer_index": 0,
+      "explanation": "Front-to-back wiping prevents transferring enteric bacteria into the urinary tract."
+    },
+    {
+      "id": "C11-04",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which oral care precaution is essential for an unconscious patient?",
+      "options": [
+        "Position laterally and use minimal suctioned fluid to prevent aspiration",
+        "Place supine with a large cup of water",
+        "Force the jaws open with metal spoons",
+        "Skip oral care completely"
+      ],
+      "answer_index": 0,
+      "explanation": "Lateral positioning and suctioning protect the airway when gag/cough reflexes are absent."
+    },
+    {
+      "id": "C11-05",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "A therapeutic bath (such as an oatmeal or medicated bath) typically requires:",
+      "options": [
+        "A physician's order and specific temperature/duration monitoring",
+        "No assessment of skin integrity",
+        "Boiling water for disinfection",
+        "Uncovered exposure in a cold room"
+      ],
+      "answer_index": 0,
+      "explanation": "Therapeutic baths treat dermatologic conditions and carry systemic/thermal risks."
+    },
+    {
+      "id": "C11-06",
+      "lecture": "C11 Hygienic Care",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "During a bed bath, how should the nurse maintain patient privacy and warmth?",
+      "options": [
+        "Expose only the body part being washed and keep the rest draped",
+        "Remove all blankets until the bath ends",
+        "Leave the room door open during perineal care",
+        "Use cold water to stimulate alertness"
+      ],
+      "answer_index": 0,
+      "explanation": "Targeted draping preserves dignity and prevents hypothermia."
+    },
+    {
+      "id": "C11-07",
+      "lecture": "C11 Hygienic Care",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Using separate corners of the washcloth for each area reduces cross-contamination.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Fresh cloth surfaces prevent spreading microbes from dirtier to cleaner zones."
+    },
+    {
+      "id": "C11-08",
+      "lecture": "C11 Hygienic Care",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Dentures should be stored in a labeled container with cool water or solution when removed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Keeping dentures moist prevents warping and cracking, and labeling prevents loss."
+    },
+    {
+      "id": "C12-01",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "What is the standard repositioning schedule for a bedridden patient at risk of pressure injury?",
+      "options": [
+        "At least every 2 hours",
+        "Every 8 hours",
+        "Once every 24 hours",
+        "Only when the patient complains of pain"
+      ],
+      "answer_index": 0,
+      "explanation": "Offloading pressure every 2 hours in bed (and more often when seated) protects tissue perfusion."
+    },
+    {
+      "id": "C12-02",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which degree of elevation defines Semi-Fowler's position?",
+      "options": [
+        "30 to 45 degrees",
+        "0 degrees flat",
+        "90 degrees upright",
+        "15 degrees head-down"
+      ],
+      "answer_index": 0,
+      "explanation": "Semi-Fowler's (30–45°) supports breathing, feeding, and aspiration prevention."
+    },
+    {
+      "id": "C12-03",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "In which clinical scenario is Trendelenburg position contraindicated?",
+      "options": [
+        "Increased intracranial pressure (ICP)",
+        "Routine vaginal examination",
+        "Minor nail care",
+        "Scheduled ambulation"
+      ],
+      "answer_index": 0,
+      "explanation": "Lowering the head increases venous congestion and further elevates ICP."
+    },
+    {
+      "id": "C12-04",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which position is most appropriate for administering a cleansing enema?",
+      "options": [
+        "Left Sims' position",
+        "High Fowler's position",
+        "Prone position",
+        "Lithotomy position"
+      ],
+      "answer_index": 0,
+      "explanation": "Left Sims' aligns with the anatomical curve of the rectum and sigmoid colon."
+    },
+    {
+      "id": "C12-05",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When placing a patient in the lateral position, where should pillows be placed to prevent contractures and pressure?",
+      "options": [
+        "Under the head/neck, supporting the upper arm, and between the knees/ankles",
+        "Under the popliteal fossa only",
+        "Wedged tightly against the trachea",
+        "Directly over the sacrum"
+      ],
+      "answer_index": 0,
+      "explanation": "Pillows maintain spinal alignment and prevent bony-prominence friction."
+    },
+    {
+      "id": "C12-06",
+      "lecture": "C12 Patient Positioning",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which position is commonly used for a patient experiencing severe dyspnea or orthopnea?",
+      "options": [
+        "Fowler's / High Fowler's position",
+        "Flat prone position",
+        "Reverse Trendelenburg with legs raised",
+        "Left lateral with neck flexed"
+      ],
+      "answer_index": 0,
+      "explanation": "Upright elevation lowers the diaphragm and maximizes lung expansion."
+    },
+    {
+      "id": "C12-07",
+      "lecture": "C12 Patient Positioning",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Dragging a patient across bedsheets increases shear forces on the skin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Shear tears microvasculature between fixed skin and shifting underlying tissue."
+    },
+    {
+      "id": "C12-08",
+      "lecture": "C12 Patient Positioning",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Prone positioning allows full anterior chest access for resuscitation.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Prone positioning covers the anterior thorax and requires repositioning or specialized protocols."
+    },
+    {
+      "id": "C13-01",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the single most effective measure to prevent healthcare-associated infections (HAIs)?",
+      "options": [
+        "Proper hand hygiene",
+        "Wearing double gowns for all visitors",
+        "Routine prophylactic antibiotics",
+        "Closing all windows"
+      ],
+      "answer_index": 0,
+      "explanation": "Handwashing or alcohol-based hand rub breaks the chain of transmission at its most common link."
+    },
+    {
+      "id": "C13-02",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which term describes the presence and multiplication of microorganisms in a host without tissue invasion or damage?",
+      "options": [
+        "Colonization",
+        "Infection",
+        "Sepsis",
+        "Sterilization"
+      ],
+      "answer_index": 0,
+      "explanation": "Colonization lacks clinical signs or tissue damage, unlike active infection."
+    },
+    {
+      "id": "C13-03",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which process destroys all microbial life, including bacterial endospores?",
+      "options": [
+        "Sterilization",
+        "Sanitization",
+        "Hygienic hand rub",
+        "Mechanical sweeping"
+      ],
+      "answer_index": 0,
+      "explanation": "Sterilization achieves complete absence of viable microorganisms including spores."
+    },
+    {
+      "id": "C13-04",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "When removing PPE after caring for a contact-precaution patient, which sequence is standard?",
+      "options": [
+        "Gloves, gown/eye protection, mask/respirator, then hand hygiene",
+        "Mask, gloves, hand hygiene, then gown",
+        "Gown, hand hygiene, gloves, then mask",
+        "Leave gloves on until exiting the building"
+      ],
+      "answer_index": 0,
+      "explanation": "Most-contaminated items come off first, followed by respiratory protection and hand hygiene."
+    },
+    {
+      "id": "C13-05",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "According to sharp-safety guidelines, sharps containers should be closed and replaced when:",
+      "options": [
+        "Three-quarters (3/4) full",
+        "Completely overflowing",
+        "One-tenth full",
+        "After every single needle"
+      ],
+      "answer_index": 0,
+      "explanation": "Filling past 3/4 risks accidental needlestick injuries during disposal."
+    },
+    {
+      "id": "C13-06",
+      "lecture": "C13 Infection Control",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which transmission-based precaution is required for airborne pathogens such as Mycobacterium tuberculosis?",
+      "options": [
+        "Airborne precautions (N95/respirator and negative-pressure room)",
+        "Standard precautions only",
+        "Protective reverse isolation only",
+        "Surgical shoe covers only"
+      ],
+      "answer_index": 0,
+      "explanation": "Droplet nuclei remain suspended and require respiratory filtration and airflow control."
+    },
+    {
+      "id": "C13-07",
+      "lecture": "C13 Infection Control",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Recapping used needles with two hands is recommended to prevent injury.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Used needles should not be recapped; if unavoidable, safety devices or one-hand techniques apply."
+    },
+    {
+      "id": "C13-08",
+      "lecture": "C13 Infection Control",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Gloves replace the need for hand hygiene before and after patient contact.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Gloves can have micro-perforations and contaminate hands during removal."
+    },
+    {
+      "id": "C14-01",
+      "lecture": "C14 Communication in Nursing",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which component of the communication process confirms that the receiver understood the message?",
+      "options": [
+        "Feedback",
+        "Referent",
+        "Channel",
+        "Noise"
+      ],
+      "answer_index": 0,
+      "explanation": "Feedback closes the communication loop and verifies accuracy."
+    },
+    {
+      "id": "C14-02",
+      "lecture": "C14 Communication in Nursing",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which response is an example of a therapeutic communication technique?",
+      "options": [
+        "Paraphrasing and validating the patient's feelings",
+        "Giving unsolicited moral judgment",
+        "Changing the subject abruptly",
+        "Offering false reassurance"
+      ],
+      "answer_index": 0,
+      "explanation": "Therapeutic techniques clarify meaning and build trust without dismissing emotions."
+    },
+    {
+      "id": "C14-03",
+      "lecture": "C14 Communication in Nursing",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Why are defensive 'why' questions generally discouraged in clinical interviews?",
+      "options": [
+        "They can sound accusatory and block open disclosure",
+        "They always shorten assessment time",
+        "They eliminate cultural differences",
+        "They improve hearing acuity"
+      ],
+      "answer_index": 0,
+      "explanation": "Neutral open-ended phrasing invites honest narrative rather than defensiveness."
+    },
+    {
+      "id": "C14-04",
+      "lecture": "C14 Communication in Nursing",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What does SBAR stand for in interprofessional nursing handoffs?",
+      "options": [
+        "Situation, Background, Assessment, Recommendation",
+        "Symptoms, Baseline, Allergy, Recovery",
+        "Safety, Bedside, Action, Review",
+        "Summary, Billing, Admission, Release"
+      ],
+      "answer_index": 0,
+      "explanation": "SBAR structures concise, accurate clinical escalation and handovers."
+    },
+    {
+      "id": "C14-05",
+      "lecture": "C14 Communication in Nursing",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "When verbal words conflict with nonverbal cues (e.g., clenched jaw while saying 'I'm fine'), the nurse should:",
+      "options": [
+        "Validate the discrepancy gently and explore the underlying concern",
+        "Ignore nonverbal behavior completely",
+        "Confront the patient aggressively",
+        "Terminate the interaction immediately"
+      ],
+      "answer_index": 0,
+      "explanation": "Addressing incongruence uncovers unstated anxiety or pain."
+    },
+    {
+      "id": "C14-06",
+      "lecture": "C14 Communication in Nursing",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Active listening involves attending to both verbal content and nonverbal posture.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Presence, eye contact (culturally appropriate), and reflection support active listening."
+    },
+    {
+      "id": "C14-07",
+      "lecture": "C14 Communication in Nursing",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Using medical jargon improves comprehension for newly admitted patients.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Plain language enhances safety, consent, and adherence."
+    },
+    {
+      "id": "C15-01",
+      "lecture": "C15 Basic Human Needs",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "According to Maslow's hierarchy of needs, which category takes immediate priority during acute hypoxia?",
+      "options": [
+        "Physiological needs",
+        "Self-esteem needs",
+        "Love and belonging",
+        "Self-actualization"
+      ],
+      "answer_index": 0,
+      "explanation": "Oxygen, airway, hydration, and thermoregulation are foundational survival requirements."
+    },
+    {
+      "id": "C15-02",
+      "lecture": "C15 Basic Human Needs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which nursing action best addresses safety and security needs in an inpatient unit?",
+      "options": [
+        "Using bed alarms, clear orientation, and fall-prevention measures",
+        "Encouraging social media debates",
+        "Withholding discharge explanations",
+        "Dimming call-bell indicators"
+      ],
+      "answer_index": 0,
+      "explanation": "Physical and psychological protection fulfills safety needs."
+    },
+    {
+      "id": "C15-03",
+      "lecture": "C15 Basic Human Needs",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which characteristic accurately describes basic human needs?",
+      "options": [
+        "They are dynamic and can shift in priority with illness or age",
+        "They are identical in priority at every moment of life",
+        "Higher-level needs must be fully met before breathing",
+        "Cultural beliefs have no effect on them"
+      ],
+      "answer_index": 0,
+      "explanation": "Acute illness or trauma rapidly elevates physiological and safety demands."
+    },
+    {
+      "id": "C15-04",
+      "lecture": "C15 Basic Human Needs",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Meeting a patient's psychosocial and spiritual needs supports overall recovery.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Holistic nursing integrates biological, emotional, social, and spiritual dimensions."
+    },
+    {
+      "id": "C15-05",
+      "lecture": "C15 Basic Human Needs",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "A met need permanently disappears and never recurs.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Needs such as nutrition, sleep, and safety recur continuously."
+    },
+    {
+      "id": "C16-01",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "What is the immediate first-aid step for a chemical splash in the eye?",
+      "options": [
+        "Flush continuously with clean lukewarm running water for at least 15–20 minutes",
+        "Patch the eye tightly with dry gauze",
+        "Instill acidic drops to neutralize an alkali",
+        "Rub the eyelid to expel particles"
+      ],
+      "answer_index": 0,
+      "explanation": "Immediate, prolonged irrigation dilutes and removes the chemical; neutralization is unsafe."
+    },
+    {
+      "id": "C16-02",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "Why is inducing vomiting contraindicated after corrosive acid or alkali ingestion?",
+      "options": [
+        "It re-burns the esophagus and airway and increases aspiration risk",
+        "It immediately converts poisons into harmless salts",
+        "It prevents absorption in the oral cavity",
+        "It lowers core temperature"
+      ],
+      "answer_index": 0,
+      "explanation": "Retrograde passage repeats mucosal injury and risks pneumonitis."
+    },
+    {
+      "id": "C16-03",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which position is recommended for an unconscious, breathing poisoning victim?",
+      "options": [
+        "Recovery (lateral) position",
+        "Supine with head elevated 90 degrees",
+        "Standing upright",
+        "Trendelenburg with feet on the wall"
+      ],
+      "answer_index": 0,
+      "explanation": "Lateral positioning keeps the airway patent and reduces aspiration if emesis occurs."
+    },
+    {
+      "id": "C16-04",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "In suspected inhalation poisoning (e.g., carbon monoxide or toxic fumes), the rescuer's first action is:",
+      "options": [
+        "Move the victim to fresh air and ensure scene safety before rescue",
+        "Give oral fluids immediately",
+        "Apply hot packs to the chest",
+        "Delay emergency call until symptoms worsen"
+      ],
+      "answer_index": 0,
+      "explanation": "Removing exposure stops ongoing toxicity while protecting responders."
+    },
+    {
+      "id": "C16-05",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Bringing the original poison container or label (when safe) helps clinicians identify the toxin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Ingredient details guide targeted antidotes and poison-control advice."
+    },
+    {
+      "id": "C16-06",
+      "lecture": "C16 Poisoning First Aid",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Administering fluids or food by mouth to a drowsy or seizing poisoning victim is safe.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Altered consciousness impairs swallowing and risks aspiration."
+    },
+    {
+      "id": "C17-01",
+      "lecture": "C17 Health Promotion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which nursing activity exemplifies primary health promotion/prevention?",
+      "options": [
+        "Routine immunization of healthy individuals",
+        "Cardiac rehabilitation after myocardial infarction",
+        "Amputation stump care",
+        "Dialysis for end-stage renal disease"
+      ],
+      "answer_index": 0,
+      "explanation": "Primary prevention prevents disease onset before exposure or pathology occurs."
+    },
+    {
+      "id": "C17-02",
+      "lecture": "C17 Health Promotion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Screening for hypertension or diabetes in asymptomatic adults represents:",
+      "options": [
+        "Secondary prevention",
+        "Primary prevention",
+        "Quaternary care",
+        "Palliative sedation"
+      ],
+      "answer_index": 0,
+      "explanation": "Secondary prevention aims at early detection and prompt intervention."
+    },
+    {
+      "id": "C17-03",
+      "lecture": "C17 Health Promotion",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which patient-education method best verifies understanding of discharge instructions?",
+      "options": [
+        "Teach-back (asking the patient to explain in their own words)",
+        "Handing over a brochure without discussion",
+        "Speaking faster to cover more facts",
+        "Using technical abbreviations"
+      ],
+      "answer_index": 0,
+      "explanation": "Teach-back tests comprehension non-judgmentally and reveals gaps."
+    },
+    {
+      "id": "C17-04",
+      "lecture": "C17 Health Promotion",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Physical therapy to restore mobility after a stroke is an example of:",
+      "options": [
+        "Tertiary prevention",
+        "Primary prevention",
+        "Population census",
+        "Vector control"
+      ],
+      "answer_index": 0,
+      "explanation": "Tertiary prevention minimizes disability and maximizes function after disease."
+    },
+    {
+      "id": "C17-05",
+      "lecture": "C17 Health Promotion",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Health literacy and cultural beliefs should be assessed before designing a teaching plan.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Tailored education improves adherence and safety outcomes."
+    },
+    {
+      "id": "C18-01",
+      "lecture": "C18 CPR",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the standard adult chest compression-to-ventilation ratio in CPR?",
+      "options": [
+        "30:2",
+        "15:2",
+        "5:1",
+        "50:2"
+      ],
+      "answer_index": 0,
+      "explanation": "Thirty compressions followed by two breaths maintain circulation and oxygenation."
+    },
+    {
+      "id": "C18-02",
+      "lecture": "C18 CPR",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Where should hands be placed for adult chest compressions?",
+      "options": [
+        "Center of the chest on the lower half of the sternum",
+        "Over the xiphoid process",
+        "On the left clavicle",
+        "Over the epigastrium"
+      ],
+      "answer_index": 0,
+      "explanation": "Proper hand placement optimizes cardiac output and lowers rib/organ trauma."
+    },
+    {
+      "id": "C18-03",
+      "lecture": "C18 CPR",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which airway maneuver is indicated if a cervical spine injury is suspected?",
+      "options": [
+        "Jaw thrust without head extension",
+        "Vigorous head tilt-chin lift",
+        "Prone neck hyperextension",
+        "Sitting forward"
+      ],
+      "answer_index": 0,
+      "explanation": "Jaw thrust opens the airway while limiting cervical movement."
+    },
+    {
+      "id": "C18-04",
+      "lecture": "C18 CPR",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "During CPR, what is a key principle regarding chest recoil and interruptions?",
+      "options": [
+        "Allow full chest recoil and keep pauses minimal (pulse checks ≤ 10 seconds)",
+        "Lean continuously on the chest between compressions",
+        "Pause compressions for 1 full minute every cycle",
+        "Compress only the abdomen"
+      ],
+      "answer_index": 0,
+      "explanation": "Full recoil enables venous filling; minimal interruptions sustain perfusion pressure."
+    },
+    {
+      "id": "C18-05",
+      "lecture": "C18 CPR",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Before delivering an AED shock, the rescuer must:",
+      "options": [
+        "Ensure everyone is clear of contacting the patient",
+        "Keep hands on the sternum",
+        "Pour saline over the chest",
+        "Remove oxygen tubing from the wall only after shocking"
+      ],
+      "answer_index": 0,
+      "explanation": "Visual and verbal 'clear' checks prevent accidental electrical shock to rescuers."
+    },
+    {
+      "id": "C18-06",
+      "lecture": "C18 CPR",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Chest compressions should be performed on a firm surface rather than a soft mattress when possible.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "A firm surface or backboard prevents energy absorption by the mattress."
+    },
+    {
+      "id": "C18-07",
+      "lecture": "C18 CPR",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Rescuers should rotate compressor roles periodically to reduce fatigue and maintain quality.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Fatigue degrades compression depth and rate within a couple of minutes."
+    },
+    {
+      "id": "C19-01",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which bleeding type is characterized by bright red blood spurting synchronously with heartbeat?",
+      "options": [
+        "Arterial bleeding",
+        "Venous bleeding",
+        "Capillary bleeding",
+        "Serous drainage"
+      ],
+      "answer_index": 0,
+      "explanation": "High-pressure oxygenated arterial blood spurts and requires urgent control."
+    },
+    {
+      "id": "C19-02",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "What is the first-line intervention for most accessible external hemorrhage?",
+      "options": [
+        "Firm direct pressure with sterile gauze or clean dressing",
+        "Applying ice directly to the vessel",
+        "Waiting 15 minutes to observe clotting",
+        "Irrigating with alcohol"
+      ],
+      "answer_index": 0,
+      "explanation": "Direct pressure mechanically compresses bleeding vessels and supports clot formation."
+    },
+    {
+      "id": "C19-03",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "If blood soaks through the initial dressing on a bleeding wound, what should you do?",
+      "options": [
+        "Layer additional dressings on top and maintain firm pressure",
+        "Peel off the soaked dressing to check the artery",
+        "Leave the wound open to air",
+        "Apply hot compresses"
+      ],
+      "answer_index": 0,
+      "explanation": "Removing the first dressing disrupts developing clots and restarts bleeding."
+    },
+    {
+      "id": "C19-04",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "When managing an impaled (embedded) object causing bleeding, you should:",
+      "options": [
+        "Stabilize/bulk-dress around it without pulling it out, applying pressure around the site",
+        "Pull it out immediately to inspect depth",
+        "Push it deeper",
+        "Pack the wound with flour"
+      ],
+      "answer_index": 0,
+      "explanation": "Removing an impaled object can trigger catastrophic hemorrhage."
+    },
+    {
+      "id": "C19-05",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Where is a limb tourniquet applied when direct pressure fails or is impractical?",
+      "options": [
+        "Proximally on the limb (above the bleeding site, not over a joint)",
+        "Directly over the open wound edges",
+        "Around the neck",
+        "Loosely around the wrist for a shoulder bleed"
+      ],
+      "answer_index": 0,
+      "explanation": "Proximal compression occludes arterial inflow; note the time of application."
+    },
+    {
+      "id": "C19-06",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Venous bleeding typically flows steadily and is darker red than arterial bleeding.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Deoxygenated venous blood has lower pressure and dark coloration."
+    },
+    {
+      "id": "C19-07",
+      "lecture": "C19 Bleeding / Hemorrhage First Aid",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Personal protective equipment (gloves/eye protection) should be worn during bleeding control when available.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "PPE reduces bloodborne pathogen exposure."
+    },
+    {
+      "id": "C20-01",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the correct first-aid cooling method for a thermal burn?",
+      "options": [
+        "Cool running water for about 20 minutes; avoid ice",
+        "Direct ice cubes on the burn",
+        "Butter, toothpaste, or cooking oil",
+        "Dry heat lamp"
+      ],
+      "answer_index": 0,
+      "explanation": "Cool water dissipates heat without causing freezing/vasoconstrictive tissue necrosis."
+    },
+    {
+      "id": "C20-02",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which burn depth destroys the epidermis and part of the dermis, causing moist redness, severe pain, and blisters?",
+      "options": [
+        "Second-degree (partial-thickness) burn",
+        "First-degree burn only",
+        "Third-degree burn with charred nerve endings",
+        "Fourth-degree burn involving bone"
+      ],
+      "answer_index": 0,
+      "explanation": "Partial-thickness burns involve dermis and retain pain receptors, producing blisters."
+    },
+    {
+      "id": "C20-03",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which finding suggests inhalation (smoke) injury in a burn victim?",
+      "options": [
+        "Singed nasal hairs, hoarseness, soot/copious sputum, or facial burns",
+        "Isolated heel callus",
+        "Bradycardia with warm dry skin only",
+        "Clear breath sounds and normal voice"
+      ],
+      "answer_index": 0,
+      "explanation": "Airway thermal/chemical injury can cause rapid edema and obstruction."
+    },
+    {
+      "id": "C20-04",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "Curling's ulcer is a complication of severe burn injury affecting which area?",
+      "options": [
+        "Stomach and duodenum (stress ulceration)",
+        "Cornea of the eye",
+        "Tympanic membrane",
+        "Calcaneal tendon"
+      ],
+      "answer_index": 0,
+      "explanation": "Severe burns trigger stress-related mucosal ischemia and gastroduodenal ulceration."
+    },
+    {
+      "id": "C20-05",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Before touching a victim of an electrical burn, the nurse/rescuer must:",
+      "options": [
+        "Disconnect/turn off the electrical source",
+        "Pour water over live wires",
+        "Pull the victim by wet sleeves",
+        "Apply ointment before checking breathing"
+      ],
+      "answer_index": 0,
+      "explanation": "Scene safety and de-energizing prevent secondary electrocution and cardiac arrest."
+    },
+    {
+      "id": "C20-06",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which circumferential body area counts as 18% in the adult Rule of Nines?",
+      "options": [
+        "Entire leg (18% each) or anterior/posterior trunk (18% each)",
+        "Genitalia (18%)",
+        "Single hand palm (18%)",
+        "Entire head (18%)"
+      ],
+      "answer_index": 0,
+      "explanation": "Adult Rule of Nines assigns 18% to anterior trunk, 18% to posterior trunk, and 18% to each leg."
+    },
+    {
+      "id": "C20-07",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Which action should be AVOIDED in burn first aid?",
+      "options": [
+        "Bursting intact blisters or peeling stuck clothing",
+        "Removing non-adherent rings/jewelry",
+        "Covering loosely with sterile non-stick dressing",
+        "Monitoring breathing and shock"
+      ],
+      "answer_index": 0,
+      "explanation": "Intact blisters protect against infection; pulling stuck fabric tears viable tissue."
+    },
+    {
+      "id": "C20-08",
+      "lecture": "C20 Burn Injury First Aid",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Full-thickness (third-degree) burns may be painless at the center because nerve endings are destroyed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Complete dermal destruction eliminates sensory receptors in the charred core."
+    },
+    {
+      "id": "C21-01",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Shock is best defined as:",
+      "options": [
+        "A life-threatening state of circulatory failure causing inadequate tissue perfusion/oxygenation",
+        "A temporary rise in blood pressure after exercise",
+        "Excessive urine output from hydration",
+        "Localized redness without systemic effect"
+      ],
+      "answer_index": 0,
+      "explanation": "Cellular hypoxia leads to metabolic dysfunction and end-organ failure."
+    },
+    {
+      "id": "C21-02",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "Severe hemorrhage or major burns most commonly cause which type of shock?",
+      "options": [
+        "Hypovolemic shock",
+        "Neurogenic shock",
+        "Anaphylactic shock",
+        "Obstructive shock"
+      ],
+      "answer_index": 0,
+      "explanation": "Depleted intravascular volume decreases venous return and cardiac output."
+    },
+    {
+      "id": "C21-03",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which intervention is priority FIRST-LINE treatment for anaphylactic shock?",
+      "options": [
+        "Intramuscular epinephrine (e.g., mid-outer thigh)",
+        "Oral antihistamine tablets only",
+        "Cold compresses to the ankles",
+        "Routine diuretics"
+      ],
+      "answer_index": 0,
+      "explanation": "IM epinephrine reverses vasodilation, bronchospasm, and airway edema rapidly."
+    },
+    {
+      "id": "C21-04",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "In cardiogenic shock, why should nurses avoid routine large-volume IV fluid boluses?",
+      "options": [
+        "Excess volume can worsen pulmonary congestion and acute pulmonary edema",
+        "Fluids cause immediate hypoglycemia",
+        "The heart cannot absorb crystalloids",
+        "It increases urine output excessively"
+      ],
+      "answer_index": 0,
+      "explanation": "A failing ventricle cannot handle high preload without backing up into the lungs."
+    },
+    {
+      "id": "C21-05",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which clinical triad/features are classic for obstructive shock?",
+      "options": [
+        "Mechanical barrier to flow (e.g., PE, cardiac tamponade, tension pneumothorax) with hypotension/JVD/dyspnea",
+        "Fever and rash without hypotension",
+        "Isolated bradycardia with normal BP",
+        "Hyperglycemia without tachycardia"
+      ],
+      "answer_index": 0,
+      "explanation": "Relieving the obstruction (e.g., pericardiocentesis or needle decompression) is essential."
+    },
+    {
+      "id": "C21-06",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which laboratory test evaluates the severity of tissue hypoperfusion and response to resuscitation in shock?",
+      "options": [
+        "Serum lactate",
+        "Urine specific gravity dipstick only",
+        "Serum amylase",
+        "Hair follicle count"
+      ],
+      "answer_index": 0,
+      "explanation": "Elevated lactate reflects anaerobic metabolism from inadequate oxygen delivery."
+    },
+    {
+      "id": "C21-07",
+      "lecture": "C21 Shock",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "What is a common target urine output indicator of adequate renal perfusion in shock resuscitation?",
+      "options": [
+        "At least 0.5 mL/kg/hr (or roughly ≥ 30 mL/hr in adults)",
+        "Less than 5 mL/hr",
+        "200 mL/min",
+        "Zero output for 12 hours"
+      ],
+      "answer_index": 0,
+      "explanation": "Oliguria signals ongoing hypoperfusion or acute kidney injury."
+    },
+    {
+      "id": "C21-08",
+      "lecture": "C21 Shock",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Neurogenic shock classically presents with hypotension accompanied by bradycardia and warm, dry skin.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Loss of sympathetic tone removes vasoconstriction and compensatory tachycardia."
+    },
+    {
+      "id": "C21-09",
+      "lecture": "C21 Shock",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Septic, anaphylactic, and neurogenic shock are all subtypes of distributive shock.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Distributive shock stems from widespread vasodilation and maldistribution of blood flow."
+    },
+    {
+      "id": "C22-01",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the first priority when managing a patient with a suspected fracture?",
+      "options": [
+        "Assess airway, breathing, and circulation (ABCs)",
+        "Apply a rigid splint immediately",
+        "Attempt to straighten the limb",
+        "Give oral food and fluids"
+      ],
+      "answer_index": 0,
+      "explanation": "Life threats always precede musculoskeletal stabilization."
+    },
+    {
+      "id": "C22-02",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which fracture type has a skin wound communicating with the fracture site and a high risk of infection?",
+      "options": [
+        "Open (compound) fracture",
+        "Closed (simple) fracture",
+        "Greenstick fracture",
+        "Stress fracture"
+      ],
+      "answer_index": 0,
+      "explanation": "Communication with the external environment exposes bone and hematoma to microbes."
+    },
+    {
+      "id": "C22-03",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "When splinting a suspected fracture, which joints should be immobilized?",
+      "options": [
+        "The joints above and below the fracture",
+        "Only the fracture site itself",
+        "Only the shoulder",
+        "None if the patient can walk"
+      ],
+      "answer_index": 0,
+      "explanation": "Immobilizing adjacent joints prevents fragment movement and neurovascular injury."
+    },
+    {
+      "id": "C22-04",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question": "Which complication of long-bone fractures classically develops within 24–72 hours after injury?",
+      "options": [
+        "Fat embolism syndrome",
+        "Dental caries",
+        "Tinea pedis",
+        "Presbyopia"
+      ],
+      "answer_index": 0,
+      "explanation": "Marrow fat globules can enter circulation and cause respiratory, neurologic, and petechial findings."
+    },
+    {
+      "id": "C22-05",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which fracture complication involves increased pressure inside a closed fascial compartment threatening nerves and blood flow?",
+      "options": [
+        "Compartment syndrome",
+        "Malunion",
+        "Osteopenia",
+        "Cholecystitis"
+      ],
+      "answer_index": 0,
+      "explanation": "Compartment syndrome is a surgical emergency requiring prompt pressure relief."
+    },
+    {
+      "id": "C22-06",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question": "Which term describes a fracture that heals in an abnormal position/alignment?",
+      "options": [
+        "Malunion",
+        "Nonunion",
+        "Delayed union",
+        "Crepitus"
+      ],
+      "answer_index": 0,
+      "explanation": "Malunion is improper alignment upon healing; nonunion is failure to unite."
+    },
+    {
+      "id": "C22-07",
+      "lecture": "C22 Fracture",
+      "type": "mcq",
+      "difficulty": "easy",
+      "question": "What is the ambulance emergency number in Egypt noted in the fracture lecture?",
+      "options": [
+        "123",
+        "999",
+        "411",
+        "101"
+      ],
+      "answer_index": 0,
+      "explanation": "123 is the emergency ambulance number in Egypt."
+    },
+    {
+      "id": "C22-08",
+      "lecture": "C22 Fracture",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Nurses should deliberately test for crepitus by grinding fractured bone ends together.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Never intentionally elicit crepitus; it worsens pain, bleeding, and neurovascular damage."
+    },
+    {
+      "id": "C22-09",
+      "lecture": "C22 Fracture",
+      "type": "tf",
+      "difficulty": "medium",
+      "question": "Neurovascular checks (pulse, color, temperature, sensation, movement) should be performed before and after splinting.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 0,
+      "explanation": "Comparing pre- and post-splint status detects iatrogenic constriction or ischemia."
+    },
+    {
+      "id": "C22-10",
+      "lecture": "C22 Fracture",
+      "type": "tf",
+      "difficulty": "easy",
+      "question": "Protruding bone in an open fracture should be pushed back into the wound during first aid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer_index": 1,
+      "explanation": "Exposed bone must be covered with sterile dressing and never pushed back in."
+    }
+  ]
+}
