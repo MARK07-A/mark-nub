@@ -4,8 +4,8 @@
   "course": "Fundamentals of Nursing - Level 1 (NUB)",
   "level": "First Level (Year 1)",
   "academic_year": "2026/2027",
-  "total_lectures": 21,
-  "total_questions": 157,
+  "total_lectures": 22,
+  "total_questions": 155,
   "lectures_covered": [
     "C1 Introduction to Nursing",
     "C2 Legal and Ethical Issues",
@@ -35,6 +35,7 @@
       "id": "C1-01",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "According to the ANA (2003) definition, nursing includes advocacy and alleviation of suffering through:",
       "options": [
         "Diagnosis and treatment of human response",
@@ -49,6 +50,7 @@
       "id": "C1-02",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Where did Florence Nightingale establish the first organized training program for nurses in 1860?",
       "options": [
         "Johns Hopkins Hospital",
@@ -63,6 +65,7 @@
       "id": "C1-03",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Who was the first African-American professional nurse noted for promoting cultural diversity and respect?",
       "options": [
         "Clara Barton",
@@ -77,6 +80,7 @@
       "id": "C1-04",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Who founded the American Red Cross and tended soldiers during the Civil War (1860–1865)?",
       "options": [
         "Clara Barton",
@@ -91,6 +95,7 @@
       "id": "C1-05",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Who became the first professor of nursing at Columbia University Teachers College in 1907?",
       "options": [
         "Florence Nightingale",
@@ -105,6 +110,7 @@
       "id": "C1-06",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Rufaidah bent Sa'ad is recognized in nursing history as:",
       "options": [
         "The first Muslim nurse and public health leader",
@@ -119,6 +125,7 @@
       "id": "C1-07",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which nursing role involves using critical thinking throughout the nursing process to select the best approach?",
       "options": [
         "Decision maker",
@@ -133,6 +140,7 @@
       "id": "C1-08",
       "lecture": "C1 Introduction to Nursing",
       "type": "tf",
+      "difficulty": "easy",
       "question": "Accountability means the nurse is professionally and legally responsible for the type and quality of nursing care provided.",
       "options": [
         "True",
@@ -145,18 +153,20 @@
       "id": "C1-09",
       "lecture": "C1 Introduction to Nursing",
       "type": "tf",
+      "difficulty": "easy",
       "question": "A profession does not require a code of ethics as long as members have technical tasks.",
       "options": [
         "True",
         "False"
       ],
       "answer_index": 1,
-      "explanation": "A code of ethics is one of the five core characteristics of a profession."
+      "explanation": "A code of ethics is a core characteristic of a profession (verify exact count in C1 slides)."
     },
     {
       "id": "C1-10",
       "lecture": "C1 Introduction to Nursing",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "In which year did the ANA establish the Center for Ethics and Human Rights?",
       "options": [
         "1860",
@@ -171,6 +181,7 @@
       "id": "C2-01",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "The word 'ethics' is derived from the Greek word 'Ethos', which refers to:",
       "options": [
         "Customs or guiding beliefs",
@@ -185,6 +196,7 @@
       "id": "C2-02",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which ethical theory judges an action right or wrong based on its consequences ('the greatest good for the greatest number')?",
       "options": [
         "Deontology",
@@ -199,6 +211,7 @@
       "id": "C2-03",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Deontology is best summarized by which statement?",
       "options": [
         "The end justifies the means",
@@ -213,6 +226,7 @@
       "id": "C2-04",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Explaining pros and cons of surgery and letting the patient decide reflects:",
       "options": [
         "Respect for autonomy",
@@ -227,6 +241,7 @@
       "id": "C2-05",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "The obligation not to inflict harm and to prevent or remove harm is called:",
       "options": [
         "Beneficence",
@@ -241,6 +256,7 @@
       "id": "C2-06",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Treating similar cases alike and meeting individual needs fairly describes:",
       "options": [
         "Justice",
@@ -255,6 +271,7 @@
       "id": "C2-07",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Intentional limitation of another's autonomy justified by appeals to beneficence or welfare is:",
       "options": [
         "Fidelity",
@@ -269,6 +286,7 @@
       "id": "C2-08",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "tf",
+      "difficulty": "easy",
       "question": "Morals generally reflect personal, cultural, or religious standards, while ethics is the systematic study of right and wrong.",
       "options": [
         "True",
@@ -281,6 +299,7 @@
       "id": "C2-09",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "tf",
+      "difficulty": "medium",
       "question": "Confidentiality permits zero disclosure under any circumstance, even if there is a direct threat to social good.",
       "options": [
         "True",
@@ -293,6 +312,7 @@
       "id": "C2-10",
       "lecture": "C2 Legal and Ethical Issues",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Being faithful, keeping promises, and being trustworthy align with:",
       "options": [
         "Fidelity",
@@ -307,6 +327,7 @@
       "id": "C3-01",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What is the recommended duration for routine hand washing with soap and water?",
       "options": [
         "10-15 seconds",
@@ -321,6 +342,7 @@
       "id": "C3-02",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which method is required after caring for a patient with suspected or confirmed Clostridioides (Clostridium) difficile?",
       "options": [
         "Alcohol-based hand rub",
@@ -335,6 +357,7 @@
       "id": "C3-03",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Under WHO 5 Moments, hand hygiene is required after touching patient surroundings even if:",
       "options": [
         "The worker wore gloves",
@@ -349,6 +372,7 @@
       "id": "C3-04",
       "lecture": "C3 Hand Hygiene",
       "type": "tf",
+      "difficulty": "easy",
       "question": "Wearing gloves replaces the need for hand hygiene.",
       "options": [
         "True",
@@ -361,6 +385,7 @@
       "id": "C3-05",
       "lecture": "C3 Hand Hygiene",
       "type": "tf",
+      "difficulty": "medium",
       "question": "Artificial nails and extensions are discouraged because they can harbor Gram-negative bacilli and fungi.",
       "options": [
         "True",
@@ -373,6 +398,7 @@
       "id": "C3-06",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What minimum alcohol concentration is generally recommended for alcohol-based hand rub?",
       "options": [
         "30%",
@@ -387,6 +413,7 @@
       "id": "C3-07",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What water temperature is recommended for routine handwashing to prevent irritant contact dermatitis?",
       "options": [
         "Boiling water",
@@ -401,6 +428,7 @@
       "id": "C3-08",
       "lecture": "C3 Hand Hygiene",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which element is NOT one of the six links in the chain of infection?",
       "options": [
         "Pathogen",
@@ -415,6 +443,7 @@
       "id": "C4-01",
       "lecture": "C4 Hand Washing Procedure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "During routine handwashing, hands should be kept:",
       "options": [
         "Above the elbows at all times",
@@ -429,6 +458,7 @@
       "id": "C4-02",
       "lecture": "C4 Hand Washing Procedure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "How should open cuts or lesions on the hands be managed prior to clinical duty?",
       "options": [
         "Leave uncovered to air-dry",
@@ -443,6 +473,7 @@
       "id": "C4-03",
       "lecture": "C4 Hand Washing Procedure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Why are rings and wristwatches removed before handwashing?",
       "options": [
         "To prevent scratching the faucet",
@@ -457,6 +488,7 @@
       "id": "C4-04",
       "lecture": "C4 Hand Washing Procedure",
       "type": "tf",
+      "difficulty": "easy",
       "question": "Clothing should be allowed to touch the sink during handwashing to stabilize posture.",
       "options": [
         "True",
@@ -469,6 +501,7 @@
       "id": "C4-05",
       "lecture": "C4 Hand Washing Procedure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "How should a hand faucet be turned off after rinsing if foot/knee controls are unavailable?",
       "options": [
         "With bare palms",
@@ -483,6 +516,7 @@
       "id": "C4-06",
       "lecture": "C4 Hand Washing Procedure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which statement describes alcohol-based hand rub (ABHR)?",
       "options": [
         "Effective on visibly soiled hands",
@@ -497,6 +531,7 @@
       "id": "C5-Temp-01",
       "lecture": "C5 Body Temperature",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What is the normal oral body temperature range stated in the lecture?",
       "options": [
         "34.0 C to 35.5 C",
@@ -511,6 +546,7 @@
       "id": "C5-Temp-02",
       "lecture": "C5 Body Temperature",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which adjustment rule is listed in the lecture for rectal vs. axillary temperature readings?",
       "options": [
         "Rectal decrease 0.5 C; axillary increase 0.5 C",
@@ -519,12 +555,13 @@
         "Oral decrease 2.0 C"
       ],
       "answer_index": 0,
-      "explanation": "The slide specifies subtracting 0.5 C for rectal and adding 0.5 C for axillary."
+      "explanation": "The slide specifies subtracting 0.5 C for rectal and adding 0.5 C for axillary (verify against NUB lecture slide)."
     },
     {
       "id": "C5-Temp-03",
       "lecture": "C5 Body Temperature",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which brain structure acts as the body's thermoregulatory thermostat?",
       "options": [
         "Cerebellum",
@@ -539,6 +576,7 @@
       "id": "C5-Temp-04",
       "lecture": "C5 Body Temperature",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which mechanism is NOT one of the heat-loss routes listed in the lecture?",
       "options": [
         "Radiation",
@@ -553,6 +591,7 @@
       "id": "C5-Temp-05",
       "lecture": "C5 Body Temperature",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which fluid intake range is mentioned as a nursing intervention for clients with fever?",
       "options": [
         "500-800 mL/day",
@@ -567,6 +606,7 @@
       "id": "C5-Resp-01",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which structure is the primary site for gas exchange in the lungs?",
       "options": [
         "Alveoli",
@@ -581,6 +621,7 @@
       "id": "C5-Resp-02",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "The process of inhaling oxygen is known as:",
       "options": [
         "Expiration",
@@ -595,6 +636,7 @@
       "id": "C5-Resp-03",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which muscle flattens during inspiration to expand the chest cavity?",
       "options": [
         "Intercostal muscle",
@@ -609,6 +651,7 @@
       "id": "C5-Resp-04",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What term describes abnormally rapid breathing?",
       "options": [
         "Bradypnea",
@@ -623,6 +666,7 @@
       "id": "C5-Resp-05",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What is the normal adult respiratory rate and approximate respiration-to-pulse ratio?",
       "options": [
         "12-20 breaths/min; ratio ~1:4",
@@ -637,6 +681,7 @@
       "id": "C5-Resp-06",
       "lecture": "C5 Respiration",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Most oxygen is transported in the blood:",
       "options": [
         "Bound to hemoglobin in RBCs",
@@ -651,6 +696,7 @@
       "id": "C6-01",
       "lecture": "C6 Pulse",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "The most common site for routine pulse assessment is:",
       "options": [
         "Femoral",
@@ -665,6 +711,7 @@
       "id": "C6-02",
       "lecture": "C6 Pulse",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "A pulse rate of 110 bpm in an adult is called:",
       "options": [
         "Bradycardia",
@@ -679,6 +726,7 @@
       "id": "C6-03",
       "lecture": "C6 Pulse",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Pulse deficit is defined as the difference between:",
       "options": [
         "Systolic and diastolic BP",
@@ -693,6 +741,7 @@
       "id": "C6-04",
       "lecture": "C6 Pulse",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which stethoscope part is used for heart and vascular sounds according to the slide?",
       "options": [
         "Bell",
@@ -701,12 +750,13 @@
         "Pressure bulb"
       ],
       "answer_index": 0,
-      "explanation": "The lecture notes auscultating heart and vascular sounds with the bell."
+      "explanation": "Follow the lecture slide; generally the diaphragm is used for high-pitched heart/lung sounds and the bell for low-pitched vascular sounds."
     },
     {
       "id": "C6-05",
       "lecture": "C6 Pulse",
       "type": "mcq",
+      "difficulty": "hard",
       "question": "Pulsus bigeminus (bigeminy) describes:",
       "options": [
         "Premature weak beat alternating with a normal sinus beat",
@@ -721,6 +771,7 @@
       "id": "C7-01",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Systolic blood pressure is the highest arterial pressure during:",
       "options": [
         "Ventricular contraction",
@@ -735,6 +786,7 @@
       "id": "C7-02",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "In a reading of 118/76 mmHg, which value represents diastolic pressure?",
       "options": [
         "118 mmHg",
@@ -749,6 +801,7 @@
       "id": "C7-03",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Stroke volume is the volume of blood ejected by each ventricle:",
       "options": [
         "In one minute",
@@ -763,6 +816,7 @@
       "id": "C7-04",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "A cuff that is too small for the patient's arm tends to produce a reading that is:",
       "options": [
         "Falsely low",
@@ -777,6 +831,7 @@
       "id": "C7-05",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Smoking, caffeine, and exercise should generally be avoided for at least how long before resting BP measurement?",
       "options": [
         "2 minutes",
@@ -791,6 +846,7 @@
       "id": "C7-06",
       "lecture": "C7 Blood Pressure",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which hemodynamic relationship determines arterial blood pressure?",
       "options": [
         "BP ≈ CO x SVR",
@@ -805,6 +861,7 @@
       "id": "C8-C9-01",
       "lecture": "C8 & C9 Bed Making",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "Which bed is made while the patient remains in it?",
       "options": [
         "Closed bed",
@@ -819,6 +876,7 @@
       "id": "C8-C9-02",
       "lecture": "C8 & C9 Bed Making",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "What is the correct way to handle used linen?",
       "options": [
         "Shake gently to remove debris",
@@ -833,6 +891,7 @@
       "id": "C8-C9-03",
       "lecture": "C8 & C9 Bed Making",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "How does a closed bed differ from an open bed?",
       "options": [
         "Made with patient inside",
@@ -847,6 +906,7 @@
       "id": "C8-C9-04",
       "lecture": "C8 & C9 Bed Making",
       "type": "mcq",
+      "difficulty": "medium",
       "question": "Which statement about pressure injuries is correct?",
       "options": [
         "Bed making alone prevents pressure injuries",
@@ -861,6 +921,7 @@
       "id": "C8-C9-05",
       "lecture": "C8 & C9 Bed Making",
       "type": "mcq",
+      "difficulty": "easy",
       "question": "After bed making, the bed should usually be returned to:",
       "options": [
         "Highest position",
@@ -1277,7 +1338,7 @@
         "Leave gloves on until exiting the building"
       ],
       "answer_index": 0,
-      "explanation": "Most-contaminated items come off first, followed by respiratory protection and hand hygiene."
+      "explanation": "Most-contaminated items come off first, followed by respiratory protection and hand hygiene (perform hand hygiene immediately after glove removal as well per facility protocol)."
     },
     {
       "id": "C13-05",
@@ -2263,3 +2324,6 @@
     }
   ]
 }
+```[cite: 809]
+
+ملاحظة بسيطة قبل الرفع: في كود `index.html` عندك، دالة `isComprehensiveFundamentalsExam` بتشيك على كلمة `157` في الاسم/الرابط، فلو الملف الجديد اسمه اتغير لـ `all-fundamentals-2026.json` سيبه يطابق `all-fundamentals` أو عدّل الشرط لو محتاج[cite: 809].
