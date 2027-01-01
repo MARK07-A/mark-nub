@@ -867,6 +867,8 @@
     }
 
     function prepareQuestionItem(q) {
+      if (q && q._prepared) return q;
+
       const rawType = String(q.type || "mcq").toLowerCase();
       const qAr = cleanDisplayText(q.question_ar || q.question || q.q || "");
       const qEn = cleanDisplayText(q.question_en || "");
@@ -882,6 +884,7 @@
         const rightPool = pairs.map((p) => p.right).filter(Boolean);
         return {
           ...q,
+          _prepared: true,
           type: "matching",
           _key: qKey,
           difficulty: diff,
@@ -897,6 +900,7 @@
       if (rawType === "term" || rawType === "scientific_term" || rawType === "scientific-term") {
         return {
           ...q,
+          _prepared: true,
           type: "term",
           _key: qKey,
           difficulty: diff,
@@ -911,6 +915,7 @@
       if (rawType === "essay" || rawType === "short_essay" || rawType === "short-essay") {
         return {
           ...q,
+          _prepared: true,
           type: "essay",
           _key: qKey,
           difficulty: diff,
@@ -925,8 +930,10 @@
       const rawOpts = q.options || q.opts || [];
       const rawAns = Number(q.answer_index ?? q.answer ?? q.ans ?? 0);
       if (rawType === "tf" || rawOpts.length === 2) {
+        const { answer_index, ...rest } = q;
         return {
-          ...q,
+          ...rest,
+          _prepared: true,
           type: "tf",
           _key: qKey,
           difficulty: diff,
@@ -939,8 +946,10 @@
         };
       }
       const shuffled = shuffleOptions(rawOpts, rawAns);
+      const { answer_index, ...rest } = q;
       return {
-        ...q,
+        ...rest,
+        _prepared: true,
         type: "mcq",
         _key: qKey,
         difficulty: diff,
@@ -1302,7 +1311,6 @@
     async function openQuizSetup(exam) {
       if (!exam.available || !exam.url) return;
 
-      // الكويز الشامل للأساسيات (157 سؤال) يفتح مباشرة بدون اختيار صعوبة أو عدد
       if (isComprehensiveFundamentalsExam(exam)) {
         const pool = await fetchExamBankPool(exam);
         if (!pool.length) {
@@ -1520,7 +1528,7 @@
     });
 
     async function fetchExamBankPool(exam) {
-      if (Array.isArray(exam.fullPool) && exam.fullPool.length) return exam.fullPool;
+      if (Array.isArray(exam.fullPool) && exam.fullPool.length) return exam.fullPool.map(prepareQuestionItem);
       try {
         const res = await fetch(`${exam.url}?_=${Date.now()}`, { cache: "no-store" });
         const data = await res.json();
@@ -1570,8 +1578,8 @@
 
       const saved = forceFresh ? null : getSavedExamProgress(exam);
       let preparedQuestions = Array.isArray(customQuestions) && customQuestions.length
-        ? customQuestions.map(prepareQuestionItem)
-        : (saved?.preparedQuestions || []).map(prepareQuestionItem);
+        ? customQuestions
+        : (saved?.preparedQuestions || []);
 
       if (!preparedQuestions.length) {
         const pool = await fetchExamBankPool(exam);
