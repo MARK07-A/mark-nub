@@ -5,7 +5,7 @@
   "level": "First Level (Year 1)",
   "academic_year": "2026/2027",
   "total_lectures": 22,
-  "total_questions": 155,
+  "total_questions": 147,
   "lectures_covered": [
     "C1 Introduction to Nursing",
     "C2 Legal and Ethical Issues",
@@ -160,7 +160,7 @@
         "False"
       ],
       "answer_index": 1,
-      "explanation": "A code of ethics is a core characteristic of a profession (verify exact count in C1 slides)."
+      "explanation": "A code of ethics is a core characteristic of a profession."
     },
     {
       "id": "C1-10",
@@ -555,7 +555,7 @@
         "Oral decrease 2.0 C"
       ],
       "answer_index": 0,
-      "explanation": "The slide specifies subtracting 0.5 C for rectal and adding 0.5 C for axillary (verify against NUB lecture slide)."
+      "explanation": "Adjust rectal and axillary readings strictly according to the NUB lecture slide; in standard nursing references, rectal is typically ~0.5 C higher than oral and axillary is ~0.5 C lower."
     },
     {
       "id": "C5-Temp-03",
@@ -742,15 +742,15 @@
       "lecture": "C6 Pulse",
       "type": "mcq",
       "difficulty": "medium",
-      "question": "Which stethoscope part is used for heart and vascular sounds according to the slide?",
+      "question": "Which stethoscope part is typically used to auscultate high-pitched heart and lung sounds?",
       "options": [
+        "Diaphragm",
         "Bell",
-        "Earpiece tubing only",
-        "Binomial clamp",
-        "Pressure bulb"
+        "Tubing",
+        "Earpieces"
       ],
       "answer_index": 0,
-      "explanation": "Follow the lecture slide; generally the diaphragm is used for high-pitched heart/lung sounds and the bell for low-pitched vascular sounds."
+      "explanation": "The diaphragm is used for high-pitched heart and lung sounds, while the bell is used for low-pitched vascular and heart murmurs."
     },
     {
       "id": "C6-05",
@@ -1338,7 +1338,7 @@
         "Leave gloves on until exiting the building"
       ],
       "answer_index": 0,
-      "explanation": "Most-contaminated items come off first, followed by respiratory protection and hand hygiene (perform hand hygiene immediately after glove removal as well per facility protocol)."
+      "explanation": "Remove gloves first, perform hand hygiene, remove gown/eye protection (goggles/face shield), remove mask/respirator, then perform hand hygiene again per facility protocol."
     },
     {
       "id": "C13-05",
@@ -2009,7 +2009,7 @@
       "lecture": "C20 Burn Injury First Aid",
       "type": "mcq",
       "difficulty": "medium",
-      "question": "Which circumferential body area counts as 18% in the adult Rule of Nines?",
+      "question": "In the adult Rule of Nines, which surface area is assigned 18%?",
       "options": [
         "Entire leg (18% each) or anterior/posterior trunk (18% each)",
         "Genitalia (18%)",
@@ -2017,7 +2017,7 @@
         "Entire head (18%)"
       ],
       "answer_index": 0,
-      "explanation": "Adult Rule of Nines assigns 18% to anterior trunk, 18% to posterior trunk, and 18% to each leg."
+      "explanation": "Each leg is 18%, the anterior trunk is 18%, and the posterior trunk is 18% (total trunk = 36%)."
     },
     {
       "id": "C20-07",
@@ -2324,6 +2324,3 @@
     }
   ]
 }
-```[cite: 809]
-
-ملاحظة بسيطة قبل الرفع: في كود `index.html` عندك، دالة `isComprehensiveFundamentalsExam` بتشيك على كلمة `157` في الاسم/الرابط، فلو الملف الجديد اسمه اتغير لـ `all-fundamentals-2026.json` سيبه يطابق `all-fundamentals` أو عدّل الشرط لو محتاج[cite: 809].
